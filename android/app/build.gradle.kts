@@ -5,7 +5,7 @@ plugins {
 
 val syncSharedPayloads by tasks.registering(Sync::class) {
     val rootResources = file("../../resources")
-    val heroArt = file("../../src/ui/hero.webp")
+    val uiAssetsDir = file("../../src/ui")
     val genDir = layout.buildDirectory.dir("generated/sharedAssets")
     into(genDir)
     from(rootResources) {
@@ -22,7 +22,8 @@ val syncSharedPayloads by tasks.registering(Sync::class) {
         rename { name -> if (name.endsWith(".gz")) name.removeSuffix(".gz") + ".gzp" else name }
         into("payloads")
     }
-    from(heroArt) {
+    from(uiAssetsDir) {
+        include("hero.webp", "hero_morning.webp", "hero_evening.webp", "hero_night.webp")
         into("ui")
     }
 }
@@ -35,8 +36,8 @@ android {
         applicationId = "com.ruzalang.patcher"
         minSdk = 26
         targetSdk = 35
-        versionCode = 906
-        versionName = "0.9.6"
+        versionCode = 907
+        versionName = "0.9.7"
     }
 
     buildFeatures {

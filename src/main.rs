@@ -20,7 +20,10 @@ use windows_sys::Win32::Graphics::Dwm::{DwmSetWindowAttribute, DWMWA_WINDOW_CORN
 use wry::{WebContext, WebViewBuilder};
 
 const INDEX_HTML: &str = include_str!("ui/index.html");
+const HERO_MORNING_WEBP: &[u8] = include_bytes!("ui/hero_morning.webp");
 const HERO_WEBP: &[u8] = include_bytes!("ui/hero.webp");
+const HERO_EVENING_WEBP: &[u8] = include_bytes!("ui/hero_evening.webp");
+const HERO_NIGHT_WEBP: &[u8] = include_bytes!("ui/hero_night.webp");
 
 fn base64_encode(input: &[u8]) -> String {
     const TABLE: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
@@ -468,7 +471,7 @@ fn main() {
     let proxy = event_loop.create_proxy();
 
     let window = WindowBuilder::new()
-        .with_title("Ruza-Lang Patcher v0.9.6 — EN / ID + Custom Packs")
+        .with_title("Ruza-Lang Patcher v0.9.7 — EN / ID + Custom Packs")
         .with_inner_size(LogicalSize::new(960.0, 580.0))
         .with_decorations(false)
         .with_resizable(false)
@@ -477,9 +480,16 @@ fn main() {
 
     enable_frameless_dwm_corners(window.hwnd());
 
-    // Inline the embedded WebP hero art as a data URI for standalone single-exe execution
+    // Inline all 4 embedded time-of-day WebP hero arts as data URIs for standalone single-exe execution
+    let hero_morning_uri = format!("url('data:image/webp;base64,{}')", base64_encode(HERO_MORNING_WEBP));
     let hero_uri = format!("url('data:image/webp;base64,{}')", base64_encode(HERO_WEBP));
-    let html_with_art = INDEX_HTML.replace("url('hero.webp')", &hero_uri);
+    let hero_evening_uri = format!("url('data:image/webp;base64,{}')", base64_encode(HERO_EVENING_WEBP));
+    let hero_night_uri = format!("url('data:image/webp;base64,{}')", base64_encode(HERO_NIGHT_WEBP));
+    let html_with_art = INDEX_HTML
+        .replace("url('hero_morning.webp')", &hero_morning_uri)
+        .replace("url('hero.webp')", &hero_uri)
+        .replace("url('hero_evening.webp')", &hero_evening_uri)
+        .replace("url('hero_night.webp')", &hero_night_uri);
 
     // Background process guard poller (every 2 seconds)
     let poll_proxy = proxy.clone();
@@ -538,7 +548,7 @@ fn main() {
                     }
                     thread::spawn(move || {
                         if is_init {
-                            push_log(&p, LogLevel::Info, "Ruza-Lang Translation Patcher v0.9.6 (Hotfix-Proof Universal Engine · EN / ID + Custom Packs · PC + Android ADB) initialized.");
+                            push_log(&p, LogLevel::Info, "Ruza-Lang Translation Patcher v0.9.7 (Hotfix-Proof Universal Engine · EN / ID + Custom Packs · PC + Android ADB) initialized.");
                             push_log(&p, LogLevel::Info, "Safety: Dynamic bundle auto-discovery, exact byte sizes & SHA-256 verification.");
                         }
                         let procs = patch_engine::find_running_game_processes();

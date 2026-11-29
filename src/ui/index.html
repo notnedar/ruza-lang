@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ruza-Lang Patcher v0.9.6 — EN / ID + Custom Packs</title>
+<title>Ruza-Lang Patcher v0.9.7 — EN / ID + Custom Packs</title>
 <style>
   :root {
     --rail-w: 68px;
@@ -42,22 +42,39 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  /* Full-bleed painted scenic key art */
+  /* Full-bleed painted scenic key art (4 time-of-day crossfade layers) */
   .hero-bg {
     position: fixed;
     inset: 0;
-    background-image: url('hero.webp');
-    background-size: cover;
-    background-position: right center;
     transition: filter 0.28s ease, transform 0.28s ease;
     z-index: 0;
+    background: #141b26;
+  }
+  .hero-layer {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: right center;
+    opacity: 0;
+    transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity;
+  }
+  .hero-layer[data-sky="morning"] { background-image: url('hero_morning.webp'); }
+  .hero-layer[data-sky="day"]     { background-image: url('hero.webp'); }
+  .hero-layer[data-sky="evening"] { background-image: url('hero_evening.webp'); }
+  .hero-layer[data-sky="night"]   { background-image: url('hero_night.webp'); }
+  body[data-sky="morning"] .hero-layer[data-sky="morning"],
+  body[data-sky="day"] .hero-layer[data-sky="day"],
+  body[data-sky="evening"] .hero-layer[data-sky="evening"],
+  body[data-sky="night"] .hero-layer[data-sky="night"] {
+    opacity: 1;
   }
   body.subview .hero-bg {
     filter: blur(13px) brightness(0.95) saturate(1.06);
     transform: scale(1.04);
   }
 
-  /* Directional cerulean readability veil on Home only (keeps sky luminous, zero muddy gray) */
+  /* Directional readability veil on Home only (adapts smoothly to Morning / Day / Evening / Night) */
   .hero-scrim {
     position: fixed;
     inset: 0;
@@ -67,10 +84,57 @@
       radial-gradient(ellipse 46% 52% at 18% 22%, rgba(20, 56, 94, 0.38), transparent 72%),
       linear-gradient(90deg, rgba(18, 42, 72, 0.28) 0%, rgba(18, 42, 72, 0.08) 38%, transparent 62%),
       linear-gradient(to top, rgba(14, 21, 31, 0.42) 0%, transparent 32%);
-    transition: opacity 0.24s ease;
+    transition: opacity 0.24s ease, background 0.6s ease;
+  }
+  body[data-sky="morning"] .hero-scrim {
+    background:
+      radial-gradient(ellipse 48% 54% at 18% 22%, rgba(44, 46, 86, 0.42), transparent 74%),
+      linear-gradient(90deg, rgba(36, 40, 76, 0.32) 0%, rgba(36, 40, 76, 0.10) 40%, transparent 64%),
+      linear-gradient(to top, rgba(22, 24, 38, 0.42) 0%, transparent 32%);
+  }
+  body[data-sky="evening"] .hero-scrim {
+    background:
+      radial-gradient(ellipse 46% 52% at 18% 22%, rgba(38, 24, 58, 0.34), transparent 72%),
+      linear-gradient(90deg, rgba(34, 22, 52, 0.28) 0%, rgba(34, 22, 52, 0.08) 38%, transparent 62%),
+      linear-gradient(to top, rgba(22, 16, 28, 0.44) 0%, transparent 32%);
+  }
+  body[data-sky="night"] .hero-scrim {
+    background:
+      radial-gradient(ellipse 46% 52% at 18% 22%, rgba(8, 14, 30, 0.26), transparent 72%),
+      linear-gradient(90deg, rgba(8, 14, 30, 0.22) 0%, rgba(8, 14, 30, 0.06) 38%, transparent 60%),
+      linear-gradient(to top, rgba(8, 12, 22, 0.46) 0%, transparent 32%);
   }
   body.subview .hero-scrim {
     opacity: 0.35;
+  }
+
+  /* Segmented time-of-day sky picker inside Files sheet */
+  .sky-seg {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border-radius: 999px;
+    background: rgba(24, 34, 48, 0.08);
+    border: 1px solid rgba(24, 34, 48, 0.10);
+    gap: 2px;
+  }
+  .sky-btn {
+    border: none;
+    background: transparent;
+    color: #465366;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    white-space: nowrap;
+  }
+  .sky-btn:hover { color: #1d2633; background: rgba(255, 255, 255, 0.55); }
+  .sky-btn.active {
+    background: #1f2732;
+    color: #f8fafc;
+    box-shadow: 0 2px 6px rgba(15, 22, 34, 0.18);
   }
 
   /* Subtle frameless architectural inner rim */
@@ -1385,22 +1449,27 @@
   }
 </style>
 </head>
-<body>
-<div class="hero-bg"></div>
+<body data-sky="day">
+<div class="hero-bg">
+  <div class="hero-layer" data-sky="morning"></div>
+  <div class="hero-layer" data-sky="day"></div>
+  <div class="hero-layer" data-sky="evening"></div>
+  <div class="hero-layer" data-sky="night"></div>
+</div>
 <div class="hero-scrim"></div>
 <div class="win-frame-rim"></div>
 
 <div class="shell">
   <!-- LEFT SLIM LAUNCHER RAIL -->
   <aside class="rail">
-    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.9.6">
+    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.9.7">
       <div class="mark-box">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
           <path d="M6.5 4.5H13.8C16.4 4.5 18 6 18 8.3C18 10.3 16.7 11.7 14.5 12L18.5 19.5H15.4L11.8 12.4H9V19.5H6.5V4.5ZM9 6.8V10.3H13.4C14.7 10.3 15.5 9.6 15.5 8.5C15.5 7.4 14.7 6.8 13.4 6.8H9Z" fill="#f3eee2"/>
           <path d="M16.5 4.5L19.5 4.5L19.5 7.5" stroke="#e8d2a0" stroke-width="1.3"/>
         </svg>
       </div>
-      <span class="rail-ver">0.9.6</span>
+      <span class="rail-ver">0.9.7</span>
     </div>
 
     <nav class="rail-nav">
@@ -1616,6 +1685,21 @@
                 <button id="btnExportTemplate" class="btn-white" type="button">Template</button>
                 <button id="btnLoadCustom" class="btn-white" type="button">Load JSON</button>
                 <button id="btnClearCustom" class="btn-white danger-text" type="button" style="display:none;">Clear</button>
+              </div>
+            </div>
+            <div class="set-row">
+              <div>
+                <div id="lblSkyRow" class="set-label">Launcher Sky</div>
+                <div id="lblSkySub" class="set-sub">Follows system clock automatically (05–10 Morning · 11–15 Day · 16–18 Evening · 19–04 Night)</div>
+              </div>
+              <div class="set-right">
+                <div class="sky-seg" role="group" aria-label="Launcher Sky">
+                  <button class="sky-btn active" data-sky-mode="auto" type="button">Auto</button>
+                  <button class="sky-btn" data-sky-mode="morning" type="button">Morning</button>
+                  <button class="sky-btn" data-sky-mode="day" type="button">Day</button>
+                  <button class="sky-btn" data-sky-mode="evening" type="button">Evening</button>
+                  <button class="sky-btn" data-sky-mode="night" type="button">Night</button>
+                </div>
               </div>
             </div>
           </div>
@@ -1884,6 +1968,10 @@
       lblFolder: 'Target Directory',
       lblFolderRow: 'Installation Folder',
       lblFolderSub: 'Client executable and asset bundles',
+      lblSkyRow: 'Launcher Sky',
+      skyAutoSub: (activeLbl) => `Auto (System Clock · Now: ${activeLbl}) — 05–10 Morning · 11–15 Day · 16–18 Evening · 19–04 Night`,
+      skyManualSub: (activeLbl) => `Locked to ${activeLbl} · Switch back to Auto to follow system clock`,
+      skyModes: { auto: 'Auto', morning: 'Morning', day: 'Day', evening: 'Evening', night: 'Night' },
       lblPackagesSec: 'Client Localization Packages',
       pkgSummaryRight: '79,787 verified strings',
       lblNewsSec: 'Cached In-Game Announcements',
@@ -2093,6 +2181,10 @@
       lblFolder: 'Folder Target',
       lblFolderRow: 'Direktori Instalasi',
       lblFolderSub: 'Executable klien dan paket aset',
+      lblSkyRow: 'Latar Langit Launcher',
+      skyAutoSub: (activeLbl) => `Otomatis (Jam Sistem · Sekarang: ${activeLbl}) — 05–10 Pagi · 11–15 Siang · 16–18 Sore · 19–04 Malam`,
+      skyManualSub: (activeLbl) => `Dikunci ke ${activeLbl} · Pilih Auto untuk ikut jam sistem lagi`,
+      skyModes: { auto: 'Auto', morning: 'Pagi', day: 'Siang', evening: 'Sore', night: 'Malam' },
       lblPackagesSec: 'Paket Lokalisasi Klien',
       pkgSummaryRight: '79.787 string terverifikasi',
       lblNewsSec: 'Cache Pengumuman In-Game',
@@ -2359,10 +2451,10 @@
     const tr = t();
     if (targetMode === 'pc') {
       if (!pcFolderValid || !lastTargets.length) {
-        renderProgress(0, 79786, tr.stagePcMissing);
+        renderProgress(0, 79787, tr.stagePcMissing);
         return;
       }
-      const totalStr = lastTargets.reduce((s, x) => s + x.string_count, 0) || 79786;
+      const totalStr = lastTargets.reduce((s, x) => s + x.string_count, 0) || 79787;
       const activeCount = lastTargets.filter(x => x.state === 'patched_en' || x.state === 'patched_id' || x.state === 'patched_custom').reduce((s, x) => s + x.string_count, 0);
       const allId = lastTargets.every(x => x.state === 'patched_id');
       const allEn = lastTargets.every(x => x.state === 'patched_en');
@@ -2703,6 +2795,7 @@
     renderVersionSync();
     renderCustomPack();
     renderFontMode();
+    renderSkyTheme();
     renderUpdateBanner();
     if (lastTargets.length) renderTargets(lastTargets);
     if (!busy) { syncHomeProgress(); return; }
@@ -3385,7 +3478,51 @@
   $('btnAnNews').onclick = () => triggerAndroidNews(false);
   $('btnAnRollback').onclick = () => triggerAndroidRollback(false);
 
+  // ==================== DYNAMIC TIME-OF-DAY LAUNCHER SKY ====================
+  let skyMode = 'auto';
+  try {
+    const savedSky = localStorage.getItem('ruza_sky_mode');
+    if (['auto', 'morning', 'day', 'evening', 'night'].includes(savedSky)) skyMode = savedSky;
+  } catch {}
+
+  function resolveSkyForHour(h) {
+    if (h >= 5 && h <= 10) return 'morning';
+    if (h >= 11 && h <= 15) return 'day';
+    if (h >= 16 && h <= 18) return 'evening';
+    return 'night';
+  }
+
+  function renderSkyTheme() {
+    const activeSky = skyMode === 'auto' ? resolveSkyForHour(new Date().getHours()) : skyMode;
+    document.body.dataset.sky = activeSky;
+    const tr = t();
+    const rowEl = $('lblSkyRow');
+    const subEl = $('lblSkySub');
+    if (rowEl && tr.lblSkyRow) rowEl.textContent = tr.lblSkyRow;
+    if (subEl && tr.skyModes) {
+      const lbl = tr.skyModes[activeSky] || activeSky;
+      subEl.textContent = skyMode === 'auto' ? tr.skyAutoSub(lbl) : tr.skyManualSub(lbl);
+    }
+    document.querySelectorAll('.sky-btn').forEach(btn => {
+      const m = btn.dataset.skyMode;
+      btn.classList.toggle('active', m === skyMode);
+      if (tr.skyModes && tr.skyModes[m]) btn.textContent = tr.skyModes[m];
+    });
+  }
+
+  document.querySelectorAll('.sky-btn').forEach(btn => {
+    btn.onclick = () => {
+      skyMode = btn.dataset.skyMode || 'auto';
+      try { localStorage.setItem('ruza_sky_mode', skyMode); } catch {}
+      renderSkyTheme();
+    };
+  });
+  setInterval(() => { if (skyMode === 'auto') renderSkyTheme(); }, 30000);
+  window.addEventListener('focus', () => { if (skyMode === 'auto') renderSkyTheme(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && skyMode === 'auto') renderSkyTheme(); });
+
   window.addEventListener('DOMContentLoaded', () => {
+    renderSkyTheme();
     applyUiLanguage();
     send('init');
   });

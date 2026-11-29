@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.6`)
+# Ruza-Lang (`v0.9.7`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,9 +16,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.9.6`
+## What's New in `v0.9.7`
 
-- **Major `EN` & `ID` Terminology Standardization (`1,200+` Strings Cleaned):**
+- **Dynamic Time-of-Day Launcher Sky (`PC` & `Android APK`):** Automatically transitions between 4 pixel-aligned painted scenes matching your local system clock — **Morning** (`05:00–10:59`), **Day** (`11:00–15:59`), **Evening** (`16:00–18:59`), and **Night** (`19:00–04:59`) — with smooth `0.75s` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **`Auto · Morning · Day · Evening · Night`** selector inside **Files** so you can preview or lock any sky anytime (`+0.10 MB` total WebP footprint).
+- **Major `EN` & `ID` Terminology Standardization (`1,200+` Strings Cleaned · `v0.9.6`):**
   - **Character Tabs & Core Progression (`EN` & `ID`):** Unified **`Star Blessing`** (replacing `Starblessing`, `Astral Blessing`, `Star Celebration`, `Star Benediction`, `Star-Zhu`, `Perayaan Bintang`, and misattributed `Starborn`/`Star Resonance` entries), **`Equipment`** (changing noun tab `Equip` → `Equipment` while preserving action verb `Equip`, and unifying all `Gear`/`Perlengkapan`/`Peralatan` noun entries + `Equipment Sync`), and **`Attunement`** (unifying `Tuning`, `Resonance`, `Penyelarasan`, `Penyetelan`, and fixing an Arabic typo + dropped unlock lines).
   - **Mounts vs. Vehicles Split (`EN` & `ID`):** Fixed the duplicate `Mounts | Mounts` wheel tabs by cleanly separating living Kibo **`Mounts`** (`Tunggangan`) from hoverboards/rides **`Vehicles`** (`Kendaraan`) across tabs, wheels, tooltips, and prompts.
   - **Farm Professions & Untranslated `元素` Fix (`EN` & `ID`):** Unified **`Profession`** (`Profesi`) and all 9 farm professions (**`Kindling`**, **`Crafting`**, **`Logging`**, **`Elemental`**, **`Farming`**, **`Watering`**, **`Mining`**, **`Caretaking`**, **`Forging`**), and added the missing interned **`元素`** (`Elemental` / `Elemen`) string via a new **VStringPool Slack Allocator** (raising universal coverage to **`76,181` VStringPool strings** / **`79,787` PC** / **`79,316` Android**).
@@ -54,6 +55,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ### Desktop Live Usage Walkthrough (`EN` ↔ `ID` + Rewrite Progress)
 
 ![Ruza-Lang Usage Demo](docs/usage.webp)
+
+### Dynamic Time-of-Day Launcher Sky (`Auto · Morning · Day · Evening · Night`)
+
+![Dynamic Time-of-Day Launcher Sky](docs/launcher-sky-4x.jpg)
 
 ### Desktop Interface Screenshots
 
