@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ruza-Lang Patcher v0.9.7 — EN / ID + Custom Packs</title>
+<title>Ruza-Lang Patcher v0.9.8 — EN / ID + Custom Packs</title>
 <style>
   :root {
     --rail-w: 68px;
@@ -1462,14 +1462,14 @@
 <div class="shell">
   <!-- LEFT SLIM LAUNCHER RAIL -->
   <aside class="rail">
-    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.9.7">
+    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.9.8">
       <div class="mark-box">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
           <path d="M6.5 4.5H13.8C16.4 4.5 18 6 18 8.3C18 10.3 16.7 11.7 14.5 12L18.5 19.5H15.4L11.8 12.4H9V19.5H6.5V4.5ZM9 6.8V10.3H13.4C14.7 10.3 15.5 9.6 15.5 8.5C15.5 7.4 14.7 6.8 13.4 6.8H9Z" fill="#f3eee2"/>
           <path d="M16.5 4.5L19.5 4.5L19.5 7.5" stroke="#e8d2a0" stroke-width="1.3"/>
         </svg>
       </div>
-      <span class="rail-ver">0.9.7</span>
+      <span class="rail-ver">0.9.8</span>
     </div>
 
     <nav class="rail-nav">
@@ -1545,7 +1545,7 @@
             <div style="display:flex;align-items:center;gap:12px;">
               <button id="heroVerBtn" class="hero-ver-btn" type="button" style="display:none;">
                 <span class="hero-ver-dot"></span>
-                <span id="heroVerText">Client v1.0.2 (r3283940) &middot; Synced</span>
+                <span id="heroVerText">Client v1.0.2 (r3299062) &middot; Synced</span>
               </button>
               <button id="btnShowHomeLog" class="hero-ver-btn" type="button" style="display:none;text-decoration:underline;text-underline-offset:3px;">
                 <span id="btnShowHomeLogText">Show Activity Log</span>
@@ -1668,10 +1668,10 @@
             <div class="set-row">
               <div>
                 <div id="lblVerRow" class="set-label">Client Version Sync</div>
-                <div id="lblVerSub" class="set-sub">Verified for client v1.0.2 (r3283940 · Auto-Sync)</div>
+                <div id="lblVerSub" class="set-sub">Verified for client v1.0.2 (r3299062 · Auto-Sync)</div>
               </div>
               <div class="set-right">
-                <span id="pkgVerDetected" class="pkg-count">v1.0.2 &middot; r3283940</span>
+                <span id="pkgVerDetected" class="pkg-count">v1.0.2 &middot; r3299062</span>
                 <span id="pkgVerState" class="pkg-state patched_id"><span class="pkg-dot"></span>Synced</span>
               </div>
             </div>
@@ -2586,7 +2586,7 @@
     lblVerRow.textContent = tr.lblVerRow;
 
     if (!clientVersion) {
-      lblVerSub.textContent = tr.lblVerSubSynced('v1.0.2 (r3283940)');
+      lblVerSub.textContent = tr.lblVerSubSynced('v1.0.2 (r3299062)');
       pkgDet.textContent = '—';
       pkgSt.className = 'pkg-state original';
       pkgSt.innerHTML = `<span class="pkg-dot"></span>—`;

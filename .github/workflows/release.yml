@@ -235,7 +235,9 @@ jobs:
           | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Highlights / Fitur Utama
-          - **NEW — Dynamic Time-of-Day Launcher Sky (\`PC\` & \`Android APK\` · \`v0.9.7\`):**
+          - **NEW — Client Hotfix \`r3299062\` Verification & Sync (\`PC\` · \`v0.9.8\`):**
+            - Audited the latest \`r3299062\` hotfix (\`2sgfgjqifruezn3teloqq.r\`, \`1,667,310\` \`VStringPool\` entries; +7 internal audio/UI-FX tail entries kept intact, \`76,181 / 76,181\` universal entries matched, zero new untranslated JP strings), synced \`EXPECTED_RES_REVISION\` to **\`r3299062\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across desktop & mobile engines.
+          - **Dynamic Time-of-Day Launcher Sky (\`PC\` & \`Android APK\` · \`v0.9.7\`):**
             - Automatically switches between 4 pixel-aligned painted scenes matching your local system clock — **Morning** (\`05:00–10:59\`), **Day** (\`11:00–15:59\`), **Evening** (\`16:00–18:59\`), and **Night** (\`19:00–04:59\`) — with smooth \`0.75s\` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **\`Auto · Morning · Day · Evening · Night\`** selector inside **Files** to preview or lock any sky anytime.
           - **Major \`EN\` & \`ID\` Terminology Standardization (\`1,200+\` Strings Cleaned · \`v0.9.6\`):**
             - **Character Tabs & Core Progression (\`EN\` & \`ID\`):** Unified **\`Star Blessing\`**, **\`Equipment\`**, and **\`Attunement\`**, separated living Kibo **\`Mounts\`** (\`Tunggangan\`) from **\`Vehicles\`** (\`Kendaraan\`), unified all **9 Farm Professions** (\`Kindling\`, \`Crafting\`, \`Logging\`, \`Elemental\`, \`Farming\`, \`Watering\`, \`Mining\`, \`Caretaking\`, \`Forging\`), and added the interned **\`元素\`** (\`Elemental\` / \`Elemen\`) string via the **VStringPool Slack Allocator** (**\`76,181\` VStringPool** / **\`79,787\` PC** / **\`79,316\` Android**).

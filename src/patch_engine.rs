@@ -58,7 +58,7 @@ pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS; //
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
-pub const EXPECTED_RES_REVISION: &str = "3283940";
+pub const EXPECTED_RES_REVISION: &str = "3299062";
 pub const EXPECTED_BUILD_GUID: &str = "6310abcfe75841bcac713c29234fe986";
 
 // Verified Android client metadata (r3273851 / r3219596+, v1.0.0 — universal hotfix-proof engine)
@@ -91,10 +91,11 @@ const PC_FONT_DEF_A00_REL: &str = r"AzurPromiliaJP_Data\StreamingAssets\.res\def
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
 const JP_SDF_B00_CAB: &str = "CAB-90bbe303cefb1750e1bd4584679caf08";
 
-// Known Original JP SHA-256 hashes (r3219598 / r3273853 / r3283940 PC + r3219596 Android)
+// Known Original JP SHA-256 hashes (r3219598 / r3273853 / r3283940 / r3299062 PC + r3219596 Android)
 pub const VSTRING_ORIG_SHAS: &[&str] = &[
     "99B8129D49586D26745630A76423609123DDCB1A7AAD3E0A971886B13336A878", // PC r3219598
     "60E09FA31AC7E43E2A74CB7E722CF19B3331A188817125A086A57A17A34987EE", // PC r3273853 / r3283940
+    "E3773AEA6277EF094E00BAFDC803CAD37E89A96F2A077EEDD524D5ACE8F57226", // PC r3299062
 ];
 pub const STATIC_UI_ORIG_SHAS: &[&str] = &[
     "701F04842F5156DA177BD4946A1CF9B7C055F2A614003C2C13C8567FA14E0FC3", // PC r3219598
@@ -120,6 +121,7 @@ pub const VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "3368C307936EA0C3E198FA1C9D094D4CFC021D580C59EF622B90AD08FB8DC73F", // v0.9.3 PC r3273853
     "EF5DCA780D713960670BF68291222E1A604310989EB5BB7E18B542E2C73883B6", // v0.9.6 PC r3219598
     "286CD48EB88CC50E342E2A33E3087827CDAC6F59ACE72599E53845F041B970D0", // v0.9.6 PC r3273853 / r3283940
+    "6ED421D9EA74A6270350980745FA5C155AB8C3A221556CEDEA0565574D9DBA64", // v0.9.8 PC r3299062
 ];
 pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "ED57A17D9C884CE436C81533D1A772C30AEE3FBCD85093C694B6973097BB904F", // v0.9.0 PC r3219598
@@ -132,6 +134,7 @@ pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "207AE0CA54FF4017FAB2C3818069FA1353F36FF8978A9892800A62986EBF800C", // v0.9.3 PC r3273853
     "345BE749BE79B9081290E797ECEF6360BBD48F9C388EA6139A17EED6BC0A674E", // v0.9.6 PC r3219598
     "29B3DE8301281F4955EB2A8FBDF1ECC56E954D93C1E7B07D3F636972C55664DE", // v0.9.6 PC r3273853 / r3283940
+    "F711F01713664BF99E4F2243F49DEA55543B0AC2978772FF29D914D91B7BF6A0", // v0.9.8 PC r3299062
 ];
 pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "8679E44FF0EA0493F464201DD26AC9D4185935CB3A98F99649559066C492BFDA", // v0.9.0 PC r3219598
@@ -4469,6 +4472,40 @@ mod tests {
                 assert_eq!(ui_cnt, 3135);
                 assert!(!is_static_ui_subbundle_jp(&ui_out, ui_off));
                 println!("PC_r3283940_{}_STATIC_UI={} (cnt={})", lang.short_code(), sha256_bytes(&ui_out), ui_cnt);
+            }
+        }
+
+        // 2c. PC r3299062 hotfix VStringPool in ../backups/r3299062/
+        let pc_vs_3299 = Path::new("../backups/r3299062/2sgfgjqifruezn3teloqq.r.original");
+        if pc_vs_3299.is_file() {
+            assert_eq!(probe_vstring_file(pc_vs_3299), Some(1667310));
+            let vs_orig = fs::read(pc_vs_3299).unwrap();
+            for lang in [PatchLang::En, PatchLang::Id] {
+                let (vs_out, vs_cnt) = patch_vstring_universal_bytes(&vs_orig, lang, None, true, &mut noop_log, &mut noop_prog).unwrap();
+                assert_eq!(vs_out.len(), vs_orig.len());
+                assert_eq!(vs_cnt, 76181);
+                let mut h1 = vs_out[4120..4144].to_vec();
+                xor_mmap_in_place(&mut h1, 4120, EMBED_MMAP_KEY);
+                let hash_bytes = read_u32_le(&h1, 0) as usize;
+                let str_sec_off = 4120 + hash_bytes;
+                let mut sb = vs_out[str_sec_off..].to_vec();
+                xor_mmap_in_place(&mut sb, str_sec_off, EMBED_MMAP_KEY);
+                assert_eq!(read_u32_le(&sb, 16), 1667310);
+                let read_s = |id: usize| -> String {
+                    let abs_off = read_u32_le(&sb, 20 + id * 4) as usize;
+                    let rel = abs_off - str_sec_off;
+                    let slen = read_i32_le(&sb, rel) as usize;
+                    String::from_utf8(sb[rel + 4..rel + 4 + slen].to_vec()).unwrap()
+                };
+                assert_eq!(read_s(1667303), "Assets/ResourcesAssets/WwiseData/Raw/Windows/jp/prologue_bank13.pck");
+                assert_eq!(read_s(1667309), "jp/prologue_bank13.pck");
+                let out_sha = sha256_bytes(&vs_out);
+                let exp_sha = match lang {
+                    PatchLang::En => "6ED421D9EA74A6270350980745FA5C155AB8C3A221556CEDEA0565574D9DBA64",
+                    PatchLang::Id => "F711F01713664BF99E4F2243F49DEA55543B0AC2978772FF29D914D91B7BF6A0",
+                };
+                assert_eq!(out_sha, exp_sha);
+                println!("PC_r3299062_{}_VSTRING={} (cnt={})", lang.short_code(), out_sha, vs_cnt);
             }
         }
 
