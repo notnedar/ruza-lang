@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.8`)
+# Ruza-Lang (`v0.9.9`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,9 +16,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.9.8`
+## Yang Baru di `v0.9.9`
 
-- **Verifikasi & Sinkronisasi Hotfix Klien `r3299062` (`PC`):** Sudah mengaudit hotfix resource terbaru **`r3299062`** (`2sgfgjqifruezn3teloqq.r`, `1.667.310` entri `VStringPool`; +7 path internal audio/animasi di ekor pool terjaga utuh, nol string JP baru yang belum diterjemahkan), menyinkronkan revisi klien ke **`r3299062`**, serta menambahkan hash SHA-256 original/`EN`/`ID` dan uji paritas lintas platform.
+- **Terjemahan 4 Pengumuman Baru & Pengaman Backup News Inkremental (`EN` & `ID`):** Menambahkan terjemahan bilingual untuk 4 pengumuman terbaru (total `20` halaman berita — catatan patch 27–29 Nov, pengumuman apresiasi & status update, serta pemberitahuan Kartu Profil) dan memastikan pengumuman baru yang muncul belakangan di `HTTPCache` otomatis ikut ter-backup sebelum dipatch.
+- **Verifikasi & Sinkronisasi Hotfix Klien `r3299062` (`PC` · `v0.9.8`):** Sudah mengaudit hotfix resource terbaru **`r3299062`** (`2sgfgjqifruezn3teloqq.r`, `1.667.310` entri `VStringPool`; +7 path internal audio/animasi di ekor pool terjaga utuh, nol string JP baru yang belum diterjemahkan), menyinkronkan revisi klien ke **`r3299062`**, serta menambahkan hash SHA-256 original/`EN`/`ID` dan uji paritas lintas platform.
 - **Latar Langit Launcher Dinamis Ikut Jam Sistem (`PC` & `APK Android` · `v0.9.7`):** Otomatis berganti antara 4 lukisan pemandangan yang sejajar piksel sesuai jam sistem lokal — **Pagi** (`05:00–10:59`), **Siang** (`11:00–15:59`), **Sore** (`16:00–18:59`), dan **Malam** (`19:00–04:59`) — lengkap dengan transisi crossfade halus `0,75 dtk`, kontras scrim adaptif, sinkronisasi otomatis tiap 30 detik, serta pemilih **`Auto · Pagi · Siang · Sore · Malam`** di tab **Paket/Files** untuk preview atau mengunci suasana favorit kapan saja (ukuran aset super ringan cuma `+0,10 MB`).
 - **Standarisasi Istilah Besar-besaran (`1.200+` String `EN` & `ID` · `v0.9.6`):**
   - **Tab Karakter & Sistem Progresi (`EN` & `ID`):** Menyeragamkan **`Star Blessing`** (menghapus `Starblessing`, `Astral Blessing`, `Star Celebration`, `Star-Zhu`, `Perayaan Bintang`, serta terjemahan keliru `Starborn`/`Star Resonance`), **`Equipment`** (mengubah tab `Equip` → `Equipment` sambil tetap menjaga tombol aksi `Equip`, serta menyatukan `Gear`/`Perlengkapan`/`Peralatan` + `Equipment Sync`), dan **`Attunement`** (menyatukan `Tuning`, `Resonance`, `Penyelarasan`, `Penyetelan`, sekaligus memperbaiki typo karakter Arab & baris unlock yang terpotong).

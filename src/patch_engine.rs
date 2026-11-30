@@ -4259,36 +4259,39 @@ where
         );
     }
 
-    // Save verified original backups before first patch (never overwrite existing backup)
     let bak_dir = cache_base.join("_NewsPatchBackup");
     let bak_hc = bak_dir.join("HTTPCache");
     let bak_lib = bak_dir.join("Library");
-    if !bak_lib.is_file() {
-        let any_jp = entries.iter().any(|e| {
-            if e.hash.is_none() {
-                return false;
-            }
-            if let Ok(raw) = fs::read(hc_dir.join(&e.hex_name)) {
+    fs::create_dir_all(&bak_hc).map_err(|e| format!("Create news backup dir failed: {}", e))?;
+    let mut synced_new_bak = false;
+    let mut orig_bak_lib = live_lib.clone();
+    for e in &entries {
+        if e.hash.is_none() {
+            continue;
+        }
+        let live_f = hc_dir.join(&e.hex_name);
+        let bak_f = bak_hc.join(&e.hex_name);
+        if !bak_f.is_file() && live_f.is_file() {
+            if let Ok(raw) = fs::read(&live_f) {
                 if let Some(he) = find_http_header_end(&raw) {
-                    return has_cjk(&String::from_utf8_lossy(&raw[he + 4..]));
-                }
-            }
-            false
-        });
-        if any_jp {
-            fs::create_dir_all(&bak_hc).map_err(|e| format!("Create news backup dir failed: {}", e))?;
-            fs::copy(&lib_path, &bak_lib).map_err(|e| format!("Backup Library failed: {}", e))?;
-            for e in &entries {
-                if e.hash.is_some() {
-                    let src = hc_dir.join(&e.hex_name);
-                    let dst = bak_hc.join(&e.hex_name);
-                    if src.is_file() && !dst.is_file() {
-                        let _ = fs::copy(&src, &dst);
+                    if has_cjk(&String::from_utf8_lossy(&raw[he + 4..])) {
+                        let _ = fs::copy(&live_f, &bak_f);
+                        synced_new_bak = true;
                     }
                 }
             }
-            log("  Saved verified original news cache backup in _NewsPatchBackup\\.", LogLevel::Ok);
         }
+        if bak_f.is_file() {
+            if let Ok(raw_bak) = fs::read(&bak_f) {
+                if let Some(he) = find_http_header_end(&raw_bak) {
+                    write_i32_le(&mut orig_bak_lib, e.body_len_off, (raw_bak.len() - (he + 4)) as i32);
+                }
+            }
+        }
+    }
+    if !bak_lib.is_file() || synced_new_bak {
+        fs::write(&bak_lib, &orig_bak_lib).map_err(|e| format!("Backup Library failed: {}", e))?;
+        log("  Saved verified original news cache backup in _NewsPatchBackup\\.", LogLevel::Ok);
     }
 
     let mut new_lib = live_lib.clone();

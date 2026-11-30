@@ -971,18 +971,16 @@ object PatchEngine {
         val bakLib = File(bakDir, "Library")
         bakHc.mkdirs()
 
-        if (!bakLib.isFile) {
-            libFile.copyTo(bakLib, overwrite = true)
-            log("  Backed up original News Library.", LogLevel.OK)
-        }
-        val libBytes = bakLib.readBytes()
-        val entries = parseHttpCacheLibrary(libBytes)
+        val liveLibBytes = libFile.readBytes()
+        val entries = parseHttpCacheLibrary(liveLibBytes)
         val newsEntries = entries.filter { it.hash != null && dict.containsKey(it.hash) }
         if (newsEntries.isEmpty()) {
             error("No matching cached announcement pages found in Library. Open the in-game News screen once first.")
         }
 
-        val outLib = libBytes.copyOf()
+        val origBakLib = liveLibBytes.copyOf()
+        val outLib = liveLibBytes.copyOf()
+        var syncedNewBak = !bakLib.isFile
         var patched = 0
         for ((idx, ent) in newsEntries.withIndex()) {
             val hash = ent.hash!!
@@ -991,10 +989,12 @@ object PatchEngine {
             if (!bakFile.isFile) {
                 if (!origFile.isFile) continue
                 origFile.copyTo(bakFile, overwrite = true)
+                syncedNewBak = true
             }
             val rawEntry = bakFile.readBytes()
             val hdrEnd = findHttpHeaderEnd(rawEntry)
             if (hdrEnd < 0) continue
+            CryptoLz4.writeI32Le(origBakLib, ent.bodyLenOff, rawEntry.size - (hdrEnd + 4))
             val hdr = rawEntry.copyOfRange(0, hdrEnd)
             val htmlBytes = dict[hash]!!.toByteArray(Charsets.UTF_8)
             val newHdr = updateHttpContentLength(hdr, htmlBytes.size)
@@ -1007,6 +1007,9 @@ object PatchEngine {
             patched++
             onProgress(patched, newsEntries.size, "Translating News [${lang.shortCode}]: $patched / ${newsEntries.size}")
             log("  [${lang.shortCode}] HC/${ent.hexName} (${hash.take(8)}): ${ent.bodyLen} B -> ${htmlBytes.size} B", LogLevel.DIFF)
+        }
+        if (syncedNewBak) {
+            bakLib.writeBytes(origBakLib)
         }
         libFile.writeBytes(outLib)
         return Pair(patched, newsEntries.size)

@@ -405,6 +405,46 @@ fn run_cli_scan(game_dir: &str, out_log: &str) -> i32 {
     if all_patched { 0 } else { 2 }
 }
 
+fn run_cli_patch(game_dir: &str, lang_arg: &str, font_arg: Option<&str>, out_log: &str) -> i32 {
+    let dir = PathBuf::from(game_dir);
+    let lang = PatchLang::from_opt(Some(lang_arg));
+    let font = patch_engine::FontMode::from_opt(font_arg);
+    let mut lines: Vec<String> = Vec::new();
+    let res = patch_engine::apply_patch(
+        &dir,
+        lang,
+        None,
+        font,
+        |m, l| lines.push(format!("[{}] {}", l.as_str().to_uppercase(), m)),
+        |_, _, _| {},
+    );
+    match &res {
+        Ok(n) => lines.push(format!("[OK] CLI Patch done: {} strings ({}, {})", n, lang.short_code(), font.label())),
+        Err(e) => lines.push(format!("[ERR] CLI Patch failed: {}", e)),
+    }
+    let _ = std::fs::write(out_log, lines.join("\n"));
+    if res.is_ok() { 0 } else { 1 }
+}
+
+fn run_cli_news(lang_arg: &str, out_log: &str) -> i32 {
+    let lang = PatchLang::from_opt(Some(lang_arg));
+    let mut lines: Vec<String> = Vec::new();
+    let res = patch_engine::default_news_cache_dir().and_then(|dir| {
+        patch_engine::patch_news_cache(
+            &dir,
+            lang,
+            |m, l| lines.push(format!("[{}] {}", l.as_str().to_uppercase(), m)),
+            |_, _, _| {},
+        )
+    });
+    match &res {
+        Ok((p, tot)) => lines.push(format!("[OK] CLI News done: {}/{} ({})", p, tot, lang.short_code())),
+        Err(e) => lines.push(format!("[ERR] CLI News failed: {}", e)),
+    }
+    let _ = std::fs::write(out_log, lines.join("\n"));
+    if res.is_ok() { 0 } else { 1 }
+}
+
 fn enable_frameless_dwm_corners(hwnd: isize) {
     // DWMWCP_ROUND = 2 (Windows 11 native rounded corners + subtle drop shadow on frameless windows)
     let pref: i32 = 2;
@@ -448,6 +488,15 @@ fn main() {
         let out = args.get(3).map(|s| s.as_str()).unwrap_or("scan.log");
         std::process::exit(run_cli_scan(&args[2], out));
     }
+    if args.len() >= 4 && args[1].eq_ignore_ascii_case("--patch") {
+        let font = args.get(4).map(|s| s.as_str());
+        let out = args.get(5).map(|s| s.as_str()).unwrap_or("patch.log");
+        std::process::exit(run_cli_patch(&args[2], &args[3], font, out));
+    }
+    if args.len() >= 3 && args[1].eq_ignore_ascii_case("--news") {
+        let out = args.get(3).map(|s| s.as_str()).unwrap_or("news.log");
+        std::process::exit(run_cli_news(&args[2], out));
+    }
     if args.len() >= 2 && args[1].eq_ignore_ascii_case("--check-update") {
         let out_file = args.get(2).map(|s| s.as_str());
         match updater::check_for_update() {
@@ -471,7 +520,7 @@ fn main() {
     let proxy = event_loop.create_proxy();
 
     let window = WindowBuilder::new()
-        .with_title("Ruza-Lang Patcher v0.9.8 — EN / ID + Custom Packs")
+        .with_title("Ruza-Lang Patcher v0.9.9 — EN / ID + Custom Packs")
         .with_inner_size(LogicalSize::new(960.0, 580.0))
         .with_decorations(false)
         .with_resizable(false)
@@ -548,7 +597,7 @@ fn main() {
                     }
                     thread::spawn(move || {
                         if is_init {
-                            push_log(&p, LogLevel::Info, "Ruza-Lang Translation Patcher v0.9.8 (Hotfix-Proof Universal Engine · EN / ID + Custom Packs · PC + Android ADB) initialized.");
+                            push_log(&p, LogLevel::Info, "Ruza-Lang Translation Patcher v0.9.9 (Hotfix-Proof Universal Engine · EN / ID + Custom Packs · PC + Android ADB) initialized.");
                             push_log(&p, LogLevel::Info, "Safety: Dynamic bundle auto-discovery, exact byte sizes & SHA-256 verification.");
                         }
                         let procs = patch_engine::find_running_game_processes();
