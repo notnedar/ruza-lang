@@ -138,13 +138,23 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 ---
 
+## Indeks Glosarium, Kosakata & Konsistensi Istilah
+
+Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`79.316` string trilingual** (`76.181` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
+
+- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` istilah inti di `9` kategori · `27.186` kemunculan lintas korpus · konsistensi tertimbang **`98%` EN** / **`97%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
+- **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
+
+---
+
 ## Struktur Repositori
 
 - `src/` — Aplikasi launcher desktop Windows & antarmuka frameless WebView2 (`src/ui/index.html`, `src/ui/hero.webp`)
 - `android/` — Proyek APK Android universal standalone (Kotlin + Shizuku AIDL + WebView responsif HP & tablet)
 - `resources/` — Payload lokalisasi terkompresi bersama (`EN` + `ID`, dipakai bersama oleh build PC dan Android)
-- `patches/` — Kamus terjemahan JSON yang mudah dibaca dan diedit (`EN` + `ID`)
-- `tools/` — Skrip Node.js untuk packing payload, validasi paket bahasa, dan riset repacking aset
+- `patches/` — Kamus terjemahan JSON yang mudah dibaca dan diedit (`EN` + `ID`) serta [`glossary-index.json`](patches/glossary-index.json)
+- `tools/` — Skrip Node.js untuk packing payload, validasi paket bahasa, riset repacking aset, dan indexing glosarium (`tools/index-glossary.mjs`)
+- [`GLOSSARY.md`](GLOSSARY.md) — Tabel lengkap glosarium terindeks dan contoh raw string trilingual
 
 ---
 

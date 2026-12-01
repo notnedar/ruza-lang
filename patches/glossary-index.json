@@ -1,0 +1,4134 @@
+{
+  "schema": 1,
+  "version": "v0.9.10",
+  "audited_strings": {
+    "vstring": 76181,
+    "static_ui": 3135,
+    "total": 79316
+  },
+  "summary": {
+    "indexed_terms": 78,
+    "repeated_standalone_labels": 110,
+    "total_term_mentions": 27186,
+    "weighted_en_consistency_pct": 98,
+    "weighted_id_consistency_pct": 97
+  },
+  "terms": [
+    {
+      "category": "Core System & Progression",
+      "jp": "アズールプロミリア",
+      "en": "Azur Promilia",
+      "id": "Azur Promilia",
+      "en_aliases": [
+        "Azur Promilia"
+      ],
+      "id_aliases": [
+        "Azur Promilia"
+      ],
+      "mentions_total": 13,
+      "exact_matches": 0,
+      "en_consistent_hits": 13,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 13,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496230",
+          "jp": "Oh、アズールプロミリアラブ",
+          "en": "Oh, Azur Promilia Love",
+          "id": "Oh, Azur Promilia Cinta Kuberikan"
+        },
+        {
+          "store": "vstring",
+          "key": "1496234",
+          "jp": "Oh、アズールプロミリアショー",
+          "en": "Oh, Azur Promilia Show",
+          "id": "Oh, Pertunjukan Azur Promilia"
+        },
+        {
+          "store": "vstring",
+          "key": "1519040",
+          "jp": "『アズールプロミリア』運営チーム",
+          "en": "Azur Promilia Operations Team",
+          "id": "Tim Operasional 'Azur Promilia'"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "プロミリア",
+      "en": "Promilia",
+      "id": "Promilia",
+      "en_aliases": [
+        "Promilia"
+      ],
+      "id_aliases": [
+        "Promilia"
+      ],
+      "mentions_total": 103,
+      "exact_matches": 0,
+      "en_consistent_hits": 102,
+      "en_consistency_pct": 99,
+      "id_consistent_hits": 103,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496230",
+          "jp": "Oh、アズールプロミリアラブ",
+          "en": "Oh, Azur Promilia Love",
+          "id": "Oh, Azur Promilia Cinta Kuberikan"
+        },
+        {
+          "store": "vstring",
+          "key": "1496234",
+          "jp": "Oh、アズールプロミリアショー",
+          "en": "Oh, Azur Promilia Show",
+          "id": "Oh, Pertunjukan Azur Promilia"
+        },
+        {
+          "store": "vstring",
+          "key": "1498659",
+          "jp": "時折口調が堅苦しい、ですって？\n\nふぅ。毎日プロミリアの各地から大量の書類が届いて……\nそれをひとつひとつ、間違いがないように集中して確認していると、自ずとこういう口調になってしまうの。\n\nそんなことより、星臨者さん。\nいつになったら私の手伝いをしてくださるの？",
+          "en": "My tone gets a bit stiff sometimes, you say?\n\n*Sigh*. Every day, mountains of documents arrive from all across Promilia...\nWhen you focus on checking each and every one so there are no mistakes, you naturally end up speaking like this.\n\nMore importantly, Starborn.\nWhen are you going to start lending me a hand?",
+          "id": "Nada bicaraku terdengar kaku, begitu?\n\nHuft. Setiap hari dokumen dalam jumlah besar dikirimkan dari berbagai tempat di Promilia...\nSaat aku fokus memeriksa satu per satu agar tidak ada kesalahan, secara alami caraku bicara jadi seperti ini.\n\nLupakan soal itu, Starborn.\nKapan kau berencana membantuku?"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "星臨者",
+      "en": "Starborn",
+      "id": "Starborn",
+      "en_aliases": [
+        "Starborn"
+      ],
+      "id_aliases": [
+        "Starborn"
+      ],
+      "mentions_total": 2230,
+      "exact_matches": 0,
+      "en_consistent_hits": 2184,
+      "en_consistency_pct": 97.9,
+      "id_consistent_hits": 2181,
+      "id_consistency_pct": 97.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495768",
+          "jp": "『星臨者の広く知られた千の偉大な事実』を読む",
+          "en": "Read \"A Thousand Widely Known Great Facts About the Starborn\"",
+          "id": "Membaca 'Seribu Fakta Hebat Starborn yang Dikenal Luas'"
+        },
+        {
+          "store": "vstring",
+          "key": "1496386",
+          "jp": "星臨者、もう無理だ……",
+          "en": "Starborn, I Can't Go On...",
+          "id": "Starborn, sudah tidak sanggup ya..."
+        },
+        {
+          "store": "vstring",
+          "key": "1496438",
+          "jp": "真の星臨者は星極スキルを振り返らない",
+          "en": "True Starborn Never Look Back at Astral Skills",
+          "id": "Starborn Sejati Tidak Pernah Menoleh pada Astral Skill"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "キボ",
+      "en": "Kibo",
+      "id": "Kibo",
+      "en_aliases": [
+        "Kibo"
+      ],
+      "id_aliases": [
+        "Kibo"
+      ],
+      "mentions_total": 4245,
+      "exact_matches": 3,
+      "en_consistent_hits": 4224,
+      "en_consistency_pct": 99.5,
+      "id_consistent_hits": 4233,
+      "id_consistency_pct": 99.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504605",
+          "jp": "キボ",
+          "en": "Kibo",
+          "id": "Kibo"
+        },
+        {
+          "store": "static_ui",
+          "key": "A129BAD1",
+          "jp": "キボ",
+          "en": "Kibo",
+          "id": "Kibo"
+        },
+        {
+          "store": "vstring",
+          "key": "1495194",
+          "jp": "キボ特殊スキルを発動した後、チーム全体の星極チャージが<color=#EF903D>5</color>増加する。",
+          "en": "After using a Kibo Special Skill, increases Astral Charge for the entire party by <color=#EF903D>5</color>.",
+          "id": "Setelah melancarkan Kibo Special Skill, memulihkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>5</color>."
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "キボファイト",
+      "en": "Kibo Fight",
+      "id": "Kibo Fight",
+      "en_aliases": [
+        "Kibo Fight"
+      ],
+      "id_aliases": [
+        "Kibo Fight"
+      ],
+      "mentions_total": 377,
+      "exact_matches": 3,
+      "en_consistent_hits": 377,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 374,
+      "id_consistency_pct": 99.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510001",
+          "jp": "キボファイト",
+          "en": "Kibo Fight",
+          "id": "Kibo Fight"
+        },
+        {
+          "store": "static_ui",
+          "key": "5C5219C0",
+          "jp": "キボファイト",
+          "en": "Kibo Fight",
+          "id": "Kibo Fight"
+        },
+        {
+          "store": "vstring",
+          "key": "1496325",
+          "jp": "同属性のキボを8匹編成してキボファイトの対戦を1回終える",
+          "en": "Complete 1 Kibo Fight match with a team of 8 Kibo of the same element",
+          "id": "Atur 8 Kibo dengan elemen yang sama dan selesaikan 1 pertandingan Kibo Fight"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "アニマ",
+      "en": "Anima",
+      "id": "Anima",
+      "en_aliases": [
+        "Anima"
+      ],
+      "id_aliases": [
+        "Anima"
+      ],
+      "mentions_total": 217,
+      "exact_matches": 2,
+      "en_consistent_hits": 215,
+      "en_consistency_pct": 99.1,
+      "id_consistent_hits": 214,
+      "id_consistency_pct": 98.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504448",
+          "jp": "アニマ",
+          "en": "Anima",
+          "id": "Anima"
+        },
+        {
+          "store": "static_ui",
+          "key": "49DE5EC4",
+          "jp": "アニマ",
+          "en": "Anima",
+          "id": "Anima"
+        },
+        {
+          "store": "vstring",
+          "key": "1496610",
+          "jp": "アニマを1回レベルアップする",
+          "en": "Level up an Anima 1 time",
+          "id": "Tingkatkan level Anima 1 kali"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "スターリンク",
+      "en": "Starlink",
+      "id": "Starlink",
+      "en_aliases": [
+        "Starlink"
+      ],
+      "id_aliases": [
+        "Starlink"
+      ],
+      "mentions_total": 458,
+      "exact_matches": 1,
+      "en_consistent_hits": 454,
+      "en_consistency_pct": 99.1,
+      "id_consistent_hits": 455,
+      "id_consistency_pct": 99.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504630",
+          "jp": "スターリンク",
+          "en": "Starlink",
+          "id": "Starlink"
+        },
+        {
+          "store": "vstring",
+          "key": "1495966",
+          "jp": "遠吠え平原エリアの全種類のキボとスターリンクする",
+          "en": "Starlink with every species of Kibo in the Howling Plains area",
+          "id": "Starlink dengan semua jenis Kibo di area Dataran Ggong Anjing"
+        },
+        {
+          "store": "vstring",
+          "key": "1495968",
+          "jp": "風導の森エリアの全種類のキボとスターリンクする",
+          "en": "Starlink with every species of Kibo in the Windguide Forest area",
+          "id": "Starlink dengan semua jenis Kibo di area Hutan Pemandu Angin"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "星祝",
+      "en": "Star Blessing",
+      "id": "Star Blessing",
+      "en_aliases": [
+        "Star Blessing"
+      ],
+      "id_aliases": [
+        "Star Blessing"
+      ],
+      "mentions_total": 189,
+      "exact_matches": 1,
+      "en_consistent_hits": 189,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 189,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1503143",
+          "jp": "星祝",
+          "en": "Star Blessing",
+          "id": "Star Blessing"
+        },
+        {
+          "store": "vstring",
+          "key": "1496080",
+          "jp": "1名のキャラクターの星祝を昇臨度XIIにする",
+          "en": "Raise 1 character's Star Blessing to Ascension Rank XII",
+          "id": "Tingkatkan Star Blessing 1 Karakter ke Ascend XII"
+        },
+        {
+          "store": "vstring",
+          "key": "1496082",
+          "jp": "5名のキャラクターの星祝を昇臨度XIIにする",
+          "en": "Raise 5 characters' Star Blessing to Ascension Rank XII",
+          "id": "Tingkatkan Star Blessing 5 Karakter ke Ascend XII"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "原初の潮",
+      "en": "Primordial Tide",
+      "id": "Primordial Tide",
+      "en_aliases": [
+        "Primordial Tide"
+      ],
+      "id_aliases": [
+        "Primordial Tide"
+      ],
+      "mentions_total": 36,
+      "exact_matches": 1,
+      "en_consistent_hits": 36,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 35,
+      "id_consistency_pct": 97.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502156",
+          "jp": "原初の潮",
+          "en": "Primordial Tide",
+          "id": "Primordial Tide"
+        },
+        {
+          "store": "vstring",
+          "key": "1496608",
+          "jp": "原初の潮を200消費する",
+          "en": "Consume 200 Primordial Tide",
+          "id": "Konsumsi Primordial Tide sebanyak 200"
+        },
+        {
+          "store": "vstring",
+          "key": "1496619",
+          "jp": "原初の潮を1000消費する",
+          "en": "Consume 1,000 Primordial Tide",
+          "id": "Gunakan Primordial Tide sebanyak 1000"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "聖樹の楔",
+      "en": "Sacred Tree Wedge",
+      "id": "Pasak Pohon Suci / Sacred Tree Wedge",
+      "en_aliases": [
+        "Sacred Tree Wedge"
+      ],
+      "id_aliases": [
+        "Pasak Pohon Suci",
+        "Sacred Tree Wedge"
+      ],
+      "mentions_total": 102,
+      "exact_matches": 1,
+      "en_consistent_hits": 102,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 75,
+      "id_consistency_pct": 73.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1503924",
+          "jp": "聖樹の楔",
+          "en": "Sacred Tree Wedge",
+          "id": "Pasak Pohon Suci"
+        },
+        {
+          "store": "vstring",
+          "key": "1527495",
+          "jp": "事情を聞いたメーツァは、ルダリスと「封印の繭」について皆に伝え、「聖樹の楔」で星脈とカルマドレイナーのつながりを断つことを提案した。\nそれは、進化教団との正面対決が、いよいよはじまることを意味していた――",
+          "en": "Hearing the situation, Metsa tells everyone about Ludaris and the \"Cocoon of Sealing\", proposing to sever the connection between the star veins and the Karma Drainers using a \"Sacred Tree Wedge\".\nThis meant a direct showdown with the Evolution Cult was finally about to begin—",
+          "id": "Mendengar situasi tersebut, Metsa memberi tahu semua orang tentang Ludaris dan \"Seal Cocoon\", serta mengusulkan untuk memutuskan hubungan antara starveins dan Karma Drainer menggunakan \"Sacred Tree Wedge\".\nItu berarti konfrontasi frontal dengan Evolution Cult akan segera dimulai――"
+        },
+        {
+          "store": "vstring",
+          "key": "1527496",
+          "jp": "イグドラシルのカルマが聖樹の楔へと注入されるのを待つ間、星臨者たちはメーツァのエヴァーガーデンにおける日常の様子を知り、張り詰めていた空気がすこしだけ和らいだ。",
+          "en": "While waiting for Yggdrasil's Karma to be infused into the Sacred Tree Wedge, the Starborn learns of Metsa's daily life in Evergarden, slightly easing the tense atmosphere.",
+          "id": "Sambil menunggu Karma dari Yggdrasil disalurkan ke Sacred Tree Wedge, Starborn dan yang lainnya mengetahui kehidupan sehari-hari Metsa di Evergarden, yang sedikit mencairkan suasana tegang sebelumnya."
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "共鳴",
+      "en": "Resonance / Attunement",
+      "id": "Resonansi / Attunement",
+      "en_aliases": [
+        "Resonance",
+        "Attunement"
+      ],
+      "id_aliases": [
+        "Resonansi",
+        "Attunement"
+      ],
+      "mentions_total": 226,
+      "exact_matches": 1,
+      "en_consistent_hits": 181,
+      "en_consistency_pct": 80.1,
+      "id_consistent_hits": 176,
+      "id_consistency_pct": 77.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495193",
+          "jp": "共鳴",
+          "en": "Resonance",
+          "id": "Resonansi"
+        },
+        {
+          "store": "vstring",
+          "key": "1495374",
+          "jp": "星雲の共鳴",
+          "en": "Nebula Resonance",
+          "id": "Resonansi Nebula"
+        },
+        {
+          "store": "vstring",
+          "key": "1495375",
+          "jp": "精緻に仕立てられた一着のドレス。裾には、幾重にも広がるさざ波を思わせる模様があしらわれている。\n深い共鳴は、いつだって『響き』となって訪れる。音とは本来、形を持たぬもの。だが風も同じく形を持たない。それでも、草原の葉が一斉になびく姿を見れば、そこに『風の形』を見られる。ならば音なら？　囁かれた言葉が胸に染み渡り、波紋のように広がっていく——その感覚こそが『音の形』なのだろう。\nそう考えたひとりの少女は、いつか自分と心を響き合わせる誰かとの出会いに焦がれ、その想いを模様に描き、職人に託した。\nそうして生まれたのが、このドレスである。",
+          "en": "An exquisitely tailored dress, its hem adorned with patterns reminiscent of endlessly spreading ripples.\nDeep resonance always arrives as an \"echo.\" Sound, by nature, has no form—yet neither does the wind. Still, when you watch blades of grass sway in unison across a meadow, you see the \"shape of the wind.\" What, then, of sound? Whispered words seeping into the heart and spreading outward like ripples—that very sensation must be the \"shape of sound.\"\nLost in that thought, a young girl yearned to one day meet someone whose heart would resonate with hers. She drew that longing into a pattern and entrusted it to an artisan.\nAnd so, this dress came to be.",
+          "id": "Gaun yang dirancang dengan sangat teliti. Di bagian keliman, terdapat pola yang mengingatkan pada riak gelombang yang meluas berlapis-lapis.\nResonansi yang mendalam selalu datang dalam bentuk 'gema'. Suara pada hakikatnya adalah sesuatu yang tidak memiliki bentuk. Namun angin juga tidak memiliki bentuk. Meskipun demikian, jika kita melihat daun-daun di padang rumput melambai secara bersamaan, kita dapat melihat 'bentuk angin' di sana. Lalu bagaimana dengan suara? Kata-kata yang dibisikkan meresap ke dalam dada dan menyebar seperti riak air——sensasi itulah yang mungkin merupakan 'bentuk suara'.\nSeorang gadis yang berpikir demikian merindukan suatu hari nanti dapat bertemu dengan seseorang yang jiwanya beresonansi dengannya, lalu menuangkan perasaan itu ke dalam pola dan mempercayakannya kepada seorang pengrajin.\nDari situlah gaun ini lahir."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "アイテム",
+      "en": "Item",
+      "id": "Item",
+      "en_aliases": [
+        "Item",
+        "Items"
+      ],
+      "id_aliases": [
+        "Item"
+      ],
+      "mentions_total": 270,
+      "exact_matches": 2,
+      "en_consistent_hits": 262,
+      "en_consistency_pct": 97,
+      "id_consistent_hits": 269,
+      "id_consistency_pct": 99.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504450",
+          "jp": "アイテム",
+          "en": "Item",
+          "id": "Item"
+        },
+        {
+          "store": "static_ui",
+          "key": "DE24BFB7",
+          "jp": "アイテム",
+          "en": "Item",
+          "id": "Item"
+        },
+        {
+          "store": "vstring",
+          "key": "1495898",
+          "jp": "リリカの購買店またはコロコロショップでアイテムを購入する",
+          "en": "Purchase an item from Lirika's Store or Korokoro Shop",
+          "id": "Membeli item di Toko Kelontong Lirika atau Toko Koro-Koro"
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "秘虹晶",
+      "en": "Astral Gem",
+      "id": "Astral Gem",
+      "en_aliases": [
+        "Astral Gem"
+      ],
+      "id_aliases": [
+        "Astral Gem"
+      ],
+      "mentions_total": 21,
+      "exact_matches": 1,
+      "en_consistent_hits": 21,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 21,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504669",
+          "jp": "秘虹晶",
+          "en": "Astral Gem",
+          "id": "Astral Gem"
+        },
+        {
+          "store": "vstring",
+          "key": "1509986",
+          "jp": "<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。",
+          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pristine Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
+          "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
+        },
+        {
+          "store": "vstring",
+          "key": "1509994",
+          "jp": "旅録クエストを完了すると、報酬として<color=#ef903d>選べる★5アニマ</color>、<color=#ef903d>無垢な痕跡×40</color>、<color=#ef903d>秘虹晶×700</color>を獲得できます。",
+          "en": "Completing Travelogue Quests grants rewards such as a <color=#ef903d>Selectable 5-Star Anima</color>, <color=#ef903d>Starlight Shard ×40</color>, and <color=#ef903d>Astral Gem ×700</color>.",
+          "id": "Menyelesaikan Misi Perjalanan akan memberikan hadiah berupa <color=#ef903d>Anima Bintang 5 Pilihan</color>, <color=#ef903d>Jejak Murni ×40</color>, dan <color=#ef903d>Astral Gem ×700</color>."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "恩恵石",
+      "en": "Boonstone",
+      "id": "Boonstone",
+      "en_aliases": [
+        "Boonstone"
+      ],
+      "id_aliases": [
+        "Boonstone"
+      ],
+      "mentions_total": 72,
+      "exact_matches": 1,
+      "en_consistent_hits": 72,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 72,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1562813",
+          "jp": "恩恵石",
+          "en": "Boonstone",
+          "id": "Boonstone"
+        },
+        {
+          "store": "vstring",
+          "key": "1495745",
+          "jp": "恩恵石の利点とは……",
+          "en": "The Benefits of a Boonstone Are...",
+          "id": "Apa Keuntungan Boonstone...?"
+        },
+        {
+          "store": "vstring",
+          "key": "1495746",
+          "jp": "サブストーリー「究極の奥義『恩恵石』」をクリアする",
+          "en": "Complete the Side Story \"The Ultimate Art: Boonstone\"",
+          "id": "Selesaikan sub-cerita \"Seni Memuncak 'Boonstone'\""
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "流光の欠片",
+      "en": "Starlight Shard",
+      "id": "Pecahan Cahaya Aliran / Serpihan Cahaya Alir",
+      "en_aliases": [
+        "Starlight Shard"
+      ],
+      "id_aliases": [
+        "Pecahan Cahaya Aliran",
+        "Serpihan Cahaya Alir",
+        "Starlight Shard"
+      ],
+      "mentions_total": 17,
+      "exact_matches": 1,
+      "en_consistent_hits": 15,
+      "en_consistency_pct": 88.2,
+      "id_consistent_hits": 8,
+      "id_consistency_pct": 47.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504825",
+          "jp": "流光の欠片",
+          "en": "Starlight Shard",
+          "id": "Serpihan Cahaya Alir"
+        },
+        {
+          "store": "vstring",
+          "key": "1511566",
+          "jp": "ステージに挑戦すると<color={highlight}>流光の欠片</color>と<color={highlight}>育成素材</color>を獲得できる。難易度が高くなるほど報酬も豪華になるぞ。",
+          "en": "Challenging stages yields <color={highlight}>Starlight Shards</color> and <color={highlight}>Training Materials</color>. Higher difficulties grant more bountiful rewards.",
+          "id": "Menantang stage akan memberimu <color={highlight}>Pecahan Cahaya Aliran</color> dan <color={highlight}>Material Peningkatan</color>. Semakin tinggi tingkat kesulitan, semakin mewah pula hadiahnya."
+        },
+        {
+          "store": "vstring",
+          "key": "1511570",
+          "jp": "導きの道のクエストを完了することでも、追加の流光の欠片を獲得できるぞ。",
+          "en": "You can also obtain additional Starlight Shards by completing Guidance Path quests.",
+          "id": "Menyelesaikan misi Jalur Panduan juga bisa memberimu Pecahan Cahaya Aliran tambahan."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "ユニ",
+      "en": "Uni",
+      "id": "Uni",
+      "en_aliases": [
+        "Uni"
+      ],
+      "id_aliases": [
+        "Uni"
+      ],
+      "mentions_total": 328,
+      "exact_matches": 1,
+      "en_consistent_hits": 257,
+      "en_consistency_pct": 78.4,
+      "id_consistent_hits": 297,
+      "id_consistency_pct": 90.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504671",
+          "jp": "ユニ",
+          "en": "Uni",
+          "id": "Uni"
+        },
+        {
+          "store": "vstring",
+          "key": "1502149",
+          "jp": "以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、普通の星脈結晶×1",
+          "en": "Grants 1 random item from the following: Uni ×1000, Basic Star Blessing Box ×1, or Ordinary Starvein Crystal ×1.",
+          "id": "Dapatkan 1 item secara acak dari item berikut: Uni x1000, Kotak Star Blessing - Pemula x1, Kristal Pembuluh Bintang Biasa x1"
+        },
+        {
+          "store": "vstring",
+          "key": "1507276",
+          "jp": "フリスで『凶獣ハンター大会』が絶賛開催中だ。\n大会の1位になれば百万ユニの報酬を獲得できる。千代は絶対にそれを手に入れようと意気込んでいる！",
+          "en": "The \"Beast Hunter Tournament\" is live in Fleece!\nWin 1st place for 1,000,000 Uni — Chiyo is determined to take the crown!",
+          "id": "\"Turnamen Pemburu Monster\" sedang digelar di Fleece!\nJuara 1 berhadiah 1 juta Uni — Chiyo bertekad memenangkannya!"
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "レシピ",
+      "en": "Recipe",
+      "id": "Resep",
+      "en_aliases": [
+        "Recipe"
+      ],
+      "id_aliases": [
+        "Resep"
+      ],
+      "mentions_total": 124,
+      "exact_matches": 1,
+      "en_consistent_hits": 124,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 119,
+      "id_consistency_pct": 96,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512965",
+          "jp": "レシピ",
+          "en": "Recipe",
+          "id": "Resep"
+        },
+        {
+          "store": "vstring",
+          "key": "1502855",
+          "jp": "織物のレシピ",
+          "en": "Textile Recipe",
+          "id": "Resep Tenun"
+        },
+        {
+          "store": "vstring",
+          "key": "1504221",
+          "jp": "カボチャで作られたケーキ。食欲をそそる香りを放っている。\nふわふわ柔らかなケーキ生地に、濃厚なパンプキンフィリングがサンドされ、なんども味わいたくなるおいしさ。本来はホロウカーニバルの特別なレシピだったが、おいしすぎていまではフリス住民に愛される日常的なデザートになっている。",
+          "en": "A cake made from pumpkin, giving off an appetizing aroma.\nFluffy and soft cake dough sandwiched with rich pumpkin filling makes for a delicious treat you'll want to taste over and over. Originally a special recipe for the Hollow Carnival, it was so delicious that it is now an everyday dessert beloved by Fleece residents.",
+          "id": "Kue yang terbuat dari labu. Mengeluarkan aroma yang menggugah selera.\nTekstur adonan kue yang lembut dan empuk diisi dengan isian labu yang pekat, menciptakan kelezatan yang ingin terus dicicipi. Awalnya merupakan resep spesial Karnaval Hollow, tetapi karena terlalu enak, kini kue ini telah menjadi hidangan penutup sehari-hari yang dicintai oleh penduduk Fleece."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "宝箱",
+      "en": "Treasure Chest / Chest",
+      "id": "Peti Harta / Peti",
+      "en_aliases": [
+        "Treasure Chest",
+        "Chest"
+      ],
+      "id_aliases": [
+        "Peti Harta",
+        "Peti"
+      ],
+      "mentions_total": 133,
+      "exact_matches": 1,
+      "en_consistent_hits": 132,
+      "en_consistency_pct": 99.2,
+      "id_consistent_hits": 129,
+      "id_consistency_pct": 97,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510822",
+          "jp": "宝箱",
+          "en": "Treasure Chest",
+          "id": "Peti Harta Karun"
+        },
+        {
+          "store": "vstring",
+          "key": "1496010",
+          "jp": "フィールドのランダム宝箱を20回開ける",
+          "en": "Open 20 random treasure chests in the field",
+          "id": "Buka 20 peti harta karun acak di field"
+        },
+        {
+          "store": "vstring",
+          "key": "1496012",
+          "jp": "フィールドのランダム宝箱を50回開ける",
+          "en": "Open 50 random treasure chests in the field",
+          "id": "Buka 50 peti harta karun acak di field"
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "スタミナ薬",
+      "en": "Stamina Potion",
+      "id": "Ramuan Stamina / Potion Stamina",
+      "en_aliases": [
+        "Stamina Potion"
+      ],
+      "id_aliases": [
+        "Ramuan Stamina",
+        "Potion Stamina"
+      ],
+      "mentions_total": 5,
+      "exact_matches": 0,
+      "en_consistent_hits": 5,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 5,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "static_ui",
+          "key": "18FE9BB6",
+          "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
+          "en": "Protagonist Accessory x1\nStamina Potion x3",
+          "id": "Aksesoris Protagonis x1\nRamuan Stamina x3"
+        },
+        {
+          "store": "static_ui",
+          "key": "3BDD4A25",
+          "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
+          "en": "Protagonist Accessory x1\nStamina Potion x3",
+          "id": "Aksesoris Protagonis x1\nRamuan Stamina x3"
+        },
+        {
+          "store": "static_ui",
+          "key": "79B03DDE",
+          "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
+          "en": "Protagonist Accessory x1\nStamina Potion x3",
+          "id": "Aksesoris Protagonis x1\nRamuan Stamina x3"
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "スキル",
+      "en": "Skill",
+      "id": "Skill",
+      "en_aliases": [
+        "Skill",
+        "Skills"
+      ],
+      "id_aliases": [
+        "Skill"
+      ],
+      "mentions_total": 2061,
+      "exact_matches": 2,
+      "en_consistent_hits": 2060,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 2051,
+      "id_consistency_pct": 99.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504835",
+          "jp": "スキル",
+          "en": "Skill",
+          "id": "Skill"
+        },
+        {
+          "store": "static_ui",
+          "key": "699143B1",
+          "jp": "スキル",
+          "en": "Skill",
+          "id": "Skill"
+        },
+        {
+          "store": "vstring",
+          "key": "1495194",
+          "jp": "キボ特殊スキルを発動した後、チーム全体の星極チャージが<color=#EF903D>5</color>増加する。",
+          "en": "After using a Kibo Special Skill, increases Astral Charge for the entire party by <color=#EF903D>5</color>.",
+          "id": "Setelah melancarkan Kibo Special Skill, memulihkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>5</color>."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "星極スキル",
+      "en": "Astral Skill",
+      "id": "Astral Skill / Star Skill",
+      "en_aliases": [
+        "Astral Skill"
+      ],
+      "id_aliases": [
+        "Astral Skill",
+        "Star Skill"
+      ],
+      "mentions_total": 188,
+      "exact_matches": 1,
+      "en_consistent_hits": 157,
+      "en_consistency_pct": 83.5,
+      "id_consistent_hits": 115,
+      "id_consistency_pct": 61.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1519380",
+          "jp": "星極スキル",
+          "en": "Astral Skill",
+          "id": "Star Skill"
+        },
+        {
+          "store": "vstring",
+          "key": "1495210",
+          "jp": "チーム全体のEX強度が<color=#EF903D>10%</color>上昇する。\n星極スキルを発動した後、チャージ攻撃ダメージが<color=#EF903D>20%</color>増加する（効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "Increases EX Intensity for the entire party by <color=#EF903D>10%</color>.\nAfter using an Astral Skill, increases Charged Attack DMG by <color=#EF903D>20%</color> (Duration: <color=#EF903D>15</color>s).",
+          "id": "Meningkatkan EX Intensity seluruh tim sebesar <color=#EF903D>10%</color>.\nSetelah melancarkan Astral Skill, DMG Charged Attack meningkat sebesar <color=#EF903D>20%</color> (durasi efek: <color=#EF903D>15</color> detik)."
+        },
+        {
+          "store": "vstring",
+          "key": "1495229",
+          "jp": "キャラクターが星響スキルまたは星極スキルを発動した後、自身の通常攻撃ダメージが<color=#EF903D>20%</color>増加する（最大<color=#EF903D>2</color>スタック、効果時間：<color=#EF903D>30</color>秒）。",
+          "en": "After a character uses a Star Resonance Skill or Astral Skill, increases their Normal Attack DMG by <color=#EF903D>20%</color> (max <color=#EF903D>2</color> stacks, Duration: <color=#EF903D>30</color>s).",
+          "id": "Setelah karakter melancarkan Star Resonance Skill atau Astral Skill, DMG Normal Attack milik sendiri meningkat sebesar <color=#EF903D>20%</color> (maksimal <color=#EF903D>2</color> stack, durasi efek: <color=#EF903D>30</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "星響スキル",
+      "en": "Star Resonance Skill",
+      "id": "Star Resonance Skill",
+      "en_aliases": [
+        "Star Resonance Skill"
+      ],
+      "id_aliases": [
+        "Star Resonance Skill"
+      ],
+      "mentions_total": 216,
+      "exact_matches": 2,
+      "en_consistent_hits": 203,
+      "en_consistency_pct": 94,
+      "id_consistent_hits": 171,
+      "id_consistency_pct": 79.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510305",
+          "jp": "星響スキル",
+          "en": "Star Resonance Skill",
+          "id": "Star Resonance Skill"
+        },
+        {
+          "store": "static_ui",
+          "key": "BE9A7AEA",
+          "jp": "星響スキル",
+          "en": "Star Resonance Skill",
+          "id": "Star Resonance Skill"
+        },
+        {
+          "store": "vstring",
+          "key": "1495208",
+          "jp": "増幅または支援のキャラクターが星響スキルを発動した後、チーム全体の被ダメージが<color=#EF903D>50%</color>減少する（効果時間：<color=#EF903D>20</color>秒）。",
+          "en": "After an Amplify or Support character uses a Star Resonance Skill, reduces DMG taken by the entire party by <color=#EF903D>50%</color> (Duration: <color=#EF903D>20</color>s).",
+          "id": "Setelah karakter tipe Amps atau Support melancarkan Astral Skill, DMG yang diterima seluruh tim berkurang sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>20</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "通常攻撃",
+      "en": "Normal Attack",
+      "id": "Serangan Normal / Normal Attack",
+      "en_aliases": [
+        "Normal Attack"
+      ],
+      "id_aliases": [
+        "Serangan Normal",
+        "Normal Attack"
+      ],
+      "mentions_total": 215,
+      "exact_matches": 4,
+      "en_consistent_hits": 197,
+      "en_consistency_pct": 91.6,
+      "id_consistent_hits": 196,
+      "id_consistency_pct": 91.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496978",
+          "jp": "通常攻撃",
+          "en": "Normal Attack",
+          "id": "Serangan Normal"
+        },
+        {
+          "store": "static_ui",
+          "key": "0FDF0266",
+          "jp": "通常攻撃",
+          "en": "Normal Attack",
+          "id": "Serangan Normal"
+        },
+        {
+          "store": "vstring",
+          "key": "1495190",
+          "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "When the active character deals Crit DMG, their Normal Attack DMG and Charged Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
+          "id": "Saat karakter yang dikendalikan memberikan Crit DMG, DMG Normal Attack dan DMG Charged Attack milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "チャージ攻撃",
+      "en": "Charged Attack",
+      "id": "Charged Attack / Serangan Charge",
+      "en_aliases": [
+        "Charged Attack",
+        "Charge Attack"
+      ],
+      "id_aliases": [
+        "Charged Attack",
+        "Serangan Charge"
+      ],
+      "mentions_total": 293,
+      "exact_matches": 1,
+      "en_consistent_hits": 293,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 189,
+      "id_consistency_pct": 64.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496980",
+          "jp": "チャージ攻撃",
+          "en": "Charged Attack",
+          "id": "Serangan Charge"
+        },
+        {
+          "store": "vstring",
+          "key": "1495190",
+          "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "When the active character deals Crit DMG, their Normal Attack DMG and Charged Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
+          "id": "Saat karakter yang dikendalikan memberikan Crit DMG, DMG Normal Attack dan DMG Charged Attack milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+        },
+        {
+          "store": "vstring",
+          "key": "1495202",
+          "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
+          "en": "Performing a Charged Attack within 3s after using a Starflash Skill increases Astral Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
+          "id": "Melakukan Charged Attack dalam waktu 3 detik setelah melancarkan Starlink Skill akan meningkatkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "ファイアボール",
+      "en": "Fireball",
+      "id": "Bola Api / Fireball",
+      "en_aliases": [
+        "Fireball"
+      ],
+      "id_aliases": [
+        "Bola Api",
+        "Fireball"
+      ],
+      "mentions_total": 54,
+      "exact_matches": 1,
+      "en_consistent_hits": 54,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 54,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1523144",
+          "jp": "ファイアボール",
+          "en": "Fireball",
+          "id": "Bola Api"
+        },
+        {
+          "store": "vstring",
+          "key": "1497642",
+          "jp": "15秒ごとに対象の位置へ空中に浮かぶファイアボールを放つ。その後、爆発し、<color=#d25556>火属性ダメージ</color>を与える。",
+          "en": "Every 15s, launches a floating fireball at the target's location, which then explodes to deal <color=#d25556>Fire DMG</color>.",
+          "id": "Setiap 15 detik menembakkan bola api yang melayang di udara ke posisi target. Setelahnya, meledak dan mengakibatkan <color=#d25556>DMG Elemen Api</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1497650",
+          "jp": "攻撃している時、ファイアボールを3発連続で放ち、対象に<color=#d25556>火属性ダメージ</color>を与える。",
+          "en": "While attacking, fires 3 consecutive fireballs, dealing <color=#d25556>Fire DMG</color> to targets.",
+          "id": "Saat menyerang, menembakkan 3 bola api berturut-turut, mengakibatkan <color=#d25556>DMG Elemen Api</color> kepada target."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "火球",
+      "en": "Fireball",
+      "id": "Bola Api",
+      "en_aliases": [
+        "Fireball"
+      ],
+      "id_aliases": [
+        "Bola Api",
+        "Fireball"
+      ],
+      "mentions_total": 12,
+      "exact_matches": 0,
+      "en_consistent_hits": 12,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 12,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1523145",
+          "jp": "火球爆撃",
+          "en": "Fireball Bombardment",
+          "id": "Bombardir Bola Api"
+        },
+        {
+          "store": "vstring",
+          "key": "1523147",
+          "jp": "追尾火球",
+          "en": "Homing Fireball",
+          "id": "Bola Api Pelacak"
+        },
+        {
+          "store": "vstring",
+          "key": "1523148",
+          "jp": "飛散する火球",
+          "en": "Scattering Fireball",
+          "id": "Bola Api Tersebar"
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "ブレイク",
+      "en": "Break",
+      "id": "Break",
+      "en_aliases": [
+        "Break"
+      ],
+      "id_aliases": [
+        "Break"
+      ],
+      "mentions_total": 288,
+      "exact_matches": 1,
+      "en_consistent_hits": 280,
+      "en_consistency_pct": 97.2,
+      "id_consistent_hits": 288,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496984",
+          "jp": "ブレイク",
+          "en": "Break",
+          "id": "Break"
+        },
+        {
+          "store": "vstring",
+          "key": "1495186",
+          "jp": "チーム全体のブレイク効率が<color=#EF903D>30%</color>上昇する。",
+          "en": "Increases Break Efficiency for the entire party by <color=#EF903D>30%</color>.",
+          "id": "Meningkatkan efisiensi Break seluruh tim sebesar <color=#EF903D>30%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495198",
+          "jp": "エネミーがブレイクしている間、そのエネミーの被ダメージ増幅倍率が<color=#EF903D>220%</color>になる。",
+          "en": "While an enemy is in Break, its DMG Taken amplification multiplier becomes <color=#EF903D>220%</color>.",
+          "id": "Selama musuh berada dalam status Break, pengali amplifikasi DMG yang diterima musuh tersebut menjadi <color=#EF903D>220%</color>."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "アーマーブレイク",
+      "en": "Armor Break",
+      "id": "Armor Break",
+      "en_aliases": [
+        "Armor Break"
+      ],
+      "id_aliases": [
+        "Armor Break"
+      ],
+      "mentions_total": 22,
+      "exact_matches": 1,
+      "en_consistent_hits": 22,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 22,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497762",
+          "jp": "アーマーブレイク",
+          "en": "Armor Break",
+          "id": "Armor Break"
+        },
+        {
+          "store": "vstring",
+          "key": "1526494",
+          "jp": "一定時間、攻撃が前方への連続した水流に変わる。命中したエネミーに<color=#02a0e9>水属性ダメージ</color>を与え、「アーマーブレイク」を付与する（スタック可能）。\n「アーマーブレイク」：対象の被ダメージが増加する。",
+          "en": "For a certain period, attacks change into continuous water streams directed forward. Deals <color=#02a0e9>Water DMG</color> to hit enemies and inflicts \"Armor Break\" (stackable).\nArmor Break: Increases damage received by the target.",
+          "id": "Untuk durasi tertentu, serangan berubah menjadi aliran air beruntun ke arah depan. Memberikan <color=#02a0e9>DMG Elemen Air</color> kepada musuh yang terkena dan memberikan efek \"Armor Break\" (dapat ditumpuk).\n\"Armor Break\": Meningkatkan DMG yang diterima target."
+        },
+        {
+          "store": "vstring",
+          "key": "1526495",
+          "jp": "攻撃方法を前方へ水柱を連続発射するものに切り替え、命中した敵に攻撃力の116%の<color=#02a0e9>水属性ダメージ</color>を与える（9秒間）。さらに「アーマーブレイク」効果を1スタック付与する。最大150スタックまで重複可能（15秒間）。\n「アーマーブレイク」：所持者が受けるダメージが1%上昇する。",
+          "en": "Switches attack method to continuously firing water pillars forward, dealing 116% of ATK as <color=#02a0e9>Water DMG</color> to hit enemies (9s). Additionally inflicts 1 stack of \"Armor Break\". Stackable up to 150 stacks (15s).\nArmor Break: Increases damage received by the holder by 1%.",
+          "id": "Mengalihkan metode serangan menjadi tembakan pilar air beruntun ke depan, memberikan <color=#02a0e9>DMG Elemen Air</color> sebesar 116% dari ATK kepada musuh yang terkena (selama 9 detik). Selain itu, memberikan 1 stack efek \"Armor Break\". Dapat ditumpuk hingga 150 stack (selama 15 detik).\n\"Armor Break\": Meningkatkan DMG yang diterima pemilik sebesar 1%."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "ジャストガード",
+      "en": "Perfect Guard",
+      "id": "Perfect Guard",
+      "en_aliases": [
+        "Perfect Guard"
+      ],
+      "id_aliases": [
+        "Perfect Guard"
+      ],
+      "mentions_total": 40,
+      "exact_matches": 1,
+      "en_consistent_hits": 40,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 40,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1526784",
+          "jp": "ジャストガード",
+          "en": "Perfect Guard",
+          "id": "Perfect Guard"
+        },
+        {
+          "store": "vstring",
+          "key": "1496401",
+          "jp": "ジャストガードまたはジャストパリィを100回発動する",
+          "en": "Trigger Perfect Guard or Perfect Parry 100 times",
+          "id": "Picu Perfect Guard atau Perfect Parry sebanyak 100 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1496403",
+          "jp": "ジャストガードまたはジャストパリィを1000回発動する",
+          "en": "Trigger Perfect Guard or Perfect Parry 1,000 times",
+          "id": "Picu Perfect Guard atau Perfect Parry sebanyak 1000 kali"
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "ジャストパリィ",
+      "en": "Perfect Parry",
+      "id": "Perfect Parry",
+      "en_aliases": [
+        "Perfect Parry"
+      ],
+      "id_aliases": [
+        "Perfect Parry"
+      ],
+      "mentions_total": 33,
+      "exact_matches": 1,
+      "en_consistent_hits": 32,
+      "en_consistency_pct": 97,
+      "id_consistent_hits": 33,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1526827",
+          "jp": "ジャストパリィ",
+          "en": "Perfect Parry",
+          "id": "Perfect Parry"
+        },
+        {
+          "store": "vstring",
+          "key": "1496401",
+          "jp": "ジャストガードまたはジャストパリィを100回発動する",
+          "en": "Trigger Perfect Guard or Perfect Parry 100 times",
+          "id": "Picu Perfect Guard atau Perfect Parry sebanyak 100 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1496403",
+          "jp": "ジャストガードまたはジャストパリィを1000回発動する",
+          "en": "Trigger Perfect Guard or Perfect Parry 1,000 times",
+          "id": "Picu Perfect Guard atau Perfect Parry sebanyak 1000 kali"
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "ジャスト回避",
+      "en": "Perfect Dodge",
+      "id": "Perfect Dodge",
+      "en_aliases": [
+        "Perfect Dodge"
+      ],
+      "id_aliases": [
+        "Perfect Dodge"
+      ],
+      "mentions_total": 18,
+      "exact_matches": 1,
+      "en_consistent_hits": 16,
+      "en_consistency_pct": 88.9,
+      "id_consistent_hits": 18,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510370",
+          "jp": "ジャスト回避",
+          "en": "Perfect Dodge",
+          "id": "Perfect Dodge"
+        },
+        {
+          "store": "vstring",
+          "key": "1496395",
+          "jp": "ジャスト回避を100回発動する",
+          "en": "Trigger Perfect Dodge 100 times",
+          "id": "Picu Perfect Dodge sebanyak 100 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1496397",
+          "jp": "ジャスト回避を1000回発動する",
+          "en": "Trigger Perfect Dodge 1,000 times",
+          "id": "Picu Perfect Dodge sebanyak 1000 kali"
+        }
+      ]
+    },
+    {
+      "category": "Stats & Attributes",
+      "jp": "攻撃力",
+      "en": "ATK / Attack",
+      "id": "ATK / Serangan",
+      "en_aliases": [
+        "ATK",
+        "Attack"
+      ],
+      "id_aliases": [
+        "ATK",
+        "Serangan",
+        "Serang"
+      ],
+      "mentions_total": 1823,
+      "exact_matches": 2,
+      "en_consistent_hits": 1822,
+      "en_consistency_pct": 99.9,
+      "id_consistent_hits": 1820,
+      "id_consistency_pct": 99.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495586",
+          "jp": "攻撃力",
+          "en": "ATK",
+          "id": "ATK"
+        },
+        {
+          "store": "static_ui",
+          "key": "067F5283",
+          "jp": "攻撃力",
+          "en": "Attack",
+          "id": "ATK"
+        },
+        {
+          "store": "vstring",
+          "key": "1495590",
+          "jp": "攻撃力%",
+          "en": "ATK%",
+          "id": "ATK%"
+        }
+      ]
+    },
+    {
+      "category": "Stats & Attributes",
+      "jp": "防御力",
+      "en": "DEF / Defense",
+      "id": "DEF / Pertahanan",
+      "en_aliases": [
+        "DEF",
+        "Defense"
+      ],
+      "id_aliases": [
+        "DEF",
+        "Pertahanan"
+      ],
+      "mentions_total": 625,
+      "exact_matches": 1,
+      "en_consistent_hits": 624,
+      "en_consistency_pct": 99.8,
+      "id_consistent_hits": 625,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495611",
+          "jp": "防御力",
+          "en": "DEF",
+          "id": "DEF"
+        },
+        {
+          "store": "vstring",
+          "key": "1495262",
+          "jp": "樹皮を縫って作った胸当て。防御力はほとんどないが、とにかく軽い。",
+          "en": "A breastplate stitched together from tree bark. It offers little defense, but it's remarkably light.",
+          "id": "Pelindung dada yang terbuat dari kulit kayu yang dijahit. Hampir tidak memiliki kekuatan pertahanan, tetapi sangat ringan."
+        },
+        {
+          "store": "vstring",
+          "key": "1495264",
+          "jp": "樹皮を縫って作った脚甲。防御力はほとんどないが、とにかく軽い。",
+          "en": "Greaves stitched together from tree bark. They offer little defense, but they're remarkably light.",
+          "id": "Pelindung kaki yang terbuat dari kulit kayu yang dijahit. Hampir tidak memiliki kekuatan pertahanan, tetapi sangat ringan."
+        }
+      ]
+    },
+    {
+      "category": "Stats & Attributes",
+      "jp": "会心率",
+      "en": "Crit Rate",
+      "id": "Crit Rate",
+      "en_aliases": [
+        "Crit Rate"
+      ],
+      "id_aliases": [
+        "Crit Rate"
+      ],
+      "mentions_total": 490,
+      "exact_matches": 1,
+      "en_consistent_hits": 490,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 489,
+      "id_consistency_pct": 99.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495594",
+          "jp": "会心率",
+          "en": "Crit Rate",
+          "id": "Crit Rate"
+        },
+        {
+          "store": "vstring",
+          "key": "1495188",
+          "jp": "チーム全体の会心率が<color=#EF903D>15%</color>上昇し、会心ダメージが<color=#EF903D>30%</color>増加する。",
+          "en": "Increases Crit Rate by <color=#EF903D>15%</color> and Crit DMG by <color=#EF903D>30%</color> for the entire party.",
+          "id": "Meningkatkan Crit Rate seluruh tim sebesar <color=#EF903D>15%</color> dan Crit DMG sebesar <color=#EF903D>30%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495222",
+          "jp": "キャラクターが通常攻撃またはチャージ攻撃を発動した時、自身の会心率が<color=#fff06d>2%</color>上昇し、会心ダメージが<color=#fff06d>4%</color>増加する（最大<color=#fff06d>6</color>スタック、効果時間：<color=#fff06d>12</color>秒）。",
+          "en": "When a character uses a Normal Attack or Charged Attack, increases their Crit Rate by <color=#fff06d>2%</color> and Crit DMG by <color=#fff06d>4%</color> (max <color=#fff06d>6</color> stacks, Duration: <color=#fff06d>12</color>s).",
+          "id": "Saat karakter melancarkan Normal Attack atau Charged Attack, Crit Rate milik sendiri meningkat sebesar <color=#fff06d>2%</color> dan Crit DMG meningkat sebesar <color=#fff06d>4%</color> (maksimal <color=#fff06d>6</color> stack, durasi efek: <color=#fff06d>12</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Stats & Attributes",
+      "jp": "会心ダメージ",
+      "en": "Crit DMG",
+      "id": "Crit DMG",
+      "en_aliases": [
+        "Crit DMG"
+      ],
+      "id_aliases": [
+        "Crit DMG"
+      ],
+      "mentions_total": 284,
+      "exact_matches": 1,
+      "en_consistent_hits": 282,
+      "en_consistency_pct": 99.3,
+      "id_consistent_hits": 281,
+      "id_consistency_pct": 98.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495595",
+          "jp": "会心ダメージ",
+          "en": "Crit DMG",
+          "id": "Crit DMG"
+        },
+        {
+          "store": "vstring",
+          "key": "1495188",
+          "jp": "チーム全体の会心率が<color=#EF903D>15%</color>上昇し、会心ダメージが<color=#EF903D>30%</color>増加する。",
+          "en": "Increases Crit Rate by <color=#EF903D>15%</color> and Crit DMG by <color=#EF903D>30%</color> for the entire party.",
+          "id": "Meningkatkan Crit Rate seluruh tim sebesar <color=#EF903D>15%</color> dan Crit DMG sebesar <color=#EF903D>30%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495190",
+          "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "When the active character deals Crit DMG, their Normal Attack DMG and Charged Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
+          "id": "Saat karakter yang dikendalikan memberikan Crit DMG, DMG Normal Attack dan DMG Charged Attack milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Stats & Attributes",
+      "jp": "属性ダメージ",
+      "en": "Elemental DMG",
+      "id": "DMG Elemen",
+      "en_aliases": [
+        "Elemental DMG",
+        "DMG"
+      ],
+      "id_aliases": [
+        "DMG Elemen",
+        "DMG"
+      ],
+      "mentions_total": 2467,
+      "exact_matches": 0,
+      "en_consistent_hits": 2426,
+      "en_consistency_pct": 98.3,
+      "id_consistent_hits": 2466,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495182",
+          "jp": "チーム全体の風属性ダメージが<color=#EF903D>20%</color>増加する。",
+          "en": "Increases Wind DMG for the entire party by <color=#EF903D>20%</color>.",
+          "id": "Meningkatkan DMG Elemen Angin seluruh tim sebesar <color=#EF903D>20%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495184",
+          "jp": "チーム全体の火属性ダメージが<color=#EF903D>20%</color>増加する。",
+          "en": "Increases Fire DMG for the entire party by <color=#EF903D>20%</color>.",
+          "id": "Meningkatkan DMG Elemen Api seluruh tim sebesar <color=#EF903D>20%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495196",
+          "jp": "チーム全体の風属性ダメージと火属性ダメージが<color=#EF903D>25%</color>増加する。",
+          "en": "Increases Wind DMG and Fire DMG for the entire party by <color=#EF903D>25%</color>.",
+          "id": "Meningkatkan DMG Elemen Angin dan DMG Elemen Api seluruh tim sebesar <color=#EF903D>25%</color>."
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "火属性",
+      "en": "Fire",
+      "id": "Api",
+      "en_aliases": [
+        "Fire"
+      ],
+      "id_aliases": [
+        "Api",
+        "Fire"
+      ],
+      "mentions_total": 431,
+      "exact_matches": 1,
+      "en_consistent_hits": 431,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 431,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505084",
+          "jp": "火属性",
+          "en": "Fire Elemental",
+          "id": "Atribut Api"
+        },
+        {
+          "store": "vstring",
+          "key": "1495184",
+          "jp": "チーム全体の火属性ダメージが<color=#EF903D>20%</color>増加する。",
+          "en": "Increases Fire DMG for the entire party by <color=#EF903D>20%</color>.",
+          "id": "Meningkatkan DMG Elemen Api seluruh tim sebesar <color=#EF903D>20%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495196",
+          "jp": "チーム全体の風属性ダメージと火属性ダメージが<color=#EF903D>25%</color>増加する。",
+          "en": "Increases Wind DMG and Fire DMG for the entire party by <color=#EF903D>25%</color>.",
+          "id": "Meningkatkan DMG Elemen Angin dan DMG Elemen Api seluruh tim sebesar <color=#EF903D>25%</color>."
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "水属性",
+      "en": "Water",
+      "id": "Air",
+      "en_aliases": [
+        "Water"
+      ],
+      "id_aliases": [
+        "Air",
+        "Water"
+      ],
+      "mentions_total": 300,
+      "exact_matches": 1,
+      "en_consistent_hits": 300,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 300,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505091",
+          "jp": "水属性",
+          "en": "Water Elemental",
+          "id": "Atribut Air"
+        },
+        {
+          "store": "vstring",
+          "key": "1495603",
+          "jp": "水属性ダメージ増幅",
+          "en": "Water DMG Boost",
+          "id": "Amplifikasi DMG Elemen Air"
+        },
+        {
+          "store": "vstring",
+          "key": "1495623",
+          "jp": "水属性ダメージ",
+          "en": "Water DMG",
+          "id": "DMG Elemen Air"
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "風属性",
+      "en": "Wind",
+      "id": "Angin",
+      "en_aliases": [
+        "Wind"
+      ],
+      "id_aliases": [
+        "Angin",
+        "Wind"
+      ],
+      "mentions_total": 334,
+      "exact_matches": 1,
+      "en_consistent_hits": 334,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 334,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505085",
+          "jp": "風属性",
+          "en": "Wind Elemental",
+          "id": "Atribut Angin"
+        },
+        {
+          "store": "vstring",
+          "key": "1495182",
+          "jp": "チーム全体の風属性ダメージが<color=#EF903D>20%</color>増加する。",
+          "en": "Increases Wind DMG for the entire party by <color=#EF903D>20%</color>.",
+          "id": "Meningkatkan DMG Elemen Angin seluruh tim sebesar <color=#EF903D>20%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495196",
+          "jp": "チーム全体の風属性ダメージと火属性ダメージが<color=#EF903D>25%</color>増加する。",
+          "en": "Increases Wind DMG and Fire DMG for the entire party by <color=#EF903D>25%</color>.",
+          "id": "Meningkatkan DMG Elemen Angin dan DMG Elemen Api seluruh tim sebesar <color=#EF903D>25%</color>."
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "地属性",
+      "en": "Earth",
+      "id": "Tanah",
+      "en_aliases": [
+        "Earth"
+      ],
+      "id_aliases": [
+        "Tanah",
+        "Earth"
+      ],
+      "mentions_total": 282,
+      "exact_matches": 1,
+      "en_consistent_hits": 282,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 282,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505087",
+          "jp": "地属性",
+          "en": "Earth Elemental",
+          "id": "Atribut Tanah"
+        },
+        {
+          "store": "vstring",
+          "key": "1495214",
+          "jp": "キャラクターが光属性ダメージまたは地属性ダメージを与えた時、自身の会心ダメージが<color=#EF903D>50%</color>増加する（効果時間：<color=#EF903D>10</color>秒）。",
+          "en": "When a character deals Light DMG or Earth DMG, increases their Crit DMG by <color=#EF903D>50%</color> (Duration: <color=#EF903D>10</color>s).",
+          "id": "Saat karakter memberikan DMG Elemen Cahaya atau DMG Elemen Tanah, Crit DMG milik sendiri meningkat sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>10</color> detik)."
+        },
+        {
+          "store": "vstring",
+          "key": "1495600",
+          "jp": "地属性ダメージ増幅",
+          "en": "Earth DMG Boost",
+          "id": "Amplifikasi DMG Elemen Tanah"
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "雷属性",
+      "en": "Lightning / Thunder",
+      "id": "Petir",
+      "en_aliases": [
+        "Lightning",
+        "Thunder"
+      ],
+      "id_aliases": [
+        "Petir",
+        "Lightning"
+      ],
+      "mentions_total": 339,
+      "exact_matches": 1,
+      "en_consistent_hits": 329,
+      "en_consistency_pct": 97.1,
+      "id_consistent_hits": 335,
+      "id_consistency_pct": 98.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505092",
+          "jp": "雷属性",
+          "en": "Lightning Elemental",
+          "id": "Atribut Petir"
+        },
+        {
+          "store": "vstring",
+          "key": "1495604",
+          "jp": "雷属性ダメージ増幅",
+          "en": "Lightning DMG Boost",
+          "id": "Amplifikasi DMG Elemen Petir"
+        },
+        {
+          "store": "vstring",
+          "key": "1495615",
+          "jp": "雷属性ダメージ",
+          "en": "Lightning DMG",
+          "id": "DMG Elemen Petir"
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "氷属性",
+      "en": "Ice",
+      "id": "Es",
+      "en_aliases": [
+        "Ice"
+      ],
+      "id_aliases": [
+        "Es",
+        "Ice"
+      ],
+      "mentions_total": 264,
+      "exact_matches": 1,
+      "en_consistent_hits": 264,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 264,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505089",
+          "jp": "氷属性",
+          "en": "Ice Elemental",
+          "id": "Atribut Es"
+        },
+        {
+          "store": "vstring",
+          "key": "1495602",
+          "jp": "氷属性ダメージ増幅",
+          "en": "Ice DMG Boost",
+          "id": "Amplifikasi DMG Elemen Es"
+        },
+        {
+          "store": "vstring",
+          "key": "1495618",
+          "jp": "氷属性ダメージ",
+          "en": "Ice DMG",
+          "id": "DMG Elemen Es"
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "木属性",
+      "en": "Wood",
+      "id": "Kayu",
+      "en_aliases": [
+        "Wood"
+      ],
+      "id_aliases": [
+        "Kayu",
+        "Wood"
+      ],
+      "mentions_total": 291,
+      "exact_matches": 1,
+      "en_consistent_hits": 291,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 284,
+      "id_consistency_pct": 97.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505088",
+          "jp": "木属性",
+          "en": "Wood Elemental",
+          "id": "Atribut Kayu"
+        },
+        {
+          "store": "vstring",
+          "key": "1495601",
+          "jp": "木属性ダメージ増幅",
+          "en": "Wood DMG Boost",
+          "id": "Amplifikasi DMG Elemen Kayu"
+        },
+        {
+          "store": "vstring",
+          "key": "1495625",
+          "jp": "木属性ダメージ",
+          "en": "Wood DMG",
+          "id": "DMG Elemen Kayu"
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "光属性",
+      "en": "Light",
+      "id": "Cahaya",
+      "en_aliases": [
+        "Light"
+      ],
+      "id_aliases": [
+        "Cahaya",
+        "Light"
+      ],
+      "mentions_total": 245,
+      "exact_matches": 1,
+      "en_consistent_hits": 235,
+      "en_consistency_pct": 95.9,
+      "id_consistent_hits": 245,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505093",
+          "jp": "光属性",
+          "en": "Light Elemental",
+          "id": "Atribut Cahaya"
+        },
+        {
+          "store": "vstring",
+          "key": "1495212",
+          "jp": "キャラクターが風属性EXまたは光属性EXを発動した時、自身のEX強度が<color=#EF903D>50</color>上昇する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>18</color>秒）。",
+          "en": "When a character triggers Wind EX or Light EX, increases their EX Intensity by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>18</color>s).",
+          "id": "Saat karakter melancarkan EX Elemen Angin atau EX Elemen Cahaya, EX Intensity milik sendiri meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>18</color> detik)."
+        },
+        {
+          "store": "vstring",
+          "key": "1495214",
+          "jp": "キャラクターが光属性ダメージまたは地属性ダメージを与えた時、自身の会心ダメージが<color=#EF903D>50%</color>増加する（効果時間：<color=#EF903D>10</color>秒）。",
+          "en": "When a character deals Light DMG or Earth DMG, increases their Crit DMG by <color=#EF903D>50%</color> (Duration: <color=#EF903D>10</color>s).",
+          "id": "Saat karakter memberikan DMG Elemen Cahaya atau DMG Elemen Tanah, Crit DMG milik sendiri meningkat sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>10</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "9 Elements",
+      "jp": "闇属性",
+      "en": "Dark",
+      "id": "Kegelapan / Gelap",
+      "en_aliases": [
+        "Dark"
+      ],
+      "id_aliases": [
+        "Kegelapan",
+        "Gelap",
+        "Dark"
+      ],
+      "mentions_total": 282,
+      "exact_matches": 1,
+      "en_consistent_hits": 258,
+      "en_consistency_pct": 91.5,
+      "id_consistent_hits": 281,
+      "id_consistency_pct": 99.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505094",
+          "jp": "闇属性",
+          "en": "Dark Elemental",
+          "id": "Atribut Kegelapan"
+        },
+        {
+          "store": "vstring",
+          "key": "1495218",
+          "jp": "エネミーが受ける属性有利ダメージの倍率が<color=#EF903D>15%</color>に低下し、風属性と闇属性の被ダメージが<color=#EF903D>20%</color>増加する。",
+          "en": "Reduces the Elemental Advantage DMG multiplier enemies take to <color=#EF903D>15%</color>, and increases their Wind DMG and Dark DMG taken by <color=#EF903D>20%</color>.",
+          "id": "Mengurangi pengali DMG kelemahan elemen yang diterima musuh menjadi <color=#EF903D>15%</color>, serta meningkatkan DMG yang diterima dari elemen Angin dan Gelap sebesar <color=#EF903D>20%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495606",
+          "jp": "闇属性ダメージ増幅",
+          "en": "Dark DMG Boost",
+          "id": "Amplifikasi DMG Elemen Kegelapan"
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "燃焼",
+      "en": "Burn",
+      "id": "Terbakar / Bakar",
+      "en_aliases": [
+        "Burn"
+      ],
+      "id_aliases": [
+        "Terbakar",
+        "Bakar"
+      ],
+      "mentions_total": 43,
+      "exact_matches": 1,
+      "en_consistent_hits": 38,
+      "en_consistency_pct": 88.4,
+      "id_consistent_hits": 33,
+      "id_consistency_pct": 76.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497067",
+          "jp": "燃焼",
+          "en": "Burn",
+          "id": "Terbakar"
+        },
+        {
+          "store": "vstring",
+          "key": "1496658",
+          "jp": "テララ-奥義地面燃焼",
+          "en": "Terara-Ultimate Ground Burn",
+          "id": "Terara - Pembakaran Tanah Ultimate"
+        },
+        {
+          "store": "vstring",
+          "key": "1497158",
+          "jp": "継続的な燃焼ダメージ",
+          "en": "Continuous Burn DMG",
+          "id": "DMG Terbakar berkelanjutan"
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "凍結",
+      "en": "Frozen / Freeze",
+      "id": "Beku",
+      "en_aliases": [
+        "Frozen",
+        "Freeze"
+      ],
+      "id_aliases": [
+        "Beku"
+      ],
+      "mentions_total": 51,
+      "exact_matches": 1,
+      "en_consistent_hits": 45,
+      "en_consistency_pct": 88.2,
+      "id_consistent_hits": 42,
+      "id_consistency_pct": 82.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497481",
+          "jp": "凍結",
+          "en": "Frozen",
+          "id": "Beku"
+        },
+        {
+          "store": "vstring",
+          "key": "1497479",
+          "jp": "凍結異常",
+          "en": "Freeze Status",
+          "id": "Anomali Beku"
+        },
+        {
+          "store": "vstring",
+          "key": "1497480",
+          "jp": "凍結異常値が蓄積する。",
+          "en": "Accumulates Freeze buildup.",
+          "id": "Akumulasi nilai anomali Beku."
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "感電",
+      "en": "Electrocuted / Shock",
+      "id": "Tersengat / Setrum",
+      "en_aliases": [
+        "Electrocuted",
+        "Electrocute",
+        "Shock"
+      ],
+      "id_aliases": [
+        "Tersengat",
+        "Setrum"
+      ],
+      "mentions_total": 37,
+      "exact_matches": 1,
+      "en_consistent_hits": 37,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 34,
+      "id_consistency_pct": 91.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497249",
+          "jp": "感電",
+          "en": "Electrocuted",
+          "id": "Tersengat"
+        },
+        {
+          "store": "vstring",
+          "key": "1505360",
+          "jp": "ララティは通常、群れを作って夜間に活動し、体が放つ光で互いの位置を確認する。驚くと微弱な電撃を放ち、敵をすこしひるませる。\nまたララティは、光るものを追いかける習性がある。たとえば水面や雨粒が反射する光、さらには旅人が使用する金属の道具などだ。好奇心から近づいて体で触れようとするが、たいていは『感電による反発』でみずから弾き飛び、うろたえながら、パチパチと立て続けに音を鳴らす。",
+          "en": "Lalati usually operates in groups at night, using the light emitted by their bodies to check each other's positions. When startled, they release a weak electric shock to slightly stun enemies.\nAdditionally, Lalati has a habit of chasing glowing objects, such as light reflected by water surfaces or raindrops, and even metal tools used by travelers. Approaching out of curiosity to touch them with their bodies, they usually end up bouncing away from \"shock repulsion,\" flustered as they clickle and snap continuously.",
+          "id": "Lalati biasanya beraktivitas secara berkelompok pada malam hari, menggunakan cahaya yang dipancarkan tubuh mereka untuk memastikan posisi satu sama lain. Ketika terkejut, mereka melepaskan sengatan listrik lemah untuk sedikit melumpuhkan musuh.\nSelain itu, Lalati memiliki kebiasaan mengejar benda-benda yang bersinar. Misalnya, cahaya yang terpantul di permukaan air atau tetesan air hujan, bahkan peralatan logam yang digunakan oleh para pelancong. Karena penasaran, mereka mendekat dan mencoba menyentuhnya dengan tubuh, namun biasanya mereka terpental sendiri karena 'penolakan akibat sengatan listrik', lalu dengan panik mengeluarkan suara letupan berturut-turut."
+        },
+        {
+          "store": "vstring",
+          "key": "1521155",
+          "jp": "ララティは通常、群れを作って夜間に活動し、体が放つ光で互いの位置を確認する。驚くと微弱な電撃を放ち、敵をすこしひるませる。\nまたララティは、光るものを追いかける習性がある。たとえば水面や雨粒が反射する光、さらには旅人が使用する金属の道具などだ。好奇心から近づいて体で触れようとするが、たいていは『感電による反発』で自ら弾き飛び、うろたえながら、パチパチと立て続けに音を鳴らす。",
+          "en": "Lalati usually form groups to be active at night, confirming each other's positions with the light emitted from their bodies. When startled, they emit a weak electric shock to slightly stun enemies.\nLalati also have a habit of chasing shiny objects—such as light reflected on water surfaces or raindrops, or even the metal tools used by travelers. Out of curiosity, they approach to touch them with their bodies, but usually bounce away themselves from 'shock repulsion', fluttering and making continuous clicking sounds in fluster.",
+          "id": "Lalati biasanya hidup berkelompok dan aktif di malam hari, menggunakan cahaya yang dipancarkan tubuh mereka untuk saling mengenali posisi satu sama lain. Saat terkejut, mereka melepaskan sengatan listrik lemah untuk sedikit melumpuhkan musuh.\nSelain itu, Lalati memiliki kebiasaan mengejar benda-benda bercahaya. Contohnya cahaya yang dipantulkan permukaan air atau tetesan hujan, bahkan peralatan logam yang digunakan oleh para pelancong. Karena penasaran, mereka mendekati dan mencoba menyentuhnya dengan tubuh mereka, tetapi biasanya mereka terpental sendiri akibat 'reaksi tolakan sengatan listrik', lalu dengan bingung mengeluarkan suara letupan berturut-turut."
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "腐食",
+      "en": "Corrosion",
+      "id": "Korosi",
+      "en_aliases": [
+        "Corrosion",
+        "Corrode"
+      ],
+      "id_aliases": [
+        "Korosi"
+      ],
+      "mentions_total": 66,
+      "exact_matches": 1,
+      "en_consistent_hits": 66,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 66,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497280",
+          "jp": "腐食",
+          "en": "Corrosion",
+          "id": "Korosi"
+        },
+        {
+          "store": "vstring",
+          "key": "1525875",
+          "jp": "「腐食」を解除するたび、自身の攻撃力が上昇する（スタック可）。\n待機状態の時、自身のエネルギーを継続的に回復する。\n「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える。",
+          "en": "Each time \"Corrosion\" is cleansed, increases self's ATK (stackable).\nWhile in standby, continuously recovers self's energy.\n\"Corrosion\": Deals physical damage and fixed damage to the target per second.",
+          "id": "Setiap kali menghapus status \"Korosi\", meningkatkan ATK sendiri (dapat ditumpuk).\nSaat dalam status siaga, memulihkan Energi sendiri secara berkelanjutan.\n\"Korosi\": Memberikan DMG non-elemen dan DMG mutlak kepada target setiap detik."
+        },
+        {
+          "store": "vstring",
+          "key": "1525876",
+          "jp": "「腐食」を1回解除するたび、自身の攻撃力が2%上昇する（最大20スタック）。\n待機状態の時、毎秒自身のエネルギーを25回復する。\n「腐食」：毎秒、付与された対象に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる（最大20スタック、10秒間）。",
+          "en": "Each time \"Corrosion\" is cleansed 1 time, increases self's ATK by 2% (max 20 stacks).\nWhile in standby, restores 25 energy for self per second.\n\"Corrosion\": Deals physical damage equal to 0.4% of Max HP to the applied target per second, of which 20% is fixed damage (max 20 stacks, lasting 10s).",
+          "id": "Setiap kali menghapus 1 kali \"Korosi\", meningkatkan ATK sendiri sebesar 2% (maks. 20 tumpukan).\nSaat dalam status siaga, memulihkan 25 Energi sendiri setiap detik.\n\"Korosi\": Setiap detik, memberikan DMG non-elemen sebesar 0.4% dari Maks HP kepada target yang terkena efek. 20% daripadanya adalah DMG mutlak (maks. 20 tumpukan, selama 10 detik)."
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "裂傷",
+      "en": "Laceration",
+      "id": "Luka Robek / Robek",
+      "en_aliases": [
+        "Laceration"
+      ],
+      "id_aliases": [
+        "Luka Robek",
+        "Robek"
+      ],
+      "mentions_total": 33,
+      "exact_matches": 1,
+      "en_consistent_hits": 33,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 30,
+      "id_consistency_pct": 90.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497385",
+          "jp": "裂傷",
+          "en": "Laceration",
+          "id": "Luka Robek"
+        },
+        {
+          "store": "vstring",
+          "key": "1497677",
+          "jp": "対象の近くに茨を4本召喚し、命中した対象にダメージを与えて「裂傷」を付与する。「裂傷」：対象に1秒ごとに<color=#83959d>無属性ダメージ</color>を与える。",
+          "en": "Summons 4 thorns near the target, dealing damage to hit targets and inflicting \"Laceration\". \"Laceration\": Deals <color=#83959d>Non-elemental DMG</color> to the target every 1s.",
+          "id": "Memanggil 4 duri di dekat target, mengakibatkan DMG dan memberikan status \"Luka Robek\" kepada target yang terkena. \"Luka Robek\": Mengakibatkan <color=#83959d>DMG Non-Elemen</color> kepada target setiap 1 detik."
+        },
+        {
+          "store": "vstring",
+          "key": "1497679",
+          "jp": "スキルを発動するたび、自身の周囲に茨を作り、その後、対象へ直線状に放つ。命中した対象に「裂傷」を付与する。\n「裂傷」：対象に1秒ごとに<color=#83959d>無属性ダメージ</color>を与える。",
+          "en": "Whenever a skill is cast, creates thorns around self and fires them in a straight line at the target, inflicting \"Laceration\" on hit targets.\n\"Laceration\": Deals <color=#83959d>Non-elemental DMG</color> to the target every 1s.",
+          "id": "Setiap kali melancarkan skill, menciptakan duri di sekitar diri sendiri, lalu menembakkannya secara lurus ke arah target. Memberikan status \"Luka Robek\" kepada target yang terkena.\n\"Luka Robek\": Mengakibatkan <color=#83959d>DMG Non-Elemen</color> kepada target setiap 1 detik."
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "湿潤",
+      "en": "Wet",
+      "id": "Basah",
+      "en_aliases": [
+        "Wet"
+      ],
+      "id_aliases": [
+        "Basah"
+      ],
+      "mentions_total": 14,
+      "exact_matches": 0,
+      "en_consistent_hits": 14,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 14,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1525823",
+          "jp": "敵にダメージを与えた時、自身が「湿潤」状態なら、「湿潤」を消費し、自身の位置に水竜巻を1つ生成して、敵に<color=#02a0e9>水属性ダメージ</color>を与える。\n「湿潤」：水属性の汎用効果。一部のキボはこの効果を利用して、より強力な効果を発動できる。",
+          "en": "When dealing damage to an enemy while under the Wet state, consumes Wet, generates a water tornado at self location, and deals <color=#02a0e9>Water DMG</color> to enemies.\nWet: Water attribute general effect. Some Kibo can utilize this effect to trigger more powerful effects.",
+          "id": "Saat memberikan DMG kepada musuh, jika diri sendiri berada dalam status \"Basah\", konsumsi \"Basah\", ciptakan 1 Tornado Air di posisi diri sendiri, dan berikan <color=#02a0e9>DMG Elemen Air</color> kepada musuh.\n\"Basah\": Efek universal Elemen Air. Sebagian Kibo dapat memanfaatkan efek ini untuk melancarkan efek yang lebih kuat."
+        },
+        {
+          "store": "vstring",
+          "key": "1525824",
+          "jp": "敵にダメージを与えた時、自身が「湿潤」状態なら、「湿潤」を消費し、自身の位置に対象へ向かって移動する水の竜巻を発生させる。水の竜巻は1秒ごとに敵に攻撃力の50%分の<color=#02a0e9>水属性ダメージ</color>を与える。この効果は4秒ごとに最大1回まで発動可能。\n「湿潤」：水属性の汎用効果。一部のキボはこの効果を利用して、より強力な効果を発動できる。",
+          "en": "When dealing damage to an enemy while under the Wet state, consumes Wet to generate a water tornado at self location moving toward the target. The water tornado deals <color=#02a0e9>Water DMG</color> equal to 50% ATK to enemies every second. This effect can trigger at most once every 4s.\nWet: Water attribute general effect. Some Kibo can utilize this effect to trigger more powerful effects.",
+          "id": "Saat memberikan DMG kepada musuh, jika diri sendiri berada dalam status \"Basah\", konsumsi \"Basah\", dan ciptakan Tornado Air di posisi diri sendiri yang bergerak menuju target. Tornado Air memberikan <color=#02a0e9>DMG Elemen Air</color> sebesar 50% dari ATK kepada musuh setiap 1 detik. Efek ini dapat terpicu maksimal 1 kali setiap 4 detik.\n\"Basah\": Efek universal Elemen Air. Sebagian Kibo dapat memanfaatkan efek ini untuk melancarkan efek yang lebih kuat."
+        },
+        {
+          "store": "vstring",
+          "key": "1525855",
+          "jp": "敵にダメージを与えた時、自身が「湿潤」状態なら、「湿潤」を消費してフィールド上の味方キボにシールドを付与する。\nダメージを受けた時、周囲の味方キボに「湿潤」を付与する。\n「湿潤」：水属性の汎用効果。一部のキボはこの効果を利用して、より強力な効果を発動できる。",
+          "en": "When dealing damage to an enemy while under the Wet state, consumes Wet to grant a shield to Kibo allies on the field.\nWhen taking damage, inflicts Wet on surrounding Kibo allies.\nWet: Water attribute general effect. Some Kibo can utilize this effect to trigger more powerful effects.",
+          "id": "Saat memberikan DMG kepada musuh, jika diri sendiri dalam status \"Basah\", konsumsi \"Basah\" untuk memberikan Perisai kepada Kibo rekan tim di medan laga.\nSaat menerima DMG, berikan status \"Basah\" kepada Kibo rekan tim di sekitar.\n\"Basah\": Efek universal Elemen Air. Sebagian Kibo dapat memanfaatkan efek ini untuk melancarkan efek yang lebih kuat."
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "麻痺",
+      "en": "Paralyzed / Paralysis",
+      "id": "Lumpuh",
+      "en_aliases": [
+        "Paralyzed",
+        "Paralyze",
+        "Paralysis"
+      ],
+      "id_aliases": [
+        "Lumpuh"
+      ],
+      "mentions_total": 25,
+      "exact_matches": 1,
+      "en_consistent_hits": 25,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 24,
+      "id_consistency_pct": 96,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497473",
+          "jp": "麻痺",
+          "en": "Paralyzed",
+          "id": "Lumpuh"
+        },
+        {
+          "store": "vstring",
+          "key": "1505137",
+          "jp": "大きく広げた強靭な翼で長時間滑空できるだけでなく、自在に毒をまき散らして敵を攻撃するキボ。興奮すると無意識に毒をまいてしまうが、麻痺したり気絶したりするだけで命に別状はない。",
+          "en": "A Kibo that can not only glide for long periods with widely spread, tough wings, but also freely scatter venom to attack enemies. When excited, it unconsciously scatters poison, but victims only suffer paralysis or fainting with no danger to their lives.",
+          "id": "Kibo yang tidak hanya dapat meluncur dalam waktu lama dengan sayap kuat yang terbentang lebar, tetapi juga menyerang musuh dengan menyebarkan racun secara bebas. Saat bersemangat, ia akan secara tidak sadar menyebarkan racun, tetapi itu hanya menyebabkan kelumpuhan atau pingsan tanpa membahayakan nyawa."
+        },
+        {
+          "store": "vstring",
+          "key": "1525545",
+          "jp": "チェーンライトニングを放ち、エネミー1体に<color=#6f75d4>雷属性ダメージ</color>を与えて「感電」を付与する。\n「麻痺」：「感電」が10スタックに達した時、発動し、対象の行動を中断させる。",
+          "en": "Fires chain lightning, dealing <color=#6f75d4>Lightning DMG</color> to 1 enemy and applying Electrocuted.\nParalyzed: Triggered when Electrocuted reaches 10 stacks, interrupting the target's action.",
+          "id": "Menembakkan petir berantai, memberikan <color=#6f75d4>DMG Elemen Petir</color> kepada 1 musuh dan memberikan status [Tersengat].\n[Lumpuh]: Terpicu saat [Tersengat] mencapai 10 stack, menginterupsi tindakan target."
+        }
+      ]
+    },
+    {
+      "category": "Status Effects",
+      "jp": "束縛",
+      "en": "Bind / Bound",
+      "id": "Terikat / Ikat",
+      "en_aliases": [
+        "Bind",
+        "Bound"
+      ],
+      "id_aliases": [
+        "Terikat",
+        "Ikat"
+      ],
+      "mentions_total": 33,
+      "exact_matches": 0,
+      "en_consistent_hits": 24,
+      "en_consistency_pct": 72.7,
+      "id_consistent_hits": 21,
+      "id_consistency_pct": 63.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497602",
+          "jp": "防護束縛",
+          "en": "Protective Bind",
+          "id": "Ikatan Pelindung"
+        },
+        {
+          "store": "vstring",
+          "key": "1510944",
+          "jp": "一定時間内に<color={highlight}>すべての陣符を破壊できなかった</color>場合、蘭香子はプレイヤーを束縛し、強力な攻撃を放ちます。",
+          "en": "If you <color={highlight}>fail to destroy all talismans</color> within the specified time, Lanka binds the player and unleashes a powerful attack.",
+          "id": "Jika <color={highlight}>gagal menghancurkan semua jimat formasi</color> dalam batas waktu tertentu, Rankouko akan mengikat pemain dan melepaskan serangan kuat."
+        },
+        {
+          "store": "vstring",
+          "key": "1526083",
+          "jp": "エネミーを攻撃して<color=#74bc74>木属性ダメージ</color>を与える。<img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ消費すると、エネミーに「束縛」を付与する。\n「束縛」：対象は移動できなくなる。",
+          "en": "Attacks the enemy to deal <color=#74bc74>Wood DMG</color>. Consuming 1 <img name=\\\"tex_icon_skilldesc_wood\\\" /><link=explain#5><color=#74bc74>Wood Seal</color></link> inflicts \"Bind\" on the enemy.\n\"Bind\": The target cannot move.",
+          "id": "Menyerang musuh untuk menghasilkan <color=#74bc74>DMG Elemen Kayu</color>. Mengonsumsi 1 <img name=\\\"tex_icon_skilldesc_wood\\\" /><link=explain#5><color=#74bc74>Tanda Kayu</color></link> akan memberikan efek \"Terikat\" kepada musuh.\n\"Terikat\": Target tidak dapat bergerak."
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "農園",
+      "en": "Farm",
+      "id": "Ladang",
+      "en_aliases": [
+        "Farm"
+      ],
+      "id_aliases": [
+        "Ladang"
+      ],
+      "mentions_total": 718,
+      "exact_matches": 3,
+      "en_consistent_hits": 717,
+      "en_consistency_pct": 99.9,
+      "id_consistent_hits": 698,
+      "id_consistency_pct": 97.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504613",
+          "jp": "農園",
+          "en": "Farm",
+          "id": "Ladang"
+        },
+        {
+          "store": "static_ui",
+          "key": "mainMenu_home",
+          "jp": "農園",
+          "en": "Farm",
+          "id": "Ladang"
+        },
+        {
+          "store": "vstring",
+          "key": "1495291",
+          "jp": "農園-武器工房",
+          "en": "Farm - Weapon Workshop",
+          "id": "Ladang - Toko Senjata"
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "開墾",
+      "en": "Kindling / Clearing",
+      "id": "Pembukaan Lahan",
+      "en_aliases": [
+        "Clear",
+        "Kindling",
+        "Wasteland",
+        "Reclaim",
+        "Reclaim Land"
+      ],
+      "id_aliases": [
+        "Pembukaan Lahan",
+        "Buka Lahan",
+        "Pembukaan",
+        "Menggarap"
+      ],
+      "mentions_total": 58,
+      "exact_matches": 2,
+      "en_consistent_hits": 39,
+      "en_consistency_pct": 67.2,
+      "id_consistent_hits": 16,
+      "id_consistency_pct": 27.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1559019",
+          "jp": "開墾",
+          "en": "Clear Land",
+          "id": "Buka Lahan"
+        },
+        {
+          "store": "static_ui",
+          "key": "7EF5043D",
+          "jp": "開墾",
+          "en": "Till Land",
+          "id": "Buka Lahan"
+        },
+        {
+          "store": "vstring",
+          "key": "1495785",
+          "jp": "荒地の開墾",
+          "en": "Clearing the Wasteland",
+          "id": "Pembukaan Lahan Tandus"
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "クラフト",
+      "en": "Crafting / Craft",
+      "id": "Craft",
+      "en_aliases": [
+        "Craft"
+      ],
+      "id_aliases": [
+        "Craft"
+      ],
+      "mentions_total": 20,
+      "exact_matches": 0,
+      "en_consistent_hits": 18,
+      "en_consistency_pct": 90,
+      "id_consistent_hits": 10,
+      "id_consistency_pct": 50,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495260",
+          "jp": "簡易クラフト",
+          "en": "Quick Craft",
+          "id": "Craft Sederhana"
+        },
+        {
+          "store": "vstring",
+          "key": "1495941",
+          "jp": "クラフトの匠",
+          "en": "Master of Crafting",
+          "id": "Ahli Kerajinan"
+        },
+        {
+          "store": "vstring",
+          "key": "1495942",
+          "jp": "「クラフト」の職種評価が40を超えるキボを獲得する",
+          "en": "Obtain a Kibo with a Crafting profession rating over 40",
+          "id": "Mendapatkan Kibo dengan evaluasi profesi \"Kerajinan\" di atas 40"
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "伐採",
+      "en": "Logging / Chop",
+      "id": "Penebangan / Tebang",
+      "en_aliases": [
+        "Logging",
+        "Chop"
+      ],
+      "id_aliases": [
+        "Menebang",
+        "Tebang",
+        "Penebangan",
+        "Kayu"
+      ],
+      "mentions_total": 43,
+      "exact_matches": 1,
+      "en_consistent_hits": 40,
+      "en_consistency_pct": 93,
+      "id_consistent_hits": 38,
+      "id_consistency_pct": 88.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504616",
+          "jp": "伐採",
+          "en": "Logging",
+          "id": "Penebangan"
+        },
+        {
+          "store": "vstring",
+          "key": "1495865",
+          "jp": "自分で伐採しないと駄目？",
+          "en": "Do I Really Have to Chop It Myself?",
+          "id": "Harus Menebang Sendiri?"
+        },
+        {
+          "store": "vstring",
+          "key": "1495866",
+          "jp": "道具で木を伐採し、木材または果物を100個集める",
+          "en": "Use a tool to chop trees and gather 100 wood or fruit",
+          "id": "Menebang pohon dengan alat dan mengumpulkan 100 kayu atau buah"
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "水やり",
+      "en": "Watering",
+      "id": "Penyiraman / Siram",
+      "en_aliases": [
+        "Watering",
+        "Water"
+      ],
+      "id_aliases": [
+        "Penyiraman",
+        "Menyiram",
+        "Siram"
+      ],
+      "mentions_total": 41,
+      "exact_matches": 2,
+      "en_consistent_hits": 41,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 30,
+      "id_consistency_pct": 73.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512709",
+          "jp": "水やり",
+          "en": "Watering",
+          "id": "Penyiraman"
+        },
+        {
+          "store": "static_ui",
+          "key": "017560E0",
+          "jp": "水やり",
+          "en": "Watering",
+          "id": "Penyiraman"
+        },
+        {
+          "store": "vstring",
+          "key": "1495925",
+          "jp": "水やりの匠",
+          "en": "Master of Watering",
+          "id": "Ahli Penyiraman"
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "採掘",
+      "en": "Mining",
+      "id": "Pertambangan / Tambang",
+      "en_aliases": [
+        "Mining",
+        "Mine"
+      ],
+      "id_aliases": [
+        "Menambang",
+        "Tambang",
+        "Pertambangan"
+      ],
+      "mentions_total": 49,
+      "exact_matches": 0,
+      "en_consistent_hits": 45,
+      "en_consistency_pct": 91.8,
+      "id_consistent_hits": 23,
+      "id_consistency_pct": 46.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495871",
+          "jp": "自分で採掘しないと駄目？",
+          "en": "Do I Really Have to Mine It Myself?",
+          "id": "Harus Menambang Sendiri?"
+        },
+        {
+          "store": "vstring",
+          "key": "1495872",
+          "jp": "道具で鉱石を採掘し、石材または鉱物を100個集める",
+          "en": "Use a tool to mine ore and gather 100 stone or minerals",
+          "id": "Menambang bijih dengan alat dan mengumpulkan 100 batu atau mineral"
+        },
+        {
+          "store": "vstring",
+          "key": "1495874",
+          "jp": "道具で鉱石を採掘し、石材または鉱物を500個集める",
+          "en": "Use a tool to mine ore and gather 500 stone or minerals",
+          "id": "Menambang bijih dengan alat dan mengumpulkan 500 batu atau mineral"
+        }
+      ]
+    },
+    {
+      "category": "Farm & Life Professions",
+      "jp": "鍛造",
+      "en": "Forging",
+      "id": "Penempaan / Tempa",
+      "en_aliases": [
+        "Forging",
+        "Forge",
+        "Cast",
+        "Casting",
+        "Smith"
+      ],
+      "id_aliases": [
+        "Tempa",
+        "Menempa",
+        "Coran",
+        "Penempaan"
+      ],
+      "mentions_total": 28,
+      "exact_matches": 1,
+      "en_consistent_hits": 26,
+      "en_consistency_pct": 92.9,
+      "id_consistent_hits": 26,
+      "id_consistency_pct": 92.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512746",
+          "jp": "鍛造",
+          "en": "Forging",
+          "id": "Penempaan"
+        },
+        {
+          "store": "vstring",
+          "key": "1495361",
+          "jp": "赤金の鋳造による流麗な渦模様があしらわれ、暖かな紅の晶石を嵌めた腕輪。光が交わりあう様は、霞が沸き立ち燃え上がらんとする景色そのものだ。\n昔、川辺を行く職人が川辺を通りかかった際、夕暮れに染まる情景に出会ったという。その燃えるような美しさに心を奪われ、職人は沈みきらぬ夕焼けを留めるべく、この腕輪を鍛造したと伝えられている。",
+          "en": "A bracelet cast in red gold with graceful swirling motifs and set with warm crimson crystals. The interplay of light evokes the sight of mist billowing and catching fire.\nLong ago, a traveling artisan happened upon a riverbank bathed in the glow of dusk. Captivated by its blazing beauty, he is said to have forged this bracelet to preserve the fleeting sunset before it faded.",
+          "id": "Gelang dengan pola pusaran anggun dari coran emas merah, bertahtakan batu kristal merah hangat. Pertemuan cahaya tersebut bagaikan pemandangan kabut yang membubung dan hendak berkobar.\nDahulu kala, seorang pengrajin yang menyusuri tepi sungai dikabarkan menemui pemandangan yang diwarnai oleh senja. Terpesona oleh keindahan yang membara itu, sang pengrajin menempa gelang ini untuk mengabadikan matahari terbenam yang belum sepenuhnya tenggelam."
+        },
+        {
+          "store": "vstring",
+          "key": "1495937",
+          "jp": "鍛造の匠",
+          "en": "Master of Forging",
+          "id": "Ahli Penempaan"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "スーニヤ",
+      "en": "Sunya",
+      "id": "Sunya",
+      "en_aliases": [
+        "Sunya"
+      ],
+      "id_aliases": [
+        "Sunya"
+      ],
+      "mentions_total": 332,
+      "exact_matches": 0,
+      "en_consistent_hits": 329,
+      "en_consistency_pct": 99.1,
+      "id_consistent_hits": 313,
+      "id_consistency_pct": 94.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496797",
+          "jp": "BWスーニヤの侵蝕",
+          "en": "BW Sunya's Erosion",
+          "id": "Erosi Sunya BW"
+        },
+        {
+          "store": "vstring",
+          "key": "1503922",
+          "jp": "ウッドエルフの手作りのお守り。スーニヤの脅威を退けることができる。",
+          "en": "A handmade wood elf amulet capable of warding off the threat of Sunya.",
+          "id": "Jimat buatan tangan Wood Elf. Dapat mengusir ancaman Sunya."
+        },
+        {
+          "store": "vstring",
+          "key": "1505281",
+          "jp": "スーニヤに完全に侵蝕されたキャバード。外見には侵蝕以前の特徴がある程度残り、かつての習性や性格、記憶も一部とどめているが、生命の在り方は完全に変質している。あらゆる面で原生の凶獣とほぼ同一の特性を示す。",
+          "en": "A Cabard completely eroded by Sunya. While its appearance retains some features from before the erosion, along with partial former habits, personality, and memories, its mode of life has completely changed. In all aspects, it exhibits characteristics almost identical to native Fierce Beasts.",
+          "id": "Cabard yang sepenuhnya terkikis oleh Sunya. Penampilannya masih menyisakan beberapa ciri khas sebelum terkikis, serta sebagian dari kebiasaan, kepribadian, dan ingatan masa lalunya, tetapi hakikat kehidupannya telah berubah sepenuhnya. Dalam segala aspek, ia menunjukkan karakteristik yang hampir identik dengan Beast liar asal."
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "フリス",
+      "en": "Frith / Fleece",
+      "id": "Frith / Fleece",
+      "en_aliases": [
+        "Frith",
+        "Fleece"
+      ],
+      "id_aliases": [
+        "Frith",
+        "Fleece"
+      ],
+      "mentions_total": 1052,
+      "exact_matches": 1,
+      "en_consistent_hits": 1050,
+      "en_consistency_pct": 99.8,
+      "id_consistent_hits": 1045,
+      "id_consistency_pct": 99.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496630",
+          "jp": "フリス",
+          "en": "Fleece",
+          "id": "Fleece"
+        },
+        {
+          "store": "vstring",
+          "key": "1495687",
+          "jp": "フリスへようこそ",
+          "en": "Welcome to Fleece",
+          "id": "Selamat datang di Fleece"
+        },
+        {
+          "store": "vstring",
+          "key": "1495688",
+          "jp": "メインストーリー「フリスへようこそ」をクリアする",
+          "en": "Complete the Main Story \"Welcome to Fleece\"",
+          "id": "Selesaikan cerita utama \"Selamat datang di Fleece\""
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "シャルル",
+      "en": "Charlulu",
+      "id": "Charlulu",
+      "en_aliases": [
+        "Charlulu",
+        "Charlu"
+      ],
+      "id_aliases": [
+        "Charlulu",
+        "Charlu"
+      ],
+      "mentions_total": 669,
+      "exact_matches": 1,
+      "en_consistent_hits": 581,
+      "en_consistency_pct": 86.8,
+      "id_consistent_hits": 646,
+      "id_consistency_pct": 96.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1529573",
+          "jp": "シャルル",
+          "en": "Charlulu",
+          "id": "Charlulu"
+        },
+        {
+          "store": "vstring",
+          "key": "1495673",
+          "jp": "シャルル村へようこそ！",
+          "en": "Welcome to Charlulu Village!",
+          "id": "Selamat datang di Desa Charlulu!"
+        },
+        {
+          "store": "vstring",
+          "key": "1495674",
+          "jp": "シャルル村に到着する",
+          "en": "Arrive at Charlulu Village",
+          "id": "Tiba di Desa Charlulu"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "テララ",
+      "en": "Terara",
+      "id": "Terara",
+      "en_aliases": [
+        "Terara"
+      ],
+      "id_aliases": [
+        "Terara"
+      ],
+      "mentions_total": 597,
+      "exact_matches": 2,
+      "en_consistent_hits": 591,
+      "en_consistency_pct": 99,
+      "id_consistent_hits": 595,
+      "id_consistency_pct": 99.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498214",
+          "jp": "テララ",
+          "en": "Terara",
+          "id": "Terara"
+        },
+        {
+          "store": "static_ui",
+          "key": "262E372A",
+          "jp": "テララ",
+          "en": "Terara",
+          "id": "Terara"
+        },
+        {
+          "store": "vstring",
+          "key": "1496491",
+          "jp": "テララを使用して、派生チャージ攻撃でHPを200,000回復する",
+          "en": "Use Terara to restore 200,000 HP with Follow-up Charged Attacks",
+          "id": "Gunakan Terara untuk memulihkan 200.000 HP dengan serangan Charged turunan"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "ルルカ",
+      "en": "Luruka",
+      "id": "Luruka",
+      "en_aliases": [
+        "Luruka"
+      ],
+      "id_aliases": [
+        "Luruka"
+      ],
+      "mentions_total": 651,
+      "exact_matches": 2,
+      "en_consistent_hits": 632,
+      "en_consistency_pct": 97.1,
+      "id_consistent_hits": 612,
+      "id_consistency_pct": 94,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498217",
+          "jp": "ルルカ",
+          "en": "Luruka",
+          "id": "Luruka"
+        },
+        {
+          "store": "static_ui",
+          "key": "E5A0E335",
+          "jp": "ルルカ",
+          "en": "Luluka",
+          "id": "Luruka"
+        },
+        {
+          "store": "vstring",
+          "key": "1496495",
+          "jp": "ルルカを使用して、召喚物で500,000ダメージを与える",
+          "en": "Use Luruka to deal 500,000 DMG with summons",
+          "id": "Gunakan Luruka untuk memberikan 500.000 DMG dengan makhluk pemanggilan"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "アビィ",
+      "en": "Abby",
+      "id": "Abby",
+      "en_aliases": [
+        "Abby"
+      ],
+      "id_aliases": [
+        "Abby"
+      ],
+      "mentions_total": 499,
+      "exact_matches": 1,
+      "en_consistent_hits": 489,
+      "en_consistency_pct": 98,
+      "id_consistent_hits": 496,
+      "id_consistency_pct": 99.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498211",
+          "jp": "アビィ",
+          "en": "Abby",
+          "id": "Abby"
+        },
+        {
+          "store": "vstring",
+          "key": "1495760",
+          "jp": "アビィのキャラクエスト「美しき秘宝」をクリアする",
+          "en": "Complete Abby's Character Quest \"The Beautiful Secret Treasure\"",
+          "id": "Selesaikan misi karakter Abby \"Harta Karun yang Indah\""
+        },
+        {
+          "store": "vstring",
+          "key": "1496507",
+          "jp": "アビィを使用して、竜息を発動して敵の体勢を300回ブレイクする",
+          "en": "Use Abby to activate Dragon Breath and Break enemy stance 300 times",
+          "id": "Gunakan Abby untuk memicu Nafas Naga dan mem-Break postur musuh sebanyak 300 kali"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "寒悠悠",
+      "en": "Han Youyou",
+      "id": "Han Youyou",
+      "en_aliases": [
+        "Han Youyou"
+      ],
+      "id_aliases": [
+        "Han Youyou"
+      ],
+      "mentions_total": 133,
+      "exact_matches": 1,
+      "en_consistent_hits": 132,
+      "en_consistency_pct": 99.2,
+      "id_consistent_hits": 130,
+      "id_consistency_pct": 97.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498183",
+          "jp": "寒悠悠",
+          "en": "Han Youyou",
+          "id": "Han Youyou"
+        },
+        {
+          "store": "vstring",
+          "key": "1496497",
+          "jp": "寒悠悠を使用して、「焔火」効果を持つ敵にチャージ攻撃を500回命中させる",
+          "en": "Use Han Youyou to hit enemies affected by \"Blazing Flame\" with Charged Attacks 500 times",
+          "id": "Gunakan Han Youyou untuk mengenainya dengan serangan Charged sebanyak 500 kali pada musuh yang memiliki efek \"Api Menyala\""
+        },
+        {
+          "store": "vstring",
+          "key": "1496648",
+          "jp": "寒悠悠 通常攻撃4発",
+          "en": "Han Youyou Basic Attack 4 Hits",
+          "id": "Han Youyou - Serangan Normal 4 Hantaman"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "塗山小玉",
+      "en": "Tushan Xiaoyu",
+      "id": "Tushan Xiaoyu",
+      "en_aliases": [
+        "Tushan Xiaoyu"
+      ],
+      "id_aliases": [
+        "Tushan Xiaoyu"
+      ],
+      "mentions_total": 116,
+      "exact_matches": 1,
+      "en_consistent_hits": 116,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 116,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498193",
+          "jp": "塗山小玉",
+          "en": "Tushan Xiaoyu",
+          "id": "Tushan Xiaoyu"
+        },
+        {
+          "store": "vstring",
+          "key": "1495762",
+          "jp": "塗山小玉のキャラクエスト「千糸で繋ぐ桃縁」をクリアする",
+          "en": "Complete Tushan Xiaoyu's Character Quest \"Peach Fate Woven by a Thousand Threads\"",
+          "id": "Selesaikan misi karakter Tushan Xiaoyu \"Menghubungkan Jodoh Persik dengan Seribu Benang\""
+        },
+        {
+          "store": "vstring",
+          "key": "1496511",
+          "jp": "塗山小玉を使用して、「縁結び」効果を300回獲得する",
+          "en": "Use Tushan Xiaoyu to gain the \"Matchmaking\" effect 300 times",
+          "id": "Gunakan Tushan Xiaoyu untuk mendapatkan efek \"Jodoh\" sebanyak 300 kali"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "シンフォーリア",
+      "en": "Symphoria",
+      "id": "Symphoria",
+      "en_aliases": [
+        "Symphoria"
+      ],
+      "id_aliases": [
+        "Symphoria"
+      ],
+      "mentions_total": 332,
+      "exact_matches": 2,
+      "en_consistent_hits": 330,
+      "en_consistency_pct": 99.4,
+      "id_consistent_hits": 328,
+      "id_consistency_pct": 98.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498205",
+          "jp": "シンフォーリア",
+          "en": "Symphoria",
+          "id": "Symphoria"
+        },
+        {
+          "store": "static_ui",
+          "key": "599743C3",
+          "jp": "シンフォーリア",
+          "en": "Symphoria",
+          "id": "Symphoria"
+        },
+        {
+          "store": "vstring",
+          "key": "1496493",
+          "jp": "シンフォーリアを使用して、ルミィを通じて500,000ダメージを与える",
+          "en": "Use Symphoria to deal 500,000 DMG through Lumi",
+          "id": "Gunakan Symphoria untuk memberikan 500.000 DMG melalui Lumi"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "ロミミ",
+      "en": "Romimi",
+      "id": "Romimi",
+      "en_aliases": [
+        "Romimi"
+      ],
+      "id_aliases": [
+        "Romimi"
+      ],
+      "mentions_total": 37,
+      "exact_matches": 1,
+      "en_consistent_hits": 37,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 37,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1507351",
+          "jp": "ロミミ",
+          "en": "Romimi",
+          "id": "Romimi"
+        },
+        {
+          "store": "vstring",
+          "key": "1507352",
+          "jp": "小玉と偶然、縁を結んだ『ロミミ』も、小玉の修行に力を貸すことにしたようだ！",
+          "en": "\"Romimi\", who accidentally formed a bond with Xiaoyu, has also decided to lend a hand with Xiaoyu's training!",
+          "id": "'Romimi' yang kebetulan berjodoh dengan Xiaoyu tampaknya memutuskan untuk turut membantu latihan Xiaoyu!"
+        },
+        {
+          "store": "vstring",
+          "key": "1507353",
+          "jp": "修行効果が4%アップ\n絆レベルが上がると、奇縁「ロミミの協力」を獲得し、スタミナ回復量がアップ。",
+          "en": "Training effect increased by 4%\nAs your bond level increases, obtain the serendipity \"Romimi's Cooperation\" to increase stamina recovery.",
+          "id": "Efek Latihan meningkat 4%\nSaat Level Ikatan naik, memperoleh Takdir Unik \"Bantuan Romimi\" dan meningkatkan pemulihan Stamina."
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "パリリ",
+      "en": "Pariri",
+      "id": "Pariri",
+      "en_aliases": [
+        "Pariri"
+      ],
+      "id_aliases": [
+        "Pariri"
+      ],
+      "mentions_total": 43,
+      "exact_matches": 1,
+      "en_consistent_hits": 43,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 43,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1507343",
+          "jp": "パリリ",
+          "en": "Pariri",
+          "id": "Pariri"
+        },
+        {
+          "store": "vstring",
+          "key": "1507344",
+          "jp": "小玉と偶然、縁を結んだ『パリリ』も、小玉の修行に力を貸すことにしたようだ！",
+          "en": "\"Pariri\", who accidentally formed a bond with Xiaoyu, has also decided to lend a hand with Xiaoyu's training!",
+          "id": "'Pariri' yang kebetulan berjodoh dengan Xiaoyu tampaknya memutuskan untuk turut membantu latihan Xiaoyu!"
+        },
+        {
+          "store": "vstring",
+          "key": "1507345",
+          "jp": "修行効果が4%アップ\n絆レベルが上がると、奇縁「パリリの協力」を獲得し、試験で獲得するステータス値がアップ。",
+          "en": "Training effect increased by 4%\nAs your bond level increases, obtain the serendipity \"Pariri's Cooperation\" to increase the stats gained from exams.",
+          "id": "Efek Latihan meningkat 4%\nSaat Level Ikatan naik, memperoleh Takdir Unik \"Bantuan Pariri\" dan meningkatkan nilai status yang diperoleh dari Ujian."
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "シロロ",
+      "en": "Shiroro",
+      "id": "Shiroro",
+      "en_aliases": [
+        "Shiroro"
+      ],
+      "id_aliases": [
+        "Shiroro"
+      ],
+      "mentions_total": 101,
+      "exact_matches": 1,
+      "en_consistent_hits": 99,
+      "en_consistency_pct": 98,
+      "id_consistent_hits": 101,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1507339",
+          "jp": "シロロ",
+          "en": "Shiroro",
+          "id": "Shiroro"
+        },
+        {
+          "store": "vstring",
+          "key": "1507604",
+          "jp": "フリスの保安官シロロの助けがあれば、千代の修行は飛躍的に進歩するに違いない！",
+          "en": "With the help of Fleece's sheriff Shiroro, Chiyo's training is sure to make leaps and bounds!",
+          "id": "Dengan bantuan Shiroro sang petugas keamanan Fleece, latihan Chiyo pasti akan mengalami kemajuan pesat!"
+        },
+        {
+          "store": "vstring",
+          "key": "1507606",
+          "jp": "フリスの街でなんども観察の練習を重ねるうちに、シロロと千代の息はさらに合うようになってきた。",
+          "en": "Through repeated observation practice in the streets of Fleece, Shiroro and Chiyo grew even more in sync.",
+          "id": "Melalui latihan observasi yang berulang kali di jalanan Fleece, kerja sama antara Shiroro dan Chiyo menjadi semakin padu."
+        }
+      ]
+    },
+    {
+      "category": "UI Actions & Modes",
+      "jp": "キャンセル",
+      "en": "Cancel",
+      "id": "Batal",
+      "en_aliases": [
+        "Cancel"
+      ],
+      "id_aliases": [
+        "Batal"
+      ],
+      "mentions_total": 58,
+      "exact_matches": 6,
+      "en_consistent_hits": 53,
+      "en_consistency_pct": 91.4,
+      "id_consistent_hits": 12,
+      "id_consistency_pct": 20.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1558043",
+          "jp": "キャンセル",
+          "en": "Cancel",
+          "id": "Batal"
+        },
+        {
+          "store": "static_ui",
+          "key": "3186527E",
+          "jp": "キャンセル",
+          "en": "Cancel",
+          "id": "Batal"
+        },
+        {
+          "store": "vstring",
+          "key": "1511026",
+          "jp": "<color={highlight}>キャンセル</color>ボタンを押してください",
+          "en": "Press the <color={highlight}>Cancel</color> button",
+          "id": "Tekan tombol <color={highlight}>Batal</color>"
+        }
+      ]
+    },
+    {
+      "category": "UI Actions & Modes",
+      "jp": "詳細",
+      "en": "Details",
+      "id": "Detail",
+      "en_aliases": [
+        "Details",
+        "Detail"
+      ],
+      "id_aliases": [
+        "Detail"
+      ],
+      "mentions_total": 86,
+      "exact_matches": 5,
+      "en_consistent_hits": 85,
+      "en_consistency_pct": 98.8,
+      "id_consistent_hits": 68,
+      "id_consistency_pct": 79.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504518",
+          "jp": "詳細",
+          "en": "Details",
+          "id": "Detail"
+        },
+        {
+          "store": "static_ui",
+          "key": "115A59F3",
+          "jp": "詳細",
+          "en": "Details",
+          "id": "Detail"
+        },
+        {
+          "store": "vstring",
+          "key": "1498524",
+          "jp": "詳細・1",
+          "en": "Details: 1",
+          "id": "Detail 1"
+        }
+      ]
+    },
+    {
+      "category": "UI Actions & Modes",
+      "jp": "ショップ",
+      "en": "Shop",
+      "id": "Toko",
+      "en_aliases": [
+        "Shop"
+      ],
+      "id_aliases": [
+        "Toko"
+      ],
+      "mentions_total": 128,
+      "exact_matches": 4,
+      "en_consistent_hits": 128,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 123,
+      "id_consistency_pct": 96.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504654",
+          "jp": "ショップ",
+          "en": "Shop",
+          "id": "Toko"
+        },
+        {
+          "store": "static_ui",
+          "key": "2C7B38D6",
+          "jp": "ショップ",
+          "en": "Shop",
+          "id": "Toko"
+        },
+        {
+          "store": "vstring",
+          "key": "1495769",
+          "jp": "行商ショップへようこそ",
+          "en": "Welcome to the Peddler's Shop",
+          "id": "Selamat datang di Toko Keliling"
+        }
+      ]
+    },
+    {
+      "category": "UI Actions & Modes",
+      "jp": "クイック編成",
+      "en": "Quick Party / Quick Formation",
+      "id": "Tim Cepat / Formasi Cepat",
+      "en_aliases": [
+        "Quick Party",
+        "Quick Formation"
+      ],
+      "id_aliases": [
+        "Tim Cepat",
+        "Formasi Cepat",
+        "Susunan Tim Cepat"
+      ],
+      "mentions_total": 5,
+      "exact_matches": 4,
+      "en_consistent_hits": 5,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 5,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1554624",
+          "jp": "クイック編成",
+          "en": "Quick Formation",
+          "id": "Tim Cepat"
+        },
+        {
+          "store": "static_ui",
+          "key": "AAFE89E1",
+          "jp": "クイック編成",
+          "en": "Quick Party",
+          "id": "Tim Cepat"
+        },
+        {
+          "store": "vstring",
+          "key": "1554625",
+          "jp": "キボクイック編成",
+          "en": "Kibo Quick Formation",
+          "id": "Tim Cepat Kibo"
+        }
+      ]
+    },
+    {
+      "category": "UI Actions & Modes",
+      "jp": "星灯り交換所",
+      "en": "Starlight Exchange",
+      "id": "Toko Cahaya Bintang / Starlight Exchange",
+      "en_aliases": [
+        "Starlight Exchange"
+      ],
+      "id_aliases": [
+        "Toko Cahaya Bintang",
+        "Toko Penukaran Cahaya Bintang",
+        "Starlight Exchange"
+      ],
+      "mentions_total": 15,
+      "exact_matches": 1,
+      "en_consistent_hits": 15,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 9,
+      "id_consistency_pct": 60,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1503898",
+          "jp": "星灯り交換所",
+          "en": "Starlight Exchange",
+          "id": "Toko Penukaran Cahaya Bintang"
+        },
+        {
+          "store": "vstring",
+          "key": "1504826",
+          "jp": "「星灯り交換所」で報酬と交換できる。",
+          "en": "Can be exchanged for rewards at the Starlight Exchange.",
+          "id": "Dapat ditukar dengan hadiah di \"Toko Cahaya Bintang\"."
+        },
+        {
+          "store": "vstring",
+          "key": "1511567",
+          "jp": "流光の欠片を消費して、<color={highlight}>星灯り交換所</color>で<color={highlight}>報酬と交換</color>できるのだ。",
+          "en": "You can spend Flowing Light Shards at the <color={highlight}>Starlight Exchange</color> to <color={highlight}>trade for rewards</color>.",
+          "id": "Kamu dapat mengonsumsi Pecahan Cahaya Aliran untuk <color={highlight}>menukar hadiah</color> di <color={highlight}>Toko Cahaya Bintang</color>."
+        }
+      ]
+    },
+    {
+      "category": "UI Actions & Modes",
+      "jp": "プロミリア漫遊記",
+      "en": "Promilia Travelogue",
+      "id": "Kronik Penjelajahan Promilia",
+      "en_aliases": [
+        "Promilia Travelogue"
+      ],
+      "id_aliases": [
+        "Kronik Penjelajahan Promilia",
+        "Kronik Promilia"
+      ],
+      "mentions_total": 10,
+      "exact_matches": 1,
+      "en_consistent_hits": 10,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 4,
+      "id_consistency_pct": 40,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1519524",
+          "jp": "プロミリア漫遊記",
+          "en": "Promilia Travelogue",
+          "id": "Kronik Promilia"
+        },
+        {
+          "store": "vstring",
+          "key": "1517204",
+          "jp": "「プロミリア漫遊記」システム説明",
+          "en": "\"Promilia Travelogue\" System Info",
+          "id": "Penjelasan Sistem \"Kronik Penjelajahan Promilia\""
+        },
+        {
+          "store": "vstring",
+          "key": "1517205",
+          "jp": "【プロミリア漫遊記】\nこの漫遊記には、旅人たちがプロミリアで刻んだ足跡が記されている。そして今、あなたの足跡もまたそこに刻まれることになる……\n各シーズンのプロミリア漫遊記が開始されると、ベーシック漫遊記がデフォルトで解放されます。\n星臨者は「プレミアム漫遊記」または「漫遊記追憶」を購入することで、より多くの報酬を獲得できます。\n\n【漫遊記クエスト説明】\n星臨者は漫遊記クエストをクリアすることでマイルポイントを獲得し、漫遊記レベルを上げてより多くの報酬を入手できます。\n漫遊記クエストにはデイリークエスト、ウィークリークエスト、シーズンクエストが含まれます。なお、シーズンクエストのマイルポイントは週間ポイント上限にはカウントされません。\nデイリークエストは毎日サーバー時間 04:00に、ウィークリークエストは毎週月曜日のサーバー時間 04:00に更新されます。\n各シーズンのプロミリア漫遊記は、レベルが上限に達するとそれ以上は上がりません。\n\n【注意事項】\n特殊な状況により「プレミアム漫遊記」や「漫遊記追憶」を重複購入した場合、または「プレミアム漫遊記」から「漫遊記追憶」へアップグレードした場合、即時獲得報酬は重複せず、購入価格相当の星虹が直接返還されます。\n当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。",
+          "en": "[Promilia Travelogue]\nThis travelogue records the footsteps of travelers across Promilia—and now, yours will be inscribed within it as well...\nWhen each season of the Promilia Travelogue begins, the Basic Travelogue is unlocked by default.\nStarborn can purchase the \"Premium Travelogue\" or \"Travelogue Chronicles\" to obtain even more rewards.\n\n[Travelogue Quests]\nStarborn can complete Travelogue Quests to earn Milestone Points and raise their Travelogue Level for more rewards.\nTravelogue Quests include Daily Quests, Weekly Quests, and Season Quests. Milestone Points from Season Quests do not count toward the weekly point cap.\nDaily Quests reset daily at 04:00 Server Time, and Weekly Quests reset every Monday at 04:00 Server Time.\nOnce the Promilia Travelogue reaches its maximum level for a season, it cannot be leveled up further.\n\n[Notes]\nIf you accidentally purchase a duplicate \"Premium Travelogue\" or \"Travelogue Chronicles\" due to special circumstances, or upgrade from \"Premium Travelogue\" to \"Travelogue Chronicles\", instant-grant rewards will not be duplicated; instead, Starbow Crystals equivalent to the purchase price will be refunded directly.\nWhen the current Promilia Travelogue season ends, any unclaimed Travelogue Level rewards will expire. Please keep track of the Travelogue end time.",
+          "id": "[Kronik Penjelajahan Promilia]\nKronik penjelajahan ini mencatat jejak langkah para pelancong di Promilia. Dan sekarang, jejak langkahmu juga akan terukir di sana...\nSaat Kronik Penjelajahan Promilia setiap musim dimulai, Kronik Dasar akan terbuka secara default.\nStarborn dapat memperoleh lebih banyak hadiah dengan membeli \"Kronik Premium\" atau \"Kenangan Kronik\".\n\n[Penjelasan Quest Kronik]\nStarborn dapat memperoleh Poin Mil dengan menyelesaikan Quest Kronik, menaikkan Level Kronik, dan mendapatkan lebih banyak hadiah.\nQuest Kronik mencakup Quest Harian, Quest Mingguan, dan Quest Musim. Perlu dicatat bahwa Poin Mil Quest Musim tidak akan dihitung ke dalam batas poin mingguan.\nQuest harian diperbarui setiap hari pada pukul 04:00 waktu server, dan Quest Mingguan diperbarui setiap hari Senin pukul 04:00 waktu server.\nKronik Penjelajahan Promilia setiap musim tidak akan naik lagi setelah mencapai batas level.\n\n[Catatan]\nJika karena situasi khusus kamu membeli \"Kronik Premium\" atau \"Kenangan Kronik\" secara berulang, atau meningkatkan dari \"Kronik Premium\" ke \"Kenangan Kronik\", hadiah perolehan instan tidak akan diberikan ganda, dan Astral Gem yang setara dengan harga pembelian akan dikembalikan secara langsung.\nSaat Kronik Penjelajahan Promilia periode ini berakhir, jika ada hadiah Level Kronik yang belum diklaim, hadiah tersebut akan hilang. Harap perhatikan waktu berakhirnya Kronik."
+        }
+      ]
+    }
+  ],
+  "repeated_ui_vocabulary": [
+    {
+      "jp": "未獲得",
+      "occurrences": 7,
+      "en_variants": {
+        "Unobtained": 2,
+        "Locked": 5
+      },
+      "id_variants": {
+        "Belum Didapatkan": 1,
+        "Belum Didapat": 1,
+        "Terkunci": 5
+      },
+      "keys": [
+        "vstring:1559577",
+        "static_ui:2B9220CC",
+        "static_ui:5DE39B67",
+        "static_ui:63FDBFA7",
+        "static_ui:BF3C6A10",
+        "static_ui:1DD67F0D"
+      ]
+    },
+    {
+      "jp": "未解放",
+      "occurrences": 7,
+      "en_variants": {
+        "Locked": 7
+      },
+      "id_variants": {
+        "Belum terbuka": 1,
+        "Belum Terbuka": 4,
+        "Belum Dibuka": 2
+      },
+      "keys": [
+        "vstring:1502133",
+        "static_ui:38DB6801",
+        "static_ui:2FCBCE2B",
+        "static_ui:AFEB931E",
+        "static_ui:C61EB884",
+        "static_ui:EABC9B5B"
+      ]
+    },
+    {
+      "jp": "装備中",
+      "occurrences": 7,
+      "en_variants": {
+        "Equipped": 7
+      },
+      "id_variants": {
+        "Terpasang": 1,
+        "Dipakai": 6
+      },
+      "keys": [
+        "vstring:1554544",
+        "static_ui:39F39A4F",
+        "static_ui:5623D539",
+        "static_ui:78BF126A",
+        "static_ui:78BF126A+1",
+        "static_ui:8D494593"
+      ]
+    },
+    {
+      "jp": "キャンセル",
+      "occurrences": 6,
+      "en_variants": {
+        "Cancel": 6
+      },
+      "id_variants": {
+        "Batal": 6
+      },
+      "keys": [
+        "vstring:1558043",
+        "static_ui:3186527E",
+        "static_ui:4C347E95",
+        "static_ui:625FB26B",
+        "static_ui:625FB26B+1",
+        "static_ui:625FB26B+2"
+      ]
+    },
+    {
+      "jp": "確認",
+      "occurrences": 6,
+      "en_variants": {
+        "Confirm": 6
+      },
+      "id_variants": {
+        "Konfirmasi": 6
+      },
+      "keys": [
+        "vstring:1519035",
+        "static_ui:CB185163+1",
+        "static_ui:02D9819D",
+        "static_ui:02D9819D+1",
+        "static_ui:CB185163",
+        "static_ui:E83A256E"
+      ]
+    },
+    {
+      "jp": "プレイヤー名",
+      "occurrences": 5,
+      "en_variants": {
+        "Player Name": 5
+      },
+      "id_variants": {
+        "Nama Pemain": 5
+      },
+      "keys": [
+        "vstring:1504632",
+        "static_ui:4422C323",
+        "static_ui:AB581AA0",
+        "static_ui:4B3EDBB3",
+        "static_ui:AE73A76A"
+      ]
+    },
+    {
+      "jp": "レベルアップ",
+      "occurrences": 5,
+      "en_variants": {
+        "Level Up": 5
+      },
+      "id_variants": {
+        "Naik Level": 4,
+        "Level Up": 1
+      },
+      "keys": [
+        "vstring:1558048",
+        "static_ui:87A71736",
+        "static_ui:947D5155",
+        "static_ui:9FB475AF",
+        "static_ui:E643C719"
+      ]
+    },
+    {
+      "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
+      "occurrences": 5,
+      "en_variants": {
+        "Protagonist Accessory x1\nStamina Potion x3": 5
+      },
+      "id_variants": {
+        "Aksesoris Protagonis x1\nRamuan Stamina x3": 3,
+        "Aksesoris Protagonis x1\nPotion Stamina x3": 2
+      },
+      "keys": [
+        "static_ui:18FE9BB6",
+        "static_ui:3BDD4A25",
+        "static_ui:79B03DDE",
+        "static_ui:DBECD66E",
+        "static_ui:F1DF0036"
+      ]
+    },
+    {
+      "jp": "再挑戦",
+      "occurrences": 5,
+      "en_variants": {
+        "Retry": 5
+      },
+      "id_variants": {
+        "Coba Lagi": 5
+      },
+      "keys": [
+        "vstring:1558068",
+        "static_ui:31878984",
+        "static_ui:992368D9",
+        "static_ui:C424F672",
+        "static_ui:E265E9B6"
+      ]
+    },
+    {
+      "jp": "売り切れ",
+      "occurrences": 5,
+      "en_variants": {
+        "Sold Out": 5
+      },
+      "id_variants": {
+        "Habis Terjual": 4,
+        "Habis": 1
+      },
+      "keys": [
+        "vstring:1558576",
+        "static_ui:B45FA480",
+        "static_ui:ui_good_sold_out",
+        "static_ui:9789EA3D",
+        "static_ui:B12876C8"
+      ]
+    },
+    {
+      "jp": "詳細",
+      "occurrences": 5,
+      "en_variants": {
+        "Details": 5
+      },
+      "id_variants": {
+        "Detail": 5
+      },
+      "keys": [
+        "vstring:1504518",
+        "static_ui:115A59F3",
+        "static_ui:4B10B4A7",
+        "static_ui:975E2A9C",
+        "static_ui:F26225BD"
+      ]
+    },
+    {
+      "jp": "【未定】",
+      "occurrences": 4,
+      "en_variants": {
+        "[TBD]": 4
+      },
+      "id_variants": {
+        "[TBD]": 4
+      },
+      "keys": [
+        "static_ui:34BCD12A",
+        "static_ui:6C619074",
+        "static_ui:A8216F04",
+        "static_ui:A8B3B041"
+      ]
+    },
+    {
+      "jp": "お試し",
+      "occurrences": 4,
+      "en_variants": {
+        "Trial": 4
+      },
+      "id_variants": {
+        "Uji Coba": 4
+      },
+      "keys": [
+        "vstring:1561916",
+        "static_ui:01285E09",
+        "static_ui:E42D27AD",
+        "static_ui:AF8B06F2"
+      ]
+    },
+    {
+      "jp": "クイック編成",
+      "occurrences": 4,
+      "en_variants": {
+        "Quick Formation": 1,
+        "Quick Party": 3
+      },
+      "id_variants": {
+        "Tim Cepat": 2,
+        "Susunan Tim Cepat": 1,
+        "Formasi Cepat": 1
+      },
+      "keys": [
+        "vstring:1554624",
+        "static_ui:AAFE89E1",
+        "static_ui:7F195F95",
+        "static_ui:B13EA6DF"
+      ]
+    },
+    {
+      "jp": "このエリアにドラッグ",
+      "occurrences": 4,
+      "en_variants": {
+        "Drag to this area": 4
+      },
+      "id_variants": {
+        "Seret ke area ini": 4
+      },
+      "keys": [
+        "static_ui:3046D0E9+3",
+        "static_ui:3046D0E9",
+        "static_ui:3046D0E9+1",
+        "static_ui:3046D0E9+2"
+      ]
+    },
+    {
+      "jp": "ショップ",
+      "occurrences": 4,
+      "en_variants": {
+        "Shop": 4
+      },
+      "id_variants": {
+        "Toko": 4
+      },
+      "keys": [
+        "vstring:1504654",
+        "static_ui:2C7B38D6",
+        "static_ui:BB106506",
+        "static_ui:F303C10A"
+      ]
+    },
+    {
+      "jp": "モルフォーレ",
+      "occurrences": 4,
+      "en_variants": {
+        "Morphore": 2,
+        "Morphorette": 1,
+        "Morphoray": 1
+      },
+      "id_variants": {
+        "Morphole": 2,
+        "Morpholou": 1,
+        "Morpholette": 1
+      },
+      "keys": [
+        "vstring:1501005",
+        "static_ui:3C3DF78D",
+        "static_ui:77C89F3E",
+        "static_ui:7022DAFB"
+      ]
+    },
+    {
+      "jp": "保存",
+      "occurrences": 4,
+      "en_variants": {
+        "Save": 4
+      },
+      "id_variants": {
+        "Simpan": 4
+      },
+      "keys": [
+        "vstring:1558045",
+        "static_ui:1A32C172",
+        "static_ui:BA0C5680",
+        "static_ui:BE5FBBE3"
+      ]
+    },
+    {
+      "jp": "報酬の受け取りに必要な消費",
+      "occurrences": 4,
+      "en_variants": {
+        "Consumption required to claim rewards": 2,
+        "Required consumption to claim rewards": 1,
+        "Consumption Required for Reward Claim": 1
+      },
+      "id_variants": {
+        "Konsumsi yang diperlukan untuk menerima hadiah": 1,
+        "Konsumsi yang diperlukan untuk mengklaim hadiah": 1,
+        "Konsumsi yang Dibutuhkan untuk Menerima Hadiah": 1,
+        "Konsumsi yang Diperlukan untuk Menerima Hadiah": 1
+      },
+      "keys": [
+        "vstring:1561195",
+        "static_ui:6565793C",
+        "static_ui:D18AC191",
+        "static_ui:E1C74B43"
+      ]
+    },
+    {
+      "jp": "完了",
+      "occurrences": 4,
+      "en_variants": {
+        "Complete": 4
+      },
+      "id_variants": {
+        "Selesai": 4
+      },
+      "keys": [
+        "vstring:1558302",
+        "static_ui:68B6C810",
+        "static_ui:769D88E4",
+        "static_ui:FAD5222C"
+      ]
+    },
+    {
+      "jp": "推奨",
+      "occurrences": 4,
+      "en_variants": {
+        "Rec.": 4
+      },
+      "id_variants": {
+        "Saran": 4
+      },
+      "keys": [
+        "vstring:1519161",
+        "static_ui:3F981012",
+        "static_ui:3F981012+1",
+        "static_ui:3F981012+2"
+      ]
+    },
+    {
+      "jp": "攻撃",
+      "occurrences": 4,
+      "en_variants": {
+        "Attack": 4
+      },
+      "id_variants": {
+        "ATK": 2,
+        "Serangan": 1,
+        "Serang": 1
+      },
+      "keys": [
+        "vstring:1496799",
+        "static_ui:252DB55F",
+        "static_ui:33781E80",
+        "static_ui:504DDFD2"
+      ]
+    },
+    {
+      "jp": "普通",
+      "occurrences": 4,
+      "en_variants": {
+        "Normal": 4
+      },
+      "id_variants": {
+        "Biasa": 1,
+        "Normal": 3
+      },
+      "keys": [
+        "vstring:1506909",
+        "static_ui:1438221E",
+        "static_ui:35242CFF",
+        "static_ui:8E1AE2AD"
+      ]
+    },
+    {
+      "jp": "装備",
+      "occurrences": 4,
+      "en_variants": {
+        "Equipment": 1,
+        "Equip": 3
+      },
+      "id_variants": {
+        "Equipment": 1,
+        "Equip": 3
+      },
+      "keys": [
+        "vstring:1504449",
+        "static_ui:15DC305A",
+        "static_ui:642817A2",
+        "static_ui:6F912673"
+      ]
+    },
+    {
+      "jp": "通常攻撃",
+      "occurrences": 4,
+      "en_variants": {
+        "Normal Attack": 4
+      },
+      "id_variants": {
+        "Serangan Normal": 4
+      },
+      "keys": [
+        "vstring:1496978",
+        "static_ui:0FDF0266",
+        "static_ui:E5FE3E9A",
+        "static_ui:26B86990"
+      ]
+    },
+    {
+      "jp": "アーチャー",
+      "occurrences": 3,
+      "en_variants": {
+        "Archer": 3
+      },
+      "id_variants": {
+        "Archer": 1,
+        "Pemanah": 2
+      },
+      "keys": [
+        "vstring:1558211",
+        "static_ui:9C5D9E78",
+        "static_ui:9F6EABF8"
+      ]
+    },
+    {
+      "jp": "おすすめ",
+      "occurrences": 3,
+      "en_variants": {
+        "Rec.": 3
+      },
+      "id_variants": {
+        "Saran": 3
+      },
+      "keys": [
+        "vstring:1519163",
+        "static_ui:C7F5B956",
+        "static_ui:69D2660B"
+      ]
+    },
+    {
+      "jp": "お別れ",
+      "occurrences": 3,
+      "en_variants": {
+        "Farewell": 2,
+        "Parting": 1
+      },
+      "id_variants": {
+        "Perpisahan": 2,
+        "Berpisah": 1
+      },
+      "keys": [
+        "vstring:1504521",
+        "static_ui:D631D8A5",
+        "static_ui:FF954F0A"
+      ]
+    },
+    {
+      "jp": "キボ",
+      "occurrences": 3,
+      "en_variants": {
+        "Kibo": 3
+      },
+      "id_variants": {
+        "Kibo": 3
+      },
+      "keys": [
+        "vstring:1504605",
+        "static_ui:A129BAD1",
+        "static_ui:A1650D81"
+      ]
+    },
+    {
+      "jp": "キボファイト",
+      "occurrences": 3,
+      "en_variants": {
+        "Kibo Fight": 3
+      },
+      "id_variants": {
+        "Kibo Fight": 3
+      },
+      "keys": [
+        "vstring:1510001",
+        "static_ui:5C5219C0",
+        "static_ui:E4095126"
+      ]
+    },
+    {
+      "jp": "キャバード大集合",
+      "occurrences": 3,
+      "en_variants": {
+        "Cavard Gathering": 1,
+        "Cabard Gathering": 2
+      },
+      "id_variants": {
+        "Kumpulan Cabard": 1,
+        "Kumpul Akbar Cabard": 2
+      },
+      "keys": [
+        "static_ui:6BF9679A",
+        "static_ui:5ADDA77C",
+        "static_ui:FF1ACA58"
+      ]
+    },
+    {
+      "jp": "キャラクター",
+      "occurrences": 3,
+      "en_variants": {
+        "Character": 3
+      },
+      "id_variants": {
+        "Karakter": 3
+      },
+      "keys": [
+        "vstring:1504642",
+        "static_ui:464F3D4E",
+        "static_ui:57F61957"
+      ]
+    },
+    {
+      "jp": "クイック選択",
+      "occurrences": 3,
+      "en_variants": {
+        "Quick Select": 3
+      },
+      "id_variants": {
+        "Pilihan Cepat": 3
+      },
+      "keys": [
+        "vstring:1558252",
+        "static_ui:0537A64D",
+        "static_ui:1B054B19"
+      ]
+    },
+    {
+      "jp": "クリア",
+      "occurrences": 3,
+      "en_variants": {
+        "Clear": 3
+      },
+      "id_variants": {
+        "Selesai": 1,
+        "Clear": 2
+      },
+      "keys": [
+        "vstring:1556821",
+        "static_ui:288F0C40",
+        "static_ui:4CA7731F"
+      ]
+    },
+    {
+      "jp": "このキボはまだ獲得していません。",
+      "occurrences": 3,
+      "en_variants": {
+        "You have not obtained this Kibo yet.": 2,
+        "This Kibo has not been acquired yet.": 1
+      },
+      "id_variants": {
+        "Kibo ini belum didapatkan.": 1,
+        "Kibo ini belum diperoleh.": 2
+      },
+      "keys": [
+        "vstring:1560117",
+        "static_ui:E1AA8F5D",
+        "static_ui:4F39A235"
+      ]
+    },
+    {
+      "jp": "コンテンツ解放",
+      "occurrences": 3,
+      "en_variants": {
+        "Content Unlocked": 2,
+        "Content Unlock": 1
+      },
+      "id_variants": {
+        "Buka Konten": 1,
+        "Membuka Konten": 1,
+        "Konten Terbuka": 1
+      },
+      "keys": [
+        "vstring:1560822",
+        "static_ui:9388E637",
+        "static_ui:0339B7FA"
+      ]
+    },
+    {
+      "jp": "サプライズ",
+      "occurrences": 3,
+      "en_variants": {
+        "Surprise": 3
+      },
+      "id_variants": {
+        "Kejutan": 3
+      },
+      "keys": [
+        "vstring:1505032",
+        "static_ui:BA280CDA",
+        "static_ui:BA8E1A9A"
+      ]
+    },
+    {
+      "jp": "スキップ",
+      "occurrences": 3,
+      "en_variants": {
+        "Skip": 3
+      },
+      "id_variants": {
+        "Lewati": 3
+      },
+      "keys": [
+        "vstring:1559944",
+        "static_ui:92636E8C",
+        "static_ui:95390B1C"
+      ]
+    },
+    {
+      "jp": "スタミナ",
+      "occurrences": 3,
+      "en_variants": {
+        "Stamina": 3
+      },
+      "id_variants": {
+        "Stamina": 3
+      },
+      "keys": [
+        "vstring:1561405",
+        "static_ui:087FFA94",
+        "static_ui:FD5F3954"
+      ]
+    },
+    {
+      "jp": "スタンド",
+      "occurrences": 3,
+      "en_variants": {
+        "Stand": 3
+      },
+      "id_variants": {
+        "Stand Pajangan": 1,
+        "Stan": 2
+      },
+      "keys": [
+        "vstring:1558080",
+        "static_ui:01820770",
+        "static_ui:8266A6AE"
+      ]
+    },
+    {
+      "jp": "ステータス",
+      "occurrences": 3,
+      "en_variants": {
+        "Stats": 3
+      },
+      "id_variants": {
+        "Statistik": 3
+      },
+      "keys": [
+        "vstring:1665106",
+        "static_ui:3EFC50E5",
+        "static_ui:7211E045"
+      ]
+    },
+    {
+      "jp": "ストッキングの透明度",
+      "occurrences": 3,
+      "en_variants": {
+        "Stocking Transparency": 2,
+        "Stocking Opacity": 1
+      },
+      "id_variants": {
+        "Transparansi Stoking": 3
+      },
+      "keys": [
+        "vstring:1558145",
+        "static_ui:26F0741B",
+        "static_ui:BAB7B56A"
+      ]
+    },
+    {
+      "jp": "すべて",
+      "occurrences": 3,
+      "en_variants": {
+        "All": 3
+      },
+      "id_variants": {
+        "Semua": 3
+      },
+      "keys": [
+        "vstring:1504586",
+        "static_ui:0F54D2FF",
+        "static_ui:A8B0C204"
+      ]
+    },
+    {
+      "jp": "パック内容",
+      "occurrences": 3,
+      "en_variants": {
+        "Pack Contents": 3
+      },
+      "id_variants": {
+        "Isi Paket": 3
+      },
+      "keys": [
+        "vstring:1560250",
+        "static_ui:54B464DE",
+        "static_ui:AECEE7DE"
+      ]
+    },
+    {
+      "jp": "ピックアップに指定するアニマを1つ選ぶ",
+      "occurrences": 3,
+      "en_variants": {
+        "Choose 1 Anima to designate as pickup": 1,
+        "Select one Anima to specify for rate-up": 1,
+        "Select 1 Anima to specify for rate-up": 1
+      },
+      "id_variants": {
+        "Pilih 1 Anima untuk ditentukan sebagai Pilihan Utama.": 1,
+        "Pilih 1 Anima untuk ditentukan sebagai pilihan utama": 1,
+        "Pilih 1 Anima untuk ditentukan sebagai Pick-up": 1
+      },
+      "keys": [
+        "vstring:1663644",
+        "static_ui:5F8A70DB",
+        "static_ui:4BE02EA1"
+      ]
+    },
+    {
+      "jp": "ファイトリーグ",
+      "occurrences": 3,
+      "en_variants": {
+        "Fight League": 1,
+        "Kibo Fight": 2
+      },
+      "id_variants": {
+        "Kibo Fight": 3
+      },
+      "keys": [
+        "vstring:1509874",
+        "static_ui:1ADF4E99",
+        "static_ui:1F4A41E7"
+      ]
+    },
+    {
+      "jp": "フィルター",
+      "occurrences": 3,
+      "en_variants": {
+        "Filter": 3
+      },
+      "id_variants": {
+        "Filter": 3
+      },
+      "keys": [
+        "vstring:1521746",
+        "static_ui:807D41C3",
+        "static_ui:C2FE6253"
+      ]
+    },
+    {
+      "jp": "プリセット",
+      "occurrences": 3,
+      "en_variants": {
+        "Preset": 3
+      },
+      "id_variants": {
+        "Preset": 1,
+        "Prasetel": 2
+      },
+      "keys": [
+        "vstring:1558178",
+        "static_ui:05B8CE8B+1",
+        "static_ui:9CDFCE42"
+      ]
+    },
+    {
+      "jp": "プレイヤーが操作中……",
+      "occurrences": 3,
+      "en_variants": {
+        "Player operating...": 3
+      },
+      "id_variants": {
+        "Pemain sedang mengoperasikan...": 3
+      },
+      "keys": [
+        "static_ui:E5D48CA7",
+        "static_ui:E5D48CA7+1",
+        "static_ui:E5D48CA7+2"
+      ]
+    },
+    {
+      "jp": "プレゼント",
+      "occurrences": 3,
+      "en_variants": {
+        "Gift": 3
+      },
+      "id_variants": {
+        "Hadiah": 3
+      },
+      "keys": [
+        "vstring:1504602",
+        "static_ui:117F5CEF",
+        "static_ui:FD735E8A"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const RUZA_DIR = path.resolve(__dirname, '..');
+const WORKSPACE_DIR = path.resolve(RUZA_DIR, '..');
+const PATCHES_DIR = path.join(RUZA_DIR, 'patches');
+const RES_DIR = path.join(RUZA_DIR, 'resources');
+const INDEX_PATH = path.join(PATCHES_DIR, 'glossary-index.json');
+const GLOSSARY_MD_PATH = path.join(RUZA_DIR, 'GLOSSARY.md');
+
+function loadJson(p) {
+  return JSON.parse(fs.readFileSync(p, 'utf8'));
+}
+
+function escapeMd(s) {
+  return String(s).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ↵ ');
+}
+
+function xorMMap(buf, absOff, key4096) {
+  const out = Buffer.from(buf);
+  for (let i = 0; i < out.length; i++) {
+    const pos = absOff + i;
+    out[i] ^= key4096[((pos & 0xfff) + key4096[(pos >> 12) & 0xff]) & 0xfff];
+  }
+  return out;
+}
+
+function readVStringPool(filePath, key4096) {
+  const buf = fs.readFileSync(filePath);
+  const h1 = xorMMap(buf.subarray(4120, 4144), 4120, key4096);
+  const hashBytes = h1.readUInt32LE(0);
+  const strOff = 4120 + hashBytes;
+  const sec = xorMMap(buf.subarray(strOff), strOff, key4096);
+  return (id) => {
+    const r = sec.readUInt32LE(20 + id * 4) - strOff;
+    return sec.subarray(r + 4, r + 4 + sec.readInt32LE(r)).toString('utf8');
+  };
+}
+
+const TERM_DEFS = [
+  ['Core System & Progression', 'アズールプロミリア', 'Azur Promilia', 'Azur Promilia', ['Azur Promilia'], ['Azur Promilia']],
+  ['Core System & Progression', 'プロミリア', 'Promilia', 'Promilia', ['Promilia'], ['Promilia']],
+  ['Core System & Progression', '星臨者', 'Starborn', 'Starborn', ['Starborn'], ['Starborn']],
+  ['Core System & Progression', 'キボ', 'Kibo', 'Kibo', ['Kibo'], ['Kibo']],
+  ['Core System & Progression', 'キボファイト', 'Kibo Fight', 'Kibo Fight', ['Kibo Fight'], ['Kibo Fight']],
+  ['Core System & Progression', 'アニマ', 'Anima', 'Anima', ['Anima'], ['Anima']],
+  ['Core System & Progression', 'スターリンク', 'Starlink', 'Starlink', ['Starlink'], ['Starlink']],
+  ['Core System & Progression', '星祝', 'Star Blessing', 'Star Blessing', ['Star Blessing'], ['Star Blessing']],
+  ['Core System & Progression', '原初の潮', 'Primordial Tide', 'Primordial Tide', ['Primordial Tide'], ['Primordial Tide']],
+  ['Core System & Progression', '聖樹の楔', 'Sacred Tree Wedge', 'Pasak Pohon Suci / Sacred Tree Wedge', ['Sacred Tree Wedge'], ['Pasak Pohon Suci', 'Sacred Tree Wedge']],
+  ['Core System & Progression', '共鳴', 'Resonance / Attunement', 'Resonansi / Attunement', ['Resonance', 'Attunement'], ['Resonansi', 'Attunement']],
+
+  ['Items, Currencies & Loot', 'アイテム', 'Item', 'Item', ['Item', 'Items'], ['Item']],
+  ['Items, Currencies & Loot', '秘虹晶', 'Astral Gem', 'Astral Gem', ['Astral Gem'], ['Astral Gem']],
+  ['Items, Currencies & Loot', '恩恵石', 'Boonstone', 'Boonstone', ['Boonstone'], ['Boonstone']],
+  ['Items, Currencies & Loot', '流光の欠片', 'Starlight Shard', 'Pecahan Cahaya Aliran / Serpihan Cahaya Alir', ['Starlight Shard'], ['Pecahan Cahaya Aliran', 'Serpihan Cahaya Alir', 'Starlight Shard']],
+  ['Items, Currencies & Loot', 'ユニ', 'Uni', 'Uni', ['Uni'], ['Uni']],
+  ['Items, Currencies & Loot', 'レシピ', 'Recipe', 'Resep', ['Recipe'], ['Resep']],
+  ['Items, Currencies & Loot', '宝箱', 'Treasure Chest / Chest', 'Peti Harta / Peti', ['Treasure Chest', 'Chest'], ['Peti Harta', 'Peti']],
+  ['Items, Currencies & Loot', 'スタミナ薬', 'Stamina Potion', 'Ramuan Stamina / Potion Stamina', ['Stamina Potion'], ['Ramuan Stamina', 'Potion Stamina']],
+
+  ['Skills, Combat & Timing', 'スキル', 'Skill', 'Skill', ['Skill', 'Skills'], ['Skill']],
+  ['Skills, Combat & Timing', '星極スキル', 'Astral Skill', 'Astral Skill / Star Skill', ['Astral Skill'], ['Astral Skill', 'Star Skill']],
+  ['Skills, Combat & Timing', '星響スキル', 'Star Resonance Skill', 'Star Resonance Skill', ['Star Resonance Skill'], ['Star Resonance Skill']],
+  ['Skills, Combat & Timing', '通常攻撃', 'Normal Attack', 'Serangan Normal / Normal Attack', ['Normal Attack'], ['Serangan Normal', 'Normal Attack']],
+  ['Skills, Combat & Timing', 'チャージ攻撃', 'Charged Attack', 'Charged Attack / Serangan Charge', ['Charged Attack', 'Charge Attack'], ['Charged Attack', 'Serangan Charge']],
+  ['Skills, Combat & Timing', 'ファイアボール', 'Fireball', 'Bola Api / Fireball', ['Fireball'], ['Bola Api', 'Fireball']],
+  ['Skills, Combat & Timing', '火球', 'Fireball', 'Bola Api', ['Fireball'], ['Bola Api', 'Fireball']],
+  ['Skills, Combat & Timing', 'ブレイク', 'Break', 'Break', ['Break'], ['Break']],
+  ['Skills, Combat & Timing', 'アーマーブレイク', 'Armor Break', 'Armor Break', ['Armor Break'], ['Armor Break']],
+  ['Skills, Combat & Timing', 'ジャストガード', 'Perfect Guard', 'Perfect Guard', ['Perfect Guard'], ['Perfect Guard']],
+  ['Skills, Combat & Timing', 'ジャストパリィ', 'Perfect Parry', 'Perfect Parry', ['Perfect Parry'], ['Perfect Parry']],
+  ['Skills, Combat & Timing', 'ジャスト回避', 'Perfect Dodge', 'Perfect Dodge', ['Perfect Dodge'], ['Perfect Dodge']],
+
+  ['Stats & Attributes', '攻撃力', 'ATK / Attack', 'ATK / Serangan', ['ATK', 'Attack'], ['ATK', 'Serangan', 'Serang']],
+  ['Stats & Attributes', '防御力', 'DEF / Defense', 'DEF / Pertahanan', ['DEF', 'Defense'], ['DEF', 'Pertahanan']],
+  ['Stats & Attributes', '会心率', 'Crit Rate', 'Crit Rate', ['Crit Rate'], ['Crit Rate']],
+  ['Stats & Attributes', '会心ダメージ', 'Crit DMG', 'Crit DMG', ['Crit DMG'], ['Crit DMG']],
+  ['Stats & Attributes', '属性ダメージ', 'Elemental DMG', 'DMG Elemen', ['Elemental DMG', 'DMG'], ['DMG Elemen', 'DMG']],
+
+  ['9 Elements', '火属性', 'Fire', 'Api', ['Fire'], ['Api', 'Fire']],
+  ['9 Elements', '水属性', 'Water', 'Air', ['Water'], ['Air', 'Water']],
+  ['9 Elements', '風属性', 'Wind', 'Angin', ['Wind'], ['Angin', 'Wind']],
+  ['9 Elements', '地属性', 'Earth', 'Tanah', ['Earth'], ['Tanah', 'Earth']],
+  ['9 Elements', '雷属性', 'Lightning / Thunder', 'Petir', ['Lightning', 'Thunder'], ['Petir', 'Lightning']],
+  ['9 Elements', '氷属性', 'Ice', 'Es', ['Ice'], ['Es', 'Ice']],
+  ['9 Elements', '木属性', 'Wood', 'Kayu', ['Wood'], ['Kayu', 'Wood']],
+  ['9 Elements', '光属性', 'Light', 'Cahaya', ['Light'], ['Cahaya', 'Light']],
+  ['9 Elements', '闇属性', 'Dark', 'Kegelapan / Gelap', ['Dark'], ['Kegelapan', 'Gelap', 'Dark']],
+
+  ['Status Effects', '燃焼', 'Burn', 'Terbakar / Bakar', ['Burn'], ['Terbakar', 'Bakar']],
+  ['Status Effects', '凍結', 'Frozen / Freeze', 'Beku', ['Frozen', 'Freeze'], ['Beku']],
+  ['Status Effects', '感電', 'Electrocuted / Shock', 'Tersengat / Setrum', ['Electrocuted', 'Electrocute', 'Shock'], ['Tersengat', 'Setrum']],
+  ['Status Effects', '腐食', 'Corrosion', 'Korosi', ['Corrosion', 'Corrode'], ['Korosi']],
+  ['Status Effects', '裂傷', 'Laceration', 'Luka Robek / Robek', ['Laceration'], ['Luka Robek', 'Robek']],
+  ['Status Effects', '湿潤', 'Wet', 'Basah', ['Wet'], ['Basah']],
+  ['Status Effects', '麻痺', 'Paralyzed / Paralysis', 'Lumpuh', ['Paralyzed', 'Paralyze', 'Paralysis'], ['Lumpuh']],
+  ['Status Effects', '束縛', 'Bind / Bound', 'Terikat / Ikat', ['Bind', 'Bound'], ['Terikat', 'Ikat']],
+
+  ['Farm & Life Professions', '農園', 'Farm', 'Ladang', ['Farm'], ['Ladang']],
+  ['Farm & Life Professions', '開墾', 'Kindling / Clearing', 'Pembukaan Lahan', ['Clear', 'Kindling', 'Wasteland', 'Reclaim', 'Reclaim Land'], ['Pembukaan Lahan', 'Buka Lahan', 'Pembukaan', 'Menggarap']],
+  ['Farm & Life Professions', 'クラフト', 'Crafting / Craft', 'Craft', ['Craft'], ['Craft']],
+  ['Farm & Life Professions', '伐採', 'Logging / Chop', 'Penebangan / Tebang', ['Logging', 'Chop'], ['Menebang', 'Tebang', 'Penebangan', 'Kayu']],
+  ['Farm & Life Professions', '水やり', 'Watering', 'Penyiraman / Siram', ['Watering', 'Water'], ['Penyiraman', 'Menyiram', 'Siram']],
+  ['Farm & Life Professions', '採掘', 'Mining', 'Pertambangan / Tambang', ['Mining', 'Mine'], ['Menambang', 'Tambang', 'Pertambangan']],
+  ['Farm & Life Professions', '鍛造', 'Forging', 'Penempaan / Tempa', ['Forging', 'Forge', 'Cast', 'Casting', 'Smith'], ['Tempa', 'Menempa', 'Coran', 'Penempaan']],
+
+  ['Characters & Factions', 'スーニヤ', 'Sunya', 'Sunya', ['Sunya'], ['Sunya']],
+  ['Characters & Factions', 'フリス', 'Frith / Fleece', 'Frith / Fleece', ['Frith', 'Fleece'], ['Frith', 'Fleece']],
+  ['Characters & Factions', 'シャルル', 'Charlulu', 'Charlulu', ['Charlulu', 'Charlu'], ['Charlulu', 'Charlu']],
+  ['Characters & Factions', 'テララ', 'Terara', 'Terara', ['Terara'], ['Terara']],
+  ['Characters & Factions', 'ルルカ', 'Luruka', 'Luruka', ['Luruka'], ['Luruka']],
+  ['Characters & Factions', 'アビィ', 'Abby', 'Abby', ['Abby'], ['Abby']],
+  ['Characters & Factions', '寒悠悠', 'Han Youyou', 'Han Youyou', ['Han Youyou'], ['Han Youyou']],
+  ['Characters & Factions', '塗山小玉', 'Tushan Xiaoyu', 'Tushan Xiaoyu', ['Tushan Xiaoyu'], ['Tushan Xiaoyu']],
+  ['Characters & Factions', 'シンフォーリア', 'Symphoria', 'Symphoria', ['Symphoria'], ['Symphoria']],
+  ['Characters & Factions', 'ロミミ', 'Romimi', 'Romimi', ['Romimi'], ['Romimi']],
+  ['Characters & Factions', 'パリリ', 'Pariri', 'Pariri', ['Pariri'], ['Pariri']],
+  ['Characters & Factions', 'シロロ', 'Shiroro', 'Shiroro', ['Shiroro'], ['Shiroro']],
+
+  ['UI Actions & Modes', 'キャンセル', 'Cancel', 'Batal', ['Cancel'], ['Batal']],
+  ['UI Actions & Modes', '詳細', 'Details', 'Detail', ['Details', 'Detail'], ['Detail']],
+  ['UI Actions & Modes', 'ショップ', 'Shop', 'Toko', ['Shop'], ['Toko']],
+  ['UI Actions & Modes', 'クイック編成', 'Quick Party / Quick Formation', 'Tim Cepat / Formasi Cepat', ['Quick Party', 'Quick Formation'], ['Tim Cepat', 'Formasi Cepat', 'Susunan Tim Cepat']],
+  ['UI Actions & Modes', '星灯り交換所', 'Starlight Exchange', 'Toko Cahaya Bintang / Starlight Exchange', ['Starlight Exchange'], ['Toko Cahaya Bintang', 'Toko Penukaran Cahaya Bintang', 'Starlight Exchange']],
+  ['UI Actions & Modes', 'プロミリア漫遊記', 'Promilia Travelogue', 'Kronik Penjelajahan Promilia', ['Promilia Travelogue'], ['Kronik Penjelajahan Promilia', 'Kronik Promilia']],
+];
+
+function containsAny(text, list) {
+  const lower = text.toLowerCase();
+  return list.some((pat) => {
+    const p = pat.toLowerCase();
+    if (/^[a-z0-9 ]+$/.test(p)) {
+      const esc = p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const suffix = p.length >= 4 ? '(?:s|es|ed|ing)?' : '';
+      return new RegExp(`(^|[^a-z0-9])${esc}${suffix}([^a-z0-9]|$)`, 'i').test(text);
+    }
+    return lower.includes(p);
+  });
+}
+
+function buildIndexFromRawSources(enV, idV, enS, idS) {
+  const key4096 = fs.readFileSync(path.join(RES_DIR, 'mmap_key_4096.bin'));
+  const getVs = readVStringPool(path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original'), key4096);
+  const jpSMap = new Map();
+  for (const f of fs.readdirSync(path.join(WORKSPACE_DIR, 'work/static_chunks_in')).sort()) {
+    for (const it of loadJson(path.join(WORKSPACE_DIR, 'work/static_chunks_in', f))) {
+      jpSMap.set(it.key, it.jp);
+    }
+  }
+
+  const rows = [];
+  for (const k of Object.keys(enV)) {
+    if (!k.startsWith('_')) rows.push({ store: 'vstring', key: k, jp: getVs(Number(k)), en: enV[k], id: idV[k] });
+  }
+  for (const k of Object.keys(enS)) {
+    if (!k.startsWith('_')) rows.push({ store: 'static_ui', key: k, jp: jpSMap.get(k) || '', en: enS[k], id: idS[k] });
+  }
+
+  const byJpExact = new Map();
+  for (const r of rows) {
+    if (!r.jp) continue;
+    const arr = byJpExact.get(r.jp) || [];
+    arr.push(r);
+    byJpExact.set(r.jp, arr);
+  }
+
+  const terms = [];
+  for (const [category, jp, enCanonical, idCanonical, enAliases, idAliases] of TERM_DEFS) {
+    const matched = [];
+    let exactCount = 0;
+    let enHits = 0;
+    let idHits = 0;
+    for (const r of rows) {
+      if (!r.jp.includes(jp)) continue;
+      matched.push(r);
+      if (r.jp === jp) exactCount++;
+      if (containsAny(r.en, enAliases)) enHits++;
+      if (containsAny(r.id, idAliases)) idHits++;
+    }
+    const samples = [];
+    for (const r of matched) {
+      if (r.jp === jp) samples.push(r);
+      if (samples.length >= 2) break;
+    }
+    for (const r of matched) {
+      if (samples.length >= 3) break;
+      if (!samples.some((s) => s.store === r.store && s.key === r.key) && containsAny(r.en, enAliases)) {
+        samples.push(r);
+      }
+    }
+    const total = matched.length;
+    terms.push({
+      category,
+      jp,
+      en: enCanonical,
+      id: idCanonical,
+      en_aliases: enAliases,
+      id_aliases: idAliases,
+      mentions_total: total,
+      exact_matches: exactCount,
+      en_consistent_hits: enHits,
+      en_consistency_pct: total ? Number(((enHits * 100) / total).toFixed(1)) : 0,
+      id_consistent_hits: idHits,
+      id_consistency_pct: total ? Number(((idHits * 100) / total).toFixed(1)) : 0,
+      sample_ids: samples.map((s) => ({ store: s.store, key: s.key, jp: s.jp, en: s.en, id: s.id })),
+    });
+  }
+
+  const exactUiLabels = [];
+  for (const [jp, list] of byJpExact.entries()) {
+    if (jp.length <= 20 && list.length >= 3 && jp !== 'テストテキスト') {
+      const enCounts = {};
+      const idCounts = {};
+      for (const x of list) {
+        enCounts[x.en] = (enCounts[x.en] || 0) + 1;
+        idCounts[x.id] = (idCounts[x.id] || 0) + 1;
+      }
+      exactUiLabels.push({
+        jp,
+        occurrences: list.length,
+        en_variants: enCounts,
+        id_variants: idCounts,
+        keys: list.slice(0, 6).map((x) => `${x.store}:${x.key}`),
+      });
+    }
+  }
+  exactUiLabels.sort((a, b) => b.occurrences - a.occurrences || a.jp.localeCompare(b.jp));
+
+  const totalMentions = terms.reduce((s, t) => s + t.mentions_total, 0);
+  const totalEnHits = terms.reduce((s, t) => s + t.en_consistent_hits, 0);
+  const totalIdHits = terms.reduce((s, t) => s + t.id_consistent_hits, 0);
+
+  return {
+    schema: 1,
+    version: 'v0.9.10',
+    audited_strings: {
+      vstring: Object.keys(enV).filter((k) => !k.startsWith('_')).length,
+      static_ui: Object.keys(enS).filter((k) => !k.startsWith('_')).length,
+      total: rows.length,
+    },
+    summary: {
+      indexed_terms: terms.length,
+      repeated_standalone_labels: exactUiLabels.length,
+      total_term_mentions: totalMentions,
+      weighted_en_consistency_pct: Number(((totalEnHits * 100) / totalMentions).toFixed(1)),
+      weighted_id_consistency_pct: Number(((totalIdHits * 100) / totalMentions).toFixed(1)),
+    },
+    terms,
+    repeated_ui_vocabulary: exactUiLabels.slice(0, 50),
+  };
+}
+
+function renderGlossaryMarkdown(data) {
+  const lines = [];
+  lines.push(`# Ruza-Lang Glossary & Vocabulary Consistency Index (\`${data.version}\`)`);
+  lines.push('');
+  lines.push(`Indexed directly against **\`${data.audited_strings.total.toLocaleString('en-US')}\` trilingual strings** (\`${data.audited_strings.vstring.toLocaleString('en-US')}\` \`VStringPool\` + \`${data.audited_strings.static_ui.toLocaleString('en-US')}\` \`Static UI KeyConfig\`) across [\`patches/full-en-3219598.json\`](patches/full-en-3219598.json), [\`patches/full-id-3219598.json\`](patches/full-id-3219598.json), [\`patches/static-ui-en-3219598.json\`](patches/static-ui-en-3219598.json), and [\`patches/static-ui-id-3219598.json\`](patches/static-ui-id-3219598.json).`);
+  lines.push('');
+  lines.push(`- **Indexed Canonical Terms:** \`${data.summary.indexed_terms}\` across \`9\` categories (\`${data.summary.total_term_mentions.toLocaleString('en-US')}\` total cross-corpus occurrences)`);
+  lines.push(`- **Weighted Cross-Corpus Consistency:** **\`${data.summary.weighted_en_consistency_pct}%\` EN** · **\`${data.summary.weighted_id_consistency_pct}%\` ID**`);
+  lines.push(`- **Machine-Readable Raw Data:** [\`patches/glossary-index.json\`](patches/glossary-index.json) (verify anytime with \`node tools/index-glossary.mjs --verify\`)`);
+  lines.push('');
+
+  const byCat = new Map();
+  for (const t of data.terms) {
+    const arr = byCat.get(t.category) || [];
+    arr.push(t);
+    byCat.set(t.category, arr);
+  }
+
+  for (const [cat, items] of byCat.entries()) {
+    lines.push(`## ${cat}`);
+    lines.push('');
+    lines.push('| JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |');
+    lines.push('| :--- | :--- | :--- | ---: | ---: | ---: | :--- |');
+    for (const t of items) {
+      const refs = t.sample_ids.map((s) => `\`${s.store}:${s.key}\``).join(', ');
+      lines.push(`| ${escapeMd(t.jp)} | **${escapeMd(t.en)}** | **${escapeMd(t.id)}** | ${t.mentions_total} | ${t.en_consistency_pct.toFixed(1)}% | ${t.id_consistency_pct.toFixed(1)}% | ${refs} |`);
+    }
+    lines.push('');
+  }
+
+  lines.push('## Repeated Standalone UI Vocabulary');
+  lines.push('');
+  lines.push('Exact short UI strings appearing multiple times across `VStringPool` & `Static UI KeyConfig`:');
+  lines.push('');
+  lines.push('| JP String | Count | English Raw Values (`patches/*-en-*`) | Indonesian Raw Values (`patches/*-id-*`) | Raw Keys |');
+  lines.push('| :--- | ---: | :--- | :--- | :--- |');
+  for (const r of data.repeated_ui_vocabulary) {
+    const enStr = Object.entries(r.en_variants).map(([v, c]) => `\`${escapeMd(v)}\` (${c}x)`).join(', ');
+    const idStr = Object.entries(r.id_variants).map(([v, c]) => `\`${escapeMd(v)}\` (${c}x)`).join(', ');
+    const keys = r.keys.map((k) => `\`${k}\``).join(', ');
+    lines.push(`| ${escapeMd(r.jp)} | ${r.occurrences} | ${enStr} | ${idStr} | ${keys} |`);
+  }
+  lines.push('');
+
+  lines.push('## Raw Data String Examples (Ctrl+F in `patches/`)');
+  lines.push('');
+  lines.push('| Term | Store / ID | Original JP | Patched EN | Patched ID |');
+  lines.push('| :--- | :--- | :--- | :--- | :--- |');
+  for (const t of data.terms) {
+    const ex = t.sample_ids[0];
+    if (!ex) continue;
+    const jp = ex.jp.length > 72 ? `${ex.jp.slice(0, 69)}...` : ex.jp;
+    const en = ex.en.length > 72 ? `${ex.en.slice(0, 69)}...` : ex.en;
+    const id = ex.id.length > 72 ? `${ex.id.slice(0, 69)}...` : ex.id;
+    lines.push(`| ${escapeMd(t.jp)} → **${escapeMd(t.en)}** | \`${ex.store}:${ex.key}\` | ${escapeMd(jp)} | ${escapeMd(en)} | ${escapeMd(id)} |`);
+  }
+  lines.push('');
+  return lines.join('\n');
+}
+
+const enV = loadJson(path.join(PATCHES_DIR, 'full-en-3219598.json'));
+const idV = loadJson(path.join(PATCHES_DIR, 'full-id-3219598.json'));
+const enS = loadJson(path.join(PATCHES_DIR, 'static-ui-en-3219598.json'));
+const idS = loadJson(path.join(PATCHES_DIR, 'static-ui-id-3219598.json'));
+
+const verifyOnly = process.argv.includes('--verify');
+const origBundle = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
+const staticDir = path.join(WORKSPACE_DIR, 'work/static_chunks_in');
+
+if (!verifyOnly && fs.existsSync(origBundle) && fs.existsSync(staticDir)) {
+  const indexData = buildIndexFromRawSources(enV, idV, enS, idS);
+  fs.writeFileSync(INDEX_PATH, JSON.stringify(indexData, null, 2) + '\n', 'utf8');
+  fs.writeFileSync(GLOSSARY_MD_PATH, renderGlossaryMarkdown(indexData), 'utf8');
+  console.log(`Generated ${INDEX_PATH} & ${GLOSSARY_MD_PATH}`);
+  console.log(`Audited ${indexData.audited_strings.total} strings | ${indexData.summary.indexed_terms} terms (${indexData.summary.total_term_mentions} mentions) | EN=${indexData.summary.weighted_en_consistency_pct}% | ID=${indexData.summary.weighted_id_consistency_pct}%`);
+} else {
+  const idx = loadJson(INDEX_PATH);
+  let checkedSamples = 0;
+  let mismatches = 0;
+  for (const t of idx.terms) {
+    for (const s of t.sample_ids) {
+      checkedSamples++;
+      const actualEn = s.store === 'vstring' ? enV[s.key] : enS[s.key];
+      const actualId = s.store === 'vstring' ? idV[s.key] : idS[s.key];
+      if (actualEn !== s.en || actualId !== s.id) mismatches++;
+    }
+  }
+  if (mismatches > 0) {
+    console.error(`FAILED: ${mismatches}/${checkedSamples} raw sample mismatches in glossary-index.json`);
+    process.exit(1);
+  }
+  console.log(`Verified ${idx.terms.length} glossary terms & ${checkedSamples} raw samples against patches/*.json (0 mismatches).`);
+}

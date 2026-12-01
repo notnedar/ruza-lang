@@ -138,13 +138,23 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 ---
 
+## Glossary, Vocabulary & Consistency Index
+
+To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`79,316` trilingual strings** (`76,181` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
+
+- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` canonical terms across `9` categories · `27,186` total occurrences · weighted **`98%` EN** / **`97%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
+- **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
+
+---
+
 ## Repository Layout
 
 - `src/` — Standalone Windows desktop launcher & frameless WebView2 UI (`src/ui/index.html`, `src/ui/hero.webp`)
 - `android/` — Standalone universal Android APK project (Kotlin + Shizuku AIDL + responsive WebView UI)
 - `resources/` — Shared compressed bilingual localization payloads (`EN` + `ID`, used by both PC and Android builds)
-- `patches/` — Human-readable JSON translation dictionaries (`EN` + `ID`)
-- `tools/` — Node.js scripts for payload packing and asset repacking research
+- `patches/` — Human-readable JSON translation dictionaries (`EN` + `ID`) and [`glossary-index.json`](patches/glossary-index.json)
+- `tools/` — Node.js scripts for payload packing, asset repacking research, and glossary indexing (`tools/index-glossary.mjs`)
+- [`GLOSSARY.md`](GLOSSARY.md) — Complete categorized glossary tables and raw trilingual string examples
 
 ---
 
