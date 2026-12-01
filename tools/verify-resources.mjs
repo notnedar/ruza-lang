@@ -169,6 +169,7 @@ const expectedFiles = new Set([
   "resources_diff_id.bin.gz",
   "static_ui_en.bin.gz",
   "static_ui_id.bin.gz",
+  "ui_images_en.bin.gz",
   "vstring_en.bin.gz",
   "vstring_id.bin.gz",
 ]);
@@ -314,9 +315,31 @@ try {
   fail(e.message);
 }
 
+try {
+  const raw = zlib.gunzipSync(fs.readFileSync(path.join(resDir, "ui_images_en.bin.gz")));
+  checkNoExecMagic("ui_images_en.bin.gz", raw);
+  if (raw.length < 10 || raw.subarray(0, 6).toString("ascii") !== "RZIMG2") {
+    throw new Error("ui_images_en.bin.gz invalid RZIMG2 magic");
+  }
+  const count = raw.readUInt32LE(6);
+  let pos = 10;
+  for (let i = 0; i < count; i++) {
+    const nlen = raw.readUInt16LE(pos);
+    pos += 2 + nlen + 20;
+    const dlen = raw.readUInt32LE(pos);
+    pos += 4 + dlen;
+  }
+  if (pos !== raw.length) {
+    throw new Error(`ui_images_en.bin.gz trailing bytes (${pos} != ${raw.length})`);
+  }
+  ok(`ui_images_en.bin.gz verified RZIMG2 UI image pack (${count} textures, ${raw.length} B, zero trailing bytes)`);
+} catch (e) {
+  fail(e.message);
+}
+
 console.log("");
 if (failures > 0) {
   console.error(`Audit FAILED with ${failures} error(s).`);
   process.exit(1);
 }
-console.log("All 13 resource payloads passed 100% structural & dictionary verification!");
+console.log("All 14 resource payloads passed 100% structural & dictionary verification!");

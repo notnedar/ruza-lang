@@ -20,12 +20,44 @@ use windows_sys::Win32::Networking::WinHttp::{
 
 pub const CURRENT_VERSION: &str = env!("CARGO_PKG_VERSION");
 const LATEST_RELEASE_API: &str = "https://api.github.com/repos/notnedar/ruza-lang/releases/latest";
+const RELEASES_LIST_API: &str = "https://api.github.com/repos/notnedar/ruza-lang/releases?per_page=15";
+const GITHUB_API_HEADERS: &str = "Accept: application/vnd.github+json\r\nX-GitHub-Api-Version: 2022-11-28\r\n";
 const ALLOWED_HOSTS: &[&str] = &[
     "api.github.com",
     "github.com",
     "objects.githubusercontent.com",
     "release-assets.githubusercontent.com",
 ];
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum UpdateChannel {
+    Stable,
+    Test,
+}
+
+impl UpdateChannel {
+    pub fn from_opt(s: Option<&str>) -> Self {
+        match s.unwrap_or("").trim().to_ascii_lowercase().as_str() {
+            "test" => UpdateChannel::Test,
+            "stable" => UpdateChannel::Stable,
+            _ => {
+                if CURRENT_VERSION.contains('-') {
+                    UpdateChannel::Test
+                } else {
+                    UpdateChannel::Stable
+                }
+            }
+        }
+    }
+
+    pub fn as_str(self) -> &'static str {
+        match self {
+            UpdateChannel::Stable => "stable",
+            UpdateChannel::Test => "test",
+        }
+    }
+}
 
 #[derive(Clone, Serialize, Deserialize)]
 pub struct UpdateInfo {
@@ -36,6 +68,8 @@ pub struct UpdateInfo {
     pub exe_url: String,
     pub sha_url: String,
     pub exe_size: u64,
+    #[serde(default)]
+    pub channel: String,
 }
 
 struct WinHttpHandle(*mut c_void);
@@ -64,11 +98,63 @@ pub fn parse_semver(s: &str) -> Option<(u32, u32, u32)> {
     Some((major, minor, patch))
 }
 
-pub fn is_newer_version(latest: &str, current: &str) -> bool {
-    match (parse_semver(latest), parse_semver(current)) {
-        (Some(l), Some(c)) => l > c,
-        _ => false,
+#[derive(Clone, Debug, PartialEq, Eq)]
+enum PreIdent {
+    Num(u64),
+    Str(String),
+}
+
+impl Ord for PreIdent {
+    fn cmp(&self, other: &Self) -> std::cmp::Ordering {
+        match (self, other) {
+            (PreIdent::Num(a), PreIdent::Num(b)) => a.cmp(b),
+            (PreIdent::Num(_), PreIdent::Str(_)) => std::cmp::Ordering::Less,
+            (PreIdent::Str(_), PreIdent::Num(_)) => std::cmp::Ordering::Greater,
+            (PreIdent::Str(a), PreIdent::Str(b)) => a.cmp(b),
+        }
     }
+}
+
+impl PartialOrd for PreIdent {
+    fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
+        Some(self.cmp(other))
+    }
+}
+
+fn parse_version_parts(s: &str) -> Option<((u32, u32, u32), Vec<PreIdent>)> {
+    let core_triple = parse_semver(s)?;
+    let trimmed = s.trim().trim_start_matches(['v', 'V']);
+    let without_build = trimmed.split('+').next().unwrap_or("");
+    let pre = match without_build.split_once('-') {
+        Some((_, p)) if !p.is_empty() => p
+            .split('.')
+            .map(|seg| match seg.parse::<u64>() {
+                Ok(n) => PreIdent::Num(n),
+                Err(_) => PreIdent::Str(seg.to_ascii_lowercase()),
+            })
+            .collect(),
+        _ => Vec::new(),
+    };
+    Some((core_triple, pre))
+}
+
+pub fn compare_versions(a: &str, b: &str) -> Option<std::cmp::Ordering> {
+    let (ca, pa) = parse_version_parts(a)?;
+    let (cb, pb) = parse_version_parts(b)?;
+    match ca.cmp(&cb) {
+        std::cmp::Ordering::Equal => {}
+        ord => return Some(ord),
+    }
+    match (pa.is_empty(), pb.is_empty()) {
+        (true, true) => Some(std::cmp::Ordering::Equal),
+        (true, false) => Some(std::cmp::Ordering::Greater),
+        (false, true) => Some(std::cmp::Ordering::Less),
+        (false, false) => Some(pa.cmp(&pb)),
+    }
+}
+
+pub fn is_newer_version(latest: &str, current: &str) -> bool {
+    compare_versions(latest, current) == Some(std::cmp::Ordering::Greater)
 }
 
 pub fn parse_sha256sums(text: &str, filename: &str) -> Option<String> {
@@ -263,14 +349,7 @@ fn winhttp_get_string(url: &str, extra_headers: &str) -> Result<String, String> 
     String::from_utf8(bytes).map_err(|e| format!("Invalid UTF-8 response: {}", e))
 }
 
-pub fn check_for_update() -> Result<UpdateInfo, String> {
-    let body = winhttp_get_string(
-        LATEST_RELEASE_API,
-        "Accept: application/vnd.github+json\r\nX-GitHub-Api-Version: 2022-11-28\r\n",
-    )?;
-    let v: serde_json::Value =
-        serde_json::from_str(&body).map_err(|e| format!("Parse GitHub release JSON failed: {}", e))?;
-
+fn parse_release_json(v: &serde_json::Value, channel: UpdateChannel) -> Result<UpdateInfo, String> {
     let latest_version = v
         .get("tag_name")
         .and_then(|x| x.as_str())
@@ -318,7 +397,51 @@ pub fn check_for_update() -> Result<UpdateInfo, String> {
         exe_url,
         sha_url,
         exe_size,
+        channel: channel.as_str().to_string(),
     })
+}
+
+pub fn check_for_update_on_channel(channel: UpdateChannel) -> Result<UpdateInfo, String> {
+    match channel {
+        UpdateChannel::Stable => {
+            let body = winhttp_get_string(LATEST_RELEASE_API, GITHUB_API_HEADERS)?;
+            let v: serde_json::Value = serde_json::from_str(&body)
+                .map_err(|e| format!("Parse GitHub release JSON failed: {}", e))?;
+            parse_release_json(&v, channel)
+        }
+        UpdateChannel::Test => {
+            let body = winhttp_get_string(RELEASES_LIST_API, GITHUB_API_HEADERS)?;
+            let arr: Vec<serde_json::Value> = serde_json::from_str(&body)
+                .map_err(|e| format!("Parse GitHub releases JSON failed: {}", e))?;
+            let mut best: Option<UpdateInfo> = None;
+            for item in &arr {
+                if item.get("draft").and_then(|x| x.as_bool()).unwrap_or(false) {
+                    continue;
+                }
+                let Ok(info) = parse_release_json(item, channel) else {
+                    continue;
+                };
+                if info.exe_url.is_empty() || info.sha_url.is_empty() {
+                    continue;
+                }
+                let replace = match &best {
+                    None => true,
+                    Some(prev) => {
+                        compare_versions(&info.latest_version, &prev.latest_version)
+                            == Some(std::cmp::Ordering::Greater)
+                    }
+                };
+                if replace {
+                    best = Some(info);
+                }
+            }
+            best.ok_or_else(|| "No published test or stable releases found".to_string())
+        }
+    }
+}
+
+pub fn check_for_update() -> Result<UpdateInfo, String> {
+    check_for_update_on_channel(UpdateChannel::from_opt(None))
 }
 
 fn companion_path(exe: &Path, suffix: &str) -> PathBuf {
@@ -485,4 +608,23 @@ pub fn open_safe_release_url(url: &str) -> Result<(), String> {
         .spawn()
         .map_err(|e| format!("Open browser failed: {}", e))?;
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{compare_versions, is_newer_version, UpdateChannel};
+    use std::cmp::Ordering;
+
+    #[test]
+    fn semver_prerelease_ordering() {
+        assert!(is_newer_version("v0.10.0-test.1", "0.9.9"));
+        assert!(is_newer_version("v0.10.0-test.2", "0.10.0-test.1"));
+        assert!(is_newer_version("v0.10.0-test.10", "0.10.0-test.2"));
+        assert!(is_newer_version("v0.10.0", "0.10.0-test.10"));
+        assert!(!is_newer_version("v0.9.9", "0.10.0-test.1"));
+        assert!(!is_newer_version("v0.10.0-test.1", "0.10.0"));
+        assert_eq!(compare_versions("v0.10.0-test.1", "0.10.0-test.1"), Some(Ordering::Equal));
+        assert_eq!(UpdateChannel::from_opt(Some("test")), UpdateChannel::Test);
+        assert_eq!(UpdateChannel::from_opt(Some("stable")), UpdateChannel::Stable);
+    }
 }

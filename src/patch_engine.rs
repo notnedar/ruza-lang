@@ -26,6 +26,7 @@ const EMBED_NEWS_ID_GZ: &[u8] = include_bytes!("../resources/news_id.bin.gz");
 
 const EMBED_FONT_BARLOW_MED_GZ: &[u8] = include_bytes!("../resources/font_barlow_med.ttf.gz");
 const EMBED_FONT_BARLOW_SEMI_GZ: &[u8] = include_bytes!("../resources/font_barlow_semi.ttf.gz");
+const EMBED_UI_IMAGES_EN_GZ: &[u8] = include_bytes!("../resources/ui_images_en.bin.gz");
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum FontMode {
@@ -88,6 +89,16 @@ const PC_FONT_JP_A00_REL: &str = r"AzurPromiliaJP_Data\StreamingAssets\.res\defa
 const PC_FONT_JP_B00_REL: &str = r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\awcxxitzquckttvmx0c5q.r";
 const PC_FONT_DEF_SDF_REL: &str = r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\xyqjdcxirj4zgne0y168pw.r";
 const PC_FONT_DEF_A00_REL: &str = r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\0cisenmukjlgwwq2lypujw.r";
+
+const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\qdfevq5hs3qgubrgdwoyua.r", "qdfevq5hs3qgubrgdwoyua.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\l6id5lhgpsnucovamff5a.r", "l6id5lhgpsnucovamff5a.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\lh9z1hcpgkenfbby2w04q.r", "lh9z1hcpgkenfbby2w04q.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gczjhnfj9z7e1aaeuqi7w.r", "gczjhnfj9z7e1aaeuqi7w.r"),
+];
 
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
 const JP_SDF_B00_CAB: &str = "CAB-90bbe303cefb1750e1bd4584679caf08";
@@ -222,11 +233,13 @@ pub struct BundlePatchState {
 pub struct PatchStateFile {
     pub schema: u32,
     pub font_mode: String, // "default" | "barlow"
+    pub ui_images_mode: bool,
     pub vstring: BundlePatchState,
     pub static_ui: BundlePatchState,
     pub static_pkg: BundlePatchState,
     pub resources: BundlePatchState,
     pub font_bundles: Vec<BundlePatchState>,
+    pub ui_image_bundles: Vec<BundlePatchState>,
 }
 
 pub fn load_patch_state(bak_dir: &Path) -> PatchStateFile {
@@ -1269,6 +1282,15 @@ where
                 STATIC_UI_KNOWN_ID_SHAS,
                 true,
             );
+            if state == "original"
+                && state_file.ui_images_mode
+                && state_file.static_ui.lang.starts_with("patched_")
+                && state_file.ui_image_bundles.iter().any(|b| {
+                    b.file_name == ui.file_name && !b.patched_sha.is_empty() && b.patched_sha.eq_ignore_ascii_case(&sha)
+                })
+            {
+                state = state_file.static_ui.lang.clone();
+            }
             if state == "original" {
                 if let Ok(ui_buf) = fs::read(&ui.full_path) {
                     if !is_static_ui_subbundle_jp(&ui_buf, ui.sub_offset) {
@@ -1685,6 +1707,7 @@ pub fn apply_patch<L, P>(
     lang: PatchLang,
     custom: Option<&CustomPack>,
     font_mode: FontMode,
+    ui_images: bool,
     log: L,
     on_progress: P,
 ) -> Result<usize, String>
@@ -1693,7 +1716,7 @@ where
     P: FnMut(usize, usize, &str),
 {
     ensure_no_running_game_processes("patching")?;
-    apply_patch_inner(game_dir, lang, custom, font_mode, log, on_progress)
+    apply_patch_inner(game_dir, lang, custom, font_mode, ui_images, log, on_progress)
 }
 
 pub fn apply_patch_for_selftest<L, P>(
@@ -1707,7 +1730,23 @@ where
     L: FnMut(&str, LogLevel),
     P: FnMut(usize, usize, &str),
 {
-    apply_patch_inner(game_dir, lang, custom, FontMode::Default, log, on_progress)
+    apply_patch_inner(game_dir, lang, custom, FontMode::Default, false, log, on_progress)
+}
+
+fn any_backed_file_differs<'a, I>(game_dir: &Path, bak_dir: &Path, pairs: I) -> bool
+where
+    I: IntoIterator<Item = (&'a str, &'a str)>,
+{
+    pairs.into_iter().any(|(rel, fname)| {
+        let full = game_dir.join(rel);
+        let bak = bak_dir.join(format!("{}.original", fname));
+        if !full.is_file() || !bak.is_file() {
+            return false;
+        }
+        let same_len = fs::metadata(&full).map(|m| m.len()).ok()
+            == fs::metadata(&bak).map(|m| m.len()).ok();
+        same_len && sha256_file(&full).ok() != sha256_file(&bak).ok()
+    })
 }
 
 fn has_restorable_patch_state(
@@ -1727,17 +1766,15 @@ fn has_restorable_patch_state(
         full_len.is_some() && full_len == bak_len
     });
     let font_patched = state_file.font_mode == "barlow"
-        || PC_EXTRA_FONT_SPECS.iter().any(|&(rel, fname, _)| {
-            let full = game_dir.join(rel);
-            let bak = bak_dir.join(format!("{}.original", fname));
-            if !full.is_file() || !bak.is_file() {
-                return false;
-            }
-            let same_len = fs::metadata(&full).map(|m| m.len()).ok()
-                == fs::metadata(&bak).map(|m| m.len()).ok();
-            same_len && sha256_file(&full).ok() != sha256_file(&bak).ok()
-        });
-    target_patched || font_patched
+        || any_backed_file_differs(
+            game_dir,
+            bak_dir,
+            PC_EXTRA_FONT_SPECS.iter().map(|&(rel, fname, _)| (rel, fname)),
+        );
+    let img_patched = state_file.ui_images_mode
+        || !state_file.ui_image_bundles.is_empty()
+        || any_backed_file_differs(game_dir, bak_dir, PC_UI_IMAGE_SPECS.iter().copied());
+    target_patched || font_patched || img_patched
 }
 
 fn apply_patch_inner<L, P>(
@@ -1745,6 +1782,7 @@ fn apply_patch_inner<L, P>(
     lang: PatchLang,
     custom: Option<&CustomPack>,
     font_mode: FontMode,
+    ui_images: bool,
     mut log: L,
     mut on_progress: P,
 ) -> Result<usize, String>
@@ -1888,6 +1926,20 @@ where
             state_file.font_mode = "default".into();
             save_patch_state(&bak_dir, &state_file);
         }
+    }
+
+    if ui_images {
+        log(
+            "=== [UI Images · PC Test] Applying Translated UI Images across 6 Bundle Containers ===",
+            LogLevel::Info,
+        );
+        on_progress(rewritten, TOTAL_STRINGS, "Applying Translated UI Images (PC Test)...");
+        apply_pc_ui_images(game_dir, &bak_dir, &mut state_file, &mut log)?;
+        state_file.ui_images_mode = true;
+        save_patch_state(&bak_dir, &state_file);
+    } else {
+        state_file.ui_images_mode = false;
+        save_patch_state(&bak_dir, &state_file);
     }
 
     on_progress(
@@ -3624,6 +3676,448 @@ where
     Ok(restored)
 }
 
+#[derive(Clone)]
+struct UiImageEntry {
+    width: usize,
+    height: usize,
+    fmt: i32,
+    orig_hash: u64,
+    data: Vec<u8>,
+}
+
+struct TexStreamInfo {
+    name: String,
+    width: usize,
+    height: usize,
+    fmt: i32,
+    stream_offset: usize,
+    stream_size: usize,
+}
+
+fn load_rzimg_pack() -> Result<HashMap<String, Vec<UiImageEntry>>, String> {
+    let raw = gunzip(EMBED_UI_IMAGES_EN_GZ)?;
+    if raw.len() < 10 || &raw[0..6] != b"RZIMG2" {
+        return Err("Corrupt RZIMG2 UI image payload header".into());
+    }
+    let count = read_u32_le(&raw, 6) as usize;
+    let mut map: HashMap<String, Vec<UiImageEntry>> = HashMap::with_capacity(count);
+    let mut pos = 10usize;
+    for _ in 0..count {
+        if pos + 2 > raw.len() {
+            return Err("Truncated RZIMG2 entry header".into());
+        }
+        let nlen = u16::from_le_bytes([raw[pos], raw[pos + 1]]) as usize;
+        pos += 2;
+        if pos + nlen + 24 > raw.len() {
+            return Err("Truncated RZIMG2 entry body".into());
+        }
+        let name = std::str::from_utf8(&raw[pos..pos + nlen])
+            .map_err(|e| format!("Invalid UTF-8 in RZIMG2 entry name: {}", e))?
+            .to_string();
+        pos += nlen;
+        let width = read_u32_le(&raw, pos) as usize;
+        let height = read_u32_le(&raw, pos + 4) as usize;
+        let fmt = read_i32_le(&raw, pos + 8);
+        let orig_hash = u64::from_le_bytes([
+            raw[pos + 12], raw[pos + 13], raw[pos + 14], raw[pos + 15],
+            raw[pos + 16], raw[pos + 17], raw[pos + 18], raw[pos + 19],
+        ]);
+        let dlen = read_u32_le(&raw, pos + 20) as usize;
+        pos += 24;
+        if pos + dlen > raw.len() {
+            return Err(format!("Truncated RZIMG2 pixel stream for {}", name));
+        }
+        map.entry(name).or_default().push(UiImageEntry {
+            width,
+            height,
+            fmt,
+            orig_hash,
+            data: raw[pos..pos + dlen].to_vec(),
+        });
+        pos += dlen;
+    }
+    Ok(map)
+}
+
+fn parse_sf_tex_streams(sf: &[u8]) -> Result<Vec<TexStreamInfo>, String> {
+    if sf.len() < 64 {
+        return Err("SerializedFile too small".into());
+    }
+    let sf_ver = read_u32_be(sf, 8);
+    if sf_ver < 22 {
+        return Err(format!("Unsupported SerializedFile version {}", sf_ver));
+    }
+    let data_offset = u64::from_be_bytes([
+        sf[32], sf[33], sf[34], sf[35], sf[36], sf[37], sf[38], sf[39],
+    ]) as usize;
+    let mut p = 48usize;
+    let ver_end = sf[p..].iter().position(|&b| b == 0).ok_or("Missing unity version string")?;
+    p += ver_end + 1 + 4;
+    if p + 5 > sf.len() {
+        return Err("SerializedFile type table OOB".into());
+    }
+    let has_tt = sf[p] != 0;
+    p += 1;
+    let type_count = read_i32_le(sf, p) as usize;
+    p += 4;
+    let mut type_cids = Vec::with_capacity(type_count);
+    for _ in 0..type_count {
+        if p + 23 > sf.len() {
+            return Err("SerializedFile type entry OOB".into());
+        }
+        let cid = read_i32_le(sf, p);
+        p += 7;
+        if cid == 114 {
+            p += 16;
+        }
+        p += 16;
+        if has_tt {
+            let n = read_i32_le(sf, p) as usize;
+            let s = read_i32_le(sf, p + 4) as usize;
+            p += 8 + n * 32 + s;
+            let dep = read_i32_le(sf, p) as usize;
+            p += 4 + dep * 4;
+        }
+        type_cids.push(cid);
+    }
+    if p + 4 > sf.len() {
+        return Err("SerializedFile object count OOB".into());
+    }
+    let obj_count = read_i32_le(sf, p) as usize;
+    p += 4;
+    let mut out = Vec::new();
+    for _ in 0..obj_count {
+        p = align4(p);
+        if p + 24 > sf.len() {
+            break;
+        }
+        let b_start = u64::from_le_bytes([
+            sf[p + 8], sf[p + 9], sf[p + 10], sf[p + 11],
+            sf[p + 12], sf[p + 13], sf[p + 14], sf[p + 15],
+        ]) as usize;
+        let b_size = read_u32_le(sf, p + 16) as usize;
+        let t_idx = read_i32_le(sf, p + 20) as usize;
+        p += 24;
+        if *type_cids.get(t_idx).unwrap_or(&0) != 28 {
+            continue;
+        }
+        let abs_off = data_offset + b_start;
+        if abs_off + b_size > sf.len() || b_size < 110 {
+            continue;
+        }
+        let obj = &sf[abs_off..abs_off + b_size];
+        let nl = read_i32_le(obj, 0);
+        if nl <= 0 || 4 + nl as usize > obj.len() {
+            continue;
+        }
+        let name = String::from_utf8_lossy(&obj[4..4 + nl as usize]).into_owned();
+        let mut q = align4(4 + nl as usize);
+        if q + 88 > obj.len() {
+            continue;
+        }
+        q += 8;
+        let width = read_i32_le(obj, q).max(0) as usize;
+        let height = read_i32_le(obj, q + 4).max(0) as usize;
+        let fmt = read_i32_le(obj, q + 16);
+        q += 28;
+        let gl = read_i32_le(obj, q);
+        if gl < 0 || q + 4 + gl as usize > obj.len() {
+            continue;
+        }
+        q = align4(q + 4 + gl as usize) + 48;
+        if q + 4 > obj.len() {
+            continue;
+        }
+        let pbl = read_i32_le(obj, q);
+        if pbl < 0 || q + 4 + pbl as usize > obj.len() {
+            continue;
+        }
+        q = align4(q + 4 + pbl as usize);
+        if q + 4 > obj.len() {
+            continue;
+        }
+        let il = read_i32_le(obj, q);
+        if il < 0 || q + 4 + il as usize > obj.len() {
+            continue;
+        }
+        q = align4(q + 4 + il as usize);
+        if q + 16 > obj.len() {
+            continue;
+        }
+        let stream_offset = u64::from_le_bytes([
+            obj[q], obj[q + 1], obj[q + 2], obj[q + 3],
+            obj[q + 4], obj[q + 5], obj[q + 6], obj[q + 7],
+        ]) as usize;
+        let stream_size = read_u32_le(obj, q + 8) as usize;
+        out.push(TexStreamInfo {
+            name,
+            width,
+            height,
+            fmt,
+            stream_offset,
+            stream_size,
+        });
+    }
+    Ok(out)
+}
+
+fn patch_bundle_ui_images_bytes(
+    orig_buf: &[u8],
+    pack: &HashMap<String, Vec<UiImageEntry>>,
+) -> Result<(Vec<u8>, usize, usize), String> {
+    let mut out = orig_buf.to_vec();
+    let mut pos = 0usize;
+    let mut sub_count = 0usize;
+    let mut tex_count = 0usize;
+
+    while let Some(rel) = find_bytes(&orig_buf[pos..], b"UnityFS\0") {
+        let sub_off = pos + rel;
+        let bundle = match UnityCnBundle::parse(&out, sub_off) {
+            Ok(b) => b,
+            Err(_) => {
+                pos = sub_off + 8;
+                continue;
+            }
+        };
+        let fsize = bundle.fsize;
+        let res_dir_opt = bundle.dirs.iter().find(|d| d.name.ends_with(".resS"));
+        let sf_dir_opt = bundle
+            .dirs
+            .iter()
+            .find(|d| !d.name.ends_with(".resS") && !d.name.ends_with(".resource"));
+        let (Some(res_dir), Some(sf_dir)) = (res_dir_opt, sf_dir_opt) else {
+            pos = sub_off + fsize.max(8);
+            continue;
+        };
+        if bundle.blocks.is_empty() {
+            pos = sub_off + fsize.max(8);
+            continue;
+        }
+        let res_dir_off = res_dir.offset as usize;
+        let res_dir_end = res_dir_off + res_dir.size as usize;
+        let sf_start = sf_dir.offset as usize;
+        let sf_end = sf_start + sf_dir.size as usize;
+        let mut block_cache: HashMap<usize, Vec<u8>> = HashMap::new();
+        let mut sf_bytes = vec![0u8; sf_dir.size as usize];
+        let mut blk_off = 0usize;
+        let mut sf_ok = true;
+        for (bi, bk) in bundle.blocks.iter().enumerate() {
+            let blk_end = blk_off + bk.u_size;
+            let ov_start = blk_off.max(sf_start);
+            let ov_end = blk_end.min(sf_end);
+            if ov_start < ov_end {
+                let Ok(bdata) = bundle.read_block(bi) else {
+                    sf_ok = false;
+                    break;
+                };
+                sf_bytes[(ov_start - sf_start)..(ov_end - sf_start)]
+                    .copy_from_slice(&bdata[(ov_start - blk_off)..(ov_end - blk_off)]);
+                block_cache.insert(bi, bdata);
+            }
+            blk_off = blk_end;
+        }
+        if !sf_ok {
+            pos = sub_off + fsize.max(8);
+            continue;
+        }
+        let Ok(streams) = parse_sf_tex_streams(&sf_bytes) else {
+            pos = sub_off + fsize.max(8);
+            continue;
+        };
+        let mut matched: Vec<(usize, &[u8])> = Vec::new();
+        for ts in &streams {
+            let Some(candidates) = pack.get(&ts.name) else {
+                continue;
+            };
+            let meta_hits: Vec<&UiImageEntry> = candidates
+                .iter()
+                .filter(|e| {
+                    e.width == ts.width
+                        && e.height == ts.height
+                        && e.fmt == ts.fmt
+                        && e.data.len() == ts.stream_size
+                        && res_dir_off + ts.stream_offset + ts.stream_size <= res_dir_end
+                })
+                .collect();
+            if meta_hits.is_empty() {
+                continue;
+            }
+            let read_start = res_dir_off + ts.stream_offset;
+            let read_end = read_start + ts.stream_size;
+            let mut orig_tex = vec![0u8; ts.stream_size];
+            let mut cur_blk_off = 0usize;
+            for (bi, bk) in bundle.blocks.iter().enumerate() {
+                let blk_end = cur_blk_off + bk.u_size;
+                let ov_start = cur_blk_off.max(read_start);
+                let ov_end = blk_end.min(read_end);
+                if ov_start < ov_end {
+                    if !block_cache.contains_key(&bi) {
+                        block_cache.insert(bi, bundle.read_block(bi)?);
+                    }
+                    orig_tex[(ov_start - read_start)..(ov_end - read_start)]
+                        .copy_from_slice(&block_cache[&bi][(ov_start - cur_blk_off)..(ov_end - cur_blk_off)]);
+                }
+                cur_blk_off = blk_end;
+            }
+            let h = fnv1a64(&orig_tex);
+            if let Some(hit) = meta_hits.into_iter().find(|e| e.orig_hash == h) {
+                matched.push((read_start, &hit.data));
+            }
+        }
+        if !matched.is_empty() {
+            let mut dirty_blocks: HashMap<usize, Vec<u8>> = HashMap::new();
+            for &(abs_u_off, src) in &matched {
+                let write_end = abs_u_off + src.len();
+                let mut cur_blk_off = 0usize;
+                for (bi, bk) in bundle.blocks.iter().enumerate() {
+                    let blk_end = cur_blk_off + bk.u_size;
+                    let ov_start = cur_blk_off.max(abs_u_off);
+                    let ov_end = blk_end.min(write_end);
+                    if ov_start < ov_end {
+                        if !dirty_blocks.contains_key(&bi) {
+                            let base = if let Some(c) = block_cache.get(&bi) {
+                                c.clone()
+                            } else {
+                                bundle.read_block(bi)?
+                            };
+                            dirty_blocks.insert(bi, base);
+                        }
+                        dirty_blocks.get_mut(&bi).unwrap()[(ov_start - cur_blk_off)..(ov_end - cur_blk_off)]
+                            .copy_from_slice(&src[(ov_start - abs_u_off)..(ov_end - abs_u_off)]);
+                    }
+                    cur_blk_off = blk_end;
+                }
+            }
+            let new_sub = repack_unitycn_subbundle_exact(&out, sub_off, &bundle, &dirty_blocks, None)
+                .map_err(|e| format!("{} (sub_off={})", e, sub_off))?;
+            if new_sub.len() != fsize {
+                return Err(format!("UI image sub-bundle size mismatch ({} != {})", new_sub.len(), fsize));
+            }
+            out[sub_off..sub_off + fsize].copy_from_slice(&new_sub);
+            sub_count += 1;
+            tex_count += matched.len();
+        }
+        pos = sub_off + fsize.max(8);
+    }
+    Ok((out, sub_count, tex_count))
+}
+
+fn apply_pc_ui_images<L>(
+    game_dir: &Path,
+    bak_dir: &Path,
+    state_file: &mut PatchStateFile,
+    log: &mut L,
+) -> Result<(), String>
+where
+    L: FnMut(&str, LogLevel),
+{
+    let pack = load_rzimg_pack()?;
+    let mut new_states = Vec::with_capacity(PC_UI_IMAGE_SPECS.len());
+    let mut total_subs = 0usize;
+    let mut total_texs = 0usize;
+
+    for &(rel_path, fname) in PC_UI_IMAGE_SPECS {
+        let target = game_dir.join(rel_path);
+        if !target.is_file() {
+            log(&format!("  [SKIP] Optional UI image bundle missing: {}", rel_path), LogLevel::Warn);
+            continue;
+        }
+        let bak = bak_dir.join(format!("{}.original", fname));
+        let prev_state = state_file
+            .ui_image_bundles
+            .iter()
+            .find(|b| b.file_name == fname)
+            .cloned()
+            .unwrap_or_default();
+        let orig_sha = ensure_backup_v2(&target, &bak, fname, &prev_state, &[], &[], log)?;
+        let cur_sha = sha256_file(&target)?;
+        if !prev_state.patched_sha.is_empty() && cur_sha.eq_ignore_ascii_case(&prev_state.patched_sha) {
+            new_states.push(prev_state);
+            log(&format!("  [IMG OK] {} already matches UI Image pack.", fname), LogLevel::Ok);
+            continue;
+        }
+        let cur_buf = fs::read(&target).map_err(|e| format!("Read UI image target {} failed: {}", fname, e))?;
+        let (out_buf, sub_cnt, tex_cnt) = patch_bundle_ui_images_bytes(&cur_buf, &pack)?;
+        if out_buf.len() != cur_buf.len() {
+            return Err(format!("UI image target {} size mismatch ({} != {})", fname, out_buf.len(), cur_buf.len()));
+        }
+        write_exclusive_verified(&target, &out_buf, &bak)?;
+        let post_sha = sha256_file(&target)?;
+        new_states.push(BundlePatchState {
+            file_name: fname.to_string(),
+            sub_offset: 0,
+            lang: "ui_images_en".into(),
+            custom_code: rel_path.to_string(),
+            orig_sha: if orig_sha.is_empty() { prev_state.orig_sha } else { orig_sha },
+            patched_sha: post_sha.clone(),
+            matched_count: tex_cnt,
+        });
+        total_subs += sub_cnt;
+        total_texs += tex_cnt;
+        log(
+            &format!(
+                "  [IMG OK] {} — {} textures across {} sub-bundles (0B delta, SHA256={}...)",
+                fname,
+                tex_cnt,
+                sub_cnt,
+                &post_sha[..12]
+            ),
+            LogLevel::Ok,
+        );
+    }
+    state_file.ui_image_bundles = new_states;
+    log(
+        &format!(
+            "  Translated UI Images (PC Test) active across {} bundle container(s) ({} textures / {} sub-bundles updated).",
+            state_file.ui_image_bundles.len(),
+            total_texs,
+            total_subs
+        ),
+        LogLevel::Ok,
+    );
+    Ok(())
+}
+
+fn restore_pc_ui_images<L>(
+    game_dir: &Path,
+    bak_dir: &Path,
+    state_file: &mut PatchStateFile,
+    log: &mut L,
+) -> Result<usize, String>
+where
+    L: FnMut(&str, LogLevel),
+{
+    let mut restored = 0usize;
+    for &(rel_path, fname) in PC_UI_IMAGE_SPECS {
+        let target = game_dir.join(rel_path);
+        let bak = bak_dir.join(format!("{}.original", fname));
+        if !target.is_file() || !bak.is_file() {
+            continue;
+        }
+        if fs::metadata(&target).map(|m| m.len()).ok() != fs::metadata(&bak).map(|m| m.len()).ok() {
+            continue;
+        }
+        let bak_sha = sha256_file(&bak)?;
+        let cur_sha = sha256_file(&target)?;
+        if !cur_sha.eq_ignore_ascii_case(&bak_sha) {
+            let bak_bytes = fs::read(&bak)
+                .map_err(|e| format!("Read UI image backup {} failed: {}", fname, e))?;
+            write_exclusive_verified(&target, &bak_bytes, &target)?;
+            let post_sha = sha256_file(&target)?;
+            if !post_sha.eq_ignore_ascii_case(&bak_sha) {
+                return Err(format!("UI image rollback SHA-256 mismatch for {}", fname));
+            }
+            log(
+                &format!("  [RESTORED IMG] {} -> Original JP (SHA256={}...)", fname, &post_sha[..12]),
+                LogLevel::Ok,
+            );
+            restored += 1;
+        }
+    }
+    state_file.ui_image_bundles.clear();
+    Ok(restored)
+}
+
 fn patch_static_pkg<L, P>(
     game_dir: &Path,
     bak_dir: &Path,
@@ -4133,7 +4627,15 @@ where
             LogLevel::Ok,
         );
     }
+    let restored_imgs = restore_pc_ui_images(game_dir, bak_dir, state_file, log)?;
+    if restored_imgs > 0 {
+        log(
+            &format!("  Restored {} PC UI image package(s) -> Original JP.", restored_imgs),
+            LogLevel::Ok,
+        );
+    }
     state_file.font_mode = "default".into();
+    state_file.ui_images_mode = false;
     save_patch_state(bak_dir, state_file);
     Ok(restored)
 }
@@ -4912,5 +5414,37 @@ mod tests {
         assert_eq!(st_file.font_mode, "default");
 
         let _ = fs::remove_dir_all(&tmp);
+    }
+
+    #[test]
+    fn verify_ui_images_repack_all_6_bundles() {
+        let pack = load_rzimg_pack().unwrap();
+        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 63);
+        let game_dir = Path::new(r"E:\Program Files (x86)\YostarGames\AZUPRO_JP");
+        if !game_dir.is_dir() {
+            return;
+        }
+        let bak_dir = game_dir.join("_ENPatchBackup");
+        let mut total_subs = 0usize;
+        let mut total_texs = 0usize;
+        for &(rel_path, fname) in PC_UI_IMAGE_SPECS {
+            let bak = bak_dir.join(format!("{}.original", fname));
+            let live = game_dir.join(rel_path);
+            let src = if bak.is_file() {
+                bak
+            } else if live.is_file() {
+                live
+            } else {
+                continue;
+            };
+            let orig_buf = fs::read(&src).unwrap();
+            let (out_buf, sub_cnt, tex_cnt) = patch_bundle_ui_images_bytes(&orig_buf, &pack).unwrap();
+            assert_eq!(out_buf.len(), orig_buf.len());
+            total_subs += sub_cnt;
+            total_texs += tex_cnt;
+            println!("UI_IMG_OK {} subs={} texs={} sha={}", fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
+        }
+        assert_eq!(total_subs, 123);
+        assert_eq!(total_texs, 123);
     }
 }

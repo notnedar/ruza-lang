@@ -306,16 +306,42 @@ jobs:
               release-dist/RuzaLangPatcher.apk \
               release-dist/SHA256SUMS.txt \
               --clobber --repo "${{ github.repository }}"
-            gh release edit "$RELEASE_TAG" \
-              --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
-              --notes-file "$NOTES_FILE" \
-              --repo "${{ github.repository }}"
+            case "$RELEASE_TAG" in
+              *-test*|*-alpha*|*-beta*|*-rc*)
+                gh release edit "$RELEASE_TAG" \
+                  --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (Test Channel · PC + Android APK)" \
+                  --notes-file "$NOTES_FILE" \
+                  --prerelease \
+                  --repo "${{ github.repository }}"
+                ;;
+              *)
+                gh release edit "$RELEASE_TAG" \
+                  --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
+                  --notes-file "$NOTES_FILE" \
+                  --prerelease=false \
+                  --repo "${{ github.repository }}"
+                ;;
+            esac
           else
-            gh release create "$RELEASE_TAG" \
-              release-dist/RuzaLangPatcher.exe \
-              release-dist/RuzaLangPatcher.apk \
-              release-dist/SHA256SUMS.txt \
-              --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
-              --notes-file "$NOTES_FILE" \
-              --repo "${{ github.repository }}"
+            case "$RELEASE_TAG" in
+              *-test*|*-alpha*|*-beta*|*-rc*)
+                gh release create "$RELEASE_TAG" \
+                  release-dist/RuzaLangPatcher.exe \
+                  release-dist/RuzaLangPatcher.apk \
+                  release-dist/SHA256SUMS.txt \
+                  --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (Test Channel · PC + Android APK)" \
+                  --notes-file "$NOTES_FILE" \
+                  --prerelease \
+                  --repo "${{ github.repository }}"
+                ;;
+              *)
+                gh release create "$RELEASE_TAG" \
+                  release-dist/RuzaLangPatcher.exe \
+                  release-dist/RuzaLangPatcher.apk \
+                  release-dist/SHA256SUMS.txt \
+                  --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
+                  --notes-file "$NOTES_FILE" \
+                  --repo "${{ github.repository }}"
+                ;;
+            esac
           fi
