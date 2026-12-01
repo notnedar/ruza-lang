@@ -616,6 +616,24 @@ fn remote_sha256(adb: &Path, serial: &str, remote_path: &str) -> Result<Option<S
     Ok(None)
 }
 
+fn remote_file_size(adb: &Path, serial: &str, remote_path: &str) -> Result<Option<u64>, String> {
+    let out = adb_shell(
+        adb,
+        serial,
+        &format!("if [ -f '{}' ]; then stat -c %s '{}'; else echo __MISSING__; fi", remote_path, remote_path),
+    )?;
+    for line in out.lines() {
+        let t = line.trim();
+        if t == "__MISSING__" {
+            return Ok(None);
+        }
+        if let Ok(sz) = t.parse::<u64>() {
+            return Ok(Some(sz));
+        }
+    }
+    Ok(None)
+}
+
 fn parse_best_manifest_rev(listing: &str) -> String {
     let mut best_num: Option<u64> = None;
     let mut best_str = String::new();
@@ -1021,23 +1039,94 @@ where
         return Ok((false, pulled_sha));
     }
 
+    let remote_sz = remote_file_size(adb, serial, remote)?;
+    let bak_sz = fs::metadata(bak_path).map(|m| m.len()).ok();
+    let known_patched = patch_engine::sha_in_list(&cur_sha, known_en)
+        || patch_engine::sha_in_list(&cur_sha, known_id)
+        || st_match;
+    if remote_sz != bak_sz && !known_patched {
+        log(
+            &format!("  Android client updated {} — refreshing original JP backup...", file_name),
+            LogLevel::Info,
+        );
+        let tmp_bak = bak_path.with_extension("original.tmp");
+        adb_pull(adb, serial, remote, &tmp_bak)?;
+        let pulled_sha = sha256_file(&tmp_bak)?;
+        if !pulled_sha.eq_ignore_ascii_case(&cur_sha) {
+            let _ = fs::remove_file(&tmp_bak);
+            return Err(format!("Pulled backup SHA-256 mismatch for {} ({} != {})", label, pulled_sha, cur_sha));
+        }
+        fs::rename(&tmp_bak, bak_path)
+            .map_err(|e| format!("Failed finalizing backup {:?}: {}", bak_path, e))?;
+        return Ok((false, pulled_sha));
+    }
     let orig_sha = if state_entry.file_name == file_name && !state_entry.orig_sha.is_empty() {
         state_entry.orig_sha.clone()
     } else {
         sha256_file(bak_path)?
     };
-
-    if custom.is_some() {
-        return Ok((false, orig_sha));
-    }
-    let want_tag = match lang {
-        PatchLang::En => "patched_en",
-        PatchLang::Id => "patched_id",
-    };
-    if st_match && state_entry.lang == want_tag {
-        return Ok((true, orig_sha));
-    }
     Ok((false, orig_sha))
+}
+
+fn restore_android_specs_to_original<L, P>(
+    adb: &Path,
+    serial: &str,
+    bak_dir: &Path,
+    specs: &[(&str, &str, String, String)],
+    state_file: &mut patch_engine::PatchStateFile,
+    only_patched_matching_size: bool,
+    log: &mut L,
+    on_progress: &mut P,
+) -> Result<usize, String>
+where
+    L: FnMut(&str, LogLevel),
+    P: FnMut(usize, usize, &str),
+{
+    let total = specs.len();
+    let mut restored = 0usize;
+    for (i, (id, name, remote, bak_name)) in specs.iter().enumerate() {
+        on_progress(i, total, &format!("Restoring Android {}...", name));
+        let bak = bak_dir.join(bak_name);
+        if !bak.is_file() {
+            if !only_patched_matching_size {
+                log(&format!("  [SKIP] No PC backup found for Android {} ({})", name, bak_name), LogLevel::Warn);
+            }
+            continue;
+        }
+        let bak_sha = sha256_file(&bak)?;
+        let cur_sha = remote_sha256(adb, serial, remote)?.unwrap_or_default();
+        if only_patched_matching_size {
+            if cur_sha.is_empty() || cur_sha.eq_ignore_ascii_case(&bak_sha) {
+                continue;
+            }
+            let bak_sz = fs::metadata(&bak).map(|m| m.len()).ok();
+            let rem_sz = remote_file_size(adb, serial, remote)?;
+            if rem_sz != bak_sz {
+                continue;
+            }
+        }
+        if !cur_sha.eq_ignore_ascii_case(&bak_sha) {
+            let post_sha = push_atomic_verified(adb, serial, &bak, remote, &bak_sha)?;
+            log(
+                &format!("  [RESTORED] Android {} -> Original JP (SHA256={}...)", name, &post_sha[..16.min(post_sha.len())]),
+                LogLevel::Ok,
+            );
+        } else {
+            log(&format!("  [OK] Android {} is already Original JP.", name), LogLevel::Ok);
+        }
+        let st = if *id == "vstring" {
+            &mut state_file.vstring
+        } else {
+            &mut state_file.static_ui
+        };
+        st.lang = "original".into();
+        st.custom_code.clear();
+        st.patched_sha.clear();
+        st.orig_sha = bak_sha;
+        restored += 1;
+    }
+    patch_engine::save_patch_state(bak_dir, state_file);
+    Ok(restored)
 }
 
 pub fn apply_android_patch<L, P>(
@@ -1095,6 +1184,49 @@ where
         .ok_or("Android VStringPool bundle not found on device. Finish in-game download first.")?;
     let disc_ui = discover_android_static_ui_adb(adb, serial, &bak_dir, &mut state_file)?
         .ok_or("Android Static UI bundle not found on device. Finish in-game download first.")?;
+
+    let pre_specs = [
+        (
+            "vstring",
+            "VStringPool",
+            disc_vs.remote_path.clone(),
+            format!("{}.original", disc_vs.file_name),
+        ),
+        (
+            "static_ui",
+            "Static UI KeyConfig",
+            disc_ui.remote_path.clone(),
+            format!("{}.original", disc_ui.file_name),
+        ),
+    ];
+    let has_android_restorable = pre_specs.iter().any(|(_, _, remote, bak_name)| {
+        let bak = bak_dir.join(bak_name);
+        if !bak.is_file() {
+            return false;
+        }
+        let Ok(bak_sha) = sha256_file(&bak) else { return false };
+        let Ok(Some(cur_sha)) = remote_sha256(adb, serial, remote) else { return false };
+        let Ok(rem_sz) = remote_file_size(adb, serial, remote) else { return false };
+        let bak_sz = fs::metadata(&bak).map(|m| m.len()).ok();
+        !cur_sha.eq_ignore_ascii_case(&bak_sha) && rem_sz == bak_sz
+    });
+    if has_android_restorable {
+        log(
+            "=== Pre-Install Rollback: Existing Android patch detected — restoring Original JP first ===",
+            LogLevel::Info,
+        );
+        on_progress(0, ANDROID_TOTAL_STRINGS, "Restoring Original JP on Android before reinstalling...");
+        restore_android_specs_to_original(
+            adb,
+            serial,
+            &bak_dir,
+            &pre_specs,
+            &mut state_file,
+            true,
+            &mut log,
+            &mut |_, _, _| {},
+        )?;
+    }
 
     // [1/2] Android VStringPool (universal hash-keyed!)
     log(
@@ -1398,49 +1530,20 @@ where
         ),
     ];
     let total = specs.len();
-    let mut restored = 0usize;
     log(
         &format!("=== Starting Android Rollback to Original JP on {} ===", serial),
         LogLevel::Warn,
     );
-
-    for (i, (id, name, remote, bak_name)) in specs.iter().enumerate() {
-        on_progress(i, total, &format!("Restoring Android {}...", name));
-        let bak = bak_dir.join(bak_name);
-        if !bak.is_file() {
-            log(
-                &format!("  [SKIP] No PC backup found for Android {} ({})", name, bak_name),
-                LogLevel::Warn,
-            );
-            continue;
-        }
-        let bak_sha = sha256_file(&bak)?;
-        let cur_sha = remote_sha256(adb, serial, remote)?.unwrap_or_default();
-        if !cur_sha.eq_ignore_ascii_case(&bak_sha) {
-            let post_sha = push_atomic_verified(adb, serial, &bak, remote, &bak_sha)?;
-            log(
-                &format!(
-                    "  [RESTORED] Android {} -> Original JP (SHA256={}...)",
-                    name,
-                    &post_sha[..16.min(post_sha.len())]
-                ),
-                LogLevel::Ok,
-            );
-        } else {
-            log(&format!("  [OK] Android {} is already Original JP.", name), LogLevel::Ok);
-        }
-        let st = if *id == "vstring" {
-            &mut state_file.vstring
-        } else {
-            &mut state_file.static_ui
-        };
-        st.lang = "original".into();
-        st.custom_code.clear();
-        st.patched_sha.clear();
-        st.orig_sha = bak_sha;
-        restored += 1;
-    }
-    patch_engine::save_patch_state(&bak_dir, &state_file);
+    let restored = restore_android_specs_to_original(
+        adb,
+        serial,
+        &bak_dir,
+        &specs,
+        &mut state_file,
+        false,
+        &mut log,
+        &mut on_progress,
+    )?;
 
     // Restore News cache if backed up locally
     let news_work = bak_dir.join("NewsWork");

@@ -1413,6 +1413,20 @@ where
     out
 }
 
+fn is_known_patched_sha(
+    file_name: &str,
+    cur_sha: &str,
+    state_entry: &BundlePatchState,
+    known_en: &[&str],
+    known_id: &[&str],
+) -> bool {
+    sha_in_list(cur_sha, known_en)
+        || sha_in_list(cur_sha, known_id)
+        || (state_entry.file_name == file_name
+            && !state_entry.patched_sha.is_empty()
+            && cur_sha.eq_ignore_ascii_case(&state_entry.patched_sha))
+}
+
 fn ensure_backup_v2<F>(
     target: &Path,
     bak: &Path,
@@ -1425,19 +1439,32 @@ fn ensure_backup_v2<F>(
 where
     F: FnMut(&str, LogLevel),
 {
-    if bak.is_file() {
-        return if state_entry.file_name == file_name && !state_entry.orig_sha.is_empty() {
-            Ok(state_entry.orig_sha.clone())
-        } else {
-            sha256_file(bak)
-        };
-    }
     let cur_sha = sha256_file(target)?;
-    let known_patched = sha_in_list(&cur_sha, known_en)
-        || sha_in_list(&cur_sha, known_id)
-        || (state_entry.file_name == file_name
-            && !state_entry.patched_sha.is_empty()
-            && cur_sha.eq_ignore_ascii_case(&state_entry.patched_sha));
+    let known_patched = is_known_patched_sha(file_name, &cur_sha, state_entry, known_en, known_id);
+    if bak.is_file() {
+        let tgt_len = fs::metadata(target).map(|m| m.len()).ok();
+        let bak_len = fs::metadata(bak).map(|m| m.len()).ok();
+        if tgt_len == bak_len || known_patched {
+            return if state_entry.file_name == file_name
+                && !state_entry.orig_sha.is_empty()
+                && tgt_len == bak_len
+            {
+                Ok(state_entry.orig_sha.clone())
+            } else {
+                sha256_file(bak)
+            };
+        }
+        fs::copy(target, bak).map_err(|e| format!("Backup refresh failed: {}", e))?;
+        log(
+            &format!(
+                "  Client updated {} — refreshed original JP backup (SHA256={}...)",
+                file_name,
+                &cur_sha[..12.min(cur_sha.len())]
+            ),
+            LogLevel::Ok,
+        );
+        return Ok(cur_sha);
+    }
     if known_patched {
         log(
             "  Target is already patched; skipping backup overwrite so original backup is never polluted.",
@@ -1676,6 +1703,36 @@ where
     apply_patch_inner(game_dir, lang, custom, FontMode::Default, log, on_progress)
 }
 
+fn has_restorable_patch_state(
+    game_dir: &Path,
+    bak_dir: &Path,
+    targets: &[TargetStatus],
+    state_file: &PatchStateFile,
+) -> bool {
+    let target_patched = targets.iter().any(|t| {
+        if !t.has_backup || t.state == "original" || t.backup_name.is_empty() {
+            return false;
+        }
+        let full = game_dir.join(&t.rel_path);
+        let bak = bak_dir.join(&t.backup_name);
+        let full_len = fs::metadata(&full).map(|m| m.len()).ok();
+        let bak_len = fs::metadata(&bak).map(|m| m.len()).ok();
+        full_len.is_some() && full_len == bak_len
+    });
+    let font_patched = state_file.font_mode == "barlow"
+        || PC_EXTRA_FONT_SPECS.iter().any(|&(rel, fname, _)| {
+            let full = game_dir.join(rel);
+            let bak = bak_dir.join(format!("{}.original", fname));
+            if !full.is_file() || !bak.is_file() {
+                return false;
+            }
+            let same_len = fs::metadata(&full).map(|m| m.len()).ok()
+                == fs::metadata(&bak).map(|m| m.len()).ok();
+            same_len && sha256_file(&full).ok() != sha256_file(&bak).ok()
+        });
+    target_patched || font_patched
+}
+
 fn apply_patch_inner<L, P>(
     game_dir: &Path,
     lang: PatchLang,
@@ -1714,6 +1771,26 @@ where
             ),
             LogLevel::Info,
         );
+    }
+    let pre_targets = scan_game_folder(game_dir, |_, _| {});
+    if has_restorable_patch_state(game_dir, &bak_dir, &pre_targets, &state_file) {
+        log(
+            "=== Pre-Install Rollback: Existing patch detected — restoring Original JP before reinstalling ===",
+            LogLevel::Info,
+        );
+        on_progress(0, TOTAL_STRINGS, "Restoring Original JP before reinstalling...");
+        restore_pc_bundles_to_original(
+            game_dir,
+            &bak_dir,
+            &pre_targets,
+            &mut state_file,
+            true,
+            &mut log,
+            &mut |cur, tot, st| {
+                let scaled = (cur * TOTAL_STRINGS) / tot.max(1) / 10;
+                on_progress(scaled, TOTAL_STRINGS, st);
+            },
+        )?;
     }
     on_progress(0, TOTAL_STRINGS, &format!("Unpacking {} payloads...", active_code));
 
@@ -3512,6 +3589,9 @@ where
         if !target.is_file() || !bak.is_file() {
             continue;
         }
+        if fs::metadata(&target).map(|m| m.len()).ok() != fs::metadata(&bak).map(|m| m.len()).ok() {
+            continue;
+        }
         let bak_sha = sha256_file(&bak)?;
         let cur_sha = sha256_file(&target)?;
         if !cur_sha.eq_ignore_ascii_case(&bak_sha) {
@@ -3967,22 +4047,21 @@ where
     rollback_to_original_inner(game_dir, news_cache_dir, log, on_progress)
 }
 
-fn rollback_to_original_inner<L, P>(
+fn restore_pc_bundles_to_original<L, P>(
     game_dir: &Path,
-    news_cache_dir: Option<&Path>,
-    mut log: L,
-    mut on_progress: P,
+    bak_dir: &Path,
+    targets: &[TargetStatus],
+    state_file: &mut PatchStateFile,
+    only_patched_matching_size: bool,
+    log: &mut L,
+    on_progress: &mut P,
 ) -> Result<usize, String>
 where
     L: FnMut(&str, LogLevel),
     P: FnMut(usize, usize, &str),
 {
-    let bak_dir = game_dir.join("_ENPatchBackup");
-    let targets = scan_game_folder(game_dir, |_, _| {});
     let total = targets.len();
-    let mut state_file = load_patch_state(&bak_dir);
     let mut restored = 0usize;
-    log("=== Starting Rollback to Original JP ===", LogLevel::Warn);
 
     for (i, t) in targets.iter().enumerate() {
         let full = game_dir.join(&t.rel_path);
@@ -3990,12 +4069,24 @@ where
         on_progress(i, total, &format!("Restoring {}...", t.name));
 
         if t.backup_name.is_empty() || !bak.is_file() {
-            log(&format!("  [SKIP] No backup found for {} ({})", t.name, t.backup_name), LogLevel::Warn);
+            if !only_patched_matching_size {
+                log(&format!("  [SKIP] No backup found for {} ({})", t.name, t.backup_name), LogLevel::Warn);
+            }
             continue;
         }
         if !full.is_file() {
-            log(&format!("  [SKIP] Target missing: {}", t.rel_path), LogLevel::Warn);
+            if !only_patched_matching_size {
+                log(&format!("  [SKIP] Target missing: {}", t.rel_path), LogLevel::Warn);
+            }
             continue;
+        }
+        if only_patched_matching_size {
+            if t.state == "original" {
+                continue;
+            }
+            if fs::metadata(&full).map(|m| m.len()).ok() != fs::metadata(&bak).map(|m| m.len()).ok() {
+                continue;
+            }
         }
         let bak_sha = sha256_file(&bak)?;
         let cur_sha = sha256_file(&full)?;
@@ -4028,7 +4119,7 @@ where
         }
         restored += 1;
     }
-    let restored_fonts = restore_pc_extra_barlow_fonts(game_dir, &bak_dir, &mut state_file, &mut log)?;
+    let restored_fonts = restore_pc_extra_barlow_fonts(game_dir, bak_dir, state_file, log)?;
     if restored_fonts > 0 {
         log(
             &format!("  Restored {} PC UI font package(s) -> Original JP.", restored_fonts),
@@ -4036,7 +4127,34 @@ where
         );
     }
     state_file.font_mode = "default".into();
-    save_patch_state(&bak_dir, &state_file);
+    save_patch_state(bak_dir, state_file);
+    Ok(restored)
+}
+
+fn rollback_to_original_inner<L, P>(
+    game_dir: &Path,
+    news_cache_dir: Option<&Path>,
+    mut log: L,
+    mut on_progress: P,
+) -> Result<usize, String>
+where
+    L: FnMut(&str, LogLevel),
+    P: FnMut(usize, usize, &str),
+{
+    let bak_dir = game_dir.join("_ENPatchBackup");
+    let targets = scan_game_folder(game_dir, |_, _| {});
+    let total = targets.len();
+    let mut state_file = load_patch_state(&bak_dir);
+    log("=== Starting Rollback to Original JP ===", LogLevel::Warn);
+    let restored = restore_pc_bundles_to_original(
+        game_dir,
+        &bak_dir,
+        &targets,
+        &mut state_file,
+        false,
+        &mut log,
+        &mut on_progress,
+    )?;
 
     if let Some(cache_dir) = news_cache_dir {
         match rollback_news_cache(cache_dir, &mut log) {
@@ -4678,5 +4796,77 @@ mod tests {
         let (red_res, _) = patch_raw_sf_fonts(&mut res, &["sdf_a00", "fallback_sdf_a00"], &[], &supported).unwrap();
         assert!(red_res >= 150, "expected >=150 redirected resources.assets glyphs, got {}", red_res);
         println!("BARLOW_STARTUP_OK sh0_sw={} res_red={}", sw_sh0, red_res);
+    }
+
+    #[test]
+    fn verify_repatch_rolls_back_jp_first_when_already_patched() {
+        let mut logs: Vec<String> = Vec::new();
+        let mut capture = |m: &str, _: LogLevel| logs.push(m.to_string());
+        let tmp = std::env::temp_dir().join(format!("ruza_repatch_test_{}", std::process::id()));
+        let _ = fs::remove_dir_all(&tmp);
+        fs::create_dir_all(&tmp).unwrap();
+
+        let bak_dir = tmp.join("_ENPatchBackup");
+        fs::create_dir_all(&bak_dir).unwrap();
+        let target_rel = STATIC_PKG_REL;
+        let target_full = tmp.join(target_rel);
+        fs::create_dir_all(target_full.parent().unwrap()).unwrap();
+        let bak_file = bak_dir.join("6pq4a7hlp7zidu91dvvww.r.original");
+        let v1_orig = b"ORIGINAL_JP_V1_DATA";
+        fs::write(&target_full, v1_orig).unwrap();
+        fs::write(&bak_file, v1_orig).unwrap();
+
+        let st_entry = BundlePatchState::default();
+        let v2_orig = b"UPDATED_CLIENT_JP_V2_LONGER_DATA";
+        fs::write(&target_full, v2_orig).unwrap();
+        let refreshed = ensure_backup_v2(
+            &target_full,
+            &bak_file,
+            "6pq4a7hlp7zidu91dvvww.r",
+            &st_entry,
+            &[STATIC_PKG_EN_SHA],
+            &[STATIC_PKG_ID_SHA],
+            &mut capture,
+        )
+        .unwrap();
+        assert_eq!(refreshed, sha256_bytes(v2_orig));
+        assert_eq!(fs::read(&bak_file).unwrap(), v2_orig);
+
+        let patched_mock = b"PATCHED_EN_DATA_DIFFERS_V2_SIZE!";
+        assert_eq!(patched_mock.len(), v2_orig.len());
+        fs::write(&target_full, patched_mock).unwrap();
+        let targets = vec![TargetStatus {
+            id: "static_pkg".into(),
+            name: "StaticPackage CSV".into(),
+            subtitle: String::new(),
+            rel_path: target_rel.into(),
+            backup_name: "6pq4a7hlp7zidu91dvvww.r.original".into(),
+            string_count: STATIC_PKG_STRINGS,
+            state: "patched_en".into(),
+            has_backup: true,
+            sha256: sha256_bytes(patched_mock),
+        }];
+        let mut st_file = PatchStateFile {
+            schema: 1,
+            font_mode: "barlow".into(),
+            ..Default::default()
+        };
+        assert!(has_restorable_patch_state(&tmp, &bak_dir, &targets, &st_file));
+        let restored = restore_pc_bundles_to_original(
+            &tmp,
+            &bak_dir,
+            &targets,
+            &mut st_file,
+            true,
+            &mut capture,
+            &mut |_, _, _| {},
+        )
+        .unwrap();
+        assert_eq!(restored, 1);
+        assert_eq!(fs::read(&target_full).unwrap(), v2_orig);
+        assert_eq!(st_file.static_pkg.lang, "original");
+        assert_eq!(st_file.font_mode, "default");
+
+        let _ = fs::remove_dir_all(&tmp);
     }
 }

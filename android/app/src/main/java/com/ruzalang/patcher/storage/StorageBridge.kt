@@ -831,14 +831,78 @@ class StorageBridge(private val context: Context) {
             return Pair(false, pulledSha)
         }
 
+        val remoteSz = remoteSize(mode, remotePath)
+        val knownPatched = knownEn.contains(up) || knownId.contains(up) || stMatch
+        if (remoteSz != bakFile.length() && !knownPatched) {
+            log("  Client updated $label [$fileName] — refreshing original JP backup...", LogLevel.INFO)
+            val tmpBak = File(backupDir, "${bakFile.name}.tmp")
+            copyFromRemote(mode, remotePath, tmpBak)
+            val pulledSha = CryptoLz4.sha256File(tmpBak)
+            if (!pulledSha.equals(curSha, ignoreCase = true)) {
+                tmpBak.delete()
+                error("Backup SHA-256 mismatch for $label")
+            }
+            if (!tmpBak.renameTo(bakFile)) {
+                tmpBak.copyTo(bakFile, overwrite = true)
+                tmpBak.delete()
+            }
+            log("  Refreshed original backup: ${bakFile.name} (SHA256=${pulledSha.take(12)}...)", LogLevel.OK)
+            return Pair(false, pulledSha)
+        }
+
         val origSha = if (entry.fileName == fileName && entry.origSha.isNotEmpty()) {
             entry.origSha
         } else {
             CryptoLz4.sha256File(bakFile)
         }
-        if (custom != null) return Pair(false, origSha)
-        val wantTag = if (lang == PatchLang.ID) "patched_id" else "patched_en"
-        return Pair(stMatch && entry.lang == wantTag, origSha)
+        return Pair(false, origSha)
+    }
+
+    private data class RbSpec(val id: String, val name: String, val remote: String, val bakName: String)
+
+    private fun restoreBundlesToOriginal(
+        mode: AccessMode,
+        specs: List<RbSpec>,
+        stateFile: PatchState,
+        onlyPatchedMatchingSize: Boolean,
+        log: (String, LogLevel) -> Unit,
+        onProgress: (Int, Int, String) -> Unit,
+    ): Int {
+        var restored = 0
+        for ((i, spec) in specs.withIndex()) {
+            onProgress(i, specs.size, "Restoring ${spec.name}...")
+            val bak = File(backupDir, spec.bakName)
+            if (!bak.isFile) {
+                if (!onlyPatchedMatchingSize) {
+                    log("  [SKIP] No backup found for ${spec.name} (${spec.bakName})", LogLevel.WARN)
+                }
+                continue
+            }
+            val bakSha = CryptoLz4.sha256File(bak)
+            val curSha = remoteSha256(mode, spec.remote).orEmpty()
+            if (onlyPatchedMatchingSize) {
+                if (curSha.isEmpty() || curSha.equals(bakSha, ignoreCase = true)) {
+                    continue
+                }
+                if (remoteSize(mode, spec.remote) != bak.length()) {
+                    continue
+                }
+            }
+            if (!curSha.equals(bakSha, ignoreCase = true)) {
+                val postSha = pushToRemoteVerified(mode, bak, spec.remote, bakSha)
+                log("  [RESTORED] ${spec.name} -> Original JP (SHA256=${postSha.take(16)}...)", LogLevel.OK)
+            } else {
+                log("  [OK] ${spec.name} is already Original JP.", LogLevel.OK)
+            }
+            val st = if (spec.id == "vstring") stateFile.vstring else stateFile.staticUi
+            st.lang = "original"
+            st.customCode = ""
+            st.patchedSha = ""
+            st.origSha = bakSha
+            restored++
+        }
+        savePatchState(stateFile)
+        return restored
     }
 
     fun applyPatch(
@@ -869,6 +933,23 @@ class StorageBridge(private val context: Context) {
             ?: error("VStringPool bundle not found on device. Finish in-game resource download first.")
         val discUi = discoverActiveStaticUi(mode, stateFile)
             ?: error("Static UI bundle not found on device. Finish in-game resource download first.")
+
+        val preSpecs = listOf(
+            RbSpec("vstring", "VStringPool", "${PatchEngine.REMOTE_RAW_BUNDLE_DIR}/${discVs.fileName}", "${discVs.fileName}.original"),
+            RbSpec("static_ui", "Static UI KeyConfig", "${PatchEngine.REMOTE_DEFAULT_BUNDLE_DIR}/${discUi.fileName}", "${discUi.fileName}.original"),
+        )
+        val hasRestorable = preSpecs.any { spec ->
+            val bak = File(backupDir, spec.bakName)
+            if (!bak.isFile) return@any false
+            val bakSha = CryptoLz4.sha256File(bak)
+            val curSha = remoteSha256(mode, spec.remote).orEmpty()
+            curSha.isNotEmpty() && !curSha.equals(bakSha, ignoreCase = true) && remoteSize(mode, spec.remote) == bak.length()
+        }
+        if (hasRestorable) {
+            log("=== Pre-Install Rollback: Existing patch detected — restoring Original JP before reinstalling ===", LogLevel.INFO)
+            onProgress(0, PatchEngine.ANDROID_TOTAL_STRINGS, "Restoring Original JP before reinstalling...")
+            restoreBundlesToOriginal(mode, preSpecs, stateFile, onlyPatchedMatchingSize = true, log = log) { _, _, _ -> }
+        }
 
         // [1/2] VStringPool (universal hash-keyed!)
         log("=== [1/2] Patching VStringPool [${discVs.fileName} · $activeCode] ===", LogLevel.INFO)
@@ -1022,36 +1103,12 @@ class StorageBridge(private val context: Context) {
         val vsName = discVs?.fileName ?: stateFile.vstring.fileName.ifBlank { "1qnamndresrohzjhuvt2lw.r" }
         val uiName = discUi?.fileName ?: stateFile.staticUi.fileName.ifBlank { "nibdvaxcnfh3en5bnvhtw.r" }
 
-        data class RbSpec(val id: String, val name: String, val remote: String, val bakName: String)
         val specs = listOf(
             RbSpec("vstring", "VStringPool", "${PatchEngine.REMOTE_RAW_BUNDLE_DIR}/$vsName", "$vsName.original"),
             RbSpec("static_ui", "Static UI KeyConfig", "${PatchEngine.REMOTE_DEFAULT_BUNDLE_DIR}/$uiName", "$uiName.original"),
         )
-        var restored = 0
         log("=== Starting Rollback to Original JP ===", LogLevel.WARN)
-        for ((i, spec) in specs.withIndex()) {
-            onProgress(i, specs.size, "Restoring ${spec.name}...")
-            val bak = File(backupDir, spec.bakName)
-            if (!bak.isFile) {
-                log("  [SKIP] No backup found for ${spec.name} (${spec.bakName})", LogLevel.WARN)
-                continue
-            }
-            val bakSha = CryptoLz4.sha256File(bak)
-            val curSha = remoteSha256(mode, spec.remote).orEmpty()
-            if (!curSha.equals(bakSha, ignoreCase = true)) {
-                val postSha = pushToRemoteVerified(mode, bak, spec.remote, bakSha)
-                log("  [RESTORED] ${spec.name} -> Original JP (SHA256=${postSha.take(16)}...)", LogLevel.OK)
-            } else {
-                log("  [OK] ${spec.name} is already Original JP.", LogLevel.OK)
-            }
-            val st = if (spec.id == "vstring") stateFile.vstring else stateFile.staticUi
-            st.lang = "original"
-            st.customCode = ""
-            st.patchedSha = ""
-            st.origSha = bakSha
-            restored++
-        }
-        savePatchState(stateFile)
+        val restored = restoreBundlesToOriginal(mode, specs, stateFile, onlyPatchedMatchingSize = false, log = log, onProgress = onProgress)
 
         val newsWork = File(backupDir, "NewsWork")
         if (File(newsWork, "_NewsPatchBackup/Library").isFile) {

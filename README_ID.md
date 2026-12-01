@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.9`)
+# Ruza-Lang (`v0.9.10`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,9 +16,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.9.9`
+## Yang Baru di `v0.9.10`
 
-- **Terjemahan 4 Pengumuman Baru & Pengaman Backup News Inkremental (`EN` & `ID`):** Menambahkan terjemahan bilingual untuk 4 pengumuman terbaru (total `20` halaman berita — catatan patch 27–29 Nov, pengumuman apresiasi & status update, serta pemberitahuan Kartu Profil) dan memastikan pengumuman baru yang muncul belakangan di `HTTPCache` otomatis ikut ter-backup sebelum dipatch.
+- **Otomatis Rollback JP Sebelum Re-Patch (`PC`, `Android ADB`, & `APK Android`):** Klik **Pasang Patch** pada klien yang sudah ter-patch kini otomatis mengembalikan target ber-backup (beserta paket Compact Font di PC) ke **Original JP** lebih dulu sebelum memasang ulang patch, memperbaiki masalah Android/APK yang sebelumnya men-skip reinstall bila bahasa yang dipilih sudah terpasang, dan menyegarkan backup lama secara aman jika update game mengubah ukuran file.
+- **Terjemahan 4 Pengumuman Baru & Pengaman Backup News Inkremental (`EN` & `ID` · `v0.9.9`):** Menambahkan terjemahan bilingual untuk 4 pengumuman terbaru (total `20` halaman berita — catatan patch 27–29 Nov, pengumuman apresiasi & status update, serta pemberitahuan Kartu Profil) dan memastikan pengumuman baru yang muncul belakangan di `HTTPCache` otomatis ikut ter-backup sebelum dipatch.
 - **Verifikasi & Sinkronisasi Hotfix Klien `r3299062` (`PC` · `v0.9.8`):** Sudah mengaudit hotfix resource terbaru **`r3299062`** (`2sgfgjqifruezn3teloqq.r`, `1.667.310` entri `VStringPool`; +7 path internal audio/animasi di ekor pool terjaga utuh, nol string JP baru yang belum diterjemahkan), menyinkronkan revisi klien ke **`r3299062`**, serta menambahkan hash SHA-256 original/`EN`/`ID` dan uji paritas lintas platform.
 - **Latar Langit Launcher Dinamis Ikut Jam Sistem (`PC` & `APK Android` · `v0.9.7`):** Otomatis berganti antara 4 lukisan pemandangan yang sejajar piksel sesuai jam sistem lokal — **Pagi** (`05:00–10:59`), **Siang** (`11:00–15:59`), **Sore** (`16:00–18:59`), dan **Malam** (`19:00–04:59`) — lengkap dengan transisi crossfade halus `0,75 dtk`, kontras scrim adaptif, sinkronisasi otomatis tiap 30 detik, serta pemilih **`Auto · Pagi · Siang · Sore · Malam`** di tab **Paket/Files** untuk preview atau mengunci suasana favorit kapan saja (ukuran aset super ringan cuma `+0,10 MB`).
 - **Standarisasi Istilah Besar-besaran (`1.200+` String `EN` & `ID` · `v0.9.6`):**

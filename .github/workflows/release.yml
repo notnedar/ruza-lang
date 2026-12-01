@@ -235,7 +235,9 @@ jobs:
           | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Highlights / Fitur Utama
-          - **NEW — 4 New Cached Announcements & Incremental News Backup Safeguard (\`EN\` & \`ID\` · \`v0.9.9\`):**
+          - **NEW — Clean Auto-Rollback JP Before Re-Patching (\`PC\`, \`Android ADB\`, & \`Android APK\` · \`v0.9.10\`):**
+            - Clicking **Install Patch** on an already-patched client automatically restores backed-up bundles (and PC Compact Font packages) to **Original JP** first before reinstalling cleanly, fixes Android/APK re-installs that previously skipped when already on the same language, and safely refreshes stale backups if a client update changed target sizes.
+          - **4 New Cached Announcements & Incremental News Backup Safeguard (\`EN\` & \`ID\` · \`v0.9.9\`):**
             - Translated 4 newly posted announcements (\`20\` cached pages total: Nov 27–29 data update notes, appreciation & update status, and Profile Card suspension notice) and added incremental backup tracking so newly cached JP announcements are safely backed up alongside earlier entries.
           - **Client Hotfix \`r3299062\` Verification & Sync (\`PC\` · \`v0.9.8\`):**
             - Audited the latest \`r3299062\` hotfix (\`2sgfgjqifruezn3teloqq.r\`, \`1,667,310\` \`VStringPool\` entries; +7 internal audio/UI-FX tail entries kept intact, \`76,181 / 76,181\` universal entries matched, zero new untranslated JP strings), synced \`EXPECTED_RES_REVISION\` to **\`r3299062\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across desktop & mobile engines.

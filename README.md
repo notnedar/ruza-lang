@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.9`)
+# Ruza-Lang (`v0.9.10`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,9 +16,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.9.9`
+## What's New in `v0.9.10`
 
-- **New In-Game Announcements Translated & Incremental News Backup Safeguard (`EN` & `ID`):** Added bilingual translations for 4 newly posted announcements (`20` cached announcements total — Nov 27–29 data update patch notes, compensation notice, & Profile Card notice) plus automatic incremental backup tracking whenever new announcements arrive in `HTTPCache`.
+- **Clean Auto-Rollback JP Before Re-Patching (`PC`, `Android ADB`, & `Android APK`):** Clicking **Install Patch** on an already-patched client now automatically restores backed-up targets (and Compact Font packages on PC) to **Original JP** first before reinstalling, fixes Android/APK re-installs that previously skipped re-patching when the same language was already installed, and refreshes stale backups cleanly if a game update changed file sizes.
+- **New In-Game Announcements Translated & Incremental News Backup Safeguard (`EN` & `ID` · `v0.9.9`):** Added bilingual translations for 4 newly posted announcements (`20` cached announcements total — Nov 27–29 data update patch notes, compensation notice, & Profile Card notice) plus automatic incremental backup tracking whenever new announcements arrive in `HTTPCache`.
 - **Client Hotfix `r3299062` Verification & Sync (`PC` · `v0.9.8`):** Audited the `r3299062` resource hotfix (`2sgfgjqifruezn3teloqq.r`, `1,667,310` `VStringPool` entries; +7 internal audio/UI-FX tail entries cleanly preserved, zero new untranslated JP strings), synced `EXPECTED_RES_REVISION` to **`r3299062`**, and registered known original/`EN`/`ID` SHA-256 hashes alongside cross-engine verification tests.
 - **Dynamic Time-of-Day Launcher Sky (`PC` & `Android APK` · `v0.9.7`):** Automatically transitions between 4 pixel-aligned painted scenes matching your local system clock — **Morning** (`05:00–10:59`), **Day** (`11:00–15:59`), **Evening** (`16:00–18:59`), and **Night** (`19:00–04:59`) — with smooth `0.75s` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **`Auto · Morning · Day · Evening · Night`** selector inside **Files** so you can preview or lock any sky anytime (`+0.10 MB` total WebP footprint).
 - **Major `EN` & `ID` Terminology Standardization (`1,200+` Strings Cleaned · `v0.9.6`):**
