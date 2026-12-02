@@ -95,11 +95,22 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\l6id5lhgpsnucovamff5a.r", "l6id5lhgpsnucovamff5a.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\lh9z1hcpgkenfbby2w04q.r", "lh9z1hcpgkenfbby2w04q.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\4n25nkm8tqka2wtfkygjng.r", "4n25nkm8tqka2wtfkygjng.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\vlzfm1frvfr4ik1qfdf4pq.r", "vlzfm1frvfr4ik1qfdf4pq.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\h4l3orrhna7b5e97bzwq.r", "h4l3orrhna7b5e97bzwq.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\cef8kum8pdvnbr3kiotqgg.r", "cef8kum8pdvnbr3kiotqgg.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\tprotnz6dm2qze3rcehea.r", "tprotnz6dm2qze3rcehea.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\y62lithgztdtinlijh6qbq.r", "y62lithgztdtinlijh6qbq.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gczjhnfj9z7e1aaeuqi7w.r", "gczjhnfj9z7e1aaeuqi7w.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\favhhooqvndyiqnlzuvnq.r", "favhhooqvndyiqnlzuvnq.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\m6dkxhibakmlc1pvfz5rfa.r", "m6dkxhibakmlc1pvfz5rfa.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\bqurg7lb2nki5wrdx8fa.r", "bqurg7lb2nki5wrdx8fa.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\zi4vgjspzh0qjxdpbzap1w.r", "zi4vgjspzh0qjxdpbzap1w.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\wgcgjo7v6apcahayzgognq.r", "wgcgjo7v6apcahayzgognq.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\zbnrqpofzxrbhshjawkcmg.r", "zbnrqpofzxrbhshjawkcmg.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\lznwxteduzsxrocekgqlsq.r", "lznwxteduzsxrocekgqlsq.r"),
 ];
 
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
@@ -5421,7 +5432,7 @@ mod tests {
     #[test]
     fn verify_ui_images_repack_all_6_bundles() {
         let pack = load_rzimg_pack().unwrap();
-        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 65);
+        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 84);
         let game_dir = Path::new(r"E:\Program Files (x86)\YostarGames\AZUPRO_JP");
         if !game_dir.is_dir() {
             return;
@@ -5446,7 +5457,7 @@ mod tests {
             total_texs += tex_cnt;
             println!("UI_IMG_OK {} subs={} texs={} sha={}", fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
         }
-        assert_eq!(total_subs, 125);
-        assert_eq!(total_texs, 125);
+        assert_eq!(total_subs, 144);
+        assert_eq!(total_texs, 144);
     }
 }
