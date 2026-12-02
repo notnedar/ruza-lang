@@ -94,10 +94,12 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\qdfevq5hs3qgubrgdwoyua.r", "qdfevq5hs3qgubrgdwoyua.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\l6id5lhgpsnucovamff5a.r", "l6id5lhgpsnucovamff5a.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\lh9z1hcpgkenfbby2w04q.r", "lh9z1hcpgkenfbby2w04q.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\4n25nkm8tqka2wtfkygjng.r", "4n25nkm8tqka2wtfkygjng.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gczjhnfj9z7e1aaeuqi7w.r", "gczjhnfj9z7e1aaeuqi7w.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\favhhooqvndyiqnlzuvnq.r", "favhhooqvndyiqnlzuvnq.r"),
 ];
 
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
@@ -5419,7 +5421,7 @@ mod tests {
     #[test]
     fn verify_ui_images_repack_all_6_bundles() {
         let pack = load_rzimg_pack().unwrap();
-        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 63);
+        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 65);
         let game_dir = Path::new(r"E:\Program Files (x86)\YostarGames\AZUPRO_JP");
         if !game_dir.is_dir() {
             return;
@@ -5444,7 +5446,7 @@ mod tests {
             total_texs += tex_cnt;
             println!("UI_IMG_OK {} subs={} texs={} sha={}", fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
         }
-        assert_eq!(total_subs, 123);
-        assert_eq!(total_texs, 123);
+        assert_eq!(total_subs, 125);
+        assert_eq!(total_texs, 125);
     }
 }
