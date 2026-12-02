@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.11`)
+# Ruza-Lang (`v0.10.0-test.6` — Kanal Test)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -15,6 +15,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 > **Download binary resmi siap pakai:** ambil **`RuzaLangPatcher.exe`** (Windows PC) atau **`RuzaLangPatcher.apk`** (Android Standalone — 100% tanpa PC & tanpa root!) di halaman [Releases](https://github.com/notnedar/ruza-lang/releases).
 
 ---
+
+## Yang Baru di `v0.10.0-test.6` (Kanal Test)
+
+- **Fitur Eksperimental Gambar UI Terjemahan (`UI images · EN` · Khusus PC Kanal Test):** Checkbox opsional tepat di atas **Pasang Patch** yang mengganti **`108` banner, logo event, header chapter, teks SpriteAtlas, badge Age Advisory & stempel UI Jepang/Mandarin** di **`24` bundle PC** (`185` sub-bundle / `187` slot tekstur, ukuran identik `0 B` delta, lengkap dengan backup otomatis `_ENPatchBackup\*.original` & **Rollback JP**).
+- **Tambahan `v0.10.0-test.6` (`+13` Tekstur Baru):** *Ashes of Evanescence* (`0083`, `0091`), *Festival of Spirits* (`8184`), *Peach Jade / Scented Breeze* (`0878`, `0875`), *Companion Quest: Dreams & Treasures* (`1540`), layer *Origin / Starlight* (`8135`, `8136`), `PetEvo` (`Skill Change!`, `Skill Evolution!`, `Score`), `PlayerCardPage` (`Show Character`, `Show Kibo`), `EntrustTask` (`Commission Done`), `HomeDormitory` (`Exclusive`), serta `AGE ADVISORY` (`5398`).
 
 ## Yang Baru di `v0.9.11`
 
@@ -49,6 +54,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ---
 
 ## Preview & Demo Pemakaian
+
+### Showcase Gambar UI Terjemahan (`Kanal Test · 108 Tekstur di 24 Bundle PC`)
+
+![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
 ### APK Android Standalone (`RuzaLangPatcher.apk`)
 

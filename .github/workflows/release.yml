@@ -216,16 +216,26 @@ jobs:
           | **Windows PC (x64)** | \`RuzaLangPatcher.exe\` | ${EXE_MB} MB | PC Client + Android ADB patcher |
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
-          ### Standalone Android APK Preview
+          ### Translated UI Images Showcase (\`Test Channel · 108 Textures across 24 PC Bundles\`)
+          ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/sample-ui-images.jpg?v=010t6)
+
+          ### Standalone Android APK Preview (BlueStacks / Mobile)
           | Phone (Home) | Phone (Files & Sync) |
           | :---: | :---: |
-          | ![Android APK Home](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/screenshot-apk-home.png?v=095) | ![Android APK Files](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/screenshot-apk-files.png?v=095) |
+          | ![Android APK Home](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-apk-home.png?v=010t6) | ![Android APK Files](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-apk-files.png?v=010t6) |
+
+          ### Desktop Test Channel Preview (\`UI images · EN\`)
+          | English (\`EN\`) | Bahasa Indonesia (\`ID\`) |
+          | :---: | :---: |
+          | ![English Test UI](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-en.png?v=010t6) | ![Indonesian Test UI](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-id.png?v=010t6) |
+
+          ![Android ADB Tab](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-android.png?v=010t6)
 
           ### Dynamic Time-of-Day Launcher Sky (\`Auto · Morning · Day · Evening · Night\`)
-          ![Dynamic Time-of-Day Launcher Sky](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/launcher-sky-4x.jpg)
+          ![Dynamic Time-of-Day Launcher Sky](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/launcher-sky-4x.jpg?v=010t6)
 
           ### Desktop Usage Walkthrough
-          ![Ruza-Lang Usage Demo](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/usage.webp?v=095)
+          ![Ruza-Lang Usage Demo](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/usage.webp?v=010t6)
 
           ### In-Game Samples (\`EN\`) — Original Font vs. Compact Font (PC Only)
           | Original Font (Default) | Compact Font (\`Barlow Semi Condensed\` · PC Only) |

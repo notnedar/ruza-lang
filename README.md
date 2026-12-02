@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.11`)
+# Ruza-Lang (`v0.10.0-test.6` — Test Channel)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -15,6 +15,11 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 > **Pre-built official binaries:** download **`RuzaLangPatcher.exe`** (Windows PC) or **`RuzaLangPatcher.apk`** (Standalone Android — 100% no PC, no root!) from [Releases](https://github.com/notnedar/ruza-lang/releases).
 
 ---
+
+## What's New in `v0.10.0-test.6` (Test Channel)
+
+- **Experimental Translated UI Images (`UI images · EN` · PC Test Channel ONLY):** Opt-in checkbox directly above **Install Patch** that replaces **`108` Japanese/Chinese UI banners, event logos, chapter headers, SpriteAtlas labels, Age Advisory badge & stamps** across **`24` PC bundles** (`185` sub-bundles / `187` texture slots, exact `0 B` byte size, automatic `_ENPatchBackup\*.original` backups & full **Rollback JP** support).
+- **`v0.10.0-test.6` Highlights (`+13` New Textures):** *Ashes of Evanescence* (`0083`, `0091`), *Festival of Spirits* (`8184`), *Peach Jade / Scented Breeze* (`0878`, `0875`), *Companion Quest: Dreams & Treasures* (`1540`), *Origin / Starlight* layers (`8135`, `8136`), `PetEvo` (`Skill Change!`, `Skill Evolution!`, `Score`), `PlayerCardPage` (`Show Character`, `Show Kibo`), `EntrustTask` (`Commission Done`), `HomeDormitory` (`Exclusive`), and `AGE ADVISORY` (`5398`).
 
 ## What's New in `v0.9.11`
 
@@ -49,6 +54,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ---
 
 ## Preview & Usage Demo
+
+### Translated UI Images Showcase (`Test Channel · 108 Textures across 24 PC Bundles`)
+
+![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
 ### Standalone Android APK (`RuzaLangPatcher.apk`)
 
