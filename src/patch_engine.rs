@@ -5432,7 +5432,7 @@ mod tests {
     #[test]
     fn verify_ui_images_repack_all_6_bundles() {
         let pack = load_rzimg_pack().unwrap();
-        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 84);
+        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 91);
         let game_dir = Path::new(r"E:\Program Files (x86)\YostarGames\AZUPRO_JP");
         if !game_dir.is_dir() {
             return;
@@ -5457,7 +5457,7 @@ mod tests {
             total_texs += tex_cnt;
             println!("UI_IMG_OK {} subs={} texs={} sha={}", fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
         }
-        assert_eq!(total_subs, 144);
-        assert_eq!(total_texs, 144);
+        assert_eq!(total_subs, 161);
+        assert_eq!(total_texs, 161);
     }
 }
