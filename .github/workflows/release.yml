@@ -245,7 +245,7 @@ jobs:
           | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Highlights / Fitur Utama
-          - **TEST CHANNEL — Translated UI Images (`EN` on PC · \`v0.10.0-test.6\`):**
+          - **TEST CHANNEL — Translated UI Images (\`EN\` on PC · \`v0.10.0-test.6\`):**
             - Added opt-in **\`UI images · EN\`** checkbox right below **\`Compact font (PC Only)\`** replacing **\`108\` Japanese/Chinese UI banners, event logos, chapter headers, SpriteAtlas labels, Age Advisory badge & stamps** across **\`24\` PC bundles** (\`185\` sub-bundles / \`187\` texture slots, exact \`0 B\` delta repack with \`_ENPatchBackup\\*.original\` backups & clean **Rollback JP**).
             - **\`v0.10.0-test.6\` additions (\`13\` new PNGs):** *Ashes of Evanescence* (\`0083\`, \`0091\`), *Festival of Spirits* (\`8184\`), *Peach Jade / Scented Breeze* (\`0878\`, \`0875\`), *Companion Quest: Dreams & Treasures* (\`1540\`), *Origin / Starlight* layers (\`8135\`, \`8136\`), \`PetEvo\` (\`Skill Change!\`, \`Skill Evolution!\`, \`Score\`), \`PlayerCardPage\` (\`Show Character\`, \`Show Kibo\`), \`EntrustTask\` (\`Commission Done\`), \`HomeDormitory\` (\`Exclusive\`), and \`AGE ADVISORY\` (\`5398\`).
             - Experimental Test Channel release — **Main branch & Android stay untouched for UI images** (PC testers: enable in **Files → Update Channel → Test** or download \`RuzaLangPatcher.exe\` below).
