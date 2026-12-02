@@ -111,6 +111,10 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\wgcgjo7v6apcahayzgognq.r", "wgcgjo7v6apcahayzgognq.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\zbnrqpofzxrbhshjawkcmg.r", "zbnrqpofzxrbhshjawkcmg.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\lznwxteduzsxrocekgqlsq.r", "lznwxteduzsxrocekgqlsq.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\k1xurxhrjn5htvviqckra.r", "k1xurxhrjn5htvviqckra.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\riqwekzkz06afdubftzd2w.r", "riqwekzkz06afdubftzd2w.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\qhgy5jfbttg3g2kcw3jq.r", "qhgy5jfbttg3g2kcw3jq.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\ajv5ofdivfqxtqddovbw.r", "ajv5ofdivfqxtqddovbw.r"),
 ];
 
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
@@ -5432,7 +5436,7 @@ mod tests {
     #[test]
     fn verify_ui_images_repack_all_6_bundles() {
         let pack = load_rzimg_pack().unwrap();
-        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 91);
+        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 108);
         let game_dir = Path::new(r"E:\Program Files (x86)\YostarGames\AZUPRO_JP");
         if !game_dir.is_dir() {
             return;
@@ -5457,7 +5461,7 @@ mod tests {
             total_texs += tex_cnt;
             println!("UI_IMG_OK {} subs={} texs={} sha={}", fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
         }
-        assert_eq!(total_subs, 161);
-        assert_eq!(total_texs, 161);
+        assert_eq!(total_subs, 185);
+        assert_eq!(total_texs, 187);
     }
 }
