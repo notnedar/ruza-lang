@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.10`)
+# Ruza-Lang (`v0.9.11`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,9 +16,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.9.10`
+## What's New in `v0.9.11`
 
-- **Clean Auto-Rollback JP Before Re-Patching (`PC`, `Android ADB`, & `Android APK`):** Clicking **Install Patch** on an already-patched client now automatically restores backed-up targets (and Compact Font packages on PC) to **Original JP** first before reinstalling, fixes Android/APK re-installs that previously skipped re-patching when the same language was already installed, and refreshes stale backups cleanly if a game update changed file sizes.
+- **Client Update `r3330236` Support & `+148` New Translations (`EN` & `ID` · `PC` & `Android`):** Audited the `r3330236` client update (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1,667,468` entries; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83,011 B`), translated all **`148`** newly added Japanese strings into English and Indonesian (`Gear Dungeon` / `Commission` domains, `Gunblade Synergy`, `Mystic Paint`, `Favorability Support`, `Hunting Pass`, *Abby's Dining Guide*, and new quest/story lines — raising total coverage to **`76,329` `VStringPool` strings** / **`79,935` PC** / **`79,464` Android**), synced `EXPECTED_RES_REVISION` to **`r3330236`**, and registered known original/`EN`/`ID` SHA-256 hashes alongside cross-engine bit-identical Rust & Kotlin tests.
+- **Clean Auto-Rollback JP Before Re-Patching (`PC`, `Android ADB`, & `Android APK` · `v0.9.10`):** Clicking **Install Patch** on an already-patched client automatically restores backed-up targets (and Compact Font packages on PC) to **Original JP** first before reinstalling, fixes Android/APK re-installs that previously skipped re-patching when the same language was already installed, and refreshes stale backups cleanly if a game update changed file sizes.
 - **New In-Game Announcements Translated & Incremental News Backup Safeguard (`EN` & `ID` · `v0.9.9`):** Added bilingual translations for 4 newly posted announcements (`20` cached announcements total — Nov 27–29 data update patch notes, compensation notice, & Profile Card notice) plus automatic incremental backup tracking whenever new announcements arrive in `HTTPCache`.
 - **Client Hotfix `r3299062` Verification & Sync (`PC` · `v0.9.8`):** Audited the `r3299062` resource hotfix (`2sgfgjqifruezn3teloqq.r`, `1,667,310` `VStringPool` entries; +7 internal audio/UI-FX tail entries cleanly preserved, zero new untranslated JP strings), synced `EXPECTED_RES_REVISION` to **`r3299062`**, and registered known original/`EN`/`ID` SHA-256 hashes alongside cross-engine verification tests.
 - **Dynamic Time-of-Day Launcher Sky (`PC` & `Android APK` · `v0.9.7`):** Automatically transitions between 4 pixel-aligned painted scenes matching your local system clock — **Morning** (`05:00–10:59`), **Day** (`11:00–15:59`), **Evening** (`16:00–18:59`), and **Night** (`19:00–04:59`) — with smooth `0.75s` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **`Auto · Morning · Day · Evening · Night`** selector inside **Files** so you can preview or lock any sky anytime (`+0.10 MB` total WebP footprint).
@@ -84,12 +85,12 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ## Features / Fitur
 
 - **Bilingual Switch (`EN` / `ID`):** Toggle between **English** and **Bahasa Indonesia** directly inside the GUI (Windows & Android) — switches both the app interface and the target localization pack.
-- **PC 4-Store Localization Pipeline (`79,787` strings):**
-  - `VStringPool` — `76,181` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
+- **PC 4-Store Localization Pipeline (`79,935` strings):**
+  - `VStringPool` — `76,329` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
   - `Static UI KeyConfig` — `3,135` strings (prefab labels, buttons, headers, notices — dynamically discovered)
   - `StaticPackage CSV` — `113` strings (startup & updater messages)
   - `resources.assets` — `358` strings (fallback startup & SDK UI)
-- **Android 2-Bundle Pipeline (`79,316` strings · `99.4%` coverage):** `VStringPool` (`76,181`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
+- **Android 2-Bundle Pipeline (`79,464` strings · `99.4%` coverage):** `VStringPool` (`76,329`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
 - **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`16` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
 - **Process Guard:** Checks whether target client/launcher processes are running (PC & Android) and blocks patching, news translation, or rollback until closed.
 - **One-Click Rollback:** Saves verified original backups automatically before patching and restores exact original SHA-256 hashes anytime.
@@ -140,9 +141,9 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 ## Glossary, Vocabulary & Consistency Index
 
-To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`79,316` trilingual strings** (`76,181` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
+To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`79,464` trilingual strings** (`76,329` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
 
-- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` canonical terms across `9` categories · `27,186` total occurrences · weighted **`98%` EN** / **`97%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
+- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` canonical terms across `9` categories · `27,201` total occurrences · weighted **`98%` EN** / **`97%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
 - **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
 
 ---

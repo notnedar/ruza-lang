@@ -49,16 +49,16 @@ impl FontMode {
     }
 }
 
-pub const VSTRING_STRINGS: usize = 76181;
+pub const VSTRING_STRINGS: usize = 76329;
 pub const STATIC_UI_STRINGS: usize = 3135;
 pub const STATIC_PKG_STRINGS: usize = 113;
 pub const RESOURCES_STRINGS: usize = 358;
-pub const TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS + STATIC_PKG_STRINGS + RESOURCES_STRINGS; // 79,787
-pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS; // 79,316 (writable external .res bundles; zero APK re-signing)
+pub const TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS + STATIC_PKG_STRINGS + RESOURCES_STRINGS; // 79,935
+pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS; // 79,464 (writable external .res bundles; zero APK re-signing)
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
-pub const EXPECTED_RES_REVISION: &str = "3299062";
+pub const EXPECTED_RES_REVISION: &str = "3330236";
 pub const EXPECTED_BUILD_GUID: &str = "6310abcfe75841bcac713c29234fe986";
 
 // Verified Android client metadata (r3273851 / r3219596+, v1.0.0 — universal hotfix-proof engine)
@@ -69,6 +69,7 @@ pub const ANDROID_EXPECTED_RES_REV: &str = "3273851";
 // Constant Unity CAB directory name for ast_staticTextKeyConfig across PC & Android builds
 pub const STATIC_UI_CAB_NAME: &str = "CAB-d373fa6fedc5b221683a433ac01d8eb0";
 pub const KNOWN_PC_STATIC_UI_NAMES: &[&str] = &[
+    "qdfevq5hs3qgubrgdwoyua.r",
     "l6id5lhgpsnucovamff5a.r",
     "h3y7ujukwn9qbhoqhzkkg.r",
     "yr49bxop0f3reujfsmyfca.r",
@@ -91,16 +92,18 @@ const PC_FONT_DEF_A00_REL: &str = r"AzurPromiliaJP_Data\StreamingAssets\.res\def
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
 const JP_SDF_B00_CAB: &str = "CAB-90bbe303cefb1750e1bd4584679caf08";
 
-// Known Original JP SHA-256 hashes (r3219598 / r3273853 / r3283940 / r3299062 PC + r3219596 Android)
+// Known Original JP SHA-256 hashes (r3219598 / r3273853 / r3283940 / r3299062 / r3330236 PC + r3219596 Android)
 pub const VSTRING_ORIG_SHAS: &[&str] = &[
     "99B8129D49586D26745630A76423609123DDCB1A7AAD3E0A971886B13336A878", // PC r3219598
     "60E09FA31AC7E43E2A74CB7E722CF19B3331A188817125A086A57A17A34987EE", // PC r3273853 / r3283940
     "E3773AEA6277EF094E00BAFDC803CAD37E89A96F2A077EEDD524D5ACE8F57226", // PC r3299062
+    "DE108554C38E466CCC9366752F1DC2D5A2E01B0ABB60ED4392F1C26835290F0B", // PC r3330236
 ];
 pub const STATIC_UI_ORIG_SHAS: &[&str] = &[
     "701F04842F5156DA177BD4946A1CF9B7C055F2A614003C2C13C8567FA14E0FC3", // PC r3219598
     "9771462BACB96C7EE544FE53D0D2A4E56E3576B1336D2A2EC6653BFEF1A6A138", // PC r3273853
     "EAD4A6131CC60ADDA486B413B487BDB1EEA9FB95FA466BFF4D364F9ACD236AB5", // PC r3283940
+    "D02584DDA97C8F629D54EA431D14D04EC075A1AFB447629012DA8CECE9B3EB00", // PC r3330236
 ];
 pub const ANDROID_VSTRING_ORIG_SHAS: &[&str] = &[
     "C6BA69F2403102A9D4DBF2B3AB079ABBE7DE25896ABDB3969DD5B7988A2DB013", // Android r3219596
@@ -122,6 +125,7 @@ pub const VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "EF5DCA780D713960670BF68291222E1A604310989EB5BB7E18B542E2C73883B6", // v0.9.6 PC r3219598
     "286CD48EB88CC50E342E2A33E3087827CDAC6F59ACE72599E53845F041B970D0", // v0.9.6 PC r3273853 / r3283940
     "6ED421D9EA74A6270350980745FA5C155AB8C3A221556CEDEA0565574D9DBA64", // v0.9.8 PC r3299062
+    "7430AEB9E76D1D709E2941B103622F877F5C19841CAFCB9D040D96747062ECB1", // v0.9.11 PC r3330236
 ];
 pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "ED57A17D9C884CE436C81533D1A772C30AEE3FBCD85093C694B6973097BB904F", // v0.9.0 PC r3219598
@@ -135,6 +139,7 @@ pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "345BE749BE79B9081290E797ECEF6360BBD48F9C388EA6139A17EED6BC0A674E", // v0.9.6 PC r3219598
     "29B3DE8301281F4955EB2A8FBDF1ECC56E954D93C1E7B07D3F636972C55664DE", // v0.9.6 PC r3273853 / r3283940
     "F711F01713664BF99E4F2243F49DEA55543B0AC2978772FF29D914D91B7BF6A0", // v0.9.8 PC r3299062
+    "E7A95291E0BB7F58059257A3C1AAAD41A9B5965F67E1F47E38B2F59857CF061D", // v0.9.11 PC r3330236
 ];
 pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "8679E44FF0EA0493F464201DD26AC9D4185935CB3A98F99649559066C492BFDA", // v0.9.0 PC r3219598
@@ -146,6 +151,7 @@ pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "5510088DF54DE51025BF4CB8AC2964484546A272FD7216B948A4850499DA0708", // v0.9.6 PC r3219598
     "C78B1254D7F1765B344E5AF1D20EA309964CA92637F2B514A81FB53A4F4F5C30", // v0.9.6 PC r3273853
     "A2B280012B2B9D75E24332BD07116ECFECAF78A2DA3CD5D285C597BE9E27D927", // v0.9.6 PC r3283940
+    "B27435AFF43E0400D18D3CD8C62E64113380CF4BE34BB8DB71CE3D191D0E42C6", // v0.9.11 PC r3330236
 ];
 pub const STATIC_UI_KNOWN_ID_SHAS: &[&str] = &[
     "E1E6E9A015DCC4E70994D81E8F2FE3ED8437805F58F61455A470991FADC05772", // v0.8.x PC r3219598
@@ -158,6 +164,7 @@ pub const STATIC_UI_KNOWN_ID_SHAS: &[&str] = &[
     "A1B5C9F6D960590720C90DECB9BF92778AEFFB0660C11BCBEA5DE4AF105DE809", // v0.9.6 PC r3219598
     "F4F36748DD9522EFA2A08F34871B472A92690F6EE676929BCF59021CD0428C51", // v0.9.6 PC r3273853
     "B96BCCBCC7ED583EFECD463814B36D646DF19EFF79D93A070040B10664E3B988", // v0.9.6 PC r3283940
+    "758C903C0AB610699ACBC06E50CBD9F846C3DBF36C4CEAF2E11CCA9D8B8DB996", // v0.9.11 PC r3330236
 ];
 pub const ANDROID_VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "0739151C287863A4CD45150CC85DE3DDFDD3A7587FB159437F3F5FEED513A4E5", // v0.8.x Android r3219596
@@ -4627,6 +4634,43 @@ mod tests {
                 };
                 assert_eq!(out_sha, exp_sha);
                 println!("PC_r3299062_{}_VSTRING={} (cnt={})", lang.short_code(), out_sha, vs_cnt);
+            }
+        }
+
+        let pc_vs_3330 = Path::new("../backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r");
+        let pc_ui_3330 = Path::new("../backups/r3330236/qdfevq5hs3qgubrgdwoyua.r");
+        if pc_vs_3330.is_file() && pc_ui_3330.is_file() {
+            assert_eq!(probe_vstring_file(pc_vs_3330), Some(1667468));
+            let vs_orig = fs::read(pc_vs_3330).unwrap();
+            let ui_orig = fs::read(pc_ui_3330).unwrap();
+            let (ui_off, ui_sz) = find_static_ui_subbundle_in_bytes(&ui_orig).expect("find r3330236 Static UI");
+            assert_eq!(ui_off, 420062);
+            assert_eq!(ui_sz, 83011);
+            assert!(is_static_ui_subbundle_jp(&ui_orig, ui_off));
+            for lang in [PatchLang::En, PatchLang::Id] {
+                let (vs_out, vs_cnt) = patch_vstring_universal_bytes(&vs_orig, lang, None, true, &mut noop_log, &mut noop_prog).unwrap();
+                let (ui_out, ui_cnt) = patch_static_ui_bytes(&ui_orig, ui_off, lang, None, &mut noop_log, &mut noop_prog).unwrap();
+                assert_eq!(vs_out.len(), vs_orig.len());
+                assert_eq!(ui_out.len(), ui_orig.len());
+                assert_eq!(vs_cnt, 76329);
+                assert_eq!(ui_cnt, 3135);
+                assert!(!is_static_ui_subbundle_jp(&ui_out, ui_off));
+                let vs_sha = sha256_bytes(&vs_out);
+                let ui_sha = sha256_bytes(&ui_out);
+                let (exp_vs, exp_ui) = match lang {
+                    PatchLang::En => (
+                        "7430AEB9E76D1D709E2941B103622F877F5C19841CAFCB9D040D96747062ECB1",
+                        "B27435AFF43E0400D18D3CD8C62E64113380CF4BE34BB8DB71CE3D191D0E42C6",
+                    ),
+                    PatchLang::Id => (
+                        "E7A95291E0BB7F58059257A3C1AAAD41A9B5965F67E1F47E38B2F59857CF061D",
+                        "758C903C0AB610699ACBC06E50CBD9F846C3DBF36C4CEAF2E11CCA9D8B8DB996",
+                    ),
+                };
+                assert_eq!(vs_sha, exp_vs);
+                assert_eq!(ui_sha, exp_ui);
+                println!("PC_r3330236_{}_VSTRING={} (cnt={})", lang.short_code(), vs_sha, vs_cnt);
+                println!("PC_r3330236_{}_STATIC_UI={} (cnt={})", lang.short_code(), ui_sha, ui_cnt);
             }
         }
 

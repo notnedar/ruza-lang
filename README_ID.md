@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.10`)
+# Ruza-Lang (`v0.9.11`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,9 +16,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.9.10`
+## Yang Baru di `v0.9.11`
 
-- **Otomatis Rollback JP Sebelum Re-Patch (`PC`, `Android ADB`, & `APK Android`):** Klik **Pasang Patch** pada klien yang sudah ter-patch kini otomatis mengembalikan target ber-backup (beserta paket Compact Font di PC) ke **Original JP** lebih dulu sebelum memasang ulang patch, memperbaiki masalah Android/APK yang sebelumnya men-skip reinstall bila bahasa yang dipilih sudah terpasang, dan menyegarkan backup lama secara aman jika update game mengubah ukuran file.
+- **Dukungan Update Klien `r3330236` & `+148` Terjemahan Baru (`EN` & `ID` · `PC` & `Android`):** Sudah mengaudit update klien **`r3330236`** (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1.667.468` entri; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83.011 B`), menerjemahkan seluruh **`148`** string Jepang terbaru ke bahasa Inggris dan Indonesia (`Dungeon Perlengkapan` / `Misi`, `Sinergi Gunblade`, `Cat Mistis`, `Dukungan Favorabilitas`, `Pass Berburu`, *Panduan Makan Abby*, dan dialog/quest baru — menaikkan cakupan total menjadi **`76.329` string `VStringPool`** / **`79.935` PC** / **`79.464` Android**), menyinkronkan `EXPECTED_RES_REVISION` ke **`r3330236`**, serta mendaftarkan hash SHA-256 original/`EN`/`ID` dan uji paritas bit-identik lintas Rust & Kotlin.
+- **Otomatis Rollback JP Sebelum Re-Patch (`PC`, `Android ADB`, & `APK Android` · `v0.9.10`):** Klik **Pasang Patch** pada klien yang sudah ter-patch otomatis mengembalikan target ber-backup (beserta paket Compact Font di PC) ke **Original JP** lebih dulu sebelum memasang ulang patch, memperbaiki masalah Android/APK yang sebelumnya men-skip reinstall bila bahasa yang dipilih sudah terpasang, dan menyegarkan backup lama secara aman jika update game mengubah ukuran file.
 - **Terjemahan 4 Pengumuman Baru & Pengaman Backup News Inkremental (`EN` & `ID` · `v0.9.9`):** Menambahkan terjemahan bilingual untuk 4 pengumuman terbaru (total `20` halaman berita — catatan patch 27–29 Nov, pengumuman apresiasi & status update, serta pemberitahuan Kartu Profil) dan memastikan pengumuman baru yang muncul belakangan di `HTTPCache` otomatis ikut ter-backup sebelum dipatch.
 - **Verifikasi & Sinkronisasi Hotfix Klien `r3299062` (`PC` · `v0.9.8`):** Sudah mengaudit hotfix resource terbaru **`r3299062`** (`2sgfgjqifruezn3teloqq.r`, `1.667.310` entri `VStringPool`; +7 path internal audio/animasi di ekor pool terjaga utuh, nol string JP baru yang belum diterjemahkan), menyinkronkan revisi klien ke **`r3299062`**, serta menambahkan hash SHA-256 original/`EN`/`ID` dan uji paritas lintas platform.
 - **Latar Langit Launcher Dinamis Ikut Jam Sistem (`PC` & `APK Android` · `v0.9.7`):** Otomatis berganti antara 4 lukisan pemandangan yang sejajar piksel sesuai jam sistem lokal — **Pagi** (`05:00–10:59`), **Siang** (`11:00–15:59`), **Sore** (`16:00–18:59`), dan **Malam** (`19:00–04:59`) — lengkap dengan transisi crossfade halus `0,75 dtk`, kontras scrim adaptif, sinkronisasi otomatis tiap 30 detik, serta pemilih **`Auto · Pagi · Siang · Sore · Malam`** di tab **Paket/Files** untuk preview atau mengunci suasana favorit kapan saja (ukuran aset super ringan cuma `+0,10 MB`).
@@ -84,12 +85,12 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ## Fitur Utama
 
 - **Ganti Bahasa Instan (`EN` / `ID`):** Pilih **English** atau **Bahasa Indonesia** langsung di dalam aplikasi (Windows & Android) — mengubah bahasa antarmuka aplikasi sekaligus bahasa patch target.
-- **Pipeline 4-Store PC (`79.787` string):**
-  - `VStringPool` — `76.181` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
+- **Pipeline 4-Store PC (`79.935` string):**
+  - `VStringPool` — `76.329` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
-- **Pipeline 2-Bundle Android (`79.316` string · cakupan `99,4%`):** `VStringPool` (`76.181`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
+- **Pipeline 2-Bundle Android (`79.464` string · cakupan `99,4%`):** `VStringPool` (`76.329`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
 - **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`16` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
 - **Rollback Sekali Klik:** Backup file asli otomatis disimpan sebelum patch pertama dan dapat dikembalikan ke Original JP kapan saja dengan verifikasi SHA-256.
@@ -140,9 +141,9 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 ## Indeks Glosarium, Kosakata & Konsistensi Istilah
 
-Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`79.316` string trilingual** (`76.181` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
+Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`79.464` string trilingual** (`76.329` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
 
-- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` istilah inti di `9` kategori · `27.186` kemunculan lintas korpus · konsistensi tertimbang **`98%` EN** / **`97%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
+- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` istilah inti di `9` kategori · `27.201` kemunculan lintas korpus · konsistensi tertimbang **`98%` EN** / **`97%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
 - **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
 
 ---

@@ -235,7 +235,9 @@ jobs:
           | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Highlights / Fitur Utama
-          - **NEW — Clean Auto-Rollback JP Before Re-Patching (\`PC\`, \`Android ADB\`, & \`Android APK\` · \`v0.9.10\`):**
+          - **NEW — Client Update \`r3330236\` Support & \`+148\` New Translations (\`EN\` & \`ID\` · \`v0.9.11\`):**
+            - Audited the \`r3330236\` client update (\`jyr8qxgmluy9lgtxnza8jw.r\` \`VStringPool\`, \`1,667,468\` entries; \`qdfevq5hs3qgubrgdwoyua.r\` \`Static UI KeyConfig\`, \`sub=83,011 B\`), translated all \`148\` newly added Japanese strings into English and Indonesian (\`Gear Dungeon\` / \`Commission\` domains, \`Gunblade Synergy\`, \`Mystic Paint\`, \`Favorability Support\`, \`Hunting Pass\`, *Abby's Dining Guide*, and quest/story lines — raising total coverage to **\`76,329\` \`VStringPool\`** / **\`79,935\` PC** / **\`79,464\` Android**), synced \`EXPECTED_RES_REVISION\` to **\`r3330236\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across Rust & Kotlin tests.
+          - **Clean Auto-Rollback JP Before Re-Patching (\`PC\`, \`Android ADB\`, & \`Android APK\` · \`v0.9.10\`):**
             - Clicking **Install Patch** on an already-patched client automatically restores backed-up bundles (and PC Compact Font packages) to **Original JP** first before reinstalling cleanly, fixes Android/APK re-installs that previously skipped when already on the same language, and safely refreshes stale backups if a client update changed target sizes.
           - **4 New Cached Announcements & Incremental News Backup Safeguard (\`EN\` & \`ID\` · \`v0.9.9\`):**
             - Translated 4 newly posted announcements (\`20\` cached pages total: Nov 27–29 data update notes, appreciation & update status, and Profile Card suspension notice) and added incremental backup tracking so newly cached JP announcements are safely backed up alongside earlier entries.

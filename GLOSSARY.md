@@ -1,8 +1,8 @@
-# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.9.10`)
+# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.9.11`)
 
-Indexed directly against **`79,316` trilingual strings** (`76,181` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
+Indexed directly against **`79,464` trilingual strings** (`76,329` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
 
-- **Indexed Canonical Terms:** `78` across `9` categories (`27,186` total cross-corpus occurrences)
+- **Indexed Canonical Terms:** `78` across `9` categories (`27,201` total cross-corpus occurrences)
 - **Weighted Cross-Corpus Consistency:** **`98%` EN** · **`97%` ID**
 - **Machine-Readable Raw Data:** [`patches/glossary-index.json`](patches/glossary-index.json) (verify anytime with `node tools/index-glossary.mjs --verify`)
 
@@ -12,9 +12,9 @@ Indexed directly against **`79,316` trilingual strings** (`76,181` `VStringPool`
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
 | アズールプロミリア | **Azur Promilia** | **Azur Promilia** | 13 | 100.0% | 100.0% | `vstring:1496230`, `vstring:1496234`, `vstring:1519040` |
 | プロミリア | **Promilia** | **Promilia** | 103 | 99.0% | 100.0% | `vstring:1496230`, `vstring:1496234`, `vstring:1498659` |
-| 星臨者 | **Starborn** | **Starborn** | 2230 | 97.9% | 97.8% | `vstring:1495768`, `vstring:1496386`, `vstring:1496438` |
-| キボ | **Kibo** | **Kibo** | 4245 | 99.5% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
-| キボファイト | **Kibo Fight** | **Kibo Fight** | 377 | 100.0% | 99.2% | `vstring:1510001`, `static_ui:5C5219C0`, `vstring:1496325` |
+| 星臨者 | **Starborn** | **Starborn** | 2233 | 97.9% | 97.8% | `vstring:1495768`, `vstring:1496386`, `vstring:1496438` |
+| キボ | **Kibo** | **Kibo** | 4250 | 99.5% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
+| キボファイト | **Kibo Fight** | **Kibo Fight** | 379 | 100.0% | 99.2% | `vstring:1510001`, `static_ui:5C5219C0`, `vstring:1496325` |
 | アニマ | **Anima** | **Anima** | 217 | 99.1% | 98.6% | `vstring:1504448`, `static_ui:49DE5EC4`, `vstring:1496610` |
 | スターリンク | **Starlink** | **Starlink** | 458 | 99.1% | 99.3% | `vstring:1504630`, `vstring:1495966`, `vstring:1495968` |
 | 星祝 | **Star Blessing** | **Star Blessing** | 189 | 100.0% | 100.0% | `vstring:1503143`, `vstring:1496080`, `vstring:1496082` |
@@ -87,7 +87,7 @@ Indexed directly against **`79,316` trilingual strings** (`76,181` `VStringPool`
 | 裂傷 | **Laceration** | **Luka Robek / Robek** | 33 | 100.0% | 90.9% | `vstring:1497385`, `vstring:1497677`, `vstring:1497679` |
 | 湿潤 | **Wet** | **Basah** | 14 | 100.0% | 100.0% | `vstring:1525823`, `vstring:1525824`, `vstring:1525855` |
 | 麻痺 | **Paralyzed / Paralysis** | **Lumpuh** | 25 | 100.0% | 96.0% | `vstring:1497473`, `vstring:1505137`, `vstring:1525545` |
-| 束縛 | **Bind / Bound** | **Terikat / Ikat** | 33 | 72.7% | 63.6% | `vstring:1497602`, `vstring:1510944`, `vstring:1526083` |
+| 束縛 | **Bind / Bound** | **Terikat / Ikat** | 34 | 70.6% | 61.8% | `vstring:1497602`, `vstring:1510944`, `vstring:1526083` |
 
 ## Farm & Life Professions
 
@@ -106,14 +106,14 @@ Indexed directly against **`79,316` trilingual strings** (`76,181` `VStringPool`
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
 | スーニヤ | **Sunya** | **Sunya** | 332 | 99.1% | 94.3% | `vstring:1496797`, `vstring:1503922`, `vstring:1505281` |
-| フリス | **Frith / Fleece** | **Frith / Fleece** | 1052 | 99.8% | 99.3% | `vstring:1496630`, `vstring:1495687`, `vstring:1495688` |
-| シャルル | **Charlulu** | **Charlulu** | 669 | 86.8% | 96.6% | `vstring:1529573`, `vstring:1495673`, `vstring:1495674` |
+| フリス | **Frith / Fleece** | **Frith / Fleece** | 1053 | 99.8% | 99.3% | `vstring:1496630`, `vstring:1495687`, `vstring:1495688` |
+| シャルル | **Charlulu** | **Charlulu** | 670 | 86.9% | 96.6% | `vstring:1529573`, `vstring:1495673`, `vstring:1495674` |
 | テララ | **Terara** | **Terara** | 597 | 99.0% | 99.7% | `vstring:1498214`, `static_ui:262E372A`, `vstring:1496491` |
 | ルルカ | **Luruka** | **Luruka** | 651 | 97.1% | 94.0% | `vstring:1498217`, `static_ui:E5A0E335`, `vstring:1496495` |
-| アビィ | **Abby** | **Abby** | 499 | 98.0% | 99.4% | `vstring:1498211`, `vstring:1495760`, `vstring:1496507` |
+| アビィ | **Abby** | **Abby** | 500 | 98.0% | 99.4% | `vstring:1498211`, `vstring:1495760`, `vstring:1496507` |
 | 寒悠悠 | **Han Youyou** | **Han Youyou** | 133 | 99.2% | 97.7% | `vstring:1498183`, `vstring:1496497`, `vstring:1496648` |
 | 塗山小玉 | **Tushan Xiaoyu** | **Tushan Xiaoyu** | 116 | 100.0% | 100.0% | `vstring:1498193`, `vstring:1495762`, `vstring:1496511` |
-| シンフォーリア | **Symphoria** | **Symphoria** | 332 | 99.4% | 98.8% | `vstring:1498205`, `static_ui:599743C3`, `vstring:1496493` |
+| シンフォーリア | **Symphoria** | **Symphoria** | 333 | 99.4% | 98.8% | `vstring:1498205`, `static_ui:599743C3`, `vstring:1496493` |
 | ロミミ | **Romimi** | **Romimi** | 37 | 100.0% | 100.0% | `vstring:1507351`, `vstring:1507352`, `vstring:1507353` |
 | パリリ | **Pariri** | **Pariri** | 43 | 100.0% | 100.0% | `vstring:1507343`, `vstring:1507344`, `vstring:1507345` |
 | シロロ | **Shiroro** | **Shiroro** | 101 | 98.0% | 100.0% | `vstring:1507339`, `vstring:1507604`, `vstring:1507606` |

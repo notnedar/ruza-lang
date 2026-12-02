@@ -143,7 +143,9 @@ function containsAny(text, list) {
 
 function buildIndexFromRawSources(enV, idV, enS, idS) {
   const key4096 = fs.readFileSync(path.join(RES_DIR, 'mmap_key_4096.bin'));
-  const getVs = readVStringPool(path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original'), key4096);
+  const r3330Vs = path.join(WORKSPACE_DIR, 'backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r');
+  const r3273Vs = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
+  const getVs = readVStringPool(fs.existsSync(r3330Vs) ? r3330Vs : r3273Vs, key4096);
   const jpSMap = new Map();
   for (const f of fs.readdirSync(path.join(WORKSPACE_DIR, 'work/static_chunks_in')).sort()) {
     for (const it of loadJson(path.join(WORKSPACE_DIR, 'work/static_chunks_in', f))) {
@@ -235,7 +237,7 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
 
   return {
     schema: 1,
-    version: 'v0.9.10',
+    version: 'v0.9.11',
     audited_strings: {
       vstring: Object.keys(enV).filter((k) => !k.startsWith('_')).length,
       static_ui: Object.keys(enS).filter((k) => !k.startsWith('_')).length,

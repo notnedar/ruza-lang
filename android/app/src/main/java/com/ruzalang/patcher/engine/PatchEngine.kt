@@ -188,9 +188,9 @@ object PatchEngine {
     const val ANDROID_PACKAGE_ID = "com.Yostar.AzurpromiliaJP"
     const val ANDROID_EXPECTED_VERSION = "1.0.0"
     const val ANDROID_EXPECTED_RES_REV = "3273851"
-    const val VSTRING_STRINGS = 76181
+    const val VSTRING_STRINGS = 76329
     const val STATIC_UI_STRINGS = 3135
-    const val ANDROID_TOTAL_STRINGS = VSTRING_STRINGS + STATIC_UI_STRINGS // 79,316
+    const val ANDROID_TOTAL_STRINGS = VSTRING_STRINGS + STATIC_UI_STRINGS // 79,464
 
     const val REMOTE_FILES_ROOT = "/sdcard/Android/data/com.Yostar.AzurpromiliaJP/files"
     const val REMOTE_RAW_BUNDLE_DIR =

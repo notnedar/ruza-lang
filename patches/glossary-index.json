@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "v0.9.10",
+  "version": "v0.9.11",
   "audited_strings": {
-    "vstring": 76181,
+    "vstring": 76329,
     "static_ui": 3135,
-    "total": 79316
+    "total": 79464
   },
   "summary": {
     "indexed_terms": 78,
     "repeated_standalone_labels": 110,
-    "total_term_mentions": 27186,
+    "total_term_mentions": 27201,
     "weighted_en_consistency_pct": 98,
     "weighted_id_consistency_pct": 97
   },
@@ -107,11 +107,11 @@
       "id_aliases": [
         "Starborn"
       ],
-      "mentions_total": 2230,
+      "mentions_total": 2233,
       "exact_matches": 0,
-      "en_consistent_hits": 2184,
+      "en_consistent_hits": 2187,
       "en_consistency_pct": 97.9,
-      "id_consistent_hits": 2181,
+      "id_consistent_hits": 2184,
       "id_consistency_pct": 97.8,
       "sample_ids": [
         {
@@ -148,11 +148,11 @@
       "id_aliases": [
         "Kibo"
       ],
-      "mentions_total": 4245,
+      "mentions_total": 4250,
       "exact_matches": 3,
-      "en_consistent_hits": 4224,
+      "en_consistent_hits": 4229,
       "en_consistency_pct": 99.5,
-      "id_consistent_hits": 4233,
+      "id_consistent_hits": 4238,
       "id_consistency_pct": 99.7,
       "sample_ids": [
         {
@@ -189,11 +189,11 @@
       "id_aliases": [
         "Kibo Fight"
       ],
-      "mentions_total": 377,
+      "mentions_total": 379,
       "exact_matches": 3,
-      "en_consistent_hits": 377,
+      "en_consistent_hits": 379,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 374,
+      "id_consistent_hits": 376,
       "id_consistency_pct": 99.2,
       "sample_ids": [
         {
@@ -2202,12 +2202,12 @@
         "Terikat",
         "Ikat"
       ],
-      "mentions_total": 33,
+      "mentions_total": 34,
       "exact_matches": 0,
       "en_consistent_hits": 24,
-      "en_consistency_pct": 72.7,
+      "en_consistency_pct": 70.6,
       "id_consistent_hits": 21,
-      "id_consistency_pct": 63.6,
+      "id_consistency_pct": 61.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -2597,11 +2597,11 @@
         "Frith",
         "Fleece"
       ],
-      "mentions_total": 1052,
+      "mentions_total": 1053,
       "exact_matches": 1,
-      "en_consistent_hits": 1050,
+      "en_consistent_hits": 1051,
       "en_consistency_pct": 99.8,
-      "id_consistent_hits": 1045,
+      "id_consistent_hits": 1046,
       "id_consistency_pct": 99.3,
       "sample_ids": [
         {
@@ -2640,11 +2640,11 @@
         "Charlulu",
         "Charlu"
       ],
-      "mentions_total": 669,
+      "mentions_total": 670,
       "exact_matches": 1,
-      "en_consistent_hits": 581,
-      "en_consistency_pct": 86.8,
-      "id_consistent_hits": 646,
+      "en_consistent_hits": 582,
+      "en_consistency_pct": 86.9,
+      "id_consistent_hits": 647,
       "id_consistency_pct": 96.6,
       "sample_ids": [
         {
@@ -2763,11 +2763,11 @@
       "id_aliases": [
         "Abby"
       ],
-      "mentions_total": 499,
+      "mentions_total": 500,
       "exact_matches": 1,
-      "en_consistent_hits": 489,
+      "en_consistent_hits": 490,
       "en_consistency_pct": 98,
-      "id_consistent_hits": 496,
+      "id_consistent_hits": 497,
       "id_consistency_pct": 99.4,
       "sample_ids": [
         {
@@ -2886,11 +2886,11 @@
       "id_aliases": [
         "Symphoria"
       ],
-      "mentions_total": 332,
+      "mentions_total": 333,
       "exact_matches": 2,
-      "en_consistent_hits": 330,
+      "en_consistent_hits": 331,
       "en_consistency_pct": 99.4,
-      "id_consistent_hits": 328,
+      "id_consistent_hits": 329,
       "id_consistency_pct": 98.8,
       "sample_ids": [
         {
