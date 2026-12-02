@@ -1,4 +1,4 @@
-﻿name: Build & Release
+name: Build & Release
 
 on:
   push:
@@ -202,51 +202,51 @@ jobs:
           NOTES_FILE="$RUNNER_TEMP/release_notes.md"
           cat <<EOF > "$NOTES_FILE"
           > [!IMPORTANT]
-          > **Tested & Working In-Game (PC & Android) Â· Vibe-Coded Educational Project**
+          > **Tested & Working In-Game (PC & Android) · Vibe-Coded Educational Project**
           > - Confirmed **tested and working in-game** on both PC and Android clients (standalone APK & PC/ADB).
-          > - This is a **vibe-coded educational project** â€” use at your own risk and always rely on automatic backups & one-click **Rollback JP** if a future client update changes asset layouts.
+          > - This is a **vibe-coded educational project** — use at your own risk and always rely on automatic backups & one-click **Rollback JP** if a future client update changes asset layouts.
 
-          ## Ruza-Lang ${RELEASE_TAG} (EN / ID Â· PC + Standalone Android APK)
+          ## Ruza-Lang ${RELEASE_TAG} (EN / ID · PC + Standalone Android APK)
 
-          Educational bilingual localization & exact-size asset-repacking suite (**English** & **Bahasa Indonesia**) available for both **Windows PC** (\`RuzaLangPatcher.exe\`) and **Standalone Android** (\`RuzaLangPatcher.apk\` â€” **no PC & no root required**!).
+          Educational bilingual localization & exact-size asset-repacking suite (**English** & **Bahasa Indonesia**) available for both **Windows PC** (\`RuzaLangPatcher.exe\`) and **Standalone Android** (\`RuzaLangPatcher.apk\` — **no PC & no root required**!).
 
           ### Downloads
           | Platform | File | Size | Notes |
           | :--- | :--- | :---: | :--- |
           | **Windows PC (x64)** | \`RuzaLangPatcher.exe\` | ${EXE_MB} MB | PC Client + Android ADB patcher |
-          | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8â€“17 Â· No PC, No Root (Shizuku / SAF / Direct) |
+          | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
           ### Standalone Android APK Preview
           | Phone (Home) | Phone (Files & Sync) |
           | :---: | :---: |
           | ![Android APK Home](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/screenshot-apk-home.png?v=0911) | ![Android APK Files](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/screenshot-apk-files.png?v=0911) |
 
-          ### Dynamic Time-of-Day Launcher Sky (\`Auto Â· Morning Â· Day Â· Evening Â· Night\`)
+          ### Dynamic Time-of-Day Launcher Sky (\`Auto · Morning · Day · Evening · Night\`)
           ![Dynamic Time-of-Day Launcher Sky](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/launcher-sky-4x.jpg)
 
           ### Desktop Usage Walkthrough
           ![Ruza-Lang Usage Demo](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/usage.webp?v=0911)
 
-          ### In-Game Samples (\`EN\`) â€” Original Font vs. Compact Font (PC Only)
-          | Original Font (Default) | Compact Font (\`Barlow Semi Condensed\` Â· PC Only) |
+          ### In-Game Samples (\`EN\`) — Original Font vs. Compact Font (PC Only)
+          | Original Font (Default) | Compact Font (\`Barlow Semi Condensed\` · PC Only) |
           | :---: | :---: |
-          | ![Character Screen â€” Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-character.jpg) | ![Character Screen â€” Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-character-barlow.jpg) |
-          | ![Settings Menu â€” Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-en.jpg) | ![Settings Menu â€” Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-settings-barlow.jpg) |
-          | ![Star Journey Record â€” Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record â€” Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
+          | ![Character Screen — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-character.jpg) | ![Character Screen — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-character-barlow.jpg) |
+          | ![Settings Menu — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-en.jpg) | ![Settings Menu — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-settings-barlow.jpg) |
+          | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Highlights / Fitur Utama
-          - **NEW â€” Client Update \`r3330236\` Support & \`+148\` New Translations (\`EN\` & \`ID\` Â· \`v0.9.11\`):**
-            - Audited the \`r3330236\` client update (\`jyr8qxgmluy9lgtxnza8jw.r\` \`VStringPool\`, \`1,667,468\` entries; \`qdfevq5hs3qgubrgdwoyua.r\` \`Static UI KeyConfig\`, \`sub=83,011 B\`), translated all \`148\` newly added Japanese strings into English and Indonesian (\`Gear Dungeon\` / \`Commission\` domains, \`Gunblade Synergy\`, \`Mystic Paint\`, \`Favorability Support\`, \`Hunting Pass\`, *Abby's Dining Guide*, and quest/story lines â€” raising total coverage to **\`76,329\` \`VStringPool\`** / **\`79,935\` PC** / **\`79,464\` Android**), synced \`EXPECTED_RES_REVISION\` to **\`r3330236\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across Rust & Kotlin tests.
-          - **Clean Auto-Rollback JP Before Re-Patching (\`PC\`, \`Android ADB\`, & \`Android APK\` Â· \`v0.9.10\`):**
+          - **NEW — Client Update \`r3330236\` Support & \`+148\` New Translations (\`EN\` & \`ID\` · \`v0.9.11\`):**
+            - Audited the \`r3330236\` client update (\`jyr8qxgmluy9lgtxnza8jw.r\` \`VStringPool\`, \`1,667,468\` entries; \`qdfevq5hs3qgubrgdwoyua.r\` \`Static UI KeyConfig\`, \`sub=83,011 B\`), translated all \`148\` newly added Japanese strings into English and Indonesian (\`Gear Dungeon\` / \`Commission\` domains, \`Gunblade Synergy\`, \`Mystic Paint\`, \`Favorability Support\`, \`Hunting Pass\`, *Abby's Dining Guide*, and quest/story lines — raising total coverage to **\`76,329\` \`VStringPool\`** / **\`79,935\` PC** / **\`79,464\` Android**), synced \`EXPECTED_RES_REVISION\` to **\`r3330236\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across Rust & Kotlin tests.
+          - **Clean Auto-Rollback JP Before Re-Patching (\`PC\`, \`Android ADB\`, & \`Android APK\` · \`v0.9.10\`):**
             - Clicking **Install Patch** on an already-patched client automatically restores backed-up bundles (and PC Compact Font packages) to **Original JP** first before reinstalling cleanly, fixes Android/APK re-installs that previously skipped when already on the same language, and safely refreshes stale backups if a client update changed target sizes.
-          - **4 New Cached Announcements & Incremental News Backup Safeguard (\`EN\` & \`ID\` Â· \`v0.9.9\`):**
-            - Translated 4 newly posted announcements (\`20\` cached pages total: Nov 27â€“29 data update notes, appreciation & update status, and Profile Card suspension notice) and added incremental backup tracking so newly cached JP announcements are safely backed up alongside earlier entries.
-          - **Client Hotfix \`r3299062\` Verification & Sync (\`PC\` Â· \`v0.9.8\`):**
+          - **4 New Cached Announcements & Incremental News Backup Safeguard (\`EN\` & \`ID\` · \`v0.9.9\`):**
+            - Translated 4 newly posted announcements (\`20\` cached pages total: Nov 27–29 data update notes, appreciation & update status, and Profile Card suspension notice) and added incremental backup tracking so newly cached JP announcements are safely backed up alongside earlier entries.
+          - **Client Hotfix \`r3299062\` Verification & Sync (\`PC\` · \`v0.9.8\`):**
             - Audited the latest \`r3299062\` hotfix (\`2sgfgjqifruezn3teloqq.r\`, \`1,667,310\` \`VStringPool\` entries; +7 internal audio/UI-FX tail entries kept intact, \`76,181 / 76,181\` universal entries matched, zero new untranslated JP strings), synced \`EXPECTED_RES_REVISION\` to **\`r3299062\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across desktop & mobile engines.
-          - **Dynamic Time-of-Day Launcher Sky (\`PC\` & \`Android APK\` Â· \`v0.9.7\`):**
-            - Automatically switches between 4 pixel-aligned painted scenes matching your local system clock â€” **Morning** (\`05:00â€“10:59\`), **Day** (\`11:00â€“15:59\`), **Evening** (\`16:00â€“18:59\`), and **Night** (\`19:00â€“04:59\`) â€” with smooth \`0.75s\` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **\`Auto Â· Morning Â· Day Â· Evening Â· Night\`** selector inside **Files** to preview or lock any sky anytime.
-          - **Major \`EN\` & \`ID\` Terminology Standardization (\`1,200+\` Strings Cleaned Â· \`v0.9.6\`):**
-            - **Character Tabs & Core Progression (\`EN\` & \`ID\`):** Unified **\`Star Blessing\`**, **\`Equipment\`**, and **\`Attunement\`**, separated living Kibo **\`Mounts\`** (\`Tunggangan\`) from **\`Vehicles\`** (\`Kendaraan\`), unified all **9 Farm Professions** (\`Kindling\`, \`Crafting\`, \`Logging\`, \`Elemental\`, \`Farming\`, \`Watering\`, \`Mining\`, \`Caretaking\`, \`Forging\`), and added the interned **\`å…ƒç´ \`** (\`Elemental\` / \`Elemen\`) string via the **VStringPool Slack Allocator** (**\`76,181\` VStringPool** / **\`79,787\` PC** / **\`79,316\` Android**).
+          - **Dynamic Time-of-Day Launcher Sky (\`PC\` & \`Android APK\` · \`v0.9.7\`):**
+            - Automatically switches between 4 pixel-aligned painted scenes matching your local system clock — **Morning** (\`05:00–10:59\`), **Day** (\`11:00–15:59\`), **Evening** (\`16:00–18:59\`), and **Night** (\`19:00–04:59\`) — with smooth \`0.75s\` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **\`Auto · Morning · Day · Evening · Night\`** selector inside **Files** to preview or lock any sky anytime.
+          - **Major \`EN\` & \`ID\` Terminology Standardization (\`1,200+\` Strings Cleaned · \`v0.9.6\`):**
+            - **Character Tabs & Core Progression (\`EN\` & \`ID\`):** Unified **\`Star Blessing\`**, **\`Equipment\`**, and **\`Attunement\`**, separated living Kibo **\`Mounts\`** (\`Tunggangan\`) from **\`Vehicles\`** (\`Kendaraan\`), unified all **9 Farm Professions** (\`Kindling\`, \`Crafting\`, \`Logging\`, \`Elemental\`, \`Farming\`, \`Watering\`, \`Mining\`, \`Caretaking\`, \`Forging\`), and added the interned **\`元素\`** (\`Elemental\` / \`Elemen\`) string via the **VStringPool Slack Allocator** (**\`76,181\` VStringPool** / **\`79,787\` PC** / **\`79,316\` Android**).
             - **Hotfix \`r3283940\` Sync & Delta-Update Backup Safeguard (\`PC\`):** Synced expected resource revision to **\`r3283940\`** (\`l6id5lhgpsnucovamff5a.r\`) with automatic JP sub-bundle recovery when delta updates carry over a previously patched \`Static UI\` container.
           - **Dedicated Android Shizuku Navigation Menu & Live Status (\`v0.9.5\`):**
             - **Dedicated \`Shizuku\` Tab (Portrait & Landscape APK):** Added a direct \`Shizuku\` tab right in the mobile navigation bar with a live color-coded status dot (Green = Active & Connected, Amber = Needs Permission / Blocked, Red = Stopped / Not Installed), 1-tap **Open Shizuku** / **Authorize Shizuku** buttons, an in-app FAQ explaining that Shizuku only needs to stay running while patching, and automatic live refresh when returning from the Shizuku app.
@@ -256,27 +256,27 @@ jobs:
           - **Raw \`<size=...%>\` Tag Hotfix (\`v0.9.3\`):**
             - Removed all \`167\` injected percentage \`<size=NN%>\` tags across \`EN\` & \`ID\` (\`110\` in \`Static UI EN\`, \`40\` in \`Static UI ID\`, \`8\` in \`VStringPool EN\`, \`9\` in \`VStringPool ID\`) that could print literally on non-RichText buttons such as Gacha \`10x Observe\` / \`10x Observasi\`, and fixed the duplicated Indonesian label \`Pemeliharaan Pemeliharaan\`.
           - **Optional Compact PC UI Font (Barlow Semi Condensed) & Loading Tip Wrapping (\`v0.9.2\`):**
-            - **Optional Compact PC UI Font (\`Compact font (PC Only)\`):** Toggleable checkbox right above **Install Patch** on the Home screen! Replaces Latin UI glyphs across all active PC UI font assets with **Barlow Semi Condensed** (~15% narrower for cleaner button & menu fit) while preserving all original CJK glyphs (zero \`â–¡â–¡â–¡\` tofu), exact \`0 B\` file sizes, automatic original backups, and automatic revert when unchecked or on **Rollback JP**.
+            - **Optional Compact PC UI Font (\`Compact font (PC Only)\`):** Toggleable checkbox right above **Install Patch** on the Home screen! Replaces Latin UI glyphs across all active PC UI font assets with **Barlow Semi Condensed** (~15% narrower for cleaner button & menu fit) while preserving all original CJK glyphs (zero \`□□□\` tofu), exact \`0 B\` file sizes, automatic original backups, and automatic revert when unchecked or on **Rollback JP**.
             - **Wrapped Loading Screen Tips (\`EN\` & \`ID\`):** Wrapped all long single-line loading tips cleanly onto 2 centered lines (preventing horizontal off-screen clipping) and aligned terminology in \`1663607\` (\`Astral Insight\` / \`Star Journey Record\`).
           - **Gacha UI Fit Fixes & Android HyperOS Shizuku Improvements (\`v0.9.1\`):**
-            - **Clean Single-Line Gacha Buttons (\`EN\` & \`ID\`):** Fixed truncated/wrapped Gacha buttons â€” \`1x Observation\` â†’ \`1x Observe\`, \`10 Observations\` â†’ \`<size=88%>10x Observe</size>\` (plus fitted \`ID\` \`<size=82%>1x Observasi</size>\` / \`<size=76%>10x Observasi</size>\`), \`Startrail Exchange\` â†’ \`Exchange\` / \`Penukaran\`, and \`Observation Details\` â†’ \`Details\` / \`Detail\`.
+            - **Clean Single-Line Gacha Buttons (\`EN\` & \`ID\`):** Fixed truncated/wrapped Gacha buttons — \`1x Observation\` → \`1x Observe\`, \`10 Observations\` → \`<size=88%>10x Observe</size>\` (plus fitted \`ID\` \`<size=82%>1x Observasi</size>\` / \`<size=76%>10x Observasi</size>\`), \`Startrail Exchange\` → \`Exchange\` / \`Penukaran\`, and \`Observation Details\` → \`Details\` / \`Detail\`.
             - **Improved Android Shizuku Auto-Bind & Setup Guide:** Polls Shizuku \`UserService\` connection up to \`2s\` (fixes slow binds on Xiaomi/POCO HyperOS & ColorOS), auto-rescans when returning from the Shizuku app, logs actionable permission tips on bind timeout, and adds Xiaomi/POCO HyperOS & OPPO/Realme instructions right inside the in-app Setup Guide.
             - **Indonesian Documentation (\`README_ID.md\`):** Full Indonesian guide with top-of-page language switcher.
           - **Hotfix-Proof Universal Engine & Full \`r3273853\` / \`r3273851\` Support (\`v0.9.0\`):**
             - **Dynamic Bundle Auto-Discovery (\`PC\` & \`Android\`):** Automatically finds active \`VStringPool\` and \`Static UI KeyConfig\` \`.r\` bundles with zero hardcoded filenames or sub-bundle offsets across PC, Android ADB, Shizuku, SAF, and Direct Storage.
-            - **Universal Content-Hash Matching (\`RZV2\`):** Matches all **\`76,180\`** \`VStringPool\` strings by \`FNV-1a64\` content hash + byte length with dynamic contiguous span repacking â€” works seamlessly across \`r3219596\`, \`r3219598\`, \`r3273851\`, \`r3273853\`, and future resource hotfixes!
+            - **Universal Content-Hash Matching (\`RZV2\`):** Matches all **\`76,180\`** \`VStringPool\` strings by \`FNV-1a64\` content hash + byte length with dynamic contiguous span repacking — works seamlessly across \`r3219596\`, \`r3219598\`, \`r3273851\`, \`r3273853\`, and future resource hotfixes!
             - **Smart Hotfix Version Sync:** Eliminates false \`Client Version Mismatch\` popups on compatible resource hotfixes (\`r3273851\` / \`r3273853\`+) with per-bundle \`_ruza_state.json\` tracking (including \`Custom OK\` state for custom packs) and \`<bundle>.original\` backups.
-            - **+2,125 New Hotfix Strings (\`EN\` & \`ID\`):** Full translation of all \`2,125\` new \`r3273853\` strings (**\`79,786\` PC** / **\`79,315\` Android Â· \`99.4%\`**) + tightened Indonesian \`Static UI\` LZ4HC fit with verified free slack.
+            - **+2,125 New Hotfix Strings (\`EN\` & \`ID\`):** Full translation of all \`2,125\` new \`r3273853\` strings (**\`79,786\` PC** / **\`79,315\` Android · \`99.4%\`**) + tightened Indonesian \`Static UI\` LZ4HC fit with verified free slack.
           - **Live Process-Guard Button Locking (\`v0.8.1\`):**
             - Automatically disables **Install Patch**, **Translate News**, and **Rollback JP** (updating the CTA to **\`Close Game First\` / \`Tutup Game Dulu\`**) whenever the target game or launcher is detected running on **Windows PC**, **Android ADB**, or **Standalone Android APK**.
             - On **Windows PC**, buttons automatically re-enable within 2 seconds after closing the game; on **Android APK**, tapping the red running banner opens **App Info (Force Stop)** and returning to Ruza-Lang auto-rescans and unlocks immediately.
           - **Bring Your Own Language Pack (BYOL), Contributor Kit & Combat Terminology Fix (\`v0.8.0\`):**
-            - **Bring Your Own Language Pack (\`PC\`, \`Android ADB\`, & \`Standalone APK\`):** Load any custom \`.json\` language pack right inside **Files â†’ Custom Language Pack â†’ Load JSON** (with base inheritance \`en\`/\`id\`/\`jp\`, flat dictionary drop-in support, one-click starter template export on PC, and universal content-hash matching across PC & Android â€” 100% offline!).
+            - **Bring Your Own Language Pack (\`PC\`, \`Android ADB\`, & \`Standalone APK\`):** Load any custom \`.json\` language pack right inside **Files → Custom Language Pack → Load JSON** (with base inheritance \`en\`/\`id\`/\`jp\`, flat dictionary drop-in support, one-click starter template export on PC, and universal content-hash matching across PC & Android — 100% offline!).
             - **Community Language Contribution Kit:** Added [\`CONTRIBUTING.md\`](https://github.com/notnedar/ruza-lang/blob/main/CONTRIBUTING.md), starter template [\`patches/custom-pack-template.json\`](https://github.com/notnedar/ruza-lang/blob/main/patches/custom-pack-template.json), and zero-dependency validator CLI \`node tools/validate-pack.mjs <pack.json>\` (checks placeholders, rich-text tags, UI wrap risks, and UTF-8 byte budget).
             - **Combat Timing Terminology Pass (\`EN\` & \`ID\`):** Replaced all \`62 EN + 73 ID\` literal \`Just Block / Guard / Parry / Dodge / Evade\` entries with natural action-RPG timing terms (**\`Perfect Guard\`**, **\`Perfect Parry\`**, **\`Perfect Dodge\`**, **\`Parry Window / Celah Parry\`**, **\`Dodge Counter\`**, **\`Perfect Guard: Counter\`**) and fixed \`Guard\` (\`ID\` previously \`"Penjaga"\`).
           - **Contextual Localization, Official Glossary & UI Fit Overhaul (\`v0.7.1\`):**
-            - Repaired \`6\` off-by-one chunk shifts (\`424\` entries including the \`Equip\` button), aligned \`3,362\` official global terms & 9 elements, applied \`162\` anti-wrap UI overrides, fixed Android 15â€“17 Edge-to-Edge insets, added automatic **Download Shizuku** popup, and made the APK \`100%\` non-root.
-          - **Standalone Universal Android APK (\`RuzaLangPatcher.apk\`, \`v0.7.0\`):** Patch directly on your Android phone with **zero laptop, zero root, and zero APK re-signing** â€” responsive Portrait phone & Landscape tablet UI, **Shizuku** (Android 11â€“17 Wireless Debugging) + **SAF Folder Picker** + **Direct Storage**, **79,315 verified strings (\`99.4%\`)** + Cached News in ~3 seconds, automatic local backups, and one-click **Rollback JP**.
+            - Repaired \`6\` off-by-one chunk shifts (\`424\` entries including the \`Equip\` button), aligned \`3,362\` official global terms & 9 elements, applied \`162\` anti-wrap UI overrides, fixed Android 15–17 Edge-to-Edge insets, added automatic **Download Shizuku** popup, and made the APK \`100%\` non-root.
+          - **Standalone Universal Android APK (\`RuzaLangPatcher.apk\`, \`v0.7.0\`):** Patch directly on your Android phone with **zero laptop, zero root, and zero APK re-signing** — responsive Portrait phone & Landscape tablet UI, **Shizuku** (Android 11–17 Wireless Debugging) + **SAF Folder Picker** + **Direct Storage**, **79,315 verified strings (\`99.4%\`)** + Cached News in ~3 seconds, automatic local backups, and one-click **Rollback JP**.
           - **Desktop Launcher Platform Selector (\`PC\` | \`Android\`) & Built-In ADB Connect Guide (\`v0.6.1\`):** Switch between **PC Client** and **Android (ADB)** right from Home, with smart setup prompts, Wireless ADB (\`IP:Port\`), and a bilingual USB/Wi-Fi/Emulator ADB guide.
           - **Built-In SHA-256 Auto-Updater (\`v0.5.0\`):** Automatic update check on launch (plus manual **Check Updates** in **Files**), verified against official \`SHA256SUMS.txt\`.
           - **PC 4-Store Localization Pipeline (\`79,786\` strings):** \`VStringPool\` (\`76,180\`), \`Static UI KeyConfig\` (\`3,135\`), \`StaticPackage CSV\` (\`113\`), \`resources.assets\` (\`358\`) + **Translate News (\`EN\` / \`ID\`)**.
@@ -285,8 +285,8 @@ jobs:
           ### Verified GitHub Actions Builds, Security & Provenance
           Both binaries were compiled directly on GitHub's hosted runners (\`windows-latest\` & \`ubuntu-latest\`) from the public source tree in this commit, scanned with **ClamAV** (0 threats), and signed with **GitHub Build Provenance Attestation**:
           - **Workflow Run:** [View full build & ClamAV scan log](${RUN_URL})
-          - **Windows x64:** \`RuzaLangPatcher.exe\` (${EXE_MB} MB) â€” SHA-256: \`${EXE_SHA256}\` Â· [VirusTotal Report](https://www.virustotal.com/gui/file/${EXE_SHA256})
-          - **Android APK:** \`RuzaLangPatcher.apk\` (${APK_MB} MB) â€” SHA-256: \`${APK_SHA256}\` Â· [VirusTotal Report](https://www.virustotal.com/gui/file/${APK_SHA256})
+          - **Windows x64:** \`RuzaLangPatcher.exe\` (${EXE_MB} MB) — SHA-256: \`${EXE_SHA256}\` · [VirusTotal Report](https://www.virustotal.com/gui/file/${EXE_SHA256})
+          - **Android APK:** \`RuzaLangPatcher.apk\` (${APK_MB} MB) — SHA-256: \`${APK_SHA256}\` · [VirusTotal Report](https://www.virustotal.com/gui/file/${APK_SHA256})
           - **Verify build attestation locally:**
             \`\`\`bash
             gh attestation verify RuzaLangPatcher.exe --owner notnedar
@@ -307,7 +307,7 @@ jobs:
               release-dist/SHA256SUMS.txt \
               --clobber --repo "${{ github.repository }}"
             gh release edit "$RELEASE_TAG" \
-              --title "$RELEASE_TAG â€” Ruza-Lang Bilingual Patcher (PC + Android APK)" \
+              --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
               --notes-file "$NOTES_FILE" \
               --repo "${{ github.repository }}"
           else
@@ -315,7 +315,7 @@ jobs:
               release-dist/RuzaLangPatcher.exe \
               release-dist/RuzaLangPatcher.apk \
               release-dist/SHA256SUMS.txt \
-              --title "$RELEASE_TAG â€” Ruza-Lang Bilingual Patcher (PC + Android APK)" \
+              --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
               --notes-file "$NOTES_FILE" \
               --repo "${{ github.repository }}"
           fi
