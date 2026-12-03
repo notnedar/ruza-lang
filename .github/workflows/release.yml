@@ -216,7 +216,7 @@ jobs:
           | **Windows PC (x64)** | \`RuzaLangPatcher.exe\` | ${EXE_MB} MB | PC Client + Android ADB patcher |
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
-          ### Translated UI Images Showcase (\`Test Channel · EN & ID · 108 Textures across 24 PC Bundles\`)
+          ### Translated UI Images Showcase (\`Test Channel · EN & ID · 158 Textures across 26 PC Bundles\`)
           ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/sample-ui-images.jpg?v=010t7)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
@@ -246,7 +246,8 @@ jobs:
 
           ### Highlights / Fitur Utama
           - **TEST CHANNEL — Bilingual Translated UI Images (\`EN\` & \`ID\` on PC · \`v0.10.0-test.7\`):**
-            - Added full **Bahasa Indonesia (\`ID\`)** translated UI image pack (\`ui_images_id.bin.gz\`) alongside **English (\`EN\`)** (\`ui_images_en.bin.gz\`), covering all **\`108\` Japanese/Chinese UI banners, event logos, chapter headers, SpriteAtlas labels, Age Advisory badge & stamps** across **\`24\` PC bundles** (\`185\` sub-bundles / \`187\` texture slots, exact \`0 B\` delta repack with \`_ENPatchBackup\\*.original\` backups & clean **Rollback JP**).
+            - Added full **Bahasa Indonesia (\`ID\`)** translated UI image pack (\`ui_images_id.bin.gz\`) alongside **English (\`EN\`)** (\`ui_images_en.bin.gz\`) AND expanded coverage by **\`+50\` textures** to **\`158\` textures each** across **\`26\` PC bundles** (\`240\` sub-bundles / \`265\` texture slots, exact \`0 B\` delta repack with \`_ENPatchBackup\\*.original\` backups & clean **Rollback JP**).
+            - **New in \`v0.10.0-test.7\` (both \`EN\` & \`ID\`):** In-combat floating status text (\`DODGE/HINDAR\`..\`BLEED/BERDARAH\`), *War Songs of Elder Spirits* / *Nyanyian Perang Roh Tetua* (\`8131\`), *Bond Up!* / *Ikatan Naik!* (\`0101\` + \`Favorability\` atlas), *AZUR PROMILIA* login atlas logo (\`7098\`), curved World Difficulty badges (\`0368\`), Raising/Settlement vertical brush titles & \`0–5\` brush numerals, and animated event-intro FX tiles.
             - Checking **\`UI images · EN\`** / **\`Gambar UI · ID\`** automatically applies the texture pack matching your chosen patch language (\`EN\` or \`ID\`), and switching \`EN ↔ ID\` cleanly rolls back and re-applies the matching image language.
             - Experimental Test Channel release — **Main branch & Android stay untouched for UI images** (PC testers: enable in **Files → Update Channel → Test** or download \`RuzaLangPatcher.exe\` below).
           - **Client Update \`r3330236\` Support & \`+148\` New Translations (\`EN\` & \`ID\` · \`v0.9.11\`):**

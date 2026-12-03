@@ -18,9 +18,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## What's New in `v0.10.0-test.7` (Test Channel)
 
-- **Bilingual Translated UI Images (`UI images · EN` / `Gambar UI · ID` · PC Test Channel ONLY):** Added full **Bahasa Indonesia (`ID`)** translated UI image support (`ui_images_id.bin.gz`) matching every single one of the **`108` textures** across **`24` PC bundles** (`185` sub-bundles / `187` texture slots, exact `0 B` byte delta)!
+- **Bilingual Translated UI Images (`UI images · EN` / `Gambar UI · ID` · PC Test Channel ONLY):** Added full **Bahasa Indonesia (`ID`)** translated UI image support (`ui_images_id.bin.gz`) AND expanded both **`EN`** & **`ID`** packs by **`+50` textures (`158` textures each / `240` sub-bundles / `265` texture slots across `26` PC bundles, exact `0 B` byte delta)**!
   - **Automatic Language Matching:** Checking **`UI images · EN`** (or **`Gambar UI · ID`**) automatically installs the **English** or **Indonesian** texture pack matching your chosen patch language (or custom pack base language), with clean automatic JP rollback when switching `EN ↔ ID` or unchecking.
-  - **Official Indonesian Terminology Parity:** Event logos, chapter titles, SpriteAtlas labels, toast banners, and stamps follow the official in-game Indonesian localization (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, etc.).
+  - **Priority 1 & 2 Sweep (`+47` New Bilingual PNGs → `144` Source PNGs / `158` Packed Textures):** Added **in-combat floating status text** (`DODGE/HINDAR`, `TAUNT/PROVOKASI`, `INVINCIBLE/KEBAL`, `CD DOWN/CD SINGKAT`, `ARMOR`, `FROZEN/BEKU`, `IMMUNE/IMUN`, `POISON/RACUN`, `SHIELD/PERISAI`, `STUN`, `BIND/IKAT`, `HEAL/PULIH`, `BLEED/BERDARAH`), *War Songs of Elder Spirits* / *Nyanyian Perang Roh Tetua* (`8131`), *Bond Up!* / *Ikatan Naik!* (`0101` + `Favorability` atlas `0270`), *AZUR PROMILIA* login atlas logo (`7098`), curved World Difficulty badges (`0368`), gacha banner variant (`4290`), Raising/Settlement vertical brush titles & `0–5` brush day numerals (`2413–2425`, `8178–8187`, `7750`), and animated event-intro FX tiles (*Ashes of Evanescence*, *Origin Starlight*, *Gift of the Star Sea*).
+  - **Official Indonesian Terminology Parity:** Event logos, combat popups, chapter titles, SpriteAtlas labels, toast banners, and stamps follow the official in-game Indonesian localization (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Nyanyian Perang Roh Tetua*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, etc.).
 - **Previous Test Channel Milestone (`v0.10.0-test.6`):** Added `+13` new textures (*Ashes of Evanescence*, *Festival of Spirits*, *Peach Jade / Scented Breeze*, *Companion Quest: Dreams & Treasures*, *Origin / Starlight* layers, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `AGE ADVISORY`).
 
 ## What's New in `v0.9.11`
@@ -57,7 +58,7 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## Preview & Usage Demo
 
-### Translated UI Images Showcase (`Test Channel · 108 Textures across 24 PC Bundles`)
+### Translated UI Images Showcase (`Test Channel · EN & ID · 158 Textures across 26 PC Bundles`)
 
 ![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 

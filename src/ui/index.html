@@ -2089,7 +2089,7 @@
       fontTipHtml: '<li>Uses a cleaner, slightly slimmer font (<b>Barlow Semi Condensed</b>) so translated text fits menus and buttons better with less cut-off or awkward wrapping.</li><li><b>Optional &amp; PC only</b> — check or uncheck it, then click <b>Install Patch</b> to switch between Compact and Default anytime.</li><li><b>100% safe &amp; reversible</b> — Japanese text stays normal (no missing boxes), and <b>Rollback JP</b> automatically restores the original font.</li>',
       chkUiImagesLabel: 'UI images · EN',
       uiImgTipTitle: 'Translated UI Images (EN · PC Test)',
-      uiImgTipHtml: '<li>Replaces <b>108 Japanese UI banners, toasts, titles, chapter headers &amp; stamps</b> across 24 PC bundles with translated textures matching your chosen language (<b>EN</b> or <b>ID</b>).</li><li><b>Experimental Test Channel option</b> — check or uncheck, then click <b>Install Patch</b> to toggle anytime.</li><li><b>100% safe &amp; reversible</b> — exact 0-byte-delta repack with SHA-256 backups; <b>Rollback JP</b> restores all original JP textures cleanly.</li>',
+      uiImgTipHtml: '<li>Replaces <b>158 Japanese UI banners, combat status words, event logos, titles, chapter headers &amp; stamps</b> across 26 PC bundles with translated textures matching your chosen language (<b>EN</b> or <b>ID</b>).</li><li><b>Experimental Test Channel option</b> — check or uncheck, then click <b>Install Patch</b> to toggle anytime.</li><li><b>100% safe &amp; reversible</b> — exact 0-byte-delta repack with SHA-256 backups; <b>Rollback JP</b> restores all original JP textures cleanly.</li>',
       btnNews: 'Translate News (EN)',
       btnRollbackShort: 'Rollback JP',
       btnRollbackFull: 'Rollback Original JP',
@@ -2311,7 +2311,7 @@
       fontTipHtml: '<li>Memakai font yang lebih rapi dan sedikit lebih ramping (<b>Barlow Semi Condensed</b>) supaya teks terjemahan lebih pas di tombol dan menu tanpa gampang kepotong.</li><li><b>Opsional &amp; khusus PC</b> — cukup centang atau lepas centang, lalu klik <b>Pasang Patch</b> untuk mengaktifkan atau kembali ke font asli kapan saja.</li><li><b>100% aman</b> — huruf Jepang tetap tampil normal (tidak jadi kotak), dan tombol <b>Rollback JP</b> otomatis mengembalikan font bawaan.</li>',
       chkUiImagesLabel: 'Gambar UI · ID',
       uiImgTipTitle: 'Gambar UI Terjemahan (ID · Tes PC)',
-      uiImgTipHtml: '<li>Mengganti <b>108 banner, toast, judul event, logo chapter &amp; stempel UI Jepang</b> di 24 bundle PC dengan versi teks sesuai bahasa pilihanmu (<b>Bahasa Indonesia</b> / <b>EN</b>).</li><li><b>Fitur eksperimental Kanal Test</b> — centang/lepas centang lalu klik <b>Pasang Patch</b> untuk pasang atau lepas kapan saja.</li><li><b>100% aman &amp; bisa dibatalkan</b> — repack 0-byte delta dengan backup SHA-256; <b>Rollback JP</b> otomatis mengembalikan semua gambar asli JP.</li>',
+      uiImgTipHtml: '<li>Mengganti <b>158 banner, teks status combat, logo event, judul chapter &amp; stempel UI Jepang</b> di 26 bundle PC dengan versi teks sesuai bahasa pilihanmu (<b>Bahasa Indonesia</b> / <b>EN</b>).</li><li><b>Fitur eksperimental Kanal Test</b> — centang/lepas centang lalu klik <b>Pasang Patch</b> untuk pasang atau lepas kapan saja.</li><li><b>100% aman &amp; bisa dibatalkan</b> — repack 0-byte delta dengan backup SHA-256; <b>Rollback JP</b> otomatis mengembalikan semua gambar asli JP.</li>',
       heroCustomFmt: (p) => `Paket Kustom: ${p.name} (${p.code}) · ${fmt(p.total_count)} string`,
       btnNews: 'Translate News (ID)',
       btnRollbackShort: 'Rollback JP',
@@ -3343,7 +3343,7 @@
     addLog(
       'info',
       selectedUiImages
-        ? (selectedLang === 'id' ? 'Gambar UI Terjemahan (108 gambar · ID · Tes PC) dicentang. Klik Pasang Patch untuk menerapkan.' : 'Translated UI Images (108 textures · EN · PC Test) enabled. Click Install Patch to apply.')
+        ? (selectedLang === 'id' ? 'Gambar UI Terjemahan (158 gambar · ID · Tes PC) dicentang. Klik Pasang Patch untuk menerapkan.' : 'Translated UI Images (158 textures · EN · PC Test) enabled. Click Install Patch to apply.')
         : (selectedLang === 'id' ? 'Gambar UI Terjemahan dimatikan (kembali ke gambar JP). Klik Pasang Patch untuk menerapkan.' : 'Translated UI Images unchecked (original JP textures). Click Install Patch to apply.')
     );
   };

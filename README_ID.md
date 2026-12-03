@@ -18,9 +18,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Yang Baru di `v0.10.0-test.7` (Kanal Test)
 
-- **Gambar UI Terjemahan Bilingual (`UI images · EN` / `Gambar UI · ID` · Khusus PC Kanal Test):** Menambahkan dukungan penuh **Gambar UI Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) mencakup seluruh **`108` tekstur** di **`24` bundle PC** (`185` sub-bundle / `187` slot tekstur, ukuran identik `0 B` delta)!
+- **Gambar UI Terjemahan Bilingual (`UI images · EN` / `Gambar UI · ID` · Khusus PC Kanal Test):** Menambahkan dukungan penuh **Gambar UI Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) sekaligus memperluas paket **`EN` & `ID`** sebanyak **`+50` tekstur menjadi `158` tekstur masing-masing (`240` sub-bundle / `265` slot tekstur di `26` bundle PC, ukuran identik `0 B` delta)**!
   - **Otomatis Ikut Pilihan Bahasa:** Centang **`Gambar UI · ID`** (atau **`UI images · EN`**) otomatis memasang paket tekstur **Bahasa Indonesia** atau **Bahasa Inggris** sesuai bahasa patch yang dipilih (atau bahasa dasar paket kustom), lengkap dengan rollback JP otomatis yang bersih saat berganti `EN ↔ ID` atau melepas centang.
-  - **Selaras Istilah Resmi Bahasa Indonesia:** Logo event, judul chapter, label SpriteAtlas, banner toast, dan stempel mengikuti terjemahan resmi dalam game (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, dll.).
+  - **Tambahan Sapu Bersih Prioritas 1 & 2 (`+47` PNG Bilingual → `144` PNG Sumber / `158` Tekstur):** Menambahkan **teks status melayang saat combat** (`HINDAR`, `PROVOKASI`, `KEBAL`, `CD SINGKAT`, `ARMOR`, `BEKU`, `IMUN`, `RACUN`, `PERISAI`, `STUN`, `IKAT`, `PULIH`, `BERDARAH` + versi EN), *Nyanyian Perang Roh Tetua* (`8131`), *Ikatan Naik!* (`0101` + atlas `Favorability` `0270`), logo login *AZUR PROMILIA* (`7098`), badge melengkung *TINGKAT AKTIF* (`0368`), varian banner gacha (`4290`), judul vertikal kaligrafi & angka kuas `0–5` mode Raising (`2413–2425`, `8178–8187`, `7750`), serta seluruh potongan animasi intro event (*Mengejar Senja*, *Cahaya Bintang Primordial*, *Hadiah Lautan Bintang*).
+  - **Selaras Istilah Resmi Bahasa Indonesia:** Logo event, popup combat, judul chapter, label SpriteAtlas, banner toast, dan stempel mengikuti terjemahan resmi dalam game (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Nyanyian Perang Roh Tetua*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, dll.).
 - **Milestone Kanal Test Sebelumnya (`v0.10.0-test.6`):** Tambahan `+13` tekstur (*Ashes of Evanescence*, *Festival of Spirits*, *Peach Jade / Scented Breeze*, *Companion Quest: Dreams & Treasures*, layer *Origin / Starlight*, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `AGE ADVISORY`).
 
 ## Yang Baru di `v0.9.11`
@@ -57,7 +58,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`Kanal Test · 108 Tekstur di 24 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`Kanal Test · EN & ID · 158 Tekstur di 26 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 

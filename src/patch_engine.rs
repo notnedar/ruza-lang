@@ -116,6 +116,8 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\riqwekzkz06afdubftzd2w.r", "riqwekzkz06afdubftzd2w.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\qhgy5jfbttg3g2kcw3jq.r", "qhgy5jfbttg3g2kcw3jq.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\ajv5ofdivfqxtqddovbw.r", "ajv5ofdivfqxtqddovbw.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\hl6fvlixb4lhqhh81icn0q.r", "hl6fvlixb4lhqhh81icn0q.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\hqqoy0ojvzpggukcf5m85w.r", "hqqoy0ojvzpggukcf5m85w.r"),
 ];
 
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
@@ -5467,7 +5469,7 @@ mod tests {
         let bak_dir = game_dir.join("_ENPatchBackup");
         for lang in [PatchLang::En, PatchLang::Id] {
             let pack = load_rzimg_pack(lang).unwrap();
-            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 108);
+            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 158);
             if !game_dir.is_dir() {
                 continue;
             }
@@ -5490,8 +5492,9 @@ mod tests {
                 total_texs += tex_cnt;
                 println!("UI_IMG_OK [{}] {} subs={} texs={} sha={}", lang.short_code(), fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
             }
-            assert_eq!(total_subs, 185);
-            assert_eq!(total_texs, 187);
+            println!("UI_IMG_TOTAL [{}] subs={} texs={}", lang.short_code(), total_subs, total_texs);
+            assert_eq!(total_subs, 240);
+            assert_eq!(total_texs, 265);
         }
     }
 }
