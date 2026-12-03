@@ -27,6 +27,7 @@ const EMBED_NEWS_ID_GZ: &[u8] = include_bytes!("../resources/news_id.bin.gz");
 const EMBED_FONT_BARLOW_MED_GZ: &[u8] = include_bytes!("../resources/font_barlow_med.ttf.gz");
 const EMBED_FONT_BARLOW_SEMI_GZ: &[u8] = include_bytes!("../resources/font_barlow_semi.ttf.gz");
 const EMBED_UI_IMAGES_EN_GZ: &[u8] = include_bytes!("../resources/ui_images_en.bin.gz");
+const EMBED_UI_IMAGES_ID_GZ: &[u8] = include_bytes!("../resources/ui_images_id.bin.gz");
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum FontMode {
@@ -1946,12 +1947,26 @@ where
     }
 
     if ui_images {
+        let img_lang = match custom {
+            Some(c) if c.base.as_str() == "id" => PatchLang::Id,
+            Some(_) => PatchLang::En,
+            None => lang,
+        };
+        let img_code = img_lang.short_code();
         log(
-            "=== [UI Images · PC Test] Applying Translated UI Images across 6 Bundle Containers ===",
+            &format!(
+                "=== [UI Images · {} · PC Test] Applying Translated UI Images across {} Bundle Containers ===",
+                img_code,
+                PC_UI_IMAGE_SPECS.len()
+            ),
             LogLevel::Info,
         );
-        on_progress(rewritten, TOTAL_STRINGS, "Applying Translated UI Images (PC Test)...");
-        apply_pc_ui_images(game_dir, &bak_dir, &mut state_file, &mut log)?;
+        on_progress(
+            rewritten,
+            TOTAL_STRINGS,
+            &format!("Applying Translated UI Images ({} · PC Test)...", img_code),
+        );
+        apply_pc_ui_images(game_dir, &bak_dir, img_lang, &mut state_file, &mut log)?;
         state_file.ui_images_mode = true;
         save_patch_state(&bak_dir, &state_file);
     } else {
@@ -3711,8 +3726,11 @@ struct TexStreamInfo {
     stream_size: usize,
 }
 
-fn load_rzimg_pack() -> Result<HashMap<String, Vec<UiImageEntry>>, String> {
-    let raw = gunzip(EMBED_UI_IMAGES_EN_GZ)?;
+fn load_rzimg_pack(lang: PatchLang) -> Result<HashMap<String, Vec<UiImageEntry>>, String> {
+    let raw = gunzip(match lang {
+        PatchLang::Id => EMBED_UI_IMAGES_ID_GZ,
+        PatchLang::En => EMBED_UI_IMAGES_EN_GZ,
+    })?;
     if raw.len() < 10 || &raw[0..6] != b"RZIMG2" {
         return Err("Corrupt RZIMG2 UI image payload header".into());
     }
@@ -4022,13 +4040,18 @@ fn patch_bundle_ui_images_bytes(
 fn apply_pc_ui_images<L>(
     game_dir: &Path,
     bak_dir: &Path,
+    lang: PatchLang,
     state_file: &mut PatchStateFile,
     log: &mut L,
 ) -> Result<(), String>
 where
     L: FnMut(&str, LogLevel),
 {
-    let pack = load_rzimg_pack()?;
+    let pack = load_rzimg_pack(lang)?;
+    let target_img_lang = match lang {
+        PatchLang::Id => "ui_images_id",
+        PatchLang::En => "ui_images_en",
+    };
     let mut new_states = Vec::with_capacity(PC_UI_IMAGE_SPECS.len());
     let mut total_subs = 0usize;
     let mut total_texs = 0usize;
@@ -4048,9 +4071,12 @@ where
             .unwrap_or_default();
         let orig_sha = ensure_backup_v2(&target, &bak, fname, &prev_state, &[], &[], log)?;
         let cur_sha = sha256_file(&target)?;
-        if !prev_state.patched_sha.is_empty() && cur_sha.eq_ignore_ascii_case(&prev_state.patched_sha) {
+        if prev_state.lang == target_img_lang
+            && !prev_state.patched_sha.is_empty()
+            && cur_sha.eq_ignore_ascii_case(&prev_state.patched_sha)
+        {
             new_states.push(prev_state);
-            log(&format!("  [IMG OK] {} already matches UI Image pack.", fname), LogLevel::Ok);
+            log(&format!("  [IMG OK] {} already matches {} pack.", fname, target_img_lang), LogLevel::Ok);
             continue;
         }
         let cur_buf = fs::read(&target).map_err(|e| format!("Read UI image target {} failed: {}", fname, e))?;
@@ -4063,7 +4089,7 @@ where
         new_states.push(BundlePatchState {
             file_name: fname.to_string(),
             sub_offset: 0,
-            lang: "ui_images_en".into(),
+            lang: target_img_lang.into(),
             custom_code: rel_path.to_string(),
             orig_sha: if orig_sha.is_empty() { prev_state.orig_sha } else { orig_sha },
             patched_sha: post_sha.clone(),
@@ -4073,8 +4099,9 @@ where
         total_texs += tex_cnt;
         log(
             &format!(
-                "  [IMG OK] {} — {} textures across {} sub-bundles (0B delta, SHA256={}...)",
+                "  [IMG OK] {} ({}) — {} textures across {} sub-bundles (0B delta, SHA256={}...)",
                 fname,
+                lang.short_code(),
                 tex_cnt,
                 sub_cnt,
                 &post_sha[..12]
@@ -4085,7 +4112,8 @@ where
     state_file.ui_image_bundles = new_states;
     log(
         &format!(
-            "  Translated UI Images (PC Test) active across {} bundle container(s) ({} textures / {} sub-bundles updated).",
+            "  Translated UI Images ({} · PC Test) active across {} bundle container(s) ({} textures / {} sub-bundles updated).",
+            lang.short_code(),
             state_file.ui_image_bundles.len(),
             total_texs,
             total_subs
@@ -5435,33 +5463,35 @@ mod tests {
 
     #[test]
     fn verify_ui_images_repack_all_6_bundles() {
-        let pack = load_rzimg_pack().unwrap();
-        assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 108);
         let game_dir = Path::new(r"E:\Program Files (x86)\YostarGames\AZUPRO_JP");
-        if !game_dir.is_dir() {
-            return;
-        }
         let bak_dir = game_dir.join("_ENPatchBackup");
-        let mut total_subs = 0usize;
-        let mut total_texs = 0usize;
-        for &(rel_path, fname) in PC_UI_IMAGE_SPECS {
-            let bak = bak_dir.join(format!("{}.original", fname));
-            let live = game_dir.join(rel_path);
-            let src = if bak.is_file() {
-                bak
-            } else if live.is_file() {
-                live
-            } else {
+        for lang in [PatchLang::En, PatchLang::Id] {
+            let pack = load_rzimg_pack(lang).unwrap();
+            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 108);
+            if !game_dir.is_dir() {
                 continue;
-            };
-            let orig_buf = fs::read(&src).unwrap();
-            let (out_buf, sub_cnt, tex_cnt) = patch_bundle_ui_images_bytes(&orig_buf, &pack).unwrap();
-            assert_eq!(out_buf.len(), orig_buf.len());
-            total_subs += sub_cnt;
-            total_texs += tex_cnt;
-            println!("UI_IMG_OK {} subs={} texs={} sha={}", fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
+            }
+            let mut total_subs = 0usize;
+            let mut total_texs = 0usize;
+            for &(rel_path, fname) in PC_UI_IMAGE_SPECS {
+                let bak = bak_dir.join(format!("{}.original", fname));
+                let live = game_dir.join(rel_path);
+                let src = if bak.is_file() {
+                    bak
+                } else if live.is_file() {
+                    live
+                } else {
+                    continue;
+                };
+                let orig_buf = fs::read(&src).unwrap();
+                let (out_buf, sub_cnt, tex_cnt) = patch_bundle_ui_images_bytes(&orig_buf, &pack).unwrap();
+                assert_eq!(out_buf.len(), orig_buf.len());
+                total_subs += sub_cnt;
+                total_texs += tex_cnt;
+                println!("UI_IMG_OK [{}] {} subs={} texs={} sha={}", lang.short_code(), fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
+            }
+            assert_eq!(total_subs, 185);
+            assert_eq!(total_texs, 187);
         }
-        assert_eq!(total_subs, 185);
-        assert_eq!(total_texs, 187);
     }
 }

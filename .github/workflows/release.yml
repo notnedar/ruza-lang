@@ -216,26 +216,26 @@ jobs:
           | **Windows PC (x64)** | \`RuzaLangPatcher.exe\` | ${EXE_MB} MB | PC Client + Android ADB patcher |
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
-          ### Translated UI Images Showcase (\`Test Channel · 108 Textures across 24 PC Bundles\`)
-          ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/sample-ui-images.jpg?v=010t6)
+          ### Translated UI Images Showcase (\`Test Channel · EN & ID · 108 Textures across 24 PC Bundles\`)
+          ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/sample-ui-images.jpg?v=010t7)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
           | Phone (Home) | Phone (Files & Sync) |
           | :---: | :---: |
           | ![Android APK Home](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-apk-home.png?v=010t6) | ![Android APK Files](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-apk-files.png?v=010t6) |
 
-          ### Desktop Test Channel Preview (\`UI images · EN\`)
+          ### Desktop Test Channel Preview (\`UI images · EN\` / \`Gambar UI · ID\`)
           | English (\`EN\`) | Bahasa Indonesia (\`ID\`) |
           | :---: | :---: |
-          | ![English Test UI](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-en.png?v=010t6) | ![Indonesian Test UI](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-id.png?v=010t6) |
+          | ![English Test UI](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-en.png?v=010t7) | ![Indonesian Test UI](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-id.png?v=010t7) |
 
-          ![Android ADB Tab](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-android.png?v=010t6)
+          ![Android ADB Tab](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/screenshot-android.png?v=010t7)
 
           ### Dynamic Time-of-Day Launcher Sky (\`Auto · Morning · Day · Evening · Night\`)
           ![Dynamic Time-of-Day Launcher Sky](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/launcher-sky-4x.jpg?v=010t6)
 
           ### Desktop Usage Walkthrough
-          ![Ruza-Lang Usage Demo](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/usage.webp?v=010t6)
+          ![Ruza-Lang Usage Demo](https://raw.githubusercontent.com/notnedar/ruza-lang/test/docs/usage.webp?v=010t7)
 
           ### In-Game Samples (\`EN\`) — Original Font vs. Compact Font (PC Only)
           | Original Font (Default) | Compact Font (\`Barlow Semi Condensed\` · PC Only) |
@@ -245,9 +245,9 @@ jobs:
           | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Highlights / Fitur Utama
-          - **TEST CHANNEL — Translated UI Images (\`EN\` on PC · \`v0.10.0-test.6\`):**
-            - Added opt-in **\`UI images · EN\`** checkbox right below **\`Compact font (PC Only)\`** replacing **\`108\` Japanese/Chinese UI banners, event logos, chapter headers, SpriteAtlas labels, Age Advisory badge & stamps** across **\`24\` PC bundles** (\`185\` sub-bundles / \`187\` texture slots, exact \`0 B\` delta repack with \`_ENPatchBackup\\*.original\` backups & clean **Rollback JP**).
-            - **\`v0.10.0-test.6\` additions (\`13\` new PNGs):** *Ashes of Evanescence* (\`0083\`, \`0091\`), *Festival of Spirits* (\`8184\`), *Peach Jade / Scented Breeze* (\`0878\`, \`0875\`), *Companion Quest: Dreams & Treasures* (\`1540\`), *Origin / Starlight* layers (\`8135\`, \`8136\`), \`PetEvo\` (\`Skill Change!\`, \`Skill Evolution!\`, \`Score\`), \`PlayerCardPage\` (\`Show Character\`, \`Show Kibo\`), \`EntrustTask\` (\`Commission Done\`), \`HomeDormitory\` (\`Exclusive\`), and \`AGE ADVISORY\` (\`5398\`).
+          - **TEST CHANNEL — Bilingual Translated UI Images (\`EN\` & \`ID\` on PC · \`v0.10.0-test.7\`):**
+            - Added full **Bahasa Indonesia (\`ID\`)** translated UI image pack (\`ui_images_id.bin.gz\`) alongside **English (\`EN\`)** (\`ui_images_en.bin.gz\`), covering all **\`108\` Japanese/Chinese UI banners, event logos, chapter headers, SpriteAtlas labels, Age Advisory badge & stamps** across **\`24\` PC bundles** (\`185\` sub-bundles / \`187\` texture slots, exact \`0 B\` delta repack with \`_ENPatchBackup\\*.original\` backups & clean **Rollback JP**).
+            - Checking **\`UI images · EN\`** / **\`Gambar UI · ID\`** automatically applies the texture pack matching your chosen patch language (\`EN\` or \`ID\`), and switching \`EN ↔ ID\` cleanly rolls back and re-applies the matching image language.
             - Experimental Test Channel release — **Main branch & Android stay untouched for UI images** (PC testers: enable in **Files → Update Channel → Test** or download \`RuzaLangPatcher.exe\` below).
           - **Client Update \`r3330236\` Support & \`+148\` New Translations (\`EN\` & \`ID\` · \`v0.9.11\`):**
             - Audited the \`r3330236\` client update (\`jyr8qxgmluy9lgtxnza8jw.r\` \`VStringPool\`, \`1,667,468\` entries; \`qdfevq5hs3qgubrgdwoyua.r\` \`Static UI KeyConfig\`, \`sub=83,011 B\`), translated all \`148\` newly added Japanese strings into English and Indonesian (\`Gear Dungeon\` / \`Commission\` domains, \`Gunblade Synergy\`, \`Mystic Paint\`, \`Favorability Support\`, \`Hunting Pass\`, *Abby's Dining Guide*, and quest/story lines — raising total coverage to **\`76,329\` \`VStringPool\`** / **\`79,935\` PC** / **\`79,464\` Android**), synced \`EXPECTED_RES_REVISION\` to **\`r3330236\`**, and verified bit-identical \`EN\`/\`ID\` SHA-256 parity across Rust & Kotlin tests.

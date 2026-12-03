@@ -1,6 +1,6 @@
 [package]
 name = "ruza-lang"
-version = "0.10.0-test.6"
+version = "0.10.0-test.7"
 edition = "2021"
 
 [[bin]]

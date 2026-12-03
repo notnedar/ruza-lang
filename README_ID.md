@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.0-test.6` — Kanal Test)
+# Ruza-Lang (`v0.10.0-test.7` — Kanal Test)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,10 +16,12 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.0-test.6` (Kanal Test)
+## Yang Baru di `v0.10.0-test.7` (Kanal Test)
 
-- **Fitur Eksperimental Gambar UI Terjemahan (`UI images · EN` · Khusus PC Kanal Test):** Checkbox opsional tepat di atas **Pasang Patch** yang mengganti **`108` banner, logo event, header chapter, teks SpriteAtlas, badge Age Advisory & stempel UI Jepang/Mandarin** di **`24` bundle PC** (`185` sub-bundle / `187` slot tekstur, ukuran identik `0 B` delta, lengkap dengan backup otomatis `_ENPatchBackup\*.original` & **Rollback JP**).
-- **Tambahan `v0.10.0-test.6` (`+13` Tekstur Baru):** *Ashes of Evanescence* (`0083`, `0091`), *Festival of Spirits* (`8184`), *Peach Jade / Scented Breeze* (`0878`, `0875`), *Companion Quest: Dreams & Treasures* (`1540`), layer *Origin / Starlight* (`8135`, `8136`), `PetEvo` (`Skill Change!`, `Skill Evolution!`, `Score`), `PlayerCardPage` (`Show Character`, `Show Kibo`), `EntrustTask` (`Commission Done`), `HomeDormitory` (`Exclusive`), serta `AGE ADVISORY` (`5398`).
+- **Gambar UI Terjemahan Bilingual (`UI images · EN` / `Gambar UI · ID` · Khusus PC Kanal Test):** Menambahkan dukungan penuh **Gambar UI Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) mencakup seluruh **`108` tekstur** di **`24` bundle PC** (`185` sub-bundle / `187` slot tekstur, ukuran identik `0 B` delta)!
+  - **Otomatis Ikut Pilihan Bahasa:** Centang **`Gambar UI · ID`** (atau **`UI images · EN`**) otomatis memasang paket tekstur **Bahasa Indonesia** atau **Bahasa Inggris** sesuai bahasa patch yang dipilih (atau bahasa dasar paket kustom), lengkap dengan rollback JP otomatis yang bersih saat berganti `EN ↔ ID` atau melepas centang.
+  - **Selaras Istilah Resmi Bahasa Indonesia:** Logo event, judul chapter, label SpriteAtlas, banner toast, dan stempel mengikuti terjemahan resmi dalam game (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, dll.).
+- **Milestone Kanal Test Sebelumnya (`v0.10.0-test.6`):** Tambahan `+13` tekstur (*Ashes of Evanescence*, *Festival of Spirits*, *Peach Jade / Scented Breeze*, *Companion Quest: Dreams & Treasures*, layer *Origin / Starlight*, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `AGE ADVISORY`).
 
 ## Yang Baru di `v0.9.11`
 

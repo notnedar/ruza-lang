@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ruza-Lang Patcher v0.10.0-test.6 — Test Channel (EN / ID + Custom Packs)</title>
+<title>Ruza-Lang Patcher v0.10.0-test.7 — Test Channel (EN / ID + Custom Packs)</title>
 <style>
   :root {
     --rail-w: 68px;
@@ -1492,14 +1492,14 @@
 <div class="shell">
   <!-- LEFT SLIM LAUNCHER RAIL -->
   <aside class="rail">
-    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.10.0-test.6">
+    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.10.0-test.7">
       <div class="mark-box">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
           <path d="M6.5 4.5H13.8C16.4 4.5 18 6 18 8.3C18 10.3 16.7 11.7 14.5 12L18.5 19.5H15.4L11.8 12.4H9V19.5H6.5V4.5ZM9 6.8V10.3H13.4C14.7 10.3 15.5 9.6 15.5 8.5C15.5 7.4 14.7 6.8 13.4 6.8H9Z" fill="#f3eee2"/>
           <path d="M16.5 4.5L19.5 4.5L19.5 7.5" stroke="#e8d2a0" stroke-width="1.3"/>
         </svg>
       </div>
-      <span class="rail-ver">0.10t6</span>
+      <span class="rail-ver">0.10t7</span>
     </div>
 
     <nav class="rail-nav">
@@ -2088,8 +2088,8 @@
       fontTipTitle: 'What is Compact Font?',
       fontTipHtml: '<li>Uses a cleaner, slightly slimmer font (<b>Barlow Semi Condensed</b>) so translated text fits menus and buttons better with less cut-off or awkward wrapping.</li><li><b>Optional &amp; PC only</b> — check or uncheck it, then click <b>Install Patch</b> to switch between Compact and Default anytime.</li><li><b>100% safe &amp; reversible</b> — Japanese text stays normal (no missing boxes), and <b>Rollback JP</b> automatically restores the original font.</li>',
       chkUiImagesLabel: 'UI images · EN',
-      uiImgTipTitle: 'Translated UI Images (PC Test)',
-      uiImgTipHtml: '<li>Replaces <b>108 Japanese UI banners, toasts, titles, chapter headers &amp; stamps</b> across 24 PC bundles with English-translated textures.</li><li><b>Experimental Test Channel option</b> — check or uncheck, then click <b>Install Patch</b> to toggle anytime.</li><li><b>100% safe &amp; reversible</b> — exact 0-byte-delta repack with SHA-256 backups; <b>Rollback JP</b> restores all original JP textures cleanly.</li>',
+      uiImgTipTitle: 'Translated UI Images (EN · PC Test)',
+      uiImgTipHtml: '<li>Replaces <b>108 Japanese UI banners, toasts, titles, chapter headers &amp; stamps</b> across 24 PC bundles with translated textures matching your chosen language (<b>EN</b> or <b>ID</b>).</li><li><b>Experimental Test Channel option</b> — check or uncheck, then click <b>Install Patch</b> to toggle anytime.</li><li><b>100% safe &amp; reversible</b> — exact 0-byte-delta repack with SHA-256 backups; <b>Rollback JP</b> restores all original JP textures cleanly.</li>',
       btnNews: 'Translate News (EN)',
       btnRollbackShort: 'Rollback JP',
       btnRollbackFull: 'Rollback Original JP',
@@ -2309,9 +2309,9 @@
       chkBarlowLabel: 'Compact font (PC Only)',
       fontTipTitle: 'Apa itu Compact Font?',
       fontTipHtml: '<li>Memakai font yang lebih rapi dan sedikit lebih ramping (<b>Barlow Semi Condensed</b>) supaya teks terjemahan lebih pas di tombol dan menu tanpa gampang kepotong.</li><li><b>Opsional &amp; khusus PC</b> — cukup centang atau lepas centang, lalu klik <b>Pasang Patch</b> untuk mengaktifkan atau kembali ke font asli kapan saja.</li><li><b>100% aman</b> — huruf Jepang tetap tampil normal (tidak jadi kotak), dan tombol <b>Rollback JP</b> otomatis mengembalikan font bawaan.</li>',
-      chkUiImagesLabel: 'UI images · EN',
-      uiImgTipTitle: 'Gambar UI Terjemahan (Tes PC)',
-      uiImgTipHtml: '<li>Mengganti <b>108 banner, toast, judul event, logo chapter &amp; stempel UI Jepang</b> di 24 bundle PC dengan versi teks bahasa Inggris.</li><li><b>Fitur eksperimental Kanal Test</b> — centang/lepas centang lalu klik <b>Pasang Patch</b> untuk pasang atau lepas kapan saja.</li><li><b>100% aman &amp; bisa dibatalkan</b> — repack 0-byte delta dengan backup SHA-256; <b>Rollback JP</b> otomatis mengembalikan semua gambar asli JP.</li>',
+      chkUiImagesLabel: 'Gambar UI · ID',
+      uiImgTipTitle: 'Gambar UI Terjemahan (ID · Tes PC)',
+      uiImgTipHtml: '<li>Mengganti <b>108 banner, toast, judul event, logo chapter &amp; stempel UI Jepang</b> di 24 bundle PC dengan versi teks sesuai bahasa pilihanmu (<b>Bahasa Indonesia</b> / <b>EN</b>).</li><li><b>Fitur eksperimental Kanal Test</b> — centang/lepas centang lalu klik <b>Pasang Patch</b> untuk pasang atau lepas kapan saja.</li><li><b>100% aman &amp; bisa dibatalkan</b> — repack 0-byte delta dengan backup SHA-256; <b>Rollback JP</b> otomatis mengembalikan semua gambar asli JP.</li>',
       heroCustomFmt: (p) => `Paket Kustom: ${p.name} (${p.code}) · ${fmt(p.total_count)} string`,
       btnNews: 'Translate News (ID)',
       btnRollbackShort: 'Rollback JP',
@@ -3343,7 +3343,7 @@
     addLog(
       'info',
       selectedUiImages
-        ? (selectedLang === 'id' ? 'Gambar UI Terjemahan (108 gambar · Tes PC) dicentang. Klik Pasang Patch untuk menerapkan.' : 'Translated UI Images (108 textures · PC Test) enabled. Click Install Patch to apply.')
+        ? (selectedLang === 'id' ? 'Gambar UI Terjemahan (108 gambar · ID · Tes PC) dicentang. Klik Pasang Patch untuk menerapkan.' : 'Translated UI Images (108 textures · EN · PC Test) enabled. Click Install Patch to apply.')
         : (selectedLang === 'id' ? 'Gambar UI Terjemahan dimatikan (kembali ke gambar JP). Klik Pasang Patch untuk menerapkan.' : 'Translated UI Images unchecked (original JP textures). Click Install Patch to apply.')
     );
   };

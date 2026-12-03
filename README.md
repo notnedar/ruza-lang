@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.0-test.6` — Test Channel)
+# Ruza-Lang (`v0.10.0-test.7` — Test Channel)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,10 +16,12 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.0-test.6` (Test Channel)
+## What's New in `v0.10.0-test.7` (Test Channel)
 
-- **Experimental Translated UI Images (`UI images · EN` · PC Test Channel ONLY):** Opt-in checkbox directly above **Install Patch** that replaces **`108` Japanese/Chinese UI banners, event logos, chapter headers, SpriteAtlas labels, Age Advisory badge & stamps** across **`24` PC bundles** (`185` sub-bundles / `187` texture slots, exact `0 B` byte size, automatic `_ENPatchBackup\*.original` backups & full **Rollback JP** support).
-- **`v0.10.0-test.6` Highlights (`+13` New Textures):** *Ashes of Evanescence* (`0083`, `0091`), *Festival of Spirits* (`8184`), *Peach Jade / Scented Breeze* (`0878`, `0875`), *Companion Quest: Dreams & Treasures* (`1540`), *Origin / Starlight* layers (`8135`, `8136`), `PetEvo` (`Skill Change!`, `Skill Evolution!`, `Score`), `PlayerCardPage` (`Show Character`, `Show Kibo`), `EntrustTask` (`Commission Done`), `HomeDormitory` (`Exclusive`), and `AGE ADVISORY` (`5398`).
+- **Bilingual Translated UI Images (`UI images · EN` / `Gambar UI · ID` · PC Test Channel ONLY):** Added full **Bahasa Indonesia (`ID`)** translated UI image support (`ui_images_id.bin.gz`) matching every single one of the **`108` textures** across **`24` PC bundles** (`185` sub-bundles / `187` texture slots, exact `0 B` byte delta)!
+  - **Automatic Language Matching:** Checking **`UI images · EN`** (or **`Gambar UI · ID`**) automatically installs the **English** or **Indonesian** texture pack matching your chosen patch language (or custom pack base language), with clean automatic JP rollback when switching `EN ↔ ID` or unchecking.
+  - **Official Indonesian Terminology Parity:** Event logos, chapter titles, SpriteAtlas labels, toast banners, and stamps follow the official in-game Indonesian localization (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, etc.).
+- **Previous Test Channel Milestone (`v0.10.0-test.6`):** Added `+13` new textures (*Ashes of Evanescence*, *Festival of Spirits*, *Peach Jade / Scented Breeze*, *Companion Quest: Dreams & Treasures*, *Origin / Starlight* layers, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `AGE ADVISORY`).
 
 ## What's New in `v0.9.11`
 
