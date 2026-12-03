@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.11`)
+# Ruza-Lang (`v0.10.0`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -15,6 +15,14 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 > **Download binary resmi siap pakai:** ambil **`RuzaLangPatcher.exe`** (Windows PC) atau **`RuzaLangPatcher.apk`** (Android Standalone — 100% tanpa PC & tanpa root!) di halaman [Releases](https://github.com/notnedar/ruza-lang/releases).
 
 ---
+
+## Yang Baru di `v0.10.0`
+
+- **Gambar UI Terjemahan Bilingual (`UI images · EN` / `Gambar UI · ID` · Opsional Khusus PC):** Resmi lulus dari Kanal Test ke rilis Stable! Mengganti **`158` tekstur UI Jepang** masing-masing untuk **Bahasa Inggris (`EN`)** (`ui_images_en.bin.gz`) dan **Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) di **`26` bundle PC** (`240` sub-bundle / `265` slot tekstur, ukuran byte identik `0 B` delta, backup otomatis `_ENPatchBackup\*.original` & **Rollback JP** bersih):
+  - **Otomatis Ikut Pilihan Bahasa:** Centang **`Gambar UI · ID`** (atau **`UI images · EN`**) tepat di atas tombol **Pasang Patch** untuk otomatis memasang paket tekstur **Bahasa Indonesia** atau **Bahasa Inggris** sesuai bahasa patch yang dipilih (atau bahasa dasar paket kustom), lengkap dengan rollback JP otomatis saat berganti `EN ↔ ID` atau melepas centang.
+  - **Cakupan Lengkap (`144` PNG Sumber → `158` Tekstur Masing-Masing):** Mencakup **teks status melayang saat combat** (`HINDAR`, `PROVOKASI`, `KEBAL`, `CD SINGKAT`, `ARMOR`, `BEKU`, `IMUN`, `RACUN`, `PERISAI`, `STUN`, `IKAT`, `PULIH`, `BERDARAH` + versi EN), seluruh logo event/gacha/cerita utama (*Mengejar Senja*, *Pengintai Kibo*, *Nyanyian Perang Roh Tetua*, *Perjalanan Tunas*, *Giok Persik / Semerbak Harum*, *Festival Roh*, *Pedang Berdering!*, *Hadiah Lautan Bintang*, *Catatan Dukun*, *Mitologi Sozanka*, *Legenda Serigala Agung*, *Berita Jalan Bulu Domba*, *Panduan Lumi*, *Quest Pendamping: Mimpi & Harta*), logo login *AZUR PROMILIA*, *Ikatan Naik!* / `Favorability`, badge melengkung *TINGKAT AKTIF*, judul kaligrafi vertikal & angka hari `0–5` mode Raising, stempel `SpriteAtlas` (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `Batas Usia`), serta potongan animasi intro event.
+  - **Selaras Istilah Resmi Bahasa Indonesia:** Seluruh logo event, popup combat, judul chapter, label SpriteAtlas, banner toast, dan stempel mengikuti terjemahan resmi dalam game (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Nyanyian Perang Roh Tetua*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, dll.).
+- **Pemilih Kanal Update Bawaan (`Stable` / `Test`):** Opsi kanal update di **Paket → Kanal Update** (default **Stable**) bagi pengguna yang ingin mencoba build pra-rilis eksperimental lebih awal.
 
 ## Yang Baru di `v0.9.11`
 
@@ -49,6 +57,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ---
 
 ## Preview & Demo Pemakaian
+
+### Showcase Gambar UI Terjemahan (`EN & ID · 158 Tekstur di 26 Bundle PC`)
+
+![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
 ### APK Android Standalone (`RuzaLangPatcher.apk`)
 
@@ -90,8 +102,9 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
+- **Gambar UI Terjemahan Bilingual (`158` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `26` bundle PC (`240` sub-bundle / `265` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
 - **Pipeline 2-Bundle Android (`79.464` string · cakupan `99,4%`):** `VStringPool` (`76.329`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
-- **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`16` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
+- **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`20` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
 - **Rollback Sekali Klik:** Backup file asli otomatis disimpan sebelum patch pertama dan dapat dikembalikan ke Original JP kapan saja dengan verifikasi SHA-256.
 - **Repacking Ukuran Byte Identik:** Menjaga ukuran file aset 100% sama persis menggunakan kompresi LZ4HC exact-size dan verifikasi round-trip.

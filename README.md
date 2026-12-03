@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.9.11`)
+# Ruza-Lang (`v0.10.0`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -15,6 +15,14 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 > **Pre-built official binaries:** download **`RuzaLangPatcher.exe`** (Windows PC) or **`RuzaLangPatcher.apk`** (Standalone Android — 100% no PC, no root!) from [Releases](https://github.com/notnedar/ruza-lang/releases).
 
 ---
+
+## What's New in `v0.10.0`
+
+- **Bilingual Translated UI Images (`UI images · EN` / `Gambar UI · ID` · Optional PC Feature):** Graduated from the Test Channel into Stable! Replaces **`158` Japanese UI textures** each for **English (`EN`)** (`ui_images_en.bin.gz`) and **Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) across **`26` PC bundles** (`240` sub-bundles / `265` texture slots, exact `0 B` byte delta, automatic `_ENPatchBackup\*.original` backups & clean one-click **Rollback JP**):
+  - **Automatic Language Matching:** Checking **`UI images · EN`** (or **`Gambar UI · ID`**) directly above **Install Patch** automatically applies the **English** or **Indonesian** texture pack matching your chosen patch language (or custom pack base language), with clean automatic JP rollback when switching `EN ↔ ID` or unchecking.
+  - **Comprehensive Coverage (`144` Source PNGs → `158` Packed Textures each):** Includes **in-combat floating status text** (`DODGE/HINDAR`, `TAUNT/PROVOKASI`, `INVINCIBLE/KEBAL`, `CD DOWN/CD SINGKAT`, `ARMOR`, `FROZEN/BEKU`, `IMMUNE/IMUN`, `POISON/RACUN`, `SHIELD/PERISAI`, `STUN`, `BIND/IKAT`, `HEAL/PULIH`, `BLEED/BERDARAH`), all major event/gacha/story title logos (*Ashes of Evanescence*, *Kibo Scout Squad*, *War Songs of Elder Spirits*, *Sprouting Journey*, *Peach Jade / Scented Breeze*, *Festival of Spirits*, *Blades Ring Out!*, *Gift of the Star Sea*, *Shaman's Notes*, *Sozanka Mythology*, *Legend of the Great Wolf*, *Fleece Street News*, *Lumi's Guidance*, *Companion Quest: Dreams & Treasures*), *AZUR PROMILIA* login atlas logo, *Bond Up!* / `Favorability`, curved World Difficulty badges, Raising/Settlement vertical brush titles & `0–5` brush day numerals, `SpriteAtlas` UI stamps (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `AGE ADVISORY`), and animated event-intro FX tiles.
+  - **Official Indonesian Terminology Parity:** Every Indonesian event logo, combat popup, chapter header, SpriteAtlas label, toast banner, and stamp aligns with the official in-game Indonesian glossary (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Nyanyian Perang Roh Tetua*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, etc.).
+- **Built-In Update Channel Selector (`Stable` / `Test`):** Optional channel toggle inside **Files → Update Channel** (defaults to **Stable**) for users who also want early access to future experimental prereleases.
 
 ## What's New in `v0.9.11`
 
@@ -49,6 +57,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ---
 
 ## Preview & Usage Demo
+
+### Translated UI Images Showcase (`EN & ID · 158 Textures across 26 PC Bundles`)
+
+![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
 ### Standalone Android APK (`RuzaLangPatcher.apk`)
 
@@ -90,8 +102,9 @@ An educational localization & asset-repacking suite demonstrating exact-size str
   - `Static UI KeyConfig` — `3,135` strings (prefab labels, buttons, headers, notices — dynamically discovered)
   - `StaticPackage CSV` — `113` strings (startup & updater messages)
   - `resources.assets` — `358` strings (fallback startup & SDK UI)
+- **Bilingual Translated UI Images (`158` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/RGBA32 texture repacking across `26` PC bundles (`240` sub-bundles / `265` texture slots) for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
 - **Android 2-Bundle Pipeline (`79,464` strings · `99.4%` coverage):** `VStringPool` (`76,329`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
-- **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`16` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
+- **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`20` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
 - **Process Guard:** Checks whether target client/launcher processes are running (PC & Android) and blocks patching, news translation, or rollback until closed.
 - **One-Click Rollback:** Saves verified original backups automatically before patching and restores exact original SHA-256 hashes anytime.
 - **Exact-Size Asset Repacking:** Preserves identical file byte sizes across all targets using exact-size LZ4HC tuning and round-trip integrity checks.
