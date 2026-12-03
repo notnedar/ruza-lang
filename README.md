@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.0`)
+# Ruza-Lang (`v0.10.1`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,43 +16,14 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.0`
+## What's New in `v0.10.1`
 
-- **Bilingual Translated UI Images (`UI images · EN` / `Gambar UI · ID` · Optional PC Feature):** Graduated from the Test Channel into Stable! Replaces **`158` Japanese UI textures** each for **English (`EN`)** (`ui_images_en.bin.gz`) and **Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) across **`26` PC bundles** (`240` sub-bundles / `265` texture slots, exact `0 B` byte delta, automatic `_ENPatchBackup\*.original` backups & clean one-click **Rollback JP**):
-  - **Automatic Language Matching:** Checking **`UI images · EN`** (or **`Gambar UI · ID`**) directly above **Install Patch** automatically applies the **English** or **Indonesian** texture pack matching your chosen patch language (or custom pack base language), with clean automatic JP rollback when switching `EN ↔ ID` or unchecking.
-  - **Comprehensive Coverage (`144` Source PNGs → `158` Packed Textures each):** Includes **in-combat floating status text** (`DODGE/HINDAR`, `TAUNT/PROVOKASI`, `INVINCIBLE/KEBAL`, `CD DOWN/CD SINGKAT`, `ARMOR`, `FROZEN/BEKU`, `IMMUNE/IMUN`, `POISON/RACUN`, `SHIELD/PERISAI`, `STUN`, `BIND/IKAT`, `HEAL/PULIH`, `BLEED/BERDARAH`), all major event/gacha/story title logos (*Ashes of Evanescence*, *Kibo Scout Squad*, *War Songs of Elder Spirits*, *Sprouting Journey*, *Peach Jade / Scented Breeze*, *Festival of Spirits*, *Blades Ring Out!*, *Gift of the Star Sea*, *Shaman's Notes*, *Sozanka Mythology*, *Legend of the Great Wolf*, *Fleece Street News*, *Lumi's Guidance*, *Companion Quest: Dreams & Treasures*), *AZUR PROMILIA* login atlas logo, *Bond Up!* / `Favorability`, curved World Difficulty badges, Raising/Settlement vertical brush titles & `0–5` brush day numerals, `SpriteAtlas` UI stamps (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `AGE ADVISORY`), and animated event-intro FX tiles.
-  - **Official Indonesian Terminology Parity:** Every Indonesian event logo, combat popup, chapter header, SpriteAtlas label, toast banner, and stamp aligns with the official in-game Indonesian glossary (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Nyanyian Perang Roh Tetua*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, etc.).
-- **Built-In Update Channel Selector (`Stable` / `Test`):** Optional channel toggle inside **Files → Update Channel** (defaults to **Stable**) for users who also want early access to future experimental prereleases.
+- **Experimental Notice Popup for UI Images (`PC`):** Ticking **`UI images · EN`** / **`Gambar UI · ID`** now shows a clear confirmation popup reminding you that Translated UI Images is still experimental — and 100% safe to toggle off or restore anytime via **Rollback JP**.
+- **Bilingual Translated UI Images (`EN` & `ID` · Optional on PC):** Translates **`158` in-game UI graphics** per language — event & gacha logos, floating combat status words (*Dodge*, *Taunt*, *Frozen*, *Shield*, etc.), chapter titles, login logo, and UI stamps — automatically matching your selected language.
+- **Full `r3330236` Client Support (`PC` & `Android`):** **`79,935` PC** / **`79,464` Android** translated strings in English & Bahasa Indonesia, **`20`** translated in-game news pages, optional **Compact Font** (PC), **Dynamic Time-of-Day Launcher Sky**, **Custom Language Packs (BYOL)**, and clean **Auto-Rollback** before re-patching.
+- **Update Channel Selector (`Stable` / `Test`):** Pick **Stable** (default) or **Test** anytime under **Files → Update Channel**.
 
-## What's New in `v0.9.11`
-
-- **Client Update `r3330236` Support & `+148` New Translations (`EN` & `ID` · `PC` & `Android`):** Audited the `r3330236` client update (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1,667,468` entries; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83,011 B`), translated all **`148`** newly added Japanese strings into English and Indonesian (`Gear Dungeon` / `Commission` domains, `Gunblade Synergy`, `Mystic Paint`, `Favorability Support`, `Hunting Pass`, *Abby's Dining Guide*, and new quest/story lines — raising total coverage to **`76,329` `VStringPool` strings** / **`79,935` PC** / **`79,464` Android**), synced `EXPECTED_RES_REVISION` to **`r3330236`**, and registered known original/`EN`/`ID` SHA-256 hashes alongside cross-engine bit-identical Rust & Kotlin tests.
-- **Clean Auto-Rollback JP Before Re-Patching (`PC`, `Android ADB`, & `Android APK` · `v0.9.10`):** Clicking **Install Patch** on an already-patched client automatically restores backed-up targets (and Compact Font packages on PC) to **Original JP** first before reinstalling, fixes Android/APK re-installs that previously skipped re-patching when the same language was already installed, and refreshes stale backups cleanly if a game update changed file sizes.
-- **New In-Game Announcements Translated & Incremental News Backup Safeguard (`EN` & `ID` · `v0.9.9`):** Added bilingual translations for 4 newly posted announcements (`20` cached announcements total — Nov 27–29 data update patch notes, compensation notice, & Profile Card notice) plus automatic incremental backup tracking whenever new announcements arrive in `HTTPCache`.
-- **Client Hotfix `r3299062` Verification & Sync (`PC` · `v0.9.8`):** Audited the `r3299062` resource hotfix (`2sgfgjqifruezn3teloqq.r`, `1,667,310` `VStringPool` entries; +7 internal audio/UI-FX tail entries cleanly preserved, zero new untranslated JP strings), synced `EXPECTED_RES_REVISION` to **`r3299062`**, and registered known original/`EN`/`ID` SHA-256 hashes alongside cross-engine verification tests.
-- **Dynamic Time-of-Day Launcher Sky (`PC` & `Android APK` · `v0.9.7`):** Automatically transitions between 4 pixel-aligned painted scenes matching your local system clock — **Morning** (`05:00–10:59`), **Day** (`11:00–15:59`), **Evening** (`16:00–18:59`), and **Night** (`19:00–04:59`) — with smooth `0.75s` crossfade transitions, time-aware readability scrims, live 30-second clock sync, and a bilingual **`Auto · Morning · Day · Evening · Night`** selector inside **Files** so you can preview or lock any sky anytime (`+0.10 MB` total WebP footprint).
-- **Major `EN` & `ID` Terminology Standardization (`1,200+` Strings Cleaned · `v0.9.6`):**
-  - **Character Tabs & Core Progression (`EN` & `ID`):** Unified **`Star Blessing`** (replacing `Starblessing`, `Astral Blessing`, `Star Celebration`, `Star Benediction`, `Star-Zhu`, `Perayaan Bintang`, and misattributed `Starborn`/`Star Resonance` entries), **`Equipment`** (changing noun tab `Equip` → `Equipment` while preserving action verb `Equip`, and unifying all `Gear`/`Perlengkapan`/`Peralatan` noun entries + `Equipment Sync`), and **`Attunement`** (unifying `Tuning`, `Resonance`, `Penyelarasan`, `Penyetelan`, and fixing an Arabic typo + dropped unlock lines).
-  - **Mounts vs. Vehicles Split (`EN` & `ID`):** Fixed the duplicate `Mounts | Mounts` wheel tabs by cleanly separating living Kibo **`Mounts`** (`Tunggangan`) from hoverboards/rides **`Vehicles`** (`Kendaraan`) across tabs, wheels, tooltips, and prompts.
-  - **Farm Professions & Untranslated `元素` Fix (`EN` & `ID`):** Unified **`Profession`** (`Profesi`) and all 9 farm professions (**`Kindling`**, **`Crafting`**, **`Logging`**, **`Elemental`**, **`Farming`**, **`Watering`**, **`Mining`**, **`Caretaking`**, **`Forging`**), and added the missing interned **`元素`** (`Elemental` / `Elemen`) string via a new **VStringPool Slack Allocator** (raising universal coverage to **`76,181` VStringPool strings** / **`79,787` PC** / **`79,316` Android**).
-- **Hotfix `r3283940` Sync & Delta-Update Backup Safeguard (`PC`):** Synced expected resource revision to **`r3283940`** (`l6id5lhgpsnucovamff5a.r`) and added automatic recovery of the genuine original JP `Static UI` sub-bundle when the client's delta updater carries over a previously patched sub-bundle into a new container — keeping **Rollback JP** 100% intact across hotfixes.
-- **Dedicated Android `Shizuku` Menu & Live Status (`v0.9.5` · `RuzaLangPatcher.apk`):** Added a direct **`Shizuku`** tab in the Android navigation bar with a live status dot (Green = Connected, Amber = Needs Permission / Blocked, Red = Stopped / Not Installed), 1-tap **Open Shizuku** & **Authorize** controls, a built-in FAQ explaining Shizuku is only needed while patching, and automatic live status refresh when switching back from the Shizuku app.
-- **Compact Font `?` Info Tooltip & Security CI Suite (`v0.9.4`):** Added a `?` help icon next to `Compact font (PC Only)` with a plain-language tooltip (`EN` & `ID`), plus **GitHub CodeQL**, **Dependabot**, **OpenSSF Scorecard**, automated **ClamAV** release scans, direct **VirusTotal** links, [`SECURITY.md`](SECURITY.md), and `node tools/verify-resources.mjs`.
-- **Raw `<size=...%>` Tag Hotfix (`EN` & `ID` · `v0.9.3`):** Removed all `167` injected percentage `<size=NN%>` tags across `Static UI` and `VStringPool` (`EN` & `ID`) that rendered literally on non-RichText controls (such as the Gacha `10x Observe` / `10x Observasi` buttons), and fixed a duplicated Indonesian label (`Pemeliharaan`).
-- **Optional Compact PC UI Font (`Compact font (PC Only)` · `v0.9.2`):** Toggleable checkbox directly above **Install Patch** on Home. Swaps Latin UI glyphs across all active PC font packages to **Barlow Semi Condensed** (~15% narrower for tighter English/Indonesian UI fit) while keeping all original CJK glyphs intact (zero `□□□` missing boxes), exact `0 B` file size delta, automatic original backups, and automatic restore when unchecked or on **Rollback JP**.
-- **Loading Screen Tip Wrapping (`EN` & `ID` · `v0.9.2`):** Wrapped all long loading-screen tips onto 2 balanced lines so text no longer overflows off-screen horizontally, and aligned official terms (`Astral Insight`, `Star Journey Record`).
-- **Gacha UI Fit Fixes & Android HyperOS Shizuku Improvements (`v0.9.1`):** Fixed truncated Gacha buttons (`1x Observe`, `10x Observe`, `Exchange`, `Details` in `EN` & `ID`), added `2s` Shizuku `UserService` polling + HyperOS/ColorOS guidance, and published [`README_ID.md`](README_ID.md).
-- **Hotfix-Proof Universal Engine & Full `r3273853` / `r3273851` Support (`v0.9.0`):**
-  - **Dynamic Bundle Auto-Discovery:** Automatically locates the active `VStringPool` (`raw_base_package`) and `Static UI KeyConfig` (`default_package`, via constant Unity CAB signature) `.r` files on both PC and Android (Shizuku, SAF, Direct, and ADB) — zero hardcoded `.r` filenames or sub-bundle byte offsets!
-  - **Universal Content-Hash Matching (`RZV2`):** Matches all **`76,180`** `VStringPool` strings by `FNV-1a64` content hash + byte length with dynamic contiguous span repacking across builds (`r3219596`, `r3219598`, `r3273851`, `r3273853`, and future resource hotfixes!) — removing the legacy platform remap table completely.
-  - **Smart Hotfix Version Sync:** Automatically syncs compatible resource hotfixes (eliminating false `Client Version Mismatch` popups on `r3273851` / `r3273853` and future minor hotfixes) while preserving per-bundle state tracking (`_ruza_state.json`) and `<bundle>.original` backups.
-- **Full `r3273853` / `r3273851` Hotfix Localization (`+2,125` New Strings in `EN` & `ID`):**
-  - Translated all **`2,125`** new strings introduced in the latest hotfix into both **English (`EN`)** and **Bahasa Indonesia (`ID`)**, raising total coverage to **`79,786` strings on PC** and **`79,315` strings on Android (`99.4%`)**.
-  - Tightened `Static UI KeyConfig` Indonesian labels to fit cleanly inside the tighter `r3273853` LZ4HC exact-size budget with verified free slack on both `EN` and `ID`.
-- **Previous Highlights (`v0.8.1` & `v0.8.0`):**
-  - **Live Process-Guard Button Locking (`v0.8.1`):** Automatically disables **Install Patch**, **Translate News**, and **Rollback JP** (showing `Close Game First` / `Tutup Game Dulu`) while the target game or launcher is running on PC, Android ADB, and Standalone APK.
-  - **Bring Your Own Language Pack (`BYOL` · `v0.8.0`):** Load any custom `.json` language pack directly inside **Files → Custom Language Pack → Load JSON** (with `Custom OK` state tracking, base inheritance `en`/`id`/`jp`, flat dictionary drop-ins, and [`CONTRIBUTING.md`](CONTRIBUTING.md) + `node tools/validate-pack.mjs`).
-  - **Combat Timing Terminology & Official Glossary (`v0.8.0` / `v0.7.1`):** Natural action-RPG timing terms (`Perfect Guard`, `Perfect Parry`, `Perfect Dodge`, `Parry Window / Celah Parry`), `3,362` official global terms, and `100%` non-root standalone Android APK.
+> Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
 ---
 
@@ -213,6 +184,31 @@ cd android
 ```
 
 Output: `android/app/build/outputs/apk/release/app-release.apk`
+
+---
+
+## Technical Changelog
+
+<details>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.1</code>)</b></summary>
+
+- **`v0.10.1`:** Added bilingual experimental-feature confirmation modal (`EN` & `ID`) when enabling `UI images · EN` / `Gambar UI · ID` (Cancel keeps unchecked; Enable persists preference; unchecking stays instant), synced `?` tooltip wording, and compacted documentation & release notes.
+- **`v0.10.0`:** Graduated bilingual **Translated UI Images** (`ui_images_en.bin.gz` `15.60 MB`, `ui_images_id.bin.gz` `15.42 MB` — `144` source PNGs → `158` packed `RZIMG2` BC7/DXT5/RGBA32 textures each across `26` PC bundles / `240` sub-bundles / `265` texture slots, exact `0 B` delta with `_ENPatchBackup\*.original` backups & `Rollback JP`) from Test Channel to Stable. Covers in-combat floating status words (`#5474`), event/gacha/story title logos (*Ashes of Evanescence*, *Kibo Scout Squad*, *War Songs of Elder Spirits*, *Sprouting Journey*, *Peach Jade*, *Festival of Spirits*, *Blades Ring Out!*, *Gift of the Star Sea*, *Shaman's Notes*, *Sozanka Mythology*, *Legend of the Great Wolf*, *Fleece Street News*, *Lumi's Guidance*, *Companion Quest*), *AZUR PROMILIA* login atlas (`#7098`), *Bond Up!* / `Favorability`, curved World Difficulty badges (`#0368`), Raising calligraphy & `0–5` brush numerals, `SpriteAtlas` stamps (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `AGE ADVISORY`), and event-intro FX tiles. Added `Stable` / `Test` update channel selector (default `Stable`).
+- **`v0.9.11`:** Client update `r3330236` (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1,667,468` entries; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83,011 B`) — `+148` new `EN`/`ID` strings (`76,329` `VStringPool` / `79,935` PC / `79,464` Android), synced `EXPECTED_RES_REVISION`, and verified bit-identical Rust & Kotlin SHA-256 parity.
+- **`v0.9.10`:** Automatic rollback to Original JP before re-patching across PC, Android ADB, and Android APK (including Compact Font cleanup & stale backup refresh on client updates).
+- **`v0.9.9`:** Added `4` newly posted cached announcements (`20` HTML pages total in `HTTPCache` + `Library v3`) with incremental news backup safeguard.
+- **`v0.9.8`:** Client hotfix `r3299062` (`2sgfgjqifruezn3teloqq.r`, `1,667,310` entries) verification, sync & SHA-256 parity tests.
+- **`v0.9.7`:** Dynamic Time-of-Day Launcher Sky (`Morning` `05–10`, `Day` `11–15`, `Evening` `16–18`, `Night` `19–04`, `0.75s` crossfade, manual lock selector in **Files**).
+- **`v0.9.6`:** Terminology standardization (`1,200+` strings: `Star Blessing`, `Equipment`, `Attunement`, `Mounts` vs `Vehicles`, 9 Farm Professions), `VStringPool` Slack Allocator for interned `元素` (`Elemental` / `Elemen`), and `r3283940` hotfix sync with delta-update original JP recovery.
+- **`v0.9.5`:** Dedicated Android APK `Shizuku` navigation tab with live status dot, 1-tap Open/Authorize buttons, FAQ, and auto-refresh on resume.
+- **`v0.9.4`:** Compact Font `?` info tooltip (`EN` & `ID`), GitHub CodeQL, Dependabot, OpenSSF Scorecard, automated ClamAV release scans, VirusTotal links, `SECURITY.md`, and `node tools/verify-resources.mjs`.
+- **`v0.9.3`:** Removed `167` raw percentage `<size=NN%>` tags across `Static UI` & `VStringPool` (`EN`/`ID`) and fixed duplicated Indonesian label.
+- **`v0.9.2`:** Optional `Compact font (PC Only)` (`Barlow Semi Condensed`, CJK-safe, `0 B` delta) and 2-line loading tip wrapping.
+- **`v0.9.1`:** Single-line Gacha button fit fixes, `2s` Shizuku `UserService` polling + HyperOS/ColorOS guidance, and `README_ID.md`.
+- **`v0.9.0`:** Hotfix-proof Universal Engine — dynamic `.r` auto-discovery (`VStringPool` + Unity CAB `Static UI`), `RZV2` `FNV-1a64` content-hash dynamic span repacking, smart hotfix sync, and `+2,125` `r3273853`/`r3273851` strings.
+- **`v0.8.1` / `v0.8.0` / `v0.7.x`:** Live process-guard button locking, Bring Your Own Language Pack (`BYOL` `.json` loader + `validate-pack.mjs`), combat timing terminology overhaul (`Perfect Guard` / `Perfect Parry` / `Perfect Dodge`), `3,362` official glossary terms, and standalone `100%` non-root Android APK (Shizuku / SAF / Direct).
+
+</details>
 
 ---
 

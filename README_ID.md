@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.0`)
+# Ruza-Lang (`v0.10.1`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,43 +16,14 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.0`
+## Yang Baru di `v0.10.1`
 
-- **Gambar UI Terjemahan Bilingual (`UI images · EN` / `Gambar UI · ID` · Opsional Khusus PC):** Resmi lulus dari Kanal Test ke rilis Stable! Mengganti **`158` tekstur UI Jepang** masing-masing untuk **Bahasa Inggris (`EN`)** (`ui_images_en.bin.gz`) dan **Bahasa Indonesia (`ID`)** (`ui_images_id.bin.gz`) di **`26` bundle PC** (`240` sub-bundle / `265` slot tekstur, ukuran byte identik `0 B` delta, backup otomatis `_ENPatchBackup\*.original` & **Rollback JP** bersih):
-  - **Otomatis Ikut Pilihan Bahasa:** Centang **`Gambar UI · ID`** (atau **`UI images · EN`**) tepat di atas tombol **Pasang Patch** untuk otomatis memasang paket tekstur **Bahasa Indonesia** atau **Bahasa Inggris** sesuai bahasa patch yang dipilih (atau bahasa dasar paket kustom), lengkap dengan rollback JP otomatis saat berganti `EN ↔ ID` atau melepas centang.
-  - **Cakupan Lengkap (`144` PNG Sumber → `158` Tekstur Masing-Masing):** Mencakup **teks status melayang saat combat** (`HINDAR`, `PROVOKASI`, `KEBAL`, `CD SINGKAT`, `ARMOR`, `BEKU`, `IMUN`, `RACUN`, `PERISAI`, `STUN`, `IKAT`, `PULIH`, `BERDARAH` + versi EN), seluruh logo event/gacha/cerita utama (*Mengejar Senja*, *Pengintai Kibo*, *Nyanyian Perang Roh Tetua*, *Perjalanan Tunas*, *Giok Persik / Semerbak Harum*, *Festival Roh*, *Pedang Berdering!*, *Hadiah Lautan Bintang*, *Catatan Dukun*, *Mitologi Sozanka*, *Legenda Serigala Agung*, *Berita Jalan Bulu Domba*, *Panduan Lumi*, *Quest Pendamping: Mimpi & Harta*), logo login *AZUR PROMILIA*, *Ikatan Naik!* / `Favorability`, badge melengkung *TINGKAT AKTIF*, judul kaligrafi vertikal & angka hari `0–5` mode Raising, stempel `SpriteAtlas` (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `Batas Usia`), serta potongan animasi intro event.
-  - **Selaras Istilah Resmi Bahasa Indonesia:** Seluruh logo event, popup combat, judul chapter, label SpriteAtlas, banner toast, dan stempel mengikuti terjemahan resmi dalam game (*Pengintai Kibo*, *Perjalanan Tunas*, *Catatan Perjalanan Bintang*, *Hadiah Lautan Bintang*, *Sisa Debu Jalan Surgawi*, *Nyanyian Perang Roh Tetua*, *Festival Roh*, *Giok Persik*, *Kantin Kibo*, *Mutasi Gen!*, *Ubah Skill!*, *Batas Usia*, dll.).
-- **Pemilih Kanal Update Bawaan (`Stable` / `Test`):** Opsi kanal update di **Paket → Kanal Update** (default **Stable**) bagi pengguna yang ingin mencoba build pra-rilis eksperimental lebih awal.
+- **Popup Pemberitahuan Eksperimental Gambar UI (`PC`):** Saat mencentang **`Gambar UI · ID`** / **`UI images · EN`**, kini muncul popup konfirmasi yang menjelaskan bahwa fitur ini masih eksperimental — dan 100% aman untuk dimatikan kembali atau dikembalikan kapan saja lewat **Rollback JP**.
+- **Gambar UI Terjemahan Bilingual (`EN` & `ID` · Opsional di PC):** Menerjemahkan **`158` grafis UI dalam game** untuk tiap bahasa — logo event & gacha, teks status melayang saat combat (*Hindar*, *Provokasi*, *Beku*, *Perisai*, dll.), judul chapter, logo login, dan stempel UI — otomatis mengikuti bahasa patch yang kamu pilih.
+- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.935` string PC** / **`79.464` string Android** (`EN` & `ID`), **`20`** halaman pengumuman in-game, opsi **Compact Font** (PC), **Latar Langit Dinamis** ikut jam sistem, **Paket Bahasa Kustom (BYOL)**, dan **Auto-Rollback JP** bersih sebelum patch ulang.
+- **Pemilih Kanal Update (`Stable` / `Test`):** Pilih **Stable** (default) atau **Test** kapan saja di **Paket → Kanal Update**.
 
-## Yang Baru di `v0.9.11`
-
-- **Dukungan Update Klien `r3330236` & `+148` Terjemahan Baru (`EN` & `ID` · `PC` & `Android`):** Sudah mengaudit update klien **`r3330236`** (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1.667.468` entri; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83.011 B`), menerjemahkan seluruh **`148`** string Jepang terbaru ke bahasa Inggris dan Indonesia (`Dungeon Perlengkapan` / `Misi`, `Sinergi Gunblade`, `Cat Mistis`, `Dukungan Favorabilitas`, `Pass Berburu`, *Panduan Makan Abby*, dan dialog/quest baru — menaikkan cakupan total menjadi **`76.329` string `VStringPool`** / **`79.935` PC** / **`79.464` Android**), menyinkronkan `EXPECTED_RES_REVISION` ke **`r3330236`**, serta mendaftarkan hash SHA-256 original/`EN`/`ID` dan uji paritas bit-identik lintas Rust & Kotlin.
-- **Otomatis Rollback JP Sebelum Re-Patch (`PC`, `Android ADB`, & `APK Android` · `v0.9.10`):** Klik **Pasang Patch** pada klien yang sudah ter-patch otomatis mengembalikan target ber-backup (beserta paket Compact Font di PC) ke **Original JP** lebih dulu sebelum memasang ulang patch, memperbaiki masalah Android/APK yang sebelumnya men-skip reinstall bila bahasa yang dipilih sudah terpasang, dan menyegarkan backup lama secara aman jika update game mengubah ukuran file.
-- **Terjemahan 4 Pengumuman Baru & Pengaman Backup News Inkremental (`EN` & `ID` · `v0.9.9`):** Menambahkan terjemahan bilingual untuk 4 pengumuman terbaru (total `20` halaman berita — catatan patch 27–29 Nov, pengumuman apresiasi & status update, serta pemberitahuan Kartu Profil) dan memastikan pengumuman baru yang muncul belakangan di `HTTPCache` otomatis ikut ter-backup sebelum dipatch.
-- **Verifikasi & Sinkronisasi Hotfix Klien `r3299062` (`PC` · `v0.9.8`):** Sudah mengaudit hotfix resource terbaru **`r3299062`** (`2sgfgjqifruezn3teloqq.r`, `1.667.310` entri `VStringPool`; +7 path internal audio/animasi di ekor pool terjaga utuh, nol string JP baru yang belum diterjemahkan), menyinkronkan revisi klien ke **`r3299062`**, serta menambahkan hash SHA-256 original/`EN`/`ID` dan uji paritas lintas platform.
-- **Latar Langit Launcher Dinamis Ikut Jam Sistem (`PC` & `APK Android` · `v0.9.7`):** Otomatis berganti antara 4 lukisan pemandangan yang sejajar piksel sesuai jam sistem lokal — **Pagi** (`05:00–10:59`), **Siang** (`11:00–15:59`), **Sore** (`16:00–18:59`), dan **Malam** (`19:00–04:59`) — lengkap dengan transisi crossfade halus `0,75 dtk`, kontras scrim adaptif, sinkronisasi otomatis tiap 30 detik, serta pemilih **`Auto · Pagi · Siang · Sore · Malam`** di tab **Paket/Files** untuk preview atau mengunci suasana favorit kapan saja (ukuran aset super ringan cuma `+0,10 MB`).
-- **Standarisasi Istilah Besar-besaran (`1.200+` String `EN` & `ID` · `v0.9.6`):**
-  - **Tab Karakter & Sistem Progresi (`EN` & `ID`):** Menyeragamkan **`Star Blessing`** (menghapus `Starblessing`, `Astral Blessing`, `Star Celebration`, `Star-Zhu`, `Perayaan Bintang`, serta terjemahan keliru `Starborn`/`Star Resonance`), **`Equipment`** (mengubah tab `Equip` → `Equipment` sambil tetap menjaga tombol aksi `Equip`, serta menyatukan `Gear`/`Perlengkapan`/`Peralatan` + `Equipment Sync`), dan **`Attunement`** (menyatukan `Tuning`, `Resonance`, `Penyelarasan`, `Penyetelan`, sekaligus memperbaiki typo karakter Arab & baris unlock yang terpotong).
-  - **Pemisahan `Mounts` vs `Vehicles` (`EN` & `ID`):** Memperbaiki tab ganda `Mounts | Mounts` dengan memisahkan tunggangan Kibo **`Mounts`** (`Tunggangan`) dari kendaraan non-Kibo **`Vehicles`** (`Kendaraan`) di tab, roda pemilihan, tooltip, dan notifikasi.
-  - **Profesi Farm & Perbaikan `元素` Belum Terjemah (`EN` & `ID`):** Menyeragamkan header **`Profession`** (`Profesi`) dan 9 profesi farm (**`Kindling`**, **`Crafting`**, **`Logging`**, **`Elemental`**, **`Farming`**, **`Watering`**, **`Mining`**, **`Caretaking`**, **`Forging`**), serta menambahkan string interned **`元素`** (`Elemental` / `Elemen`) lewat **VStringPool Slack Allocator** baru (menaikkan total cakupan ke **`76.181` string VStringPool** / **`79.787` PC** / **`79.316` Android**).
-- **Sinkronisasi Hotfix `r3283940` & Pengaman Backup Delta-Update (`PC`):** Menyinkronkan revisi resource ke **`r3283940`** (`l6id5lhgpsnucovamff5a.r`) dan menambah pemulihan otomatis sub-bundle JP asli saat updater delta game menyalin sub-bundle `Static UI` yang sudah terpatch ke container baru — memastikan **Rollback JP** tetap 100% utuh melewati hotfix.
-- **Tab Menu `Shizuku` & Status Live di APK Android (`v0.9.5` · `RuzaLangPatcher.apk`):** Menambahkan tab **`Shizuku`** langsung di navigasi utama HP/tablet dengan indikator titik status live (Hijau = Aktif & Terhubung, Kuning = Perlu Izin / Terblokir, Merah = Mati / Belum Terpasang), tombol 1-ketuk **Buka Shizuku** & **Izinkan Shizuku**, ringkasan FAQ bahwa Shizuku hanya perlu nyala saat patching, serta auto-refresh saat kembali dari aplikasi Shizuku.
-- **Tooltip Info `?` Compact Font & Rangkaian Keamanan CI (`v0.9.4`):** Menambahkan ikon bantuan `?` non-teknis di sebelah `Compact font (PC Only)` (`EN` & `ID`), plus **GitHub CodeQL**, **Dependabot**, **OpenSSF Scorecard**, scan **ClamAV** otomatis di setiap rilis, link **VirusTotal**, [`SECURITY.md`](SECURITY.md), dan `node tools/verify-resources.mjs`.
-- **Hotfix Tag `<size=...%>` Mentah (`EN` & `ID` · `v0.9.3`):** Menghapus seluruh `167` tag persentase `<size=NN%>` di `Static UI` & `VStringPool` (`EN` & `ID`) yang sempat tercetak mentah di tombol non-RichText (seperti tombol Gacha `10x Observe` / `10x Observasi`), serta merapikan kata ganda `Pemeliharaan`.
-- **Opsi Font UI PC Ringkas (`Compact font (PC Only)` · `v0.9.2`):** Checkbox langsung di atas tombol **Pasang Patch** pada halaman Utama. Mengganti glyph Latin di seluruh paket font UI PC aktif ke **Barlow Semi Condensed** (~15% lebih ramping agar teks Inggris/Indonesia lebih lega di tombol & menu) sambil menjaga seluruh glyph CJK/JP tetap utuh (bebas kotak `□□□`), ukuran file identik (`0 B` delta), backup asli otomatis, dan otomatis kembali ke font bawaan saat centang dimatikan atau saat **Rollback JP**.
-- **Perbaikan Loading Screen Tips (`EN` & `ID` · `v0.9.2`):** Membagi seluruh tips loading screen yang terlalu panjang menjadi 2 baris seimbang agar tidak keluar batas layar, serta merapikan istilah resmi (`Astral Insight`, `Star Journey Record`, `Level Astrologi`).
-- **Perbaikan Tombol UI Gacha & Koneksi Shizuku HyperOS (`v0.9.1`):** Merapikan tombol Gacha agar tidak terpotong (`1x Observasi`, `10x Observasi`, `Penukaran`, `Detail`), menambah polling `2 detik` + panduan Shizuku HyperOS/ColorOS, dan menambahkan dokumentasi penuh Bahasa Indonesia.
-- **Engine Universal Anti-Hotfix (`v0.9.0` · `PC` & `Android`):**
-  - **Auto-Discovery Bundle Dinamis:** Otomatis mendeteksi file `.r` aktif untuk `VStringPool` (`raw_base_package`) dan `Static UI KeyConfig` (`default_package`, lewat signature Unity CAB) di PC maupun Android (Shizuku, SAF, Direct, dan ADB) — tidak lagi bergantung pada nama file `.r` atau offset hardcoded!
-  - **Matching Berbasis Content-Hash Universal (`RZV2`):** Mencocokkan seluruh **`76.180`** string `VStringPool` menggunakan hash `FNV-1a64` + panjang byte dengan dynamic contiguous span repacking — otomatis jalan mulus di `r3219596`, `r3219598`, `r3273851`, `r3273853`, hingga hotfix resource berikutnya!
-  - **Smart Hotfix Version Sync:** Otomatis menyinkronkan hotfix resource yang kompatibel (tidak ada lagi popup palsu *Client Version Mismatch* di `r3273851` / `r3273853`+) sambil menyimpan status per-bundle (`_ruza_state.json`) dan backup `<nama_bundle>.original`.
-- **Translasi Penuh Hotfix `r3273853` / `r3273851` (`+2.125` String Baru `EN` & `ID`):**
-  - Seluruh **`2.125`** string baru dari hotfix terbaru sudah diterjemahkan ke **Bahasa Inggris (`EN`)** dan **Bahasa Indonesia (`ID`)**, menjadikan total cakupan **`79.786` string di PC** dan **`79.315` string di Android (`99,4%`)**.
-  - Label `Static UI KeyConfig` Bahasa Indonesia dirapikan agar muat sempurna di budget LZ4HC exact-size `r3273853` dengan slack aman di `EN` maupun `ID`.
-- **Pembaruan Sebelumnya (`v0.8.1` & `v0.8.0`):**
-  - **Kunci Tombol Otomatis Saat Game Berjalan (`v0.8.1`):** Otomatis menonaktifkan **Pasang Patch**, **Translate News**, dan **Rollback JP** (menampilkan `Tutup Game Dulu`) selama game atau launcher masih aktif di PC, Android ADB, maupun APK Android.
-  - **Paket Bahasa Kustom (`BYOL` · `v0.8.0`):** Muat file `.json` bahasamu sendiri langsung dari **Paket → Paket Bahasa Kustom → Muat JSON** (mendukung status `Custom OK`, fallback bahasa dasar `en`/`id`/`jp`, drop-in kamus flat, plus panduan [`CONTRIBUTING.md`](CONTRIBUTING.md) & validator `node tools/validate-pack.mjs`).
-  - **Perbaikan Istilah Timing Combat & Glosarium Resmi (`v0.8.0` / `v0.7.1`):** Istilah action-RPG natural (`Perfect Guard`, `Perfect Parry`, `Perfect Dodge`, `Celah Parry`), `3.362` istilah resmi global, serta APK Android `100%` non-root.
+> Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
 ---
 
@@ -213,6 +184,31 @@ cd android
 ```
 
 Output: `android/app/build/outputs/apk/release/app-release.apk`
+
+---
+
+## Changelog Teknis
+
+<details>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.1</code>)</b></summary>
+
+- **`v0.10.1`:** Menambahkan popup konfirmasi fitur eksperimental bilingual (`EN` & `ID`) saat mencentang `Gambar UI · ID` / `UI images · EN` (Batal membatalkan centang; Aktifkan menyimpan preferensi; lepas centang langsung nonaktif), menyelaraskan teks tooltip `?`, dan meringkas dokumentasi serta catatan rilis.
+- **`v0.10.0`:** Mempromosikan **Gambar UI Terjemahan Bilingual** (`ui_images_en.bin.gz` `15,60 MB`, `ui_images_id.bin.gz` `15,42 MB` — `144` PNG sumber → `158` tekstur `RZIMG2` BC7/DXT5/RGBA32 masing-masing di `26` bundle PC / `240` sub-bundle / `265` slot tekstur, `0 B` delta dengan backup `_ENPatchBackup\*.original` & `Rollback JP`) dari Kanal Test ke Stable. Mencakup teks status combat melayang (`#5474`), logo event/gacha/cerita (*Mengejar Senja*, *Pengintai Kibo*, *Nyanyian Perang Roh Tetua*, *Perjalanan Tunas*, *Giok Persik*, *Festival Roh*, *Pedang Berdering!*, *Hadiah Lautan Bintang*, *Catatan Dukun*, *Mitologi Sozanka*, *Legenda Serigala Agung*, *Berita Jalan Bulu Domba*, *Panduan Lumi*, *Quest Pendamping*), logo login *AZUR PROMILIA* (`#7098`), *Ikatan Naik!* / `Favorability`, badge lengkung *TINGKAT AKTIF* (`#0368`), kaligrafi Raising & angka kuas `0–5`, stempel `SpriteAtlas` (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `Batas Usia`), dan potongan animasi intro event. Menambahkan pemilih kanal update `Stable` / `Test` (default `Stable`).
+- **`v0.9.11`:** Dukungan update klien `r3330236` (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1.667.468` entri; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83.011 B`) — `+148` string baru `EN`/`ID` (`76.329` `VStringPool` / `79.935` PC / `79.464` Android), sinkronisasi `EXPECTED_RES_REVISION`, dan uji paritas SHA-256 bit-identik Rust & Kotlin.
+- **`v0.9.10`:** Otomatis Rollback JP sebelum patch ulang di PC, Android ADB, dan APK Android (termasuk Compact Font & penyegaran backup lama saat update klien).
+- **`v0.9.9`:** Tambahan `4` pengumuman cache baru (total `20` halaman HTML di `HTTPCache` + `Library v3`) dengan pengaman backup inkremental.
+- **`v0.9.8`:** Verifikasi & sinkronisasi hotfix klien `r3299062` (`2sgfgjqifruezn3teloqq.r`, `1.667.310` entri) beserta uji paritas SHA-256.
+- **`v0.9.7`:** Latar langit launcher dinamis ikut jam sistem (`Pagi` `05–10`, `Siang` `11–15`, `Sore` `16–18`, `Malam` `19–04`, crossfade `0,75 dtk`, pemilih manual di **Paket**).
+- **`v0.9.6`:** Standarisasi istilah (`1.200+` string: `Star Blessing`, `Equipment`, `Attunement`, pemisahan `Mounts`/`Tunggangan` vs `Vehicles`/`Kendaraan`, 9 Profesi Farm), `VStringPool` Slack Allocator untuk `元素` (`Elemental`/`Elemen`), dan sinkronisasi hotfix `r3283940` + pemulihan backup delta-update.
+- **`v0.9.5`:** Tab navigasi `Shizuku` khusus di APK Android dengan indikator titik status live, tombol 1-ketuk Buka/Izinkan, FAQ, dan auto-refresh.
+- **`v0.9.4`:** Tooltip `?` Compact Font (`EN` & `ID`), GitHub CodeQL, Dependabot, OpenSSF Scorecard, scan ClamAV otomatis, tautan VirusTotal, `SECURITY.md`, dan `node tools/verify-resources.mjs`.
+- **`v0.9.3`:** Pembersihan `167` tag mentah `<size=NN%>` di `Static UI` & `VStringPool` (`EN`/`ID`) dan perbaikan label ganda.
+- **`v0.9.2`:** Opsi `Compact font (PC Only)` (`Barlow Semi Condensed`, aman CJK, `0 B` delta) dan pembagian 2 baris tips loading screen.
+- **`v0.9.1`:** Perbaikan tombol Gacha satu baris, polling `2 dtk` `UserService` Shizuku + panduan HyperOS/ColorOS, dan `README_ID.md`.
+- **`v0.9.0`:** Engine Universal Anti-Hotfix — auto-discovery `.r` dinamis (`VStringPool` + Unity CAB `Static UI`), `RZV2` `FNV-1a64` dynamic span repacking, smart hotfix sync, dan `+2.125` string `r3273853`/`r3273851`.
+- **`v0.8.1` / `v0.8.0` / `v0.7.x`:** Process-guard kunci tombol otomatis, Paket Bahasa Kustom (`BYOL` `.json` + `validate-pack.mjs`), pembenahan istilah timing combat (`Perfect Guard`/`Perfect Parry`/`Perfect Dodge`), `3.362` istilah glosarium resmi, dan APK Android `100%` non-root (Shizuku / SAF / Direct).
+
+</details>
 
 ---
 

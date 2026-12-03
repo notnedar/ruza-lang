@@ -523,7 +523,7 @@ fn main() {
     let proxy = event_loop.create_proxy();
 
     let window = WindowBuilder::new()
-        .with_title("Ruza-Lang Patcher v0.10.0 (EN / ID + Custom Packs)")
+        .with_title("Ruza-Lang Patcher v0.10.1 (EN / ID + Custom Packs)")
         .with_inner_size(LogicalSize::new(960.0, 580.0))
         .with_decorations(false)
         .with_resizable(false)
@@ -601,7 +601,7 @@ fn main() {
                     }
                     thread::spawn(move || {
                         if is_init {
-                            push_log(&p, LogLevel::Info, "Ruza-Lang Translation Patcher v0.10.0 (Bilingual EN/ID Translated UI Images + Universal Engine) initialized.");
+                            push_log(&p, LogLevel::Info, "Ruza-Lang Translation Patcher v0.10.1 (Bilingual EN/ID Translated UI Images + Universal Engine) initialized.");
                             push_log(&p, LogLevel::Info, "Safety: Dynamic bundle auto-discovery, exact byte sizes & SHA-256 verification.");
                         }
                         let procs = patch_engine::find_running_game_processes();
