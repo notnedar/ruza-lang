@@ -223,7 +223,7 @@ jobs:
           - **Full \`r3330236\` Client Localization (\`PC\` & \`Android\`):** **\`79,935\` PC** / **\`79,464\` Android** strings, **\`158\`** bilingual UI textures per language (with experimental confirmation popup), **\`20\`** translated news pages, optional **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
 
           ### Translated UI Images Showcase (\`EN & ID · 158 Textures across 26 PC Bundles\`)
-          ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ui-images.jpg?v=0101)
+          ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ui-images.jpg?v=0102)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
           | Phone (Home) | Phone (Files & Sync) |
