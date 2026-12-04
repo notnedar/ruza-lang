@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.2`)
+# Ruza-Lang (`v0.10.3`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,12 +16,11 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.2`
+## What's New in `v0.10.3`
 
-- **Official Names & Massive Translation Polish (`EN` & `ID`):** Updated **8,500+ strings** across dialogue, UI menus, and in-game news to use official publisher names for characters (*Anais*, *Shalle*, *Faridah*, *Pengpeng*, *Katalua*, *Ruby*, *PeiPei*, *Mitty*, *Morwyn*, *Lan Xiangzi*, etc.), **21 Kibos** (*Sheepuff*, *Phantomfly*, *Cabbird*, *Staray*, *Flamoo*, *Jadefox*, etc.), regions (*Fleece City*, *Charlulu Village*, *Windbreak Weir*, *Rosier Empire*, *Rogenia Union*), and consistent gameplay terms (*Star Sense*, *Sigil*, *Gene*, *Starvein* vs *Source Vein*, *Non-Elemental*).
-- **Critical Dialogue & Gameplay Bug Fixes (`EN` & `ID`):** Re-translated **183** shifted/missing story & quest lines, cleaned up broken `\"` / `\n` escapes and malformed color tags, fixed wrong skill numbers/element names, and aligned PC SDK prompts (`2–16` characters & *Contact Support*).
-- **UI Graphics Cleanup (`EN` & `ID` · Optional on PC):** Replaced remaining untranslated stamps on *Pink Rabbit Banquet* & *Crimson Night Infiltration* banners, cleaned Battle Settlement & Login atlases (removing leftover CN/KR text), and aligned the combat popup (`LACERATION` / `LUKA ROBEK`) with the glossary (**`147` canonical terms · `98.0%` EN / `93.5%` ID consistency**).
-- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,935` PC** / **`79,464` Android** strings, **`158`** bilingual UI textures per language (with experimental confirmation popup), **`20`** translated news pages, optional **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Cleaner Desktop Launcher Dock & Floating PC Options Bar:** Moved the `UI images · EN/ID` and `Compact font` checkboxes out of the cramped bottom button box into a sleek frosted-glass **`PC`** floating pill bar above the right side of the dock (auto-hidden in Android mode), slimmed the bottom dock (`84px`) so `Translate News` and `Install Patch` align evenly with generous clearance from the top progress bar, and widened the folder path bar.
+- **Official Names, Translation Audit & UI Graphics (`EN` & `ID`):** Full 80,113-record bilingual audit (**8,500+ updated strings**, **183** dialogue fixes, **147** canonical glossary terms at `98.0%` EN / `93.5%` ID consistency) and **`158`** optional bilingual PC UI textures (with experimental confirmation popup).
+- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,935` PC** / **`79,464` Android** strings, **`20`** translated news pages, optional **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -190,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.2</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.3</code>)</b></summary>
+
+- **`v0.10.3`:** Desktop UI dock redesign — replaced the overflowing `.dock-cta-card` box (`99px` inside `96px` dock) with a sleek frosted-glass floating `#pcOptsFloat` pill bar (`PC` badge + `UI images · EN/ID ?` + divider + `Compact font ?`, auto-hidden on Android and excluded from frameless window drag) positioned at the bottom-right of `.hero-canvas`; slimmed `--dock-h` to `84px`, matched `Translate News` and `Install Patch` button heights (`42px`), and widened `.path-strip` (`max-width: 264px`).
 
 - **`v0.10.2`:** Full 80,113-record bilingual audit pass across all 5 stores (`VStringPool`: `5,088` EN + `3,409` ID updated; `Static UI`: `95` EN + `34` ID updated; `Cached news` EN/ID; `PC SDK` `resources_diff.bin.gz`; `PC UI textures` EN/ID). Fixed `183` shifted/dropped-`<ruby>` dialogues, `248` EN / `295` ID broken escapes, numeric/scaling/element-leak errors, missing `#` in `<color=#ffa200>`, SDK `2–16` limit & `Contact Support`, and `5` audited UI atlases/banners (`#5474` `LACERATION`/`LUKA ROBEK`, `#8158`/`#8161` `OUTFIT PICK!`/`KOSTUM PILIHAN`, `#0121` `D O N E`/`U S A I`, `#7098` `NEXON`/Hangul removal). Standardized official publisher proper nouns (characters, `21` Kibos, `14` regions/camps, `6` Kibo taxonomy classes/families), `49` map labels, and core gameplay terms (`Star Sense`, `Sigil`, `Gene`, `Starvein` vs `Source Vein`, `Non-Elemental`, `Astral Skill`/`Star Resonance Skill`/`Star Flash Skill`, `Clear Land`). Expanded `glossary-index.json` & `GLOSSARY.md` from `78` → `147` canonical terms (`98.0%` EN / `93.5%` ID consistency) and synced Rust & Kotlin bit-identical SHA-256 hashes across all `6` historical revisions.
 - **`v0.10.1`:** Added bilingual experimental-feature confirmation modal (`EN` & `ID`) when enabling `UI images · EN` / `Gambar UI · ID` (Cancel keeps unchecked; Enable persists preference; unchecking stays instant), synced `?` tooltip wording, and compacted documentation & release notes.

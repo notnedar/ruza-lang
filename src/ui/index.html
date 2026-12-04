@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ruza-Lang Patcher v0.10.2 (EN / ID + Custom Packs)</title>
+<title>Ruza-Lang Patcher v0.10.3 (EN / ID + Custom Packs)</title>
 <style>
   :root {
     --rail-w: 68px;
-    --dock-h: 96px;
+    --dock-h: 84px;
     --rail-bg: rgba(18, 25, 36, 0.84);
     --dock-bg: rgba(16, 23, 33, 0.80);
     --glass-sheet: rgba(240, 244, 249, 0.88);
@@ -778,7 +778,7 @@
     align-items: center;
     gap: 6px;
     height: 28px;
-    max-width: 244px;
+    max-width: 264px;
     min-width: 154px;
     flex: 1;
     padding: 0 6px 0 9px;
@@ -850,7 +850,6 @@
   }
   .btn-rollback-quiet:disabled { opacity: 0.4; cursor: not-allowed; }
 
-  /* Right Launcher CTA Cluster */
   .dock-actions {
     display: flex;
     align-items: center;
@@ -858,27 +857,46 @@
     flex-shrink: 0;
   }
 
-  .dock-cta-card {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 6px;
-    padding: 6px 7px 7px;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
-    transition: background 0.15s ease, border-color 0.15s ease;
+  .pc-opts-float {
+    position: absolute;
+    right: 28px;
+    bottom: 14px;
+    z-index: 40;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: rgba(16, 23, 34, 0.78);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 28px rgba(8, 14, 24, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.10);
+    cursor: default;
   }
-  .dock-cta-card.compact {
-    padding: 0;
-    background: transparent;
-    border-color: transparent;
-    box-shadow: none;
+  .pc-opts-float.hidden {
+    display: none;
+  }
+  .pc-opts-tag {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.65px;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: var(--champagne);
+    background: rgba(232, 210, 160, 0.14);
+    border: 1px solid rgba(232, 210, 160, 0.30);
+    line-height: 1.2;
+  }
+  .pc-opts-div {
+    width: 1px;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.18);
+    flex-shrink: 0;
   }
 
   .dock-font-row {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
@@ -1030,8 +1048,8 @@
   }
 
   .btn-news-dock {
-    height: 44px;
-    padding: 0 17px;
+    height: 42px;
+    padding: 0 16px;
     border-radius: 7px;
     border: 1px solid rgba(255, 255, 255, 0.24);
     background: rgba(255, 255, 255, 0.09);
@@ -1052,7 +1070,7 @@
   .btn-news-dock:disabled { opacity: 0.45; cursor: not-allowed; }
 
   .btn-hero-cta {
-    height: 40px;
+    height: 42px;
     min-width: 196px;
     padding: 0 22px;
     border-radius: 6px;
@@ -1492,14 +1510,14 @@
 <div class="shell">
   <!-- LEFT SLIM LAUNCHER RAIL -->
   <aside class="rail">
-    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.10.2">
+    <div class="rail-brand" data-drag="1" title="Ruza-Lang v0.10.3">
       <div class="mark-box">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
           <path d="M6.5 4.5H13.8C16.4 4.5 18 6 18 8.3C18 10.3 16.7 11.7 14.5 12L18.5 19.5H15.4L11.8 12.4H9V19.5H6.5V4.5ZM9 6.8V10.3H13.4C14.7 10.3 15.5 9.6 15.5 8.5C15.5 7.4 14.7 6.8 13.4 6.8H9Z" fill="#f3eee2"/>
           <path d="M16.5 4.5L19.5 4.5L19.5 7.5" stroke="#e8d2a0" stroke-width="1.3"/>
         </svg>
       </div>
-      <span class="rail-ver">0.10.2</span>
+      <span class="rail-ver">0.10.3</span>
     </div>
 
     <nav class="rail-nav">
@@ -1602,6 +1620,43 @@
           </div>
           <div id="homeLogBody" class="home-log-body"></div>
         </div>
+
+        <div id="pcOptsFloat" class="pc-opts-float">
+          <span class="pc-opts-tag">PC</span>
+          <div id="uiImgOptRow" class="dock-font-row">
+            <label id="uiImgOptWrap" class="dock-font-check">
+              <input id="chkUiImages" type="checkbox" />
+              <span class="chk-box" aria-hidden="true">
+                <svg width="9" height="9" viewBox="0 0 12 12" fill="none" stroke="#161d28" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 6.2L4.8 8.8L9.8 3.2"/></svg>
+              </span>
+              <span id="chkUiImagesLabel">UI images · EN</span>
+            </label>
+            <span id="uiImgTipWrap" class="font-tip-wrap">
+              <button id="btnUiImgHelp" class="font-help-btn" type="button" aria-label="About Translated UI Images" aria-describedby="uiImgTooltip">?</button>
+              <div id="uiImgTooltip" class="font-tooltip" role="tooltip">
+                <div id="uiImgTipTitle" class="font-tip-title">What is Translated UI Images?</div>
+                <ul id="uiImgTipList" class="font-tip-list"></ul>
+              </div>
+            </span>
+          </div>
+          <span class="pc-opts-div" aria-hidden="true"></span>
+          <div id="fontOptRow" class="dock-font-row">
+            <label id="fontOptWrap" class="dock-font-check">
+              <input id="chkBarlowFont" type="checkbox" />
+              <span class="chk-box" aria-hidden="true">
+                <svg width="9" height="9" viewBox="0 0 12 12" fill="none" stroke="#161d28" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 6.2L4.8 8.8L9.8 3.2"/></svg>
+              </span>
+              <span id="chkBarlowLabel">Compact font</span>
+            </label>
+            <span id="fontTipWrap" class="font-tip-wrap">
+              <button id="btnFontHelp" class="font-help-btn" type="button" aria-label="About Compact font" aria-describedby="fontTooltip">?</button>
+              <div id="fontTooltip" class="font-tooltip" role="tooltip">
+                <div id="fontTipTitle" class="font-tip-title">What is Compact Font?</div>
+                <ul id="fontTipList" class="font-tip-list"></ul>
+              </div>
+            </span>
+          </div>
+        </div>
       </div>
 
       <!-- Bottom Launcher Action Dock -->
@@ -1645,44 +1700,10 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
             <span id="btnNewsText">Translate News (EN)</span>
           </button>
-          <div id="dockCtaCard" class="dock-cta-card">
-            <div id="uiImgOptRow" class="dock-font-row">
-              <label id="uiImgOptWrap" class="dock-font-check">
-                <input id="chkUiImages" type="checkbox" />
-                <span class="chk-box" aria-hidden="true">
-                  <svg width="9" height="9" viewBox="0 0 12 12" fill="none" stroke="#161d28" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 6.2L4.8 8.8L9.8 3.2"/></svg>
-                </span>
-                <span id="chkUiImagesLabel">UI images · EN</span>
-              </label>
-              <span id="uiImgTipWrap" class="font-tip-wrap">
-                <button id="btnUiImgHelp" class="font-help-btn" type="button" aria-label="About Translated UI Images" aria-describedby="uiImgTooltip">?</button>
-                <div id="uiImgTooltip" class="font-tooltip" role="tooltip">
-                  <div id="uiImgTipTitle" class="font-tip-title">What is Translated UI Images?</div>
-                  <ul id="uiImgTipList" class="font-tip-list"></ul>
-                </div>
-              </span>
-            </div>
-            <div id="fontOptRow" class="dock-font-row">
-              <label id="fontOptWrap" class="dock-font-check">
-                <input id="chkBarlowFont" type="checkbox" />
-                <span class="chk-box" aria-hidden="true">
-                  <svg width="9" height="9" viewBox="0 0 12 12" fill="none" stroke="#161d28" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.2 6.2L4.8 8.8L9.8 3.2"/></svg>
-                </span>
-                <span id="chkBarlowLabel">Compact font (PC Only)</span>
-              </label>
-              <span id="fontTipWrap" class="font-tip-wrap">
-                <button id="btnFontHelp" class="font-help-btn" type="button" aria-label="About Compact font" aria-describedby="fontTooltip">?</button>
-                <div id="fontTooltip" class="font-tooltip" role="tooltip">
-                  <div id="fontTipTitle" class="font-tip-title">What is Compact Font?</div>
-                  <ul id="fontTipList" class="font-tip-list"></ul>
-                </div>
-              </span>
-            </div>
-            <button id="btnPatch" class="btn-hero-cta" type="button">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 18h16"/></svg>
-              <span id="btnPatchText">Install Patch (EN)</span>
-            </button>
-          </div>
+          <button id="btnPatch" class="btn-hero-cta" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 18h16"/></svg>
+            <span id="btnPatchText">Install Patch (EN)</span>
+          </button>
         </div>
       </div>
     </section>
@@ -2084,7 +2105,7 @@
       btnLoadCustom: 'Load JSON',
       btnClearCustom: 'Clear',
       heroCustomFmt: (p) => `Custom Pack: ${p.name} (${p.code}) · ${fmt(p.total_count)} overrides`,
-      chkBarlowLabel: 'Compact font (PC Only)',
+      chkBarlowLabel: 'Compact font',
       fontTipTitle: 'What is Compact Font?',
       fontTipHtml: '<li>Uses a cleaner, slightly slimmer font (<b>Barlow Semi Condensed</b>) so translated text fits menus and buttons better with less cut-off or awkward wrapping.</li><li><b>Optional &amp; PC only</b> — check or uncheck it, then click <b>Install Patch</b> to switch between Compact and Default anytime.</li><li><b>100% safe &amp; reversible</b> — Japanese text stays normal (no missing boxes), and <b>Rollback JP</b> automatically restores the original font.</li>',
       chkUiImagesLabel: 'UI images · EN',
@@ -2309,7 +2330,7 @@
       btnTemplate: 'Template',
       btnLoadCustom: 'Muat JSON',
       btnClearCustom: 'Hapus',
-      chkBarlowLabel: 'Compact font (PC Only)',
+      chkBarlowLabel: 'Compact font',
       fontTipTitle: 'Apa itu Compact Font?',
       fontTipHtml: '<li>Memakai font yang lebih rapi dan sedikit lebih ramping (<b>Barlow Semi Condensed</b>) supaya teks terjemahan lebih pas di tombol dan menu tanpa gampang kepotong.</li><li><b>Opsional &amp; khusus PC</b> — cukup centang atau lepas centang, lalu klik <b>Pasang Patch</b> untuk mengaktifkan atau kembali ke font asli kapan saja.</li><li><b>100% aman</b> — huruf Jepang tetap tampil normal (tidak jadi kotak), dan tombol <b>Rollback JP</b> otomatis mengembalikan font bawaan.</li>',
       chkUiImagesLabel: 'Gambar UI · ID',
@@ -3252,7 +3273,7 @@
   // Frameless window drag & controls
   document.addEventListener('mousedown', (e) => {
     if (e.button !== 0) return;
-    if (e.target.closest('button, input, label, a, .log-ledger, .home-log-box')) return;
+    if (e.target.closest('button, input, label, a, .log-ledger, .home-log-box, .pc-opts-float')) return;
     if (e.target.closest('[data-drag="1"]')) {
       send('win_drag');
     }
@@ -3504,7 +3525,7 @@
   function renderFontMode() {
     const tr = t();
     const isPc = targetMode === 'pc';
-    const card = $('dockCtaCard');
+    const floatBar = $('pcOptsFloat');
     const row = $('fontOptRow');
     const wrap = $('fontOptWrap');
     const chk = $('chkBarlowFont');
@@ -3519,7 +3540,7 @@
       chk.disabled = busy;
       wrap.classList.toggle('disabled', busy);
     }
-    if (row) row.style.display = isPc ? 'flex' : 'none';
+    if (row) row.style.display = isPc ? 'inline-flex' : 'none';
     if (!isPc && $('fontTipWrap')) $('fontTipWrap').classList.remove('open');
 
     const imgRow = $('uiImgOptRow');
@@ -3536,10 +3557,10 @@
       imgChk.disabled = busy;
       imgWrap.classList.toggle('disabled', busy);
     }
-    if (imgRow) imgRow.style.display = isPc ? 'flex' : 'none';
+    if (imgRow) imgRow.style.display = isPc ? 'inline-flex' : 'none';
     if (!isPc && $('uiImgTipWrap')) $('uiImgTipWrap').classList.remove('open');
 
-    if (card) card.classList.toggle('compact', !isPc);
+    if (floatBar) floatBar.classList.toggle('hidden', !isPc);
   }
 
   function runPcPatchNow() {

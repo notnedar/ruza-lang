@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.2`)
+# Ruza-Lang (`v0.10.3`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,12 +16,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.2`
+## Yang Baru di `v0.10.3`
 
-- **Penyelarasan Nama Resmi & Polish Terjemahan Besar-Besaran (`EN` & `ID`):** Memperbarui **8.500+ string** di dialog, menu UI, dan pengumuman in-game mengikuti nama resmi publisher untuk karakter (*Anais*, *Shalle*, *Faridah*, *Pengpeng*, *Katalua*, *Ruby*, *PeiPei*, *Mitty*, *Morwyn*, *Lan Xiangzi*, dll.), **21 Kibo** (*Sheepuff*, *Phantomfly*, *Cabbird*, *Staray*, *Flamoo*, *Jadefox*, dll.), wilayah (*Fleece City*, *Charlulu Village*, *Windbreak Weir*, *Rosier Empire*, *Rogenia Union*), serta istilah gameplay inti (*Star Sense*, *Sigil*, *Gene*, *Starvein* vs *Source Vein*, *Non-Elemental*).
-- **Perbaikan Bug Dialog & Gameplay Kritis (`EN` & `ID`):** Menerjemahkan ulang **183** dialog cerita & quest yang sempat tergeser/kosong, membersihkan karakter escape `\"` / `\n` & tag warna rusak, memperbaiki angka/persentase/elemen skill yang keliru, serta merapikan teks SDK PC (`2–16` karakter & *Contact Support*).
-- **Pembersihan Grafis UI (`EN` & `ID` · Opsional di PC):** Mengganti stempel JP yang tersisa di banner *Pink Rabbit Banquet* & *Crimson Night Infiltration*, membersihkan atlas *Battle Settlement* & *Login* (menghapus sisa teks CN/KR), dan menyelaraskan popup combat (`LACERATION` / `LUKA ROBEK`) dengan glosarium (**`147` istilah kanonis · konsistensi `98,0%` EN / `93,5%` ID**).
-- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.935` string PC** / **`79.464` string Android**, **`158`** tekstur UI bilingual per bahasa (dengan popup konfirmasi eksperimental), **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan pemilih kanal **Stable/Test**.
+- **Desain Dock Desktop Lebih Rapi & Floating PC Options Pill:** Memindahkan centang `Gambar UI · ID` / `UI images · EN` dan `Compact font` keluar dari kotak tombol yang sebelumnya sempit menjadi frosted-glass **`PC`** floating pill bar di kanan-bawah hero (otomatis tersembunyi di mode Android), merampingkan dock bawah (`84px`) sehingga `Translate News` dan `Pasang Patch` sama tinggi (`42px`) tanpa menabrak progress bar, serta melebarkan kotak path folder.
+- **Audit Terjemahan, Nama Resmi & Grafis UI (`EN` & `ID`):** Audit bilingual penuh 80.113 entri (**8.500+ string diperbarui**, **183** perbaikan dialog, **147** istilah glosarium kanonis dengan konsistensi `98,0%` EN / `93,5%` ID) dan **`158`** tekstur UI bilingual opsional di PC (lengkap dengan popup konfirmasi eksperimental).
+- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.935` string PC** / **`79.464` string Android**, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan pemilih kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -190,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.2</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.3</code>)</b></summary>
+
+- **`v0.10.3`:** Perombakan UI dock desktop — mengganti kotak `.dock-cta-card` yang sebelumnya melebihi tinggi dock (`99px` di dalam `96px`) dengan frosted-glass floating pill bar `#pcOptsFloat` (badge `PC` + `Gambar UI · ID`/`UI images · EN ?` + pemisah + `Compact font ?`, otomatis tersembunyi di mode Android dan aman dari drag window) di kanan-bawah `.hero-canvas`; merampingkan `--dock-h` menjadi `84px`, menyamakan tinggi tombol `Translate News` & `Pasang Patch` (`42px`), serta memperlebar `.path-strip` (`max-width: 264px`).
 
 - **`v0.10.2`:** Penerapan penuh audit bilingual 80.113 entri di seluruh 5 store (`VStringPool`: `5.088` EN + `3.409` ID diperbarui; `Static UI`: `95` EN + `34` ID diperbarui; `Cached news` EN/ID; `PC SDK` `resources_diff.bin.gz`; `PC UI textures` EN/ID). Memperbaiki `183` dialog tergeser/hilang `<ruby>`, `248` EN / `295` ID escape rusak, angka/skala/bocoran elemen skill, tag `<color=#ffa200>`, batas SDK `2–16` & `Contact Support`, serta `5` tekstur/banner UI (`#5474` `LACERATION`/`LUKA ROBEK`, `#8158`/`#8161` `OUTFIT PICK!`/`KOSTUM PILIHAN`, `#0121` `D O N E`/`U S A I`, `#7098` penghapusan `NEXON`/Hangul). Menyeragamkan nama resmi publisher (karakter, `21` Kibo, `14` wilayah/faksi, `6` taksonomi Kibo), `49` label peta, dan istilah gameplay inti. Memperluas `glossary-index.json` & `GLOSSARY.md` dari `78` → `147` istilah kanonis (`98,0%` EN / `93,5%` ID) beserta sinkronisasi hash SHA-256 bit-identik Rust & Kotlin di semua `6` revisi.
 - **`v0.10.1`:** Menambahkan popup konfirmasi fitur eksperimental bilingual (`EN` & `ID`) saat mencentang `Gambar UI · ID` / `UI images · EN` (Batal membatalkan centang; Aktifkan menyimpan preferensi; lepas centang langsung nonaktif), menyelaraskan teks tooltip `?`, dan meringkas dokumentasi serta catatan rilis.
