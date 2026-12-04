@@ -188,9 +188,9 @@ object PatchEngine {
     const val ANDROID_PACKAGE_ID = "com.Yostar.AzurpromiliaJP"
     const val ANDROID_EXPECTED_VERSION = "1.0.0"
     const val ANDROID_EXPECTED_RES_REV = "3273851"
-    const val VSTRING_STRINGS = 76329
+    const val VSTRING_STRINGS = 76350
     const val STATIC_UI_STRINGS = 3135
-    const val ANDROID_TOTAL_STRINGS = VSTRING_STRINGS + STATIC_UI_STRINGS // 79,464
+    const val ANDROID_TOTAL_STRINGS = VSTRING_STRINGS + STATIC_UI_STRINGS
 
     const val REMOTE_FILES_ROOT = "/sdcard/Android/data/com.Yostar.AzurpromiliaJP/files"
     const val REMOTE_RAW_BUNDLE_DIR =
@@ -219,6 +219,7 @@ object PatchEngine {
         "358A1F81F987304C8A9BB8E862F26045BFD779B160F7ED4D28CACDBEBE2EC15E", // v0.9.3 r3219596
         "D7C4AE04E783F8CFA2B0B107909C47156962AF0DD74EEBF49B6FFA09C08D8567", // v0.9.6 r3219596
         "B639DB478212ACC79B6E7579C3BA141C45915AA218E8695ACAAEA6B8CA6C8A9A",
+        "C7BA69B58C8A73199206063D964915B56F5087DFC5D9A541E789B4F3DCA9CDF1",
     )
     val ANDROID_VSTRING_KNOWN_ID_SHAS = setOf(
         "BD9A20B6BE6F9228E12F435F72374386F8C15D270E30B442927401A2EB36A0AF", // v0.8.x r3219596
@@ -228,6 +229,7 @@ object PatchEngine {
         "94C10742827E93879306B767055BE1B7D0B9F53DC8AEE18C32D049097EE374A7", // v0.9.3 r3219596
         "F33894F409FF32A77B05E1FC63248BB062BD7DF9ED4E7F043EBEC3934105D6A2", // v0.9.6 r3219596
         "EAC658DCE2B7351F51BB66B17B8515F3BA1D12C05FDAE00A38503870EEC20B86",
+        "2B901BE438DB6544B7512FD0A9DE05CF5964981D3281284ABEF457B3F3532FB2",
     )
     val ANDROID_STATIC_UI_KNOWN_EN_SHAS = setOf(
         "2A4428AE21009DB19621A123B1A2561ED1F83A685B4C9160B94BA74CD50E8DAC", // v0.9.0 r3219596
@@ -570,6 +572,27 @@ object PatchEngine {
             }
             if (spanEndAbs < spanStartAbs) error("Non-monotonic span offsets [$start..$end]")
             val capacity = spanEndAbs - spanStartAbs
+            var neededBytes = 0
+            val spanMatchedIds = ArrayList<Int>(16)
+            for (id in start..end) {
+                val tr = matchedMap[id]
+                if (tr != null) {
+                    neededBytes += 4 + tr.size
+                    spanMatchedIds.add(id)
+                } else {
+                    val oAbs = CryptoLz4.readI32Le(buf, strSecOff + 20 + id * 4)
+                    val oLen = CryptoLz4.readI32Le(buf, oAbs)
+                    neededBytes += 4 + oLen
+                }
+            }
+            if (neededBytes > capacity) {
+                if (spanMatchedIds.size <= 64) {
+                    inplaceIds.addAll(spanMatchedIds)
+                    continue
+                }
+                error("Span #${spanIdx + 1} [$start..$end] overflowed by ${neededBytes - capacity} bytes")
+            }
+
             val packed = ByteArrayOutputStream(capacity)
             val newOffsets = IntArray(end - start + 1)
             var cursor = spanStartAbs
@@ -594,7 +617,6 @@ object PatchEngine {
                 }
             }
             val used = cursor - spanStartAbs
-            if (used > capacity) error("Span #${spanIdx + 1} [$start..$end] overflowed by ${used - capacity} bytes")
 
             for (i in newOffsets.indices) {
                 CryptoLz4.writeI32Le(buf, strSecOff + 20 + (start + i) * 4, newOffsets[i])
@@ -608,6 +630,7 @@ object PatchEngine {
             log("  Repacked span #${spanIdx + 1} [#$start..#$end]: $used/$capacity B (free slack ${capacity - used} B)", LogLevel.DIFF)
         }
 
+        inplaceIds.sort()
         var skippedInplace = 0
         var relocatedInplace = 0
         for (id in inplaceIds) {

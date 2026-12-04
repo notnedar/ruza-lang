@@ -1,6 +1,6 @@
 # Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.2`)
 
-Indexed directly against **`79,464` trilingual strings** (`76,329` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
+Indexed directly against **`79,485` trilingual strings** (`76,350` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
 
 - **Indexed Canonical Terms:** `147` across `11` categories (`34,400` total cross-corpus occurrences)
 - **Weighted Cross-Corpus Consistency:** **`98%` EN** · **`93.5%` ID**

@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.3`)
+# Ruza-Lang (`v0.10.4`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,11 +16,11 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.3`
+## What's New in `v0.10.4`
 
-- **Cleaner Desktop Launcher Dock & Floating PC Options Bar:** Moved the `UI images · EN/ID` and `Compact font` checkboxes out of the cramped bottom button box into a sleek frosted-glass **`PC`** floating pill bar above the right side of the dock (auto-hidden in Android mode), slimmed the bottom dock (`84px`) so `Translate News` and `Install Patch` align evenly with generous clearance from the top progress bar, and widened the folder path bar.
-- **Official Names, Translation Audit & UI Graphics (`EN` & `ID`):** Full 80,113-record bilingual audit (**8,500+ updated strings**, **183** dialogue fixes, **147** canonical glossary terms at `98.0%` EN / `93.5%` ID consistency) and **`158`** optional bilingual PC UI textures (with experimental confirmation popup).
-- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,935` PC** / **`79,464` Android** strings, **`20`** translated news pages, optional **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Fixed Untranslated Filter & Interned UI Labels (`+21` `EN` & `ID`):** Translated the remaining Japanese labels in Equipment/Kibo filter popups (**Rarity:** `Purple`/`Ungu`, `Gold`/`Emas`; **Elemental:** `Fire`/`Api`, `Earth`/`Tanah`, `Wood`/`Kayu`, `Water`/`Air`, `Lightning`/`Petir`, `Light`/`Cahaya`) plus 13 companion CN-interned UI labels (`Processing`, `Physical`, `Magic`, `Small`, `Large`, `Weapon`, `Expression`, `Special`, `Resistance`, `Immune`, `Poison`, `Add`, `15s`) with automatic small-span Slack Relocation across both Rust (PC) & Kotlin (Android).
+- **Slim Desktop Launcher Dock & Floating PC Options Bar:** Frosted-glass **`PC`** floating pill bar above the `84px` bottom dock (`UI images · EN/ID` & `Compact font`, auto-hidden on Android) with evenly aligned `Translate News` and `Install Patch` buttons.
+- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,956` PC** / **`79,485` Android** strings (`147` canonical glossary terms), **`158`** optional bilingual PC UI textures, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -67,13 +67,13 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ## Features / Fitur
 
 - **Bilingual Switch (`EN` / `ID`):** Toggle between **English** and **Bahasa Indonesia** directly inside the GUI (Windows & Android) — switches both the app interface and the target localization pack.
-- **PC 4-Store Localization Pipeline (`79,935` strings):**
-  - `VStringPool` — `76,329` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
+- **PC 4-Store Localization Pipeline (`79,956` strings):**
+  - `VStringPool` — `76,350` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
   - `Static UI KeyConfig` — `3,135` strings (prefab labels, buttons, headers, notices — dynamically discovered)
   - `StaticPackage CSV` — `113` strings (startup & updater messages)
   - `resources.assets` — `358` strings (fallback startup & SDK UI)
 - **Bilingual Translated UI Images (`158` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/RGBA32 texture repacking across `26` PC bundles (`240` sub-bundles / `265` texture slots) for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
-- **Android 2-Bundle Pipeline (`79,464` strings · `99.4%` coverage):** `VStringPool` (`76,329`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
+- **Android 2-Bundle Pipeline (`79,485` strings · `99.4%` coverage):** `VStringPool` (`76,350`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
 - **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`20` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
 - **Process Guard:** Checks whether target client/launcher processes are running (PC & Android) and blocks patching, news translation, or rollback until closed.
 - **One-Click Rollback:** Saves verified original backups automatically before patching and restores exact original SHA-256 hashes anytime.
@@ -124,7 +124,7 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 ## Glossary, Vocabulary & Consistency Index
 
-To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`79,464` trilingual strings** (`76,329` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
+To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`79,485` trilingual strings** (`76,350` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
 
 - **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` canonical terms across `9` categories · `27,201` total occurrences · weighted **`98%` EN** / **`97%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
 - **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.3</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.4</code>)</b></summary>
+
+- **`v0.10.4`:** Rescued `21` CN-interned Japanese UI strings from `VStringPool` (`id < 1,495,181`): Equipment/Kibo filter labels (`#637676` `紫`, `#637680` `金`, `#650942` `火`, `#636364` `地`, `#636362` `木`, `#650946` `水`, `#636357` `雷`, `#650947` `光`) + `13` companion UI terms (`#1000602` `加工`, `#668666` `物理`, `#668668` `魔法`, `#704537` `小`, `#704539` `大`, `#857649` `武器`, `#854085` `表情`, `#886288` `特殊`, `#924270` `耐性`, `#637721` `免疫`, `#616992` `中毒`, `#1061566` `追加`, `#646334` `15秒`), raising totals to `76,350` `VStringPool` / `79,956` PC / `79,485` Android. Added deterministic small-span Slack Relocation fallback (`<= 64` matched IDs) in both Rust (`patch_engine.rs`) & Kotlin (`PatchEngine.kt`) with bit-identical SHA-256 parity verified across all `6` historical revisions.
 
 - **`v0.10.3`:** Desktop UI dock redesign — replaced the overflowing `.dock-cta-card` box (`99px` inside `96px` dock) with a sleek frosted-glass floating `#pcOptsFloat` pill bar (`PC` badge + `UI images · EN/ID ?` + divider + `Compact font ?`, auto-hidden on Android and excluded from frameless window drag) positioned at the bottom-right of `.hero-canvas`; slimmed `--dock-h` to `84px`, matched `Translate News` and `Install Patch` button heights (`42px`), and widened `.path-strip` (`max-width: 264px`).
 

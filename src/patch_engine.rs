@@ -51,12 +51,12 @@ impl FontMode {
     }
 }
 
-pub const VSTRING_STRINGS: usize = 76329;
+pub const VSTRING_STRINGS: usize = 76350;
 pub const STATIC_UI_STRINGS: usize = 3135;
 pub const STATIC_PKG_STRINGS: usize = 113;
 pub const RESOURCES_STRINGS: usize = 358;
-pub const TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS + STATIC_PKG_STRINGS + RESOURCES_STRINGS; // 79,935
-pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS; // 79,464 (writable external .res bundles; zero APK re-signing)
+pub const TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS + STATIC_PKG_STRINGS + RESOURCES_STRINGS;
+pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS;
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
@@ -161,6 +161,10 @@ pub const VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "36CD5E1C6C16F36B96187E84B6D52C0B2CE9F754C58143E756011C5DB4A91D36",
     "4126346D9C4B85A35F63714B5A86F38FAA21733CE45CCA9807B7DEAB6162784C",
     "0DB1C26724E0C0F26527DF9CCF65F049FBC232E2D5D6A639DD41991396A49E8E",
+    "4F9CBAB58983D65E322E85825370BDBBB8B635B1F3E8E926CD87846DE4278755",
+    "F72BA51E2C23043E335C6D716A2A60A750ADBED043B12B6537FA87AD8D7D44F7",
+    "4E2536E79D23A96E3118D8D078B976BB01D1D0954DCFE1D7F73949BA1CDCD0A4",
+    "4BA90CA9DB436CFA4DDF8172E4BC380C26C5EFB5F51FFDA9DDCDDBB76CF914C0",
 ];
 pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "ED57A17D9C884CE436C81533D1A772C30AEE3FBCD85093C694B6973097BB904F", // v0.9.0 PC r3219598
@@ -179,6 +183,10 @@ pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "707C0F40D388D2D798A7F6EB0DB6A8BBA3FDC6FA30746FBB4B6141C0710D1ADB",
     "96920ADDEBFD6E48BE430FB5BEE433E468EFE0A51A745E484B32FC7A10615551",
     "ED6945A545A6780053C00C16E05C5603BF66F38C9AFE9E2FC9A4F4AAF0EF941E",
+    "CF7B0AF7ED98CCFE03A5192BFE371C1E502C03F9741559A7732FDCA6ABE4EF33",
+    "B34690A60C116424B932D7A241A02203CD1AF168D27E2D2148B294FC04ED5158",
+    "E0829A9730571C74A818FA29ABD1EBD23998C4BDCC908F7C29F097246FC3ED3B",
+    "199BAB02B8AEA83CB058A30DE7893D0ADFA905D99D14A4BA2648FACCDBE6E76E",
 ];
 pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "8679E44FF0EA0493F464201DD26AC9D4185935CB3A98F99649559066C492BFDA", // v0.9.0 PC r3219598
@@ -221,6 +229,7 @@ pub const ANDROID_VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "358A1F81F987304C8A9BB8E862F26045BFD779B160F7ED4D28CACDBEBE2EC15E", // v0.9.3 Android r3219596
     "D7C4AE04E783F8CFA2B0B107909C47156962AF0DD74EEBF49B6FFA09C08D8567", // v0.9.6 Android r3219596
     "B639DB478212ACC79B6E7579C3BA141C45915AA218E8695ACAAEA6B8CA6C8A9A",
+    "C7BA69B58C8A73199206063D964915B56F5087DFC5D9A541E789B4F3DCA9CDF1",
 ];
 pub const ANDROID_VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "BD9A20B6BE6F9228E12F435F72374386F8C15D270E30B442927401A2EB36A0AF", // v0.8.x Android r3219596
@@ -230,6 +239,7 @@ pub const ANDROID_VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "94C10742827E93879306B767055BE1B7D0B9F53DC8AEE18C32D049097EE374A7", // v0.9.3 Android r3219596
     "F33894F409FF32A77B05E1FC63248BB062BD7DF9ED4E7F043EBEC3934105D6A2", // v0.9.6 Android r3219596
     "EAC658DCE2B7351F51BB66B17B8515F3BA1D12C05FDAE00A38503870EEC20B86",
+    "2B901BE438DB6544B7512FD0A9DE05CF5964981D3281284ABEF457B3F3532FB2",
 ];
 pub const ANDROID_STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "2A4428AE21009DB19621A123B1A2561ED1F83A685B4C9160B94BA74CD50E8DAC", // v0.9.0 Android r3219596
@@ -2147,6 +2157,33 @@ where
             return Err(format!("Non-monotonic span offsets [{}..{}]", start, end));
         }
         let capacity = span_end_abs - span_start_abs;
+        let mut needed_bytes = 0usize;
+        let mut span_matched_ids: Vec<usize> = Vec::new();
+        for id in start..=end {
+            if let Some(tr) = matched_map.get(&id) {
+                needed_bytes += 4 + tr.len();
+                span_matched_ids.push(id);
+            } else {
+                let o_abs = read_u32_le(&str_buf, 20 + id * 4) as usize;
+                let o_rel = o_abs - str_sec_off;
+                let o_len = read_i32_le(&str_buf, o_rel) as usize;
+                needed_bytes += 4 + o_len;
+            }
+        }
+        if needed_bytes > capacity {
+            if span_matched_ids.len() <= 64 {
+                inplace_ids.extend(span_matched_ids);
+                continue;
+            }
+            return Err(format!(
+                "Span #{} [{}..{}] overflowed by {} bytes",
+                span_idx + 1,
+                start,
+                end,
+                needed_bytes - capacity
+            ));
+        }
+
         let mut packed = Vec::with_capacity(capacity);
         let mut cursor = span_start_abs;
 
@@ -2178,15 +2215,6 @@ where
             cursor += 4 + payload.len();
         }
         let used = cursor - span_start_abs;
-        if used > capacity {
-            return Err(format!(
-                "Span #{} [{}..{}] overflowed by {} bytes",
-                span_idx + 1,
-                start,
-                end,
-                used - capacity
-            ));
-        }
         let dst_off = span_start_abs - str_sec_off;
         new_str_buf[dst_off..dst_off + used].copy_from_slice(&packed);
         if used < capacity {
@@ -2207,6 +2235,7 @@ where
         );
     }
 
+    inplace_ids.sort_unstable();
     let mut skipped_inplace = 0usize;
     let mut relocated_inplace = 0usize;
     for id in inplace_ids {
@@ -5128,7 +5157,7 @@ mod tests {
                 let (ui_out, ui_cnt) = patch_static_ui_bytes(&ui_orig, ui_off, lang, None, &mut noop_log, &mut noop_prog).unwrap();
                 assert_eq!(vs_out.len(), vs_orig.len());
                 assert_eq!(ui_out.len(), ui_orig.len());
-                assert_eq!(vs_cnt, 74056);
+                assert_eq!(vs_cnt, 74077);
                 assert_eq!(ui_cnt, 3135);
                 println!("PC_r3219598_{}_VSTRING={} (cnt={})", lang.short_code(), sha256_bytes(&vs_out), vs_cnt);
                 println!("PC_r3219598_{}_STATIC_UI={} (cnt={})", lang.short_code(), sha256_bytes(&ui_out), ui_cnt);
@@ -5151,7 +5180,7 @@ mod tests {
                 let (ui_out, ui_cnt) = patch_static_ui_bytes(&ui_orig, ui_off, lang, None, &mut noop_log, &mut noop_prog).unwrap();
                 assert_eq!(vs_out.len(), vs_orig.len());
                 assert_eq!(ui_out.len(), ui_orig.len());
-                assert_eq!(vs_cnt, 76181);
+                assert_eq!(vs_cnt, 76202);
                 assert_eq!(ui_cnt, 3135);
                 assert!(!is_static_ui_subbundle_jp(&ui_out, ui_off));
                 println!("PC_r3273853_{}_VSTRING={} (cnt={})", lang.short_code(), sha256_bytes(&vs_out), vs_cnt);
@@ -5184,7 +5213,7 @@ mod tests {
             for lang in [PatchLang::En, PatchLang::Id] {
                 let (vs_out, vs_cnt) = patch_vstring_universal_bytes(&vs_orig, lang, None, true, &mut noop_log, &mut noop_prog).unwrap();
                 assert_eq!(vs_out.len(), vs_orig.len());
-                assert_eq!(vs_cnt, 76181);
+                assert_eq!(vs_cnt, 76202);
                 let mut h1 = vs_out[4120..4144].to_vec();
                 xor_mmap_in_place(&mut h1, 4120, EMBED_MMAP_KEY);
                 let hash_bytes = read_u32_le(&h1, 0) as usize;
@@ -5202,8 +5231,8 @@ mod tests {
                 assert_eq!(read_s(1667309), "jp/prologue_bank13.pck");
                 let out_sha = sha256_bytes(&vs_out);
                 let exp_sha = match lang {
-                    PatchLang::En => "4126346D9C4B85A35F63714B5A86F38FAA21733CE45CCA9807B7DEAB6162784C",
-                    PatchLang::Id => "96920ADDEBFD6E48BE430FB5BEE433E468EFE0A51A745E484B32FC7A10615551",
+                    PatchLang::En => "4E2536E79D23A96E3118D8D078B976BB01D1D0954DCFE1D7F73949BA1CDCD0A4",
+                    PatchLang::Id => "E0829A9730571C74A818FA29ABD1EBD23998C4BDCC908F7C29F097246FC3ED3B",
                 };
                 assert_eq!(out_sha, exp_sha);
                 println!("PC_r3299062_{}_VSTRING={} (cnt={})", lang.short_code(), out_sha, vs_cnt);
@@ -5225,18 +5254,53 @@ mod tests {
                 let (ui_out, ui_cnt) = patch_static_ui_bytes(&ui_orig, ui_off, lang, None, &mut noop_log, &mut noop_prog).unwrap();
                 assert_eq!(vs_out.len(), vs_orig.len());
                 assert_eq!(ui_out.len(), ui_orig.len());
-                assert_eq!(vs_cnt, 76329);
+                assert_eq!(vs_cnt, 76350);
                 assert_eq!(ui_cnt, 3135);
                 assert!(!is_static_ui_subbundle_jp(&ui_out, ui_off));
+                let mut h1 = vs_out[4120..4144].to_vec();
+                xor_mmap_in_place(&mut h1, 4120, EMBED_MMAP_KEY);
+                let str_sec_off = 4120 + read_u32_le(&h1, 0) as usize;
+                let mut sb = vs_out[str_sec_off..].to_vec();
+                xor_mmap_in_place(&mut sb, str_sec_off, EMBED_MMAP_KEY);
+                let read_s = |id: usize| -> String {
+                    let abs_off = read_u32_le(&sb, 20 + id * 4) as usize;
+                    let rel = abs_off - str_sec_off;
+                    let slen = read_i32_le(&sb, rel) as usize;
+                    String::from_utf8(sb[rel + 4..rel + 4 + slen].to_vec()).unwrap()
+                };
+                match lang {
+                    PatchLang::En => {
+                        assert_eq!(read_s(637676), "Purple");
+                        assert_eq!(read_s(637680), "Gold");
+                        assert_eq!(read_s(650942), "Fire");
+                        assert_eq!(read_s(636364), "Earth");
+                        assert_eq!(read_s(636362), "Wood");
+                        assert_eq!(read_s(650946), "Water");
+                        assert_eq!(read_s(636357), "Lightning");
+                        assert_eq!(read_s(650947), "Light");
+                        assert_eq!(read_s(1000602), "Processing");
+                    }
+                    PatchLang::Id => {
+                        assert_eq!(read_s(637676), "Ungu");
+                        assert_eq!(read_s(637680), "Emas");
+                        assert_eq!(read_s(650942), "Api");
+                        assert_eq!(read_s(636364), "Tanah");
+                        assert_eq!(read_s(636362), "Kayu");
+                        assert_eq!(read_s(650946), "Air");
+                        assert_eq!(read_s(636357), "Petir");
+                        assert_eq!(read_s(650947), "Cahaya");
+                        assert_eq!(read_s(1000602), "Pemrosesan");
+                    }
+                }
                 let vs_sha = sha256_bytes(&vs_out);
                 let ui_sha = sha256_bytes(&ui_out);
                 let (exp_vs, exp_ui) = match lang {
                     PatchLang::En => (
-                        "0DB1C26724E0C0F26527DF9CCF65F049FBC232E2D5D6A639DD41991396A49E8E",
+                        "4BA90CA9DB436CFA4DDF8172E4BC380C26C5EFB5F51FFDA9DDCDDBB76CF914C0",
                         "09F25F0D525500D301F711D9983CC08674657ABEC37D6573868ADB695A700F29",
                     ),
                     PatchLang::Id => (
-                        "ED6945A545A6780053C00C16E05C5603BF66F38C9AFE9E2FC9A4F4AAF0EF941E",
+                        "199BAB02B8AEA83CB058A30DE7893D0ADFA905D99D14A4BA2648FACCDBE6E76E",
                         "90168B56F1E31001DDB2FB713F9133BD8E3AA78FA1A2290E1F27D45F03F09E74",
                     ),
                 };
@@ -5263,7 +5327,7 @@ mod tests {
                     let (ui_out, ui_cnt) = patch_static_ui_bytes(&ui_orig, ui_off, lang, None, &mut noop_log, &mut noop_prog).unwrap();
                     assert_eq!(vs_out.len(), vs_orig.len());
                     assert_eq!(ui_out.len(), ui_orig.len());
-                    assert_eq!(vs_cnt, 74059);
+                    assert_eq!(vs_cnt, 74080);
                     assert_eq!(ui_cnt, 3135);
                     println!("ANDROID_r3219596_{}_VSTRING={} (cnt={})", lang.short_code(), sha256_bytes(&vs_out), vs_cnt);
                     println!("ANDROID_r3219596_{}_STATIC_UI={} (cnt={})", lang.short_code(), sha256_bytes(&ui_out), ui_cnt);
@@ -5325,7 +5389,7 @@ mod tests {
                 let (ui_out, ui_cnt) = patch_static_ui_bytes(&ui_orig, ui_off, PatchLang::En, Some(&es_pack), &mut noop_log, &mut noop_prog).unwrap();
                 assert_eq!(vs_out.len(), vs_orig.len());
                 assert_eq!(ui_out.len(), ui_orig.len());
-                assert_eq!(vs_cnt, 74059);
+                assert_eq!(vs_cnt, 74080);
                 assert_eq!(ui_cnt, 3135);
                 assert_ne!(sha256_bytes(&vs_out), sha256_bytes(&vs_en));
                 assert_ne!(sha256_bytes(&ui_out), sha256_bytes(&ui_en));

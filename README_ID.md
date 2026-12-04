@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.3`)
+# Ruza-Lang (`v0.10.4`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,11 +16,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.3`
+## Yang Baru di `v0.10.4`
 
-- **Desain Dock Desktop Lebih Rapi & Floating PC Options Pill:** Memindahkan centang `Gambar UI · ID` / `UI images · EN` dan `Compact font` keluar dari kotak tombol yang sebelumnya sempit menjadi frosted-glass **`PC`** floating pill bar di kanan-bawah hero (otomatis tersembunyi di mode Android), merampingkan dock bawah (`84px`) sehingga `Translate News` dan `Pasang Patch` sama tinggi (`42px`) tanpa menabrak progress bar, serta melebarkan kotak path folder.
-- **Audit Terjemahan, Nama Resmi & Grafis UI (`EN` & `ID`):** Audit bilingual penuh 80.113 entri (**8.500+ string diperbarui**, **183** perbaikan dialog, **147** istilah glosarium kanonis dengan konsistensi `98,0%` EN / `93,5%` ID) dan **`158`** tekstur UI bilingual opsional di PC (lengkap dengan popup konfirmasi eksperimental).
-- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.935` string PC** / **`79.464` string Android**, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan pemilih kanal **Stable/Test**.
+- **Perbaikan Label Filter & UI *CN-Interned* yang Terlewat (`+21` `EN` & `ID`):** Menerjemahkan label Jepang yang tersisa di popup filter Equipment/Kibo (**Rarity:** `Purple`/`Ungu`, `Gold`/`Emas`; **Elemental:** `Fire`/`Api`, `Earth`/`Tanah`, `Wood`/`Kayu`, `Water`/`Air`, `Lightning`/`Petir`, `Light`/`Cahaya`) plus 13 label UI *CN-interned* lainnya (`Pemrosesan`, `Fisik`, `Sihir`, `Kecil`, `Besar`, `Senjata`, `Ekspresi`, `Khusus`, `Resistensi`, `Kebal`, `Racun`, `Tambah`, `15 dtk`) dengan fallback Slack Relocation otomatis di Rust (PC) & Kotlin (Android).
+- **Dock Desktop Lebih Rapi & Floating PC Options Pill:** Frosted-glass **`PC`** floating pill bar di atas dock `84px` (`Gambar UI · ID` & `Compact font`, otomatis tersembunyi di Android) dengan tombol `Translate News` dan `Pasang Patch` sejajar rapi.
+- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.956` string PC** / **`79.485` string Android** (`147` istilah glosarium kanonis), **`158`** tekstur UI bilingual opsional di PC, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -67,13 +67,13 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ## Fitur Utama
 
 - **Ganti Bahasa Instan (`EN` / `ID`):** Pilih **English** atau **Bahasa Indonesia** langsung di dalam aplikasi (Windows & Android) — mengubah bahasa antarmuka aplikasi sekaligus bahasa patch target.
-- **Pipeline 4-Store PC (`79.935` string):**
-  - `VStringPool` — `76.329` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
+- **Pipeline 4-Store PC (`79.956` string):**
+  - `VStringPool` — `76.350` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
 - **Gambar UI Terjemahan Bilingual (`158` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `26` bundle PC (`240` sub-bundle / `265` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
-- **Pipeline 2-Bundle Android (`79.464` string · cakupan `99,4%`):** `VStringPool` (`76.329`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
+- **Pipeline 2-Bundle Android (`79.485` string · cakupan `99,4%`):** `VStringPool` (`76.350`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
 - **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`20` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
 - **Rollback Sekali Klik:** Backup file asli otomatis disimpan sebelum patch pertama dan dapat dikembalikan ke Original JP kapan saja dengan verifikasi SHA-256.
@@ -124,7 +124,7 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 ## Indeks Glosarium, Kosakata & Konsistensi Istilah
 
-Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`79.464` string trilingual** (`76.329` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
+Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`79.485` string trilingual** (`76.350` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
 
 - **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` istilah inti di `9` kategori · `27.201` kemunculan lintas korpus · konsistensi tertimbang **`98%` EN** / **`97%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
 - **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.3</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.4</code>)</b></summary>
+
+- **`v0.10.4`:** Menyelamatkan `21` string UI Jepang yang ter-intern di blok CN `VStringPool` (`id < 1.495.181`): label filter Equipment/Kibo (`#637676` `紫`, `#637680` `金`, `#650942` `火`, `#636364` `地`, `#636362` `木`, `#650946` `水`, `#636357` `雷`, `#650947` `光`) + `13` istilah UI terkait (`#1000602` `加工`, `#668666` `物理`, `#668668` `魔法`, `#704537` `小`, `#704539` `大`, `#857649` `武器`, `#854085` `表情`, `#886288` `特殊`, `#924270` `耐性`, `#637721` `免疫`, `#616992` `中毒`, `#1061566` `追加`, `#646334` `15秒`), menaikkan total menjadi `76.350` `VStringPool` / `79.956` PC / `79.485` Android. Menambahkan fallback Small-Span Slack Relocation deterministik (`<= 64` ID cocok) di Rust (`patch_engine.rs`) & Kotlin (`PatchEngine.kt`) dengan paritas SHA-256 bit-identik terverifikasi di semua `6` revisi.
 
 - **`v0.10.3`:** Perombakan UI dock desktop — mengganti kotak `.dock-cta-card` yang sebelumnya melebihi tinggi dock (`99px` di dalam `96px`) dengan frosted-glass floating pill bar `#pcOptsFloat` (badge `PC` + `Gambar UI · ID`/`UI images · EN ?` + pemisah + `Compact font ?`, otomatis tersembunyi di mode Android dan aman dari drag window) di kanan-bawah `.hero-canvas`; merampingkan `--dock-h` menjadi `84px`, menyamakan tinggi tombol `Translate News` & `Pasang Patch` (`42px`), serta memperlebar `.path-strip` (`max-width: 264px`).
 
