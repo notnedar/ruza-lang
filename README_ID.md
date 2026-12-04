@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.1`)
+# Ruza-Lang (`v0.10.2`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,12 +16,12 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.1`
+## Yang Baru di `v0.10.2`
 
-- **Popup Pemberitahuan Eksperimental Gambar UI (`PC`):** Saat mencentang **`Gambar UI · ID`** / **`UI images · EN`**, kini muncul popup konfirmasi yang menjelaskan bahwa fitur ini masih eksperimental — dan 100% aman untuk dimatikan kembali atau dikembalikan kapan saja lewat **Rollback JP**.
-- **Gambar UI Terjemahan Bilingual (`EN` & `ID` · Opsional di PC):** Menerjemahkan **`158` grafis UI dalam game** untuk tiap bahasa — logo event & gacha, teks status melayang saat combat (*Hindar*, *Provokasi*, *Beku*, *Perisai*, dll.), judul chapter, logo login, dan stempel UI — otomatis mengikuti bahasa patch yang kamu pilih.
-- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.935` string PC** / **`79.464` string Android** (`EN` & `ID`), **`20`** halaman pengumuman in-game, opsi **Compact Font** (PC), **Latar Langit Dinamis** ikut jam sistem, **Paket Bahasa Kustom (BYOL)**, dan **Auto-Rollback JP** bersih sebelum patch ulang.
-- **Pemilih Kanal Update (`Stable` / `Test`):** Pilih **Stable** (default) atau **Test** kapan saja di **Paket → Kanal Update**.
+- **Penyelarasan Nama Resmi & Polish Terjemahan Besar-Besaran (`EN` & `ID`):** Memperbarui **8.500+ string** di dialog, menu UI, dan pengumuman in-game mengikuti nama resmi publisher untuk karakter (*Anais*, *Shalle*, *Faridah*, *Pengpeng*, *Katalua*, *Ruby*, *PeiPei*, *Mitty*, *Morwyn*, *Lan Xiangzi*, dll.), **21 Kibo** (*Sheepuff*, *Phantomfly*, *Cabbird*, *Staray*, *Flamoo*, *Jadefox*, dll.), wilayah (*Fleece City*, *Charlulu Village*, *Windbreak Weir*, *Rosier Empire*, *Rogenia Union*), serta istilah gameplay inti (*Star Sense*, *Sigil*, *Gene*, *Starvein* vs *Source Vein*, *Non-Elemental*).
+- **Perbaikan Bug Dialog & Gameplay Kritis (`EN` & `ID`):** Menerjemahkan ulang **183** dialog cerita & quest yang sempat tergeser/kosong, membersihkan karakter escape `\"` / `\n` & tag warna rusak, memperbaiki angka/persentase/elemen skill yang keliru, serta merapikan teks SDK PC (`2–16` karakter & *Contact Support*).
+- **Pembersihan Grafis UI (`EN` & `ID` · Opsional di PC):** Mengganti stempel JP yang tersisa di banner *Pink Rabbit Banquet* & *Crimson Night Infiltration*, membersihkan atlas *Battle Settlement* & *Login* (menghapus sisa teks CN/KR), dan menyelaraskan popup combat (`LACERATION` / `LUKA ROBEK`) dengan glosarium (**`147` istilah kanonis · konsistensi `98,0%` EN / `93,5%` ID**).
+- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.935` string PC** / **`79.464` string Android**, **`158`** tekstur UI bilingual per bahasa (dengan popup konfirmasi eksperimental), **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan pemilih kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -190,8 +190,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.1</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.2</code>)</b></summary>
 
+- **`v0.10.2`:** Penerapan penuh audit bilingual 80.113 entri di seluruh 5 store (`VStringPool`: `5.088` EN + `3.409` ID diperbarui; `Static UI`: `95` EN + `34` ID diperbarui; `Cached news` EN/ID; `PC SDK` `resources_diff.bin.gz`; `PC UI textures` EN/ID). Memperbaiki `183` dialog tergeser/hilang `<ruby>`, `248` EN / `295` ID escape rusak, angka/skala/bocoran elemen skill, tag `<color=#ffa200>`, batas SDK `2–16` & `Contact Support`, serta `5` tekstur/banner UI (`#5474` `LACERATION`/`LUKA ROBEK`, `#8158`/`#8161` `OUTFIT PICK!`/`KOSTUM PILIHAN`, `#0121` `D O N E`/`U S A I`, `#7098` penghapusan `NEXON`/Hangul). Menyeragamkan nama resmi publisher (karakter, `21` Kibo, `14` wilayah/faksi, `6` taksonomi Kibo), `49` label peta, dan istilah gameplay inti. Memperluas `glossary-index.json` & `GLOSSARY.md` dari `78` → `147` istilah kanonis (`98,0%` EN / `93,5%` ID) beserta sinkronisasi hash SHA-256 bit-identik Rust & Kotlin di semua `6` revisi.
 - **`v0.10.1`:** Menambahkan popup konfirmasi fitur eksperimental bilingual (`EN` & `ID`) saat mencentang `Gambar UI · ID` / `UI images · EN` (Batal membatalkan centang; Aktifkan menyimpan preferensi; lepas centang langsung nonaktif), menyelaraskan teks tooltip `?`, dan meringkas dokumentasi serta catatan rilis.
 - **`v0.10.0`:** Mempromosikan **Gambar UI Terjemahan Bilingual** (`ui_images_en.bin.gz` `15,60 MB`, `ui_images_id.bin.gz` `15,42 MB` — `144` PNG sumber → `158` tekstur `RZIMG2` BC7/DXT5/RGBA32 masing-masing di `26` bundle PC / `240` sub-bundle / `265` slot tekstur, `0 B` delta dengan backup `_ENPatchBackup\*.original` & `Rollback JP`) dari Kanal Test ke Stable. Mencakup teks status combat melayang (`#5474`), logo event/gacha/cerita (*Mengejar Senja*, *Pengintai Kibo*, *Nyanyian Perang Roh Tetua*, *Perjalanan Tunas*, *Giok Persik*, *Festival Roh*, *Pedang Berdering!*, *Hadiah Lautan Bintang*, *Catatan Dukun*, *Mitologi Sozanka*, *Legenda Serigala Agung*, *Berita Jalan Bulu Domba*, *Panduan Lumi*, *Quest Pendamping*), logo login *AZUR PROMILIA* (`#7098`), *Ikatan Naik!* / `Favorability`, badge lengkung *TINGKAT AKTIF* (`#0368`), kaligrafi Raising & angka kuas `0–5`, stempel `SpriteAtlas` (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `Batas Usia`), dan potongan animasi intro event. Menambahkan pemilih kanal update `Stable` / `Test` (default `Stable`).
 - **`v0.9.11`:** Dukungan update klien `r3330236` (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1.667.468` entri; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83.011 B`) — `+148` string baru `EN`/`ID` (`76.329` `VStringPool` / `79.935` PC / `79.464` Android), sinkronisasi `EXPECTED_RES_REVISION`, dan uji paritas SHA-256 bit-identik Rust & Kotlin.

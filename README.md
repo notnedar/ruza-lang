@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.1`)
+# Ruza-Lang (`v0.10.2`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,12 +16,12 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.1`
+## What's New in `v0.10.2`
 
-- **Experimental Notice Popup for UI Images (`PC`):** Ticking **`UI images · EN`** / **`Gambar UI · ID`** now shows a clear confirmation popup reminding you that Translated UI Images is still experimental — and 100% safe to toggle off or restore anytime via **Rollback JP**.
-- **Bilingual Translated UI Images (`EN` & `ID` · Optional on PC):** Translates **`158` in-game UI graphics** per language — event & gacha logos, floating combat status words (*Dodge*, *Taunt*, *Frozen*, *Shield*, etc.), chapter titles, login logo, and UI stamps — automatically matching your selected language.
-- **Full `r3330236` Client Support (`PC` & `Android`):** **`79,935` PC** / **`79,464` Android** translated strings in English & Bahasa Indonesia, **`20`** translated in-game news pages, optional **Compact Font** (PC), **Dynamic Time-of-Day Launcher Sky**, **Custom Language Packs (BYOL)**, and clean **Auto-Rollback** before re-patching.
-- **Update Channel Selector (`Stable` / `Test`):** Pick **Stable** (default) or **Test** anytime under **Files → Update Channel**.
+- **Official Names & Massive Translation Polish (`EN` & `ID`):** Updated **8,500+ strings** across dialogue, UI menus, and in-game news to use official publisher names for characters (*Anais*, *Shalle*, *Faridah*, *Pengpeng*, *Katalua*, *Ruby*, *PeiPei*, *Mitty*, *Morwyn*, *Lan Xiangzi*, etc.), **21 Kibos** (*Sheepuff*, *Phantomfly*, *Cabbird*, *Staray*, *Flamoo*, *Jadefox*, etc.), regions (*Fleece City*, *Charlulu Village*, *Windbreak Weir*, *Rosier Empire*, *Rogenia Union*), and consistent gameplay terms (*Star Sense*, *Sigil*, *Gene*, *Starvein* vs *Source Vein*, *Non-Elemental*).
+- **Critical Dialogue & Gameplay Bug Fixes (`EN` & `ID`):** Re-translated **183** shifted/missing story & quest lines, cleaned up broken `\"` / `\n` escapes and malformed color tags, fixed wrong skill numbers/element names, and aligned PC SDK prompts (`2–16` characters & *Contact Support*).
+- **UI Graphics Cleanup (`EN` & `ID` · Optional on PC):** Replaced remaining untranslated stamps on *Pink Rabbit Banquet* & *Crimson Night Infiltration* banners, cleaned Battle Settlement & Login atlases (removing leftover CN/KR text), and aligned the combat popup (`LACERATION` / `LUKA ROBEK`) with the glossary (**`147` canonical terms · `98.0%` EN / `93.5%` ID consistency**).
+- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,935` PC** / **`79,464` Android** strings, **`158`** bilingual UI textures per language (with experimental confirmation popup), **`20`** translated news pages, optional **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -190,8 +190,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.1</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.2</code>)</b></summary>
 
+- **`v0.10.2`:** Full 80,113-record bilingual audit pass across all 5 stores (`VStringPool`: `5,088` EN + `3,409` ID updated; `Static UI`: `95` EN + `34` ID updated; `Cached news` EN/ID; `PC SDK` `resources_diff.bin.gz`; `PC UI textures` EN/ID). Fixed `183` shifted/dropped-`<ruby>` dialogues, `248` EN / `295` ID broken escapes, numeric/scaling/element-leak errors, missing `#` in `<color=#ffa200>`, SDK `2–16` limit & `Contact Support`, and `5` audited UI atlases/banners (`#5474` `LACERATION`/`LUKA ROBEK`, `#8158`/`#8161` `OUTFIT PICK!`/`KOSTUM PILIHAN`, `#0121` `D O N E`/`U S A I`, `#7098` `NEXON`/Hangul removal). Standardized official publisher proper nouns (characters, `21` Kibos, `14` regions/camps, `6` Kibo taxonomy classes/families), `49` map labels, and core gameplay terms (`Star Sense`, `Sigil`, `Gene`, `Starvein` vs `Source Vein`, `Non-Elemental`, `Astral Skill`/`Star Resonance Skill`/`Star Flash Skill`, `Clear Land`). Expanded `glossary-index.json` & `GLOSSARY.md` from `78` → `147` canonical terms (`98.0%` EN / `93.5%` ID consistency) and synced Rust & Kotlin bit-identical SHA-256 hashes across all `6` historical revisions.
 - **`v0.10.1`:** Added bilingual experimental-feature confirmation modal (`EN` & `ID`) when enabling `UI images · EN` / `Gambar UI · ID` (Cancel keeps unchecked; Enable persists preference; unchecking stays instant), synced `?` tooltip wording, and compacted documentation & release notes.
 - **`v0.10.0`:** Graduated bilingual **Translated UI Images** (`ui_images_en.bin.gz` `15.60 MB`, `ui_images_id.bin.gz` `15.42 MB` — `144` source PNGs → `158` packed `RZIMG2` BC7/DXT5/RGBA32 textures each across `26` PC bundles / `240` sub-bundles / `265` texture slots, exact `0 B` delta with `_ENPatchBackup\*.original` backups & `Rollback JP`) from Test Channel to Stable. Covers in-combat floating status words (`#5474`), event/gacha/story title logos (*Ashes of Evanescence*, *Kibo Scout Squad*, *War Songs of Elder Spirits*, *Sprouting Journey*, *Peach Jade*, *Festival of Spirits*, *Blades Ring Out!*, *Gift of the Star Sea*, *Shaman's Notes*, *Sozanka Mythology*, *Legend of the Great Wolf*, *Fleece Street News*, *Lumi's Guidance*, *Companion Quest*), *AZUR PROMILIA* login atlas (`#7098`), *Bond Up!* / `Favorability`, curved World Difficulty badges (`#0368`), Raising calligraphy & `0–5` brush numerals, `SpriteAtlas` stamps (`PetGene`, `PetEvo`, `PlayerCardPage`, `EntrustTask`, `HomeDormitory`, `ActivityMain`, `AGE ADVISORY`), and event-intro FX tiles. Added `Stable` / `Test` update channel selector (default `Stable`).
 - **`v0.9.11`:** Client update `r3330236` (`jyr8qxgmluy9lgtxnza8jw.r` `VStringPool`, `1,667,468` entries; `qdfevq5hs3qgubrgdwoyua.r` `Static UI KeyConfig`, `sub=83,011 B`) — `+148` new `EN`/`ID` strings (`76,329` `VStringPool` / `79,935` PC / `79,464` Android), synced `EXPECTED_RES_REVISION`, and verified bit-identical Rust & Kotlin SHA-256 parity.

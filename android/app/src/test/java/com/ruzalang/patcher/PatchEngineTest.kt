@@ -92,13 +92,13 @@ class PatchEngineTest {
                 for ((lang, expVs, expUi) in listOf(
                     Triple(
                         PatchLang.EN,
-                        "D7C4AE04E783F8CFA2B0B107909C47156962AF0DD74EEBF49B6FFA09C08D8567",
-                        "B4587626188FDE1B839F89FE411308EC9E71937609C5B8F0C34BDB13BAA8376B",
+                        "B639DB478212ACC79B6E7579C3BA141C45915AA218E8695ACAAEA6B8CA6C8A9A",
+                        "4EC2300B0D176D8E6EBCCF23806D871BC75BBF39F328897167254342B6FC4574",
                     ),
                     Triple(
                         PatchLang.ID,
-                        "F33894F409FF32A77B05E1FC63248BB062BD7DF9ED4E7F043EBEC3934105D6A2",
-                        "05907CE278D5546221B821FEDC1757BFAC1BE07FBD2BACE8B28EB857B920AEA3",
+                        "EAC658DCE2B7351F51BB66B17B8515F3BA1D12C05FDAE00A38503870EEC20B86",
+                        "2FC6B4F3D1B0808DC0E66FAD4DAA489E5EEB49CE121EDAD41DE3ED926CB160E9",
                     ),
                 )) {
                     val vsBuf = vsOrigFile.readBytes()
@@ -124,12 +124,12 @@ class PatchEngineTest {
                 val vsBuf = vsOrigFile.readBytes()
                 val vsCnt = PatchEngine.patchAndroidVStringInPlace(vsBuf, loader, PatchLang.EN, { _, _ -> }, esPack) { _, _ -> }
                 assertEquals(74059, vsCnt)
-                assertNotEquals("D7C4AE04E783F8CFA2B0B107909C47156962AF0DD74EEBF49B6FFA09C08D8567", CryptoLz4.sha256Bytes(vsBuf))
+                assertNotEquals("B639DB478212ACC79B6E7579C3BA141C45915AA218E8695ACAAEA6B8CA6C8A9A", CryptoLz4.sha256Bytes(vsBuf))
 
                 val (uiOut, uiCnt) = PatchEngine.patchAndroidStaticUiBytes(uiOrig, foundUi.first, loader, PatchLang.EN, esPack) { _, _ -> }
                 assertEquals(3135, uiCnt)
                 assertEquals(uiOrig.size, uiOut.size)
-                assertNotEquals("B4587626188FDE1B839F89FE411308EC9E71937609C5B8F0C34BDB13BAA8376B", CryptoLz4.sha256Bytes(uiOut))
+                assertNotEquals("4EC2300B0D176D8E6EBCCF23806D871BC75BBF39F328897167254342B6FC4574", CryptoLz4.sha256Bytes(uiOut))
             }
         }
 
@@ -148,13 +148,13 @@ class PatchEngineTest {
                 for ((lang, expVs, expUi) in listOf(
                     Triple(
                         PatchLang.EN,
-                        "286CD48EB88CC50E342E2A33E3087827CDAC6F59ACE72599E53845F041B970D0",
-                        "C78B1254D7F1765B344E5AF1D20EA309964CA92637F2B514A81FB53A4F4F5C30",
+                        "36CD5E1C6C16F36B96187E84B6D52C0B2CE9F754C58143E756011C5DB4A91D36",
+                        "FBA892CE223602AC9586A964E08B8AD2514D2C4DD05829C94A69C67AB25EFE7A",
                     ),
                     Triple(
                         PatchLang.ID,
-                        "29B3DE8301281F4955EB2A8FBDF1ECC56E954D93C1E7B07D3F636972C55664DE",
-                        "F4F36748DD9522EFA2A08F34871B472A92690F6EE676929BCF59021CD0428C51",
+                        "707C0F40D388D2D798A7F6EB0DB6A8BBA3FDC6FA30746FBB4B6141C0710D1ADB",
+                        "3C0F06CA70EFC6368FB234A2A811E4D71659D48FE953C895F93A4C49F024FF5E",
                     ),
                 )) {
                     val vsBuf = vs3273.readBytes()
@@ -180,8 +180,8 @@ class PatchEngineTest {
                 assertEquals(420062, foundUi.first)
                 assertEquals(83081, foundUi.second)
                 for ((lang, expUi) in listOf(
-                    Pair(PatchLang.EN, "A2B280012B2B9D75E24332BD07116ECFECAF78A2DA3CD5D285C597BE9E27D927"),
-                    Pair(PatchLang.ID, "B96BCCBCC7ED583EFECD463814B36D646DF19EFF79D93A070040B10664E3B988"),
+                    Pair(PatchLang.EN, "3A7EB524E2BC62346D3F24B0BFEF1D27F678E92FD81E835F5E84046873E1A9F9"),
+                    Pair(PatchLang.ID, "6F07626252900181C1A5AB903DDB5593486DA0B6EE528AD885AF1995A0F07D60"),
                 )) {
                     val (uiOut, uiCnt) = PatchEngine.patchAndroidStaticUiBytes(uiOrig, foundUi.first, loader, lang) { _, _ -> }
                     assertEquals(3135, uiCnt)
@@ -197,8 +197,8 @@ class PatchEngineTest {
             if (vs3299.isFile) {
                 assertEquals(1667310, PatchEngine.probeVStringFile(vs3299, loader.load("mmap_key_4096.bin")))
                 for ((lang, expVs) in listOf(
-                    Pair(PatchLang.EN, "6ED421D9EA74A6270350980745FA5C155AB8C3A221556CEDEA0565574D9DBA64"),
-                    Pair(PatchLang.ID, "F711F01713664BF99E4F2243F49DEA55543B0AC2978772FF29D914D91B7BF6A0"),
+                    Pair(PatchLang.EN, "4126346D9C4B85A35F63714B5A86F38FAA21733CE45CCA9807B7DEAB6162784C"),
+                    Pair(PatchLang.ID, "96920ADDEBFD6E48BE430FB5BEE433E468EFE0A51A745E484B32FC7A10615551"),
                 )) {
                     val vsBuf = vs3299.readBytes()
                     val vsCnt = PatchEngine.patchAndroidVStringInPlace(vsBuf, loader, lang, { _, _ -> }) { _, _ -> }
@@ -221,13 +221,13 @@ class PatchEngineTest {
                 for ((lang, expVs, expUi) in listOf(
                     Triple(
                         PatchLang.EN,
-                        "7430AEB9E76D1D709E2941B103622F877F5C19841CAFCB9D040D96747062ECB1",
-                        "B27435AFF43E0400D18D3CD8C62E64113380CF4BE34BB8DB71CE3D191D0E42C6",
+                        "0DB1C26724E0C0F26527DF9CCF65F049FBC232E2D5D6A639DD41991396A49E8E",
+                        "09F25F0D525500D301F711D9983CC08674657ABEC37D6573868ADB695A700F29",
                     ),
                     Triple(
                         PatchLang.ID,
-                        "E7A95291E0BB7F58059257A3C1AAAD41A9B5965F67E1F47E38B2F59857CF061D",
-                        "758C903C0AB610699ACBC06E50CBD9F846C3DBF36C4CEAF2E11CCA9D8B8DB996",
+                        "ED6945A545A6780053C00C16E05C5603BF66F38C9AFE9E2FC9A4F4AAF0EF941E",
+                        "90168B56F1E31001DDB2FB713F9133BD8E3AA78FA1A2290E1F27D45F03F09E74",
                     ),
                 )) {
                     val vsBuf = vs3330.readBytes()

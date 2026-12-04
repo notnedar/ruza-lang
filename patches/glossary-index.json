@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.9.11",
+  "version": "v0.10.2",
   "audited_strings": {
     "vstring": 76329,
     "static_ui": 3135,
     "total": 79464
   },
   "summary": {
-    "indexed_terms": 78,
-    "repeated_standalone_labels": 110,
-    "total_term_mentions": 27201,
+    "indexed_terms": 147,
+    "repeated_standalone_labels": 111,
+    "total_term_mentions": 34400,
     "weighted_en_consistency_pct": 98,
-    "weighted_id_consistency_pct": 97
+    "weighted_id_consistency_pct": 93.5
   },
   "terms": [
     {
@@ -109,10 +109,10 @@
       ],
       "mentions_total": 2233,
       "exact_matches": 0,
-      "en_consistent_hits": 2187,
-      "en_consistency_pct": 97.9,
-      "id_consistent_hits": 2184,
-      "id_consistency_pct": 97.8,
+      "en_consistent_hits": 2219,
+      "en_consistency_pct": 99.4,
+      "id_consistent_hits": 2208,
+      "id_consistency_pct": 98.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -148,10 +148,10 @@
       "id_aliases": [
         "Kibo"
       ],
-      "mentions_total": 4250,
+      "mentions_total": 4251,
       "exact_matches": 3,
-      "en_consistent_hits": 4229,
-      "en_consistency_pct": 99.5,
+      "en_consistent_hits": 4239,
+      "en_consistency_pct": 99.7,
       "id_consistent_hits": 4238,
       "id_consistency_pct": 99.7,
       "sample_ids": [
@@ -273,8 +273,8 @@
       ],
       "mentions_total": 458,
       "exact_matches": 1,
-      "en_consistent_hits": 454,
-      "en_consistency_pct": 99.1,
+      "en_consistent_hits": 456,
+      "en_consistency_pct": 99.6,
       "id_consistent_hits": 455,
       "id_consistency_pct": 99.3,
       "sample_ids": [
@@ -303,6 +303,221 @@
     },
     {
       "category": "Core System & Progression",
+      "jp": "星識",
+      "en": "Star Sense",
+      "id": "Star Sense / Wawasan Bintang",
+      "en_aliases": [
+        "Star Sense"
+      ],
+      "id_aliases": [
+        "Star Sense",
+        "Wawasan Bintang",
+        "Starlink"
+      ],
+      "mentions_total": 111,
+      "exact_matches": 1,
+      "en_consistent_hits": 91,
+      "en_consistency_pct": 82,
+      "id_consistent_hits": 36,
+      "id_consistency_pct": 32.4,
+      "sample_ids": [
+        {
+          "store": "static_ui",
+          "key": "268CCE80",
+          "jp": "星識",
+          "en": "Star Sense",
+          "id": "Wawasan Bintang"
+        },
+        {
+          "store": "vstring",
+          "key": "1496056",
+          "jp": "星識レベルを20にする",
+          "en": "Reach Star Sense Level 20",
+          "id": "Capai Lv. 20 Star Sense"
+        },
+        {
+          "store": "vstring",
+          "key": "1496058",
+          "jp": "星識レベルを40にする",
+          "en": "Reach Star Sense Level 40",
+          "id": "Capai Lv. 40 Star Sense"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "星脈",
+      "en": "Starvein",
+      "id": "Starvein / Vena Bintang",
+      "en_aliases": [
+        "Starvein"
+      ],
+      "id_aliases": [
+        "Starvein",
+        "Vena Bintang",
+        "Star Vein",
+        "Leyline"
+      ],
+      "mentions_total": 249,
+      "exact_matches": 2,
+      "en_consistent_hits": 216,
+      "en_consistency_pct": 86.7,
+      "id_consistent_hits": 77,
+      "id_consistency_pct": 30.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1562475",
+          "jp": "星脈",
+          "en": "Starvein",
+          "id": "Nadi Bintang"
+        },
+        {
+          "store": "static_ui",
+          "key": "A4717978",
+          "jp": "星脈",
+          "en": "Starvein",
+          "id": "Nadi Bintang"
+        },
+        {
+          "store": "vstring",
+          "key": "1495948",
+          "jp": "芽吹の谷の星脈ノードをすべて解放する",
+          "en": "Unlock all Starvein Nodes in Sprout Valley",
+          "id": "Membuka semua Node Pembuluh Bintang di Lembah Tunas"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "源脈",
+      "en": "Source Vein",
+      "id": "Vena Sumber / Source Vein",
+      "en_aliases": [
+        "Source Vein"
+      ],
+      "id_aliases": [
+        "Vena Sumber",
+        "Source Vein",
+        "Leyline"
+      ],
+      "mentions_total": 178,
+      "exact_matches": 1,
+      "en_consistent_hits": 170,
+      "en_consistency_pct": 95.5,
+      "id_consistent_hits": 146,
+      "id_consistency_pct": 82,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1561120",
+          "jp": "源脈",
+          "en": "Source Vein",
+          "id": "Vena Sumber"
+        },
+        {
+          "store": "vstring",
+          "key": "1496171",
+          "jp": "キボ1匹の源脈を最高段階にする",
+          "en": "Max out 1 Kibo's Source Vein",
+          "id": "Meningkatkan Vena Sumber 1 Kibo ke tahap maksimal"
+        },
+        {
+          "store": "vstring",
+          "key": "1496173",
+          "jp": "キボ10匹の源脈を最高段階にする",
+          "en": "Max out 10 Kibo's Source Veins",
+          "id": "Meningkatkan Vena Sumber 10 Kibo ke tahap maksimal"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "弦位",
+      "en": "Constellation",
+      "id": "Konstelasi",
+      "en_aliases": [
+        "Constellation"
+      ],
+      "id_aliases": [
+        "Konstelasi",
+        "Constellation"
+      ],
+      "mentions_total": 46,
+      "exact_matches": 0,
+      "en_consistent_hits": 46,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 2,
+      "id_consistency_pct": 4.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521920",
+          "jp": "寒悠悠の弦位「宝物発見！」を解放で獲得",
+          "en": "Obtained by unlocking Han Youyou's Constellation Level \"Treasure Found!\"",
+          "id": "Didapat dengan membuka Chord Level Han Youyou \"Menemukan Harta Karun!\""
+        },
+        {
+          "store": "vstring",
+          "key": "1521922",
+          "jp": "ホンモノのお宝は、たぶんここにあるのかも。ん？それがなにかわからないって？大丈夫。お宝は逃げたりしないから、じっくり時間をかけて探そうよ！\n寒悠悠の弦位「お宝、登場！」を解放すると獲得",
+          "en": "Real treasure is probably right here. Hm? You don't know what it is? It's fine. Treasures won't run away, so let's take our time and search carefully!\nObtained by unlocking Han Youyou's Constellation Level \"Treasure Appears!\"",
+          "id": "Harta karun yang asli, mungkin ada di sini. Eh? Kamu tidak tahu itu apa? Tenang saja. Harta karun tidak akan lari, jadi ayo kita cari pelan-pelan dengan santai!\nDidapat dengan membuka Chord Level Han Youyou \"Harta Karun, Muncul!\""
+        },
+        {
+          "store": "vstring",
+          "key": "1521924",
+          "jp": "ポンポンの弦位「陰陽調和」を解放で獲得",
+          "en": "Obtained by unlocking Pengpeng's Constellation Level \"Yin-Yang Harmony\"",
+          "id": "Didapat dengan membuka Chord Level Pengpeng \"Keharmonisan Yin Yang\""
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "因子",
+      "en": "Gene",
+      "id": "Gen / Faktor",
+      "en_aliases": [
+        "Gene"
+      ],
+      "id_aliases": [
+        "Gen",
+        "Faktor",
+        "Gene"
+      ],
+      "mentions_total": 314,
+      "exact_matches": 2,
+      "en_consistent_hits": 280,
+      "en_consistency_pct": 89.2,
+      "id_consistent_hits": 311,
+      "id_consistency_pct": 99,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1560670",
+          "jp": "因子",
+          "en": "Gene",
+          "id": "Faktor"
+        },
+        {
+          "store": "static_ui",
+          "key": "F3DA8DB4",
+          "jp": "因子",
+          "en": "Gene",
+          "id": "Faktor"
+        },
+        {
+          "store": "vstring",
+          "key": "1496165",
+          "jp": "紫色の因子を8つ持つキボを1匹所持する",
+          "en": "Own 1 Kibo with 8 purple Genes",
+          "id": "Memiliki 1 Kibo dengan 8 faktor ungu"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
       "jp": "星祝",
       "en": "Star Blessing",
       "id": "Star Blessing",
@@ -312,11 +527,11 @@
       "id_aliases": [
         "Star Blessing"
       ],
-      "mentions_total": 189,
+      "mentions_total": 190,
       "exact_matches": 1,
-      "en_consistent_hits": 189,
+      "en_consistent_hits": 190,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 189,
+      "id_consistent_hits": 190,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -413,37 +628,36 @@
           "store": "vstring",
           "key": "1527495",
           "jp": "事情を聞いたメーツァは、ルダリスと「封印の繭」について皆に伝え、「聖樹の楔」で星脈とカルマドレイナーのつながりを断つことを提案した。\nそれは、進化教団との正面対決が、いよいよはじまることを意味していた――",
-          "en": "Hearing the situation, Metsa tells everyone about Ludaris and the \"Cocoon of Sealing\", proposing to sever the connection between the star veins and the Karma Drainers using a \"Sacred Tree Wedge\".\nThis meant a direct showdown with the Evolution Cult was finally about to begin—",
+          "en": "Hearing the situation, Metsa tells everyone about Ludaris and the \"Cocoon of Sealing\", proposing to sever the connection between the Starveins and the Karma Drainers using a \"Sacred Tree Wedge\".\nThis meant a direct showdown with the Evolution Cult was finally about to begin—",
           "id": "Mendengar situasi tersebut, Metsa memberi tahu semua orang tentang Ludaris dan \"Seal Cocoon\", serta mengusulkan untuk memutuskan hubungan antara starveins dan Karma Drainer menggunakan \"Sacred Tree Wedge\".\nItu berarti konfrontasi frontal dengan Evolution Cult akan segera dimulai――"
         },
         {
           "store": "vstring",
           "key": "1527496",
           "jp": "イグドラシルのカルマが聖樹の楔へと注入されるのを待つ間、星臨者たちはメーツァのエヴァーガーデンにおける日常の様子を知り、張り詰めていた空気がすこしだけ和らいだ。",
-          "en": "While waiting for Yggdrasil's Karma to be infused into the Sacred Tree Wedge, the Starborn learns of Metsa's daily life in Evergarden, slightly easing the tense atmosphere.",
-          "id": "Sambil menunggu Karma dari Yggdrasil disalurkan ke Sacred Tree Wedge, Starborn dan yang lainnya mengetahui kehidupan sehari-hari Metsa di Evergarden, yang sedikit mencairkan suasana tegang sebelumnya."
+          "en": "While waiting for Yggdrasil's Karma to be infused into the Sacred Tree Wedge, the Starborn learns of Metsa's daily life in Garden of Evergreen, slightly easing the tense atmosphere.",
+          "id": "Sambil menunggu Karma dari Yggdrasil disalurkan ke Sacred Tree Wedge, Starborn dan yang lainnya mengetahui kehidupan sehari-hari Metsa di Garden of Evergreen, yang sedikit mencairkan suasana tegang sebelumnya."
         }
       ]
     },
     {
       "category": "Core System & Progression",
       "jp": "共鳴",
-      "en": "Resonance / Attunement",
-      "id": "Resonansi / Attunement",
+      "en": "Resonance",
+      "id": "Resonansi",
       "en_aliases": [
-        "Resonance",
-        "Attunement"
+        "Resonance"
       ],
       "id_aliases": [
         "Resonansi",
-        "Attunement"
+        "Resonance"
       ],
       "mentions_total": 226,
       "exact_matches": 1,
       "en_consistent_hits": 181,
       "en_consistency_pct": 80.1,
-      "id_consistent_hits": 176,
-      "id_consistency_pct": 77.9,
+      "id_consistent_hits": 182,
+      "id_consistency_pct": 80.5,
       "sample_ids": [
         {
           "store": "vstring",
@@ -469,6 +683,93 @@
       ]
     },
     {
+      "category": "Core System & Progression",
+      "jp": "調律",
+      "en": "Attunement",
+      "id": "Penyelarasan / Attunement",
+      "en_aliases": [
+        "Attunement",
+        "Attune"
+      ],
+      "id_aliases": [
+        "Penyelarasan",
+        "Attunement",
+        "Penyetelan"
+      ],
+      "mentions_total": 117,
+      "exact_matches": 2,
+      "en_consistent_hits": 117,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 117,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502931",
+          "jp": "調律",
+          "en": "Attunement",
+          "id": "Attunement"
+        },
+        {
+          "store": "static_ui",
+          "key": "E4A2FB18",
+          "jp": "調律",
+          "en": "Attunement",
+          "id": "Attunement"
+        },
+        {
+          "store": "vstring",
+          "key": "1496650",
+          "jp": "ルルカ フクロウ調律1",
+          "en": "Luruka Owl Attunement 1",
+          "id": "Luruka - Attunement Burung Hantu 1"
+        }
+      ]
+    },
+    {
+      "category": "Core System & Progression",
+      "jp": "危機討伐",
+      "en": "Crisis Subjugation",
+      "id": "Penaklukan Krisis / Crisis Subjugation",
+      "en_aliases": [
+        "Crisis Subjugation"
+      ],
+      "id_aliases": [
+        "Penaklukan Krisis",
+        "Crisis Subjugation",
+        "Penumpasan Krisis"
+      ],
+      "mentions_total": 60,
+      "exact_matches": 1,
+      "en_consistent_hits": 60,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 19,
+      "id_consistency_pct": 31.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505041",
+          "jp": "危機討伐",
+          "en": "Crisis Subjugation",
+          "id": "Subjugasi Krisis"
+        },
+        {
+          "store": "vstring",
+          "key": "1496531",
+          "jp": "キャラクターが1名も戦闘不能にならずに、難易度IVの任意の危機討伐を10回クリアする",
+          "en": "Clear any Crisis Subjugation on Difficulty IV 10 times with no characters defeated",
+          "id": "Selesaikan 10 kali Pertempuran Krisis tingkat kesulitan IV tanpa ada karakter yang gugur"
+        },
+        {
+          "store": "vstring",
+          "key": "1496533",
+          "jp": "シングルモードで、200秒以内に難易度IVの任意の危機討伐をクリアする",
+          "en": "Clear any Crisis Subjugation on Difficulty IV within 200s in Solo Mode",
+          "id": "Selesaikan Pertempuran Krisis tingkat kesulitan IV dalam waktu 200 detik dalam Mode Solo"
+        }
+      ]
+    },
+    {
       "category": "Items, Currencies & Loot",
       "jp": "アイテム",
       "en": "Item",
@@ -480,12 +781,12 @@
       "id_aliases": [
         "Item"
       ],
-      "mentions_total": 270,
+      "mentions_total": 271,
       "exact_matches": 2,
       "en_consistent_hits": 262,
-      "en_consistency_pct": 97,
+      "en_consistency_pct": 96.7,
       "id_consistent_hits": 269,
-      "id_consistency_pct": 99.6,
+      "id_consistency_pct": 99.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -539,15 +840,58 @@
           "store": "vstring",
           "key": "1509986",
           "jp": "<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。",
-          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pristine Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
+          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pure Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
           "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
         },
         {
           "store": "vstring",
           "key": "1509994",
           "jp": "旅録クエストを完了すると、報酬として<color=#ef903d>選べる★5アニマ</color>、<color=#ef903d>無垢な痕跡×40</color>、<color=#ef903d>秘虹晶×700</color>を獲得できます。",
-          "en": "Completing Travelogue Quests grants rewards such as a <color=#ef903d>Selectable 5-Star Anima</color>, <color=#ef903d>Starlight Shard ×40</color>, and <color=#ef903d>Astral Gem ×700</color>.",
+          "en": "Completing Travelogue Quests grants rewards such as a <color=#ef903d>Selectable 5-Star Anima</color>, <color=#ef903d>Pure Trace ×40</color>, and <color=#ef903d>Astral Gem ×700</color>.",
           "id": "Menyelesaikan Misi Perjalanan akan memberikan hadiah berupa <color=#ef903d>Anima Bintang 5 Pilihan</color>, <color=#ef903d>Jejak Murni ×40</color>, dan <color=#ef903d>Astral Gem ×700</color>."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "星虹",
+      "en": "Astral Rainbow",
+      "id": "Pelangi Bintang / Astral Rainbow",
+      "en_aliases": [
+        "Astral Rainbow"
+      ],
+      "id_aliases": [
+        "Pelangi Bintang",
+        "Astral Rainbow",
+        "Starbow"
+      ],
+      "mentions_total": 21,
+      "exact_matches": 1,
+      "en_consistent_hits": 21,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 1,
+      "id_consistency_pct": 4.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1504712",
+          "jp": "星虹",
+          "en": "Astral Rainbow",
+          "id": "Pelangi Bintang"
+        },
+        {
+          "store": "vstring",
+          "key": "1504453",
+          "jp": "星虹 交換",
+          "en": "Astral Rainbow Exchange",
+          "id": "Penukaran Astral Gem"
+        },
+        {
+          "store": "vstring",
+          "key": "1517203",
+          "jp": "伝書契約を結ぶと、すぐに「星虹晶×300」を獲得できます。\n伝書契約の有効期間中、取引所で注文を提出する際、「輝くコイン」の収益が5%アップします。\n伝書契約の有効期間中、毎日ログインすることで「秘虹晶×90」、「凝結した原初の雫」、「普通のポポクッキー（小）×20」を受け取れます。ログインしなかった日の報酬は補填されませんので、ご注意ください。\n毎日ログインの受け取り回数はサーバー時間の4:00に更新されます。\nマンスリーパスの残り有効期間が150日以下の場合は、伝書契約の継続が可能で、有効期間が30日延長されます。\n伝書契約の有効期間が150日を超えている場合は、継続できません。",
+          "en": "Purchasing a Messenger Contract immediately grants Astral Rainbow Crystal ×300.\nWhile the Messenger Contract is active, submitting orders at the Trading Post increases Radiant Coin earnings by 5%.\nWhile the Messenger Contract is active, logging in daily grants Astral Gem ×90, Condensed Primordial Dew, and Plain Popo Cookie (Small) ×20. Please note that rewards from missed login days will not be compensated.\nDaily login claim counts reset at 04:00 Server Time.\nIf your Monthly Pass has 150 days or less remaining, you can renew the Messenger Contract to extend its duration by 30 days.\nYou cannot renew the Messenger Contract if its remaining duration exceeds 150 days.",
+          "id": "Mengikat Kontrak Pesan akan langsung memberikan \"Starlink Gem x300\".\nSelama periode berlaku Kontrak Pesan, saat mengajukan pesanan di Bursa, hasil \"Koin Berkilau\" meningkat sebesar 5%.\nSelama periode berlaku Kontrak Pesan, login setiap hari untuk menerima \"Astral Gem x90\", \"Tetesan Primordial Terkondensasi\", dan \"Kuki Pop Biasa (Kecil) x20\". Perhatikan bahwa hadiah untuk hari yang tidak login tidak akan diberikan susulan.\nJumlah klaim login harian diperbarui pada pukul 4:00 waktu server.\nJika sisa masa berlaku Pas Bulanan adalah 150 hari atau kurang, Kontrak Pesan dapat diperpanjang dan masa berlakunya akan diperpanjang 30 hari.\nJika masa berlaku Kontrak Pesan melebihi 150 hari, kontrak tidak dapat diperpanjang."
         }
       ]
     },
@@ -607,8 +951,8 @@
       ],
       "mentions_total": 17,
       "exact_matches": 1,
-      "en_consistent_hits": 15,
-      "en_consistency_pct": 88.2,
+      "en_consistent_hits": 17,
+      "en_consistency_pct": 100,
       "id_consistent_hits": 8,
       "id_consistency_pct": 47.1,
       "sample_ids": [
@@ -628,10 +972,136 @@
         },
         {
           "store": "vstring",
-          "key": "1511570",
-          "jp": "導きの道のクエストを完了することでも、追加の流光の欠片を獲得できるぞ。",
-          "en": "You can also obtain additional Starlight Shards by completing Guidance Path quests.",
-          "id": "Menyelesaikan misi Jalur Panduan juga bisa memberimu Pecahan Cahaya Aliran tambahan."
+          "key": "1511567",
+          "jp": "流光の欠片を消費して、<color={highlight}>星灯り交換所</color>で<color={highlight}>報酬と交換</color>できるのだ。",
+          "en": "You can spend Starlight Shard at the <color={highlight}>Starlight Exchange</color> to <color={highlight}>trade for rewards</color>.",
+          "id": "Kamu dapat mengonsumsi Pecahan Cahaya Aliran untuk <color={highlight}>menukar hadiah</color> di <color={highlight}>Toko Cahaya Bintang</color>."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "無垢な痕跡",
+      "en": "Pure Trace",
+      "id": "Jejak Murni",
+      "en_aliases": [
+        "Pure Trace"
+      ],
+      "id_aliases": [
+        "Jejak Murni",
+        "Pure Trace"
+      ],
+      "mentions_total": 9,
+      "exact_matches": 1,
+      "en_consistent_hits": 8,
+      "en_consistency_pct": 88.9,
+      "id_consistent_hits": 9,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502824",
+          "jp": "無垢な痕跡",
+          "en": "Pure Trace",
+          "id": "Jejak Murni"
+        },
+        {
+          "store": "vstring",
+          "key": "1509986",
+          "jp": "<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。",
+          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pure Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
+          "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
+        },
+        {
+          "store": "vstring",
+          "key": "1509988",
+          "jp": "ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。",
+          "en": "Claim login bonuses to obtain rewards such as <color=#ef903d>4-star character \"Nono\"</color>, <color=#ef903d>Pure Trace x10</color>, and <color=#ef903d>vehicle \"Bouncing Adventurer\"</color>.",
+          "id": "Setelah mengklaim bonus login, kamu akan mendapatkan hadiah seperti <color=#ef903d>Karakter ★4 [Nono]</color>, <color=#ef903d>Jejak Murni ×10</color>, <color=#ef903d>Kendaraan [Petualang Lompat-Lompat]</color>, dan lainnya."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "析光の痕跡",
+      "en": "Refracted Trace",
+      "id": "Jejak Pembiasan Cahaya",
+      "en_aliases": [
+        "Refracted Trace"
+      ],
+      "id_aliases": [
+        "Jejak Pembiasan",
+        "Refracted Trace"
+      ],
+      "mentions_total": 4,
+      "exact_matches": 1,
+      "en_consistent_hits": 4,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 1,
+      "id_consistency_pct": 25,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502832",
+          "jp": "析光の痕跡",
+          "en": "Refracted Trace",
+          "id": "Jejak Pembiasan Cahaya"
+        },
+        {
+          "store": "vstring",
+          "key": "1509992",
+          "jp": "星識レベルを上げると、<color=#ef903d>無垢な痕跡×50</color>、<color=#ef903d>析光の痕跡×20</color>の報酬を獲得できます。",
+          "en": "Raising Star Sense Level grants rewards of <color=#ef903d>Pure Trace ×50</color> and <color=#ef903d>Refracted Trace ×20</color>.",
+          "id": "Menaikkan Level Star-knowledge akan memberikan hadiah berupa <color=#ef903d>Jejak Murni ×50</color> dan <color=#ef903d>Jejak Cahaya Terurai ×20</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1510000",
+          "jp": "チャプタークエストをクリアすると、<color=#ef903d>秘虹晶×1410</color>、<color=#ef903d>無垢な痕跡×15</color>、<color=#ef903d>析光の痕跡×21</color>の報酬を獲得できます。",
+          "en": "Clearing chapter quests grants rewards of <color=#ef903d>Astral Gem ×1,410</color>, <color=#ef903d>Pure Trace ×15</color>, and <color=#ef903d>Refracted Trace ×21</color>.",
+          "id": "Menyelesaikan Misi Bab akan memberikan hadiah berupa <color=#ef903d>Astral Gem ×1.410</color>, <color=#ef903d>Jejak Murni ×15</color>, dan <color=#ef903d>Jejak Cahaya Terurai ×21</color>."
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "煌めく痕跡",
+      "en": "Gleaming Trace",
+      "id": "Jejak Berkilau",
+      "en_aliases": [
+        "Gleaming Trace"
+      ],
+      "id_aliases": [
+        "Jejak Berkilau",
+        "Gleaming Trace"
+      ],
+      "mentions_total": 5,
+      "exact_matches": 1,
+      "en_consistent_hits": 4,
+      "en_consistency_pct": 80,
+      "id_consistent_hits": 5,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502829",
+          "jp": "煌めく痕跡",
+          "en": "Gleaming Trace",
+          "id": "Jejak Berkilau"
+        },
+        {
+          "store": "vstring",
+          "key": "1507265",
+          "jp": "キャンペーン期間中、累計7日間ログインすると『煌めく痕跡』10個を獲得できます。\n星々を灯し、星原であなただけの冒険の旅を描き出しましょう！",
+          "en": "Log in for 7 days to claim 10 \"Gleaming Trace\".\nLight up the stars and chart your journey!",
+          "id": "Login total 7 hari untuk 10 \"Jejak Berkilau\".\nNyalakan bintang dan ukir petualanganmu!"
+        },
+        {
+          "store": "vstring",
+          "key": "1517211",
+          "jp": "<size=26><b>◆キャンペーンルール◆</b></size>\n<size=24>星臨者は毎日ログイン後、「星降る旅行記」で当日の報酬を受け取れます。</size>\n\n<size=26><b>◆キャンペーン報酬◆</b></size>\n<size=24>キャンペーン期間中、累計7日間ログインすると「煌めく痕跡」×10を獲得できます。星々を灯し、星原にあなただけの冒険の旅を描きましょう！</size>",
+          "en": "<size=26><b>◆Campaign Rules◆</b></size>\n<size=24>Starborn can claim that day's reward in \"Starfall Travelogue\" after logging in each day.</size>\n\n<size=26><b>◆Campaign Rewards◆</b></size>\n<size=24>Log in for a total of 7 days during the campaign to obtain Gleaming Trace ×10. Light up the stars and chart your own adventure across the Starfield!</size>",
+          "id": "<size=26><b>◆Aturan Kampanye◆</b></size>\n<size=24>Setelah login setiap hari selama periode kampanye, Starborn dapat mengklaim hadiah hari itu di \"Catatan Perjalanan Bintang Jatuh\".</size>\n\n<size=26><b>◆Hadiah Kampanye◆</b></size>\n<size=24>Selama periode kampanye, login secara kumulatif selama 7 hari untuk mendapatkan \"Jejak Berkilau\" x10. Nyalakan bintang-bintang dan lukis perjalanan petualanganmu sendiri di tanah bintang!</size>"
         }
       ]
     },
@@ -648,8 +1118,8 @@
       ],
       "mentions_total": 328,
       "exact_matches": 1,
-      "en_consistent_hits": 257,
-      "en_consistency_pct": 78.4,
+      "en_consistent_hits": 258,
+      "en_consistency_pct": 78.7,
       "id_consistent_hits": 297,
       "id_consistency_pct": 90.5,
       "sample_ids": [
@@ -858,8 +1328,8 @@
       ],
       "mentions_total": 188,
       "exact_matches": 1,
-      "en_consistent_hits": 157,
-      "en_consistency_pct": 83.5,
+      "en_consistent_hits": 187,
+      "en_consistency_pct": 99.5,
       "id_consistent_hits": 115,
       "id_consistency_pct": 61.2,
       "sample_ids": [
@@ -899,8 +1369,8 @@
       ],
       "mentions_total": 216,
       "exact_matches": 2,
-      "en_consistent_hits": 203,
-      "en_consistency_pct": 94,
+      "en_consistent_hits": 215,
+      "en_consistency_pct": 99.5,
       "id_consistent_hits": 171,
       "id_consistency_pct": 79.2,
       "sample_ids": [
@@ -924,6 +1394,92 @@
           "jp": "増幅または支援のキャラクターが星響スキルを発動した後、チーム全体の被ダメージが<color=#EF903D>50%</color>減少する（効果時間：<color=#EF903D>20</color>秒）。",
           "en": "After an Amplify or Support character uses a Star Resonance Skill, reduces DMG taken by the entire party by <color=#EF903D>50%</color> (Duration: <color=#EF903D>20</color>s).",
           "id": "Setelah karakter tipe Amps atau Support melancarkan Astral Skill, DMG yang diterima seluruh tim berkurang sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>20</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "星閃スキル",
+      "en": "Star Flash Skill",
+      "id": "Star Flash Skill",
+      "en_aliases": [
+        "Star Flash Skill"
+      ],
+      "id_aliases": [
+        "Star Flash Skill",
+        "Skill Kilat Bintang"
+      ],
+      "mentions_total": 105,
+      "exact_matches": 2,
+      "en_consistent_hits": 95,
+      "en_consistency_pct": 90.5,
+      "id_consistent_hits": 46,
+      "id_consistency_pct": 43.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1526781",
+          "jp": "星閃スキル",
+          "en": "Star Flash Skill",
+          "id": "Star Flash Skill"
+        },
+        {
+          "store": "static_ui",
+          "key": "1988451D",
+          "jp": "星閃スキル",
+          "en": "Star Flash Skill",
+          "id": "Astral Skill"
+        },
+        {
+          "store": "vstring",
+          "key": "1495202",
+          "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
+          "en": "Performing a Charged Attack within 3s after using a Star Flash Skill increases Astral Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
+          "id": "Melakukan Charged Attack dalam waktu 3 detik setelah melancarkan Starlink Skill akan meningkatkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "刻印",
+      "en": "Sigil",
+      "id": "Sigil / Tanda",
+      "en_aliases": [
+        "Sigil"
+      ],
+      "id_aliases": [
+        "Sigil",
+        "Tanda",
+        "Segel",
+        "Cap"
+      ],
+      "mentions_total": 476,
+      "exact_matches": 1,
+      "en_consistent_hits": 459,
+      "en_consistency_pct": 96.4,
+      "id_consistent_hits": 291,
+      "id_consistency_pct": 61.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1497107",
+          "jp": "刻印",
+          "en": "Sigil",
+          "id": "Stempel"
+        },
+        {
+          "store": "vstring",
+          "key": "1495192",
+          "jp": "刻印を獲得した後、チーム全体の与ダメージが<color=#EF903D>8%</color>増加する（最大<color=#EF903D>3</color>スタック、効果時間：<color=#EF903D>24</color>秒）。",
+          "en": "After gaining a Sigil, increases DMG dealt by the entire party by <color=#EF903D>8%</color> (max <color=#EF903D>3</color> stacks, Duration: <color=#EF903D>24</color>s).",
+          "id": "Setelah mendapatkan Ukiran, meningkatkan DMG yang diberikan seluruh tim sebesar <color=#EF903D>8%</color> (maksimal <color=#EF903D>3</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
+        },
+        {
+          "store": "vstring",
+          "key": "1495204",
+          "jp": "刻印を付与するたびに、EX強度が<color=#EF903D>50</color>上昇する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>24</color>秒）。",
+          "en": "Each time a Sigil is applied, increases EX Intensity by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>24</color>s).",
+          "id": "Setiap kali memberikan Ukiran, EX Intensity meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
         }
       ]
     },
@@ -975,19 +1531,18 @@
       "en": "Charged Attack",
       "id": "Charged Attack / Serangan Charge",
       "en_aliases": [
-        "Charged Attack",
-        "Charge Attack"
+        "Charged Attack"
       ],
       "id_aliases": [
         "Charged Attack",
         "Serangan Charge"
       ],
-      "mentions_total": 293,
+      "mentions_total": 294,
       "exact_matches": 1,
       "en_consistent_hits": 293,
-      "en_consistency_pct": 100,
+      "en_consistency_pct": 99.7,
       "id_consistent_hits": 189,
-      "id_consistency_pct": 64.5,
+      "id_consistency_pct": 64.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1007,7 +1562,7 @@
           "store": "vstring",
           "key": "1495202",
           "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
-          "en": "Performing a Charged Attack within 3s after using a Starflash Skill increases Astral Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
+          "en": "Performing a Charged Attack within 3s after using a Star Flash Skill increases Astral Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
           "id": "Melakukan Charged Attack dalam waktu 3 detik setelah melancarkan Starlink Skill akan meningkatkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
         }
       ]
@@ -1358,11 +1913,11 @@
         "DEF",
         "Pertahanan"
       ],
-      "mentions_total": 625,
+      "mentions_total": 626,
       "exact_matches": 1,
-      "en_consistent_hits": 624,
+      "en_consistent_hits": 625,
       "en_consistency_pct": 99.8,
-      "id_consistent_hits": 625,
+      "id_consistent_hits": 626,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -1514,7 +2069,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "火属性",
       "en": "Fire",
       "id": "Api",
@@ -1536,7 +2091,7 @@
           "store": "vstring",
           "key": "1505084",
           "jp": "火属性",
-          "en": "Fire Elemental",
+          "en": "Fire",
           "id": "Atribut Api"
         },
         {
@@ -1556,7 +2111,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "水属性",
       "en": "Water",
       "id": "Air",
@@ -1578,7 +2133,7 @@
           "store": "vstring",
           "key": "1505091",
           "jp": "水属性",
-          "en": "Water Elemental",
+          "en": "Water",
           "id": "Atribut Air"
         },
         {
@@ -1598,7 +2153,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "風属性",
       "en": "Wind",
       "id": "Angin",
@@ -1620,7 +2175,7 @@
           "store": "vstring",
           "key": "1505085",
           "jp": "風属性",
-          "en": "Wind Elemental",
+          "en": "Wind",
           "id": "Atribut Angin"
         },
         {
@@ -1640,7 +2195,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "地属性",
       "en": "Earth",
       "id": "Tanah",
@@ -1662,7 +2217,7 @@
           "store": "vstring",
           "key": "1505087",
           "jp": "地属性",
-          "en": "Earth Elemental",
+          "en": "Earth",
           "id": "Atribut Tanah"
         },
         {
@@ -1682,13 +2237,12 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "雷属性",
-      "en": "Lightning / Thunder",
+      "en": "Lightning",
       "id": "Petir",
       "en_aliases": [
-        "Lightning",
-        "Thunder"
+        "Lightning"
       ],
       "id_aliases": [
         "Petir",
@@ -1705,7 +2259,7 @@
           "store": "vstring",
           "key": "1505092",
           "jp": "雷属性",
-          "en": "Lightning Elemental",
+          "en": "Lightning",
           "id": "Atribut Petir"
         },
         {
@@ -1725,7 +2279,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "氷属性",
       "en": "Ice",
       "id": "Es",
@@ -1747,7 +2301,7 @@
           "store": "vstring",
           "key": "1505089",
           "jp": "氷属性",
-          "en": "Ice Elemental",
+          "en": "Ice",
           "id": "Atribut Es"
         },
         {
@@ -1767,7 +2321,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "木属性",
       "en": "Wood",
       "id": "Kayu",
@@ -1789,7 +2343,7 @@
           "store": "vstring",
           "key": "1505088",
           "jp": "木属性",
-          "en": "Wood Elemental",
+          "en": "Wood",
           "id": "Atribut Kayu"
         },
         {
@@ -1809,7 +2363,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "光属性",
       "en": "Light",
       "id": "Cahaya",
@@ -1822,8 +2376,8 @@
       ],
       "mentions_total": 245,
       "exact_matches": 1,
-      "en_consistent_hits": 235,
-      "en_consistency_pct": 95.9,
+      "en_consistent_hits": 240,
+      "en_consistency_pct": 98,
       "id_consistent_hits": 245,
       "id_consistency_pct": 100,
       "sample_ids": [
@@ -1831,7 +2385,7 @@
           "store": "vstring",
           "key": "1505093",
           "jp": "光属性",
-          "en": "Light Elemental",
+          "en": "Light",
           "id": "Atribut Cahaya"
         },
         {
@@ -1851,7 +2405,7 @@
       ]
     },
     {
-      "category": "9 Elements",
+      "category": "Elements",
       "jp": "闇属性",
       "en": "Dark",
       "id": "Kegelapan / Gelap",
@@ -1865,8 +2419,8 @@
       ],
       "mentions_total": 282,
       "exact_matches": 1,
-      "en_consistent_hits": 258,
-      "en_consistency_pct": 91.5,
+      "en_consistent_hits": 262,
+      "en_consistency_pct": 92.9,
       "id_consistent_hits": 281,
       "id_consistency_pct": 99.6,
       "sample_ids": [
@@ -1874,7 +2428,7 @@
           "store": "vstring",
           "key": "1505094",
           "jp": "闇属性",
-          "en": "Dark Elemental",
+          "en": "Dark",
           "id": "Atribut Kegelapan"
         },
         {
@@ -1890,6 +2444,49 @@
           "jp": "闇属性ダメージ増幅",
           "en": "Dark DMG Boost",
           "id": "Amplifikasi DMG Elemen Kegelapan"
+        }
+      ]
+    },
+    {
+      "category": "Elements",
+      "jp": "無属性",
+      "en": "Non-Elemental",
+      "id": "Non-Elemen",
+      "en_aliases": [
+        "Non-Elemental"
+      ],
+      "id_aliases": [
+        "Non-Elemen",
+        "Tanpa Elemen",
+        "Non-Elemental"
+      ],
+      "mentions_total": 118,
+      "exact_matches": 1,
+      "en_consistent_hits": 110,
+      "en_consistency_pct": 93.2,
+      "id_consistent_hits": 116,
+      "id_consistency_pct": 98.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1505096",
+          "jp": "無属性",
+          "en": "Non-Elemental",
+          "id": "Atribut Non-Elemen"
+        },
+        {
+          "store": "vstring",
+          "key": "1495597",
+          "jp": "無属性ダメージ増幅",
+          "en": "Non-Elemental DMG Boost",
+          "id": "Amplifikasi DMG Non-Elemen"
+        },
+        {
+          "store": "vstring",
+          "key": "1495627",
+          "jp": "無属性ダメージ",
+          "en": "Non-Elemental DMG",
+          "id": "DMG Non-Elemen"
         }
       ]
     },
@@ -2051,14 +2648,14 @@
           "store": "vstring",
           "key": "1525875",
           "jp": "「腐食」を解除するたび、自身の攻撃力が上昇する（スタック可）。\n待機状態の時、自身のエネルギーを継続的に回復する。\n「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える。",
-          "en": "Each time \"Corrosion\" is cleansed, increases self's ATK (stackable).\nWhile in standby, continuously recovers self's energy.\n\"Corrosion\": Deals physical damage and fixed damage to the target per second.",
+          "en": "Each time \"Corrosion\" is cleansed, increases self's ATK (stackable).\nWhile in standby, continuously recovers self's energy.\n\"Corrosion\": Deals Non-Elemental damage and fixed damage to the target per second.",
           "id": "Setiap kali menghapus status \"Korosi\", meningkatkan ATK sendiri (dapat ditumpuk).\nSaat dalam status siaga, memulihkan Energi sendiri secara berkelanjutan.\n\"Korosi\": Memberikan DMG non-elemen dan DMG mutlak kepada target setiap detik."
         },
         {
           "store": "vstring",
           "key": "1525876",
           "jp": "「腐食」を1回解除するたび、自身の攻撃力が2%上昇する（最大20スタック）。\n待機状態の時、毎秒自身のエネルギーを25回復する。\n「腐食」：毎秒、付与された対象に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる（最大20スタック、10秒間）。",
-          "en": "Each time \"Corrosion\" is cleansed 1 time, increases self's ATK by 2% (max 20 stacks).\nWhile in standby, restores 25 energy for self per second.\n\"Corrosion\": Deals physical damage equal to 0.4% of Max HP to the applied target per second, of which 20% is fixed damage (max 20 stacks, lasting 10s).",
+          "en": "Each time \"Corrosion\" is cleansed 1 time, increases self's ATK by 2% (max 20 stacks).\nWhile in standby, restores 25 energy for self per second.\n\"Corrosion\": Deals Non-Elemental damage equal to 0.4% of Max HP to the applied target per second, of which 20% is fixed damage (max 20 stacks, lasting 10s).",
           "id": "Setiap kali menghapus 1 kali \"Korosi\", meningkatkan ATK sendiri sebesar 2% (maks. 20 tumpukan).\nSaat dalam status siaga, memulihkan 25 Energi sendiri setiap detik.\n\"Korosi\": Setiap detik, memberikan DMG non-elemen sebesar 0.4% dari Maks HP kepada target yang terkena efek. 20% daripadanya adalah DMG mutlak (maks. 20 tumpukan, selama 10 detik)."
         }
       ]
@@ -2220,15 +2817,15 @@
           "store": "vstring",
           "key": "1510944",
           "jp": "一定時間内に<color={highlight}>すべての陣符を破壊できなかった</color>場合、蘭香子はプレイヤーを束縛し、強力な攻撃を放ちます。",
-          "en": "If you <color={highlight}>fail to destroy all talismans</color> within the specified time, Lanka binds the player and unleashes a powerful attack.",
+          "en": "If you <color={highlight}>fail to destroy all talismans</color> within the specified time, Lan Xiangzi binds the player and unleashes a powerful attack.",
           "id": "Jika <color={highlight}>gagal menghancurkan semua jimat formasi</color> dalam batas waktu tertentu, Rankouko akan mengikat pemain dan melepaskan serangan kuat."
         },
         {
           "store": "vstring",
           "key": "1526083",
           "jp": "エネミーを攻撃して<color=#74bc74>木属性ダメージ</color>を与える。<img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ消費すると、エネミーに「束縛」を付与する。\n「束縛」：対象は移動できなくなる。",
-          "en": "Attacks the enemy to deal <color=#74bc74>Wood DMG</color>. Consuming 1 <img name=\\\"tex_icon_skilldesc_wood\\\" /><link=explain#5><color=#74bc74>Wood Seal</color></link> inflicts \"Bind\" on the enemy.\n\"Bind\": The target cannot move.",
-          "id": "Menyerang musuh untuk menghasilkan <color=#74bc74>DMG Elemen Kayu</color>. Mengonsumsi 1 <img name=\\\"tex_icon_skilldesc_wood\\\" /><link=explain#5><color=#74bc74>Tanda Kayu</color></link> akan memberikan efek \"Terikat\" kepada musuh.\n\"Terikat\": Target tidak dapat bergerak."
+          "en": "Attacks the enemy to deal <color=#74bc74>Wood DMG</color>. Consuming 1 <img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> inflicts \"Bind\" on the enemy.\n\"Bind\": The target cannot move.",
+          "id": "Menyerang musuh untuk menghasilkan <color=#74bc74>DMG Elemen Kayu</color>. Mengonsumsi 1 <img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>Tanda Kayu</color></link> akan memberikan efek \"Terikat\" kepada musuh.\n\"Terikat\": Target tidak dapat bergerak."
         }
       ]
     },
@@ -2243,12 +2840,12 @@
       "id_aliases": [
         "Ladang"
       ],
-      "mentions_total": 718,
+      "mentions_total": 719,
       "exact_matches": 3,
       "en_consistent_hits": 717,
-      "en_consistency_pct": 99.9,
+      "en_consistency_pct": 99.7,
       "id_consistent_hits": 698,
-      "id_consistency_pct": 97.2,
+      "id_consistency_pct": 97.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -2276,14 +2873,14 @@
     {
       "category": "Farm & Life Professions",
       "jp": "開墾",
-      "en": "Kindling / Clearing",
+      "en": "Clear Land / Land Clearing",
       "id": "Pembukaan Lahan",
       "en_aliases": [
+        "Clear Land",
+        "Land Clearing",
         "Clear",
-        "Kindling",
-        "Wasteland",
         "Reclaim",
-        "Reclaim Land"
+        "Wasteland"
       ],
       "id_aliases": [
         "Pembukaan Lahan",
@@ -2293,8 +2890,8 @@
       ],
       "mentions_total": 58,
       "exact_matches": 2,
-      "en_consistent_hits": 39,
-      "en_consistency_pct": 67.2,
+      "en_consistent_hits": 40,
+      "en_consistency_pct": 69,
       "id_consistent_hits": 16,
       "id_consistency_pct": 27.6,
       "sample_ids": [
@@ -2309,7 +2906,7 @@
           "store": "static_ui",
           "key": "7EF5043D",
           "jp": "開墾",
-          "en": "Till Land",
+          "en": "Clear Land",
           "id": "Buka Lahan"
         },
         {
@@ -2579,94 +3176,541 @@
           "store": "vstring",
           "key": "1505281",
           "jp": "スーニヤに完全に侵蝕されたキャバード。外見には侵蝕以前の特徴がある程度残り、かつての習性や性格、記憶も一部とどめているが、生命の在り方は完全に変質している。あらゆる面で原生の凶獣とほぼ同一の特性を示す。",
-          "en": "A Cabard completely eroded by Sunya. While its appearance retains some features from before the erosion, along with partial former habits, personality, and memories, its mode of life has completely changed. In all aspects, it exhibits characteristics almost identical to native Fierce Beasts.",
-          "id": "Cabard yang sepenuhnya terkikis oleh Sunya. Penampilannya masih menyisakan beberapa ciri khas sebelum terkikis, serta sebagian dari kebiasaan, kepribadian, dan ingatan masa lalunya, tetapi hakikat kehidupannya telah berubah sepenuhnya. Dalam segala aspek, ia menunjukkan karakteristik yang hampir identik dengan Beast liar asal."
+          "en": "A Cabbird completely eroded by Sunya. While its appearance retains some features from before the erosion, along with partial former habits, personality, and memories, its mode of life has completely changed. In all aspects, it exhibits characteristics almost identical to native Fierce Beasts.",
+          "id": "Cabbird yang sepenuhnya terkikis oleh Sunya. Penampilannya masih menyisakan beberapa ciri khas sebelum terkikis, serta sebagian dari kebiasaan, kepribadian, dan ingatan masa lalunya, tetapi hakikat kehidupannya telah berubah sepenuhnya. Dalam segala aspek, ia menunjukkan karakteristik yang hampir identik dengan Beast liar asal."
         }
       ]
     },
     {
       "category": "Characters & Factions",
-      "jp": "フリス",
-      "en": "Frith / Fleece",
-      "id": "Frith / Fleece",
+      "jp": "アニス",
+      "en": "Anais",
+      "id": "Anais",
       "en_aliases": [
-        "Frith",
-        "Fleece"
+        "Anais"
       ],
       "id_aliases": [
-        "Frith",
-        "Fleece"
+        "Anais"
       ],
-      "mentions_total": 1053,
+      "mentions_total": 93,
       "exact_matches": 1,
-      "en_consistent_hits": 1051,
-      "en_consistency_pct": 99.8,
-      "id_consistent_hits": 1046,
+      "en_consistent_hits": 91,
+      "en_consistency_pct": 97.8,
+      "id_consistent_hits": 85,
+      "id_consistency_pct": 91.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498238",
+          "jp": "アニス",
+          "en": "Anais",
+          "id": "Anais"
+        },
+        {
+          "store": "vstring",
+          "key": "1496517",
+          "jp": "アニスを使用して、チーム全体のHPを500,000回復する",
+          "en": "Use Anais to restore 500,000 total team HP",
+          "id": "Gunakan Anais untuk memulihkan 500.000 HP seluruh tim"
+        },
+        {
+          "store": "vstring",
+          "key": "1496702",
+          "jp": "アニス_星響スキル爆発",
+          "en": "Anais_Star Resonance Skill Explosion",
+          "id": "Anais - Ledakan Star Resonance Skill"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "シャル",
+      "en": "Shalle",
+      "id": "Shalle",
+      "en_aliases": [
+        "Shalle"
+      ],
+      "id_aliases": [
+        "Shalle"
+      ],
+      "mentions_total": 238,
+      "exact_matches": 1,
+      "en_consistent_hits": 194,
+      "en_consistency_pct": 81.5,
+      "id_consistent_hits": 91,
+      "id_consistency_pct": 38.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498229",
+          "jp": "シャル",
+          "en": "Shalle",
+          "id": "Shalle"
+        },
+        {
+          "store": "vstring",
+          "key": "1496487",
+          "jp": "シャルを使用して、チャージ攻撃を1000回発動する",
+          "en": "Use Shalle to trigger Charged Attacks 1,000 times",
+          "id": "Gunakan Charlulu untuk memicu serangan Charged sebanyak 1000 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1496670",
+          "jp": "敵集め_シャル",
+          "en": "Enemy Pull_Shalle",
+          "id": "Pengumpulan Musuh - Shalle"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "ファランタ",
+      "en": "Faridah",
+      "id": "Faridah",
+      "en_aliases": [
+        "Faridah"
+      ],
+      "id_aliases": [
+        "Faridah"
+      ],
+      "mentions_total": 174,
+      "exact_matches": 1,
+      "en_consistent_hits": 174,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 174,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498232",
+          "jp": "ファランタ",
+          "en": "Faridah",
+          "id": "Faridah"
+        },
+        {
+          "store": "vstring",
+          "key": "1496499",
+          "jp": "ファランタを使用して、追撃を500回発動する",
+          "en": "Use Faridah to trigger Follow-Up Attacks 500 times",
+          "id": "Gunakan Faridah untuk memicu serangan susulan sebanyak 500 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1496682",
+          "jp": "ファランタ地面効果",
+          "en": "Faridah Ground Effect",
+          "id": "Efek Tanah Faridah"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "ポンポン",
+      "en": "Pengpeng",
+      "id": "Pengpeng",
+      "en_aliases": [
+        "Pengpeng"
+      ],
+      "id_aliases": [
+        "Pengpeng"
+      ],
+      "mentions_total": 122,
+      "exact_matches": 1,
+      "en_consistent_hits": 118,
+      "en_consistency_pct": 96.7,
+      "id_consistent_hits": 106,
+      "id_consistency_pct": 86.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498187",
+          "jp": "ポンポン",
+          "en": "Pengpeng",
+          "id": "Pammy"
+        },
+        {
+          "store": "vstring",
+          "key": "1496503",
+          "jp": "ポンポンを使用して、「連続キック」を目標に5000回命中させる",
+          "en": "Use Pengpeng to hit targets with \"Rapid Kick\" 5,000 times",
+          "id": "Gunakan Pengpeng untuk mengenai target dengan \"Tendangan Beruntun\" sebanyak 5000 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1498305",
+          "jp": "シャキシャキのエイプルはポンポンの大好物だが、ほかのおいしいものだって見逃すことはない。目のまえにたくさんのご馳走が並ぶと、ポンポンはいつも口いっぱいに頬張る。そして食べきれなかった分は……\n「これは……持ち帰るぞっ！ふぅ～」",
+          "en": "Crisp Aipples are Pengpeng's absolute favorite, though he never passes up other tasty treats either. Whenever a feast is laid out before him, Pengpeng always stuffs his cheeks to the brim. And whatever he can't finish...\n\"This stuff... I'm taking it to go! Phew~\"",
+          "id": "Apple yang renyah adalah favorit Pengpeng, namun ia tidak akan melewatkan makanan enak lainnya juga. Saat banyak hidangan lezat tersaji di depan mata, Pengpeng selalu memakannya hingga mulutnya penuh. Dan bagian yang tidak habis dimakan……\n\" Ini…… akan kubawa pulang! Fuh~\""
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "ミィティ",
+      "en": "Mitty",
+      "id": "Mitty",
+      "en_aliases": [
+        "Mitty"
+      ],
+      "id_aliases": [
+        "Mitty"
+      ],
+      "mentions_total": 378,
+      "exact_matches": 1,
+      "en_consistent_hits": 375,
+      "en_consistency_pct": 99.2,
+      "id_consistent_hits": 375,
+      "id_consistency_pct": 99.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498220",
+          "jp": "ミィティ",
+          "en": "Mitty",
+          "id": "Mitty"
+        },
+        {
+          "store": "vstring",
+          "key": "1495698",
+          "jp": "サブストーリー「ミィティの飛翔の儀」をクリアする",
+          "en": "Complete the Side Story \"Mitty's Flight Ceremony\"",
+          "id": "Selesaikan sub-cerita \"Upacara Terbang Mitty\""
+        },
+        {
+          "store": "vstring",
+          "key": "1496505",
+          "jp": "ミィティを使用して、雷球を500個生成する",
+          "en": "Use Mitty to generate 500 Lightning Orbs",
+          "id": "Gunakan Mitty untuk menghasilkan 500 bola petir"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "モーレン",
+      "en": "Morwyn",
+      "id": "Morwyn",
+      "en_aliases": [
+        "Morwyn"
+      ],
+      "id_aliases": [
+        "Morwyn"
+      ],
+      "mentions_total": 123,
+      "exact_matches": 2,
+      "en_consistent_hits": 123,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 123,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498226",
+          "jp": "モーレン",
+          "en": "Morwyn",
+          "id": "Morwyn"
+        },
+        {
+          "store": "static_ui",
+          "key": "C3BF3750",
+          "jp": "モーレン",
+          "en": "Morwyn",
+          "id": "Morwyn"
+        },
+        {
+          "store": "vstring",
+          "key": "1495897",
+          "jp": "モーレンのお買いもの",
+          "en": "Morwyn's Shopping Spree",
+          "id": "Belanja Morwyn"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "カタル",
+      "en": "Katalua",
+      "id": "Katalua",
+      "en_aliases": [
+        "Katalua"
+      ],
+      "id_aliases": [
+        "Katalua"
+      ],
+      "mentions_total": 137,
+      "exact_matches": 1,
+      "en_consistent_hits": 128,
+      "en_consistency_pct": 93.4,
+      "id_consistent_hits": 112,
+      "id_consistency_pct": 81.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498223",
+          "jp": "カタル",
+          "en": "Katalua",
+          "id": "Katalua"
+        },
+        {
+          "store": "vstring",
+          "key": "1498423",
+          "jp": "長きにわたる訓練を経て、カタルは両手を使えば巨大な盾をいとも簡単に持ち上げられるようになった。だが、彼女は日々の訓練をやめない。片手でひとつずつ盾を持てるくらいになるまで鍛え上げたら、もっともっと安心できるはずだから！",
+          "en": "After long months of training, Katalua can now lift a massive shield effortlessly with both hands. Still, she refuses to stop her daily drills—because if she trains hard enough to wield a shield in each hand, she'll feel way, way safer!",
+          "id": "Melalui pelatihan panjang, Karl kini mampu mengangkat perisai raksasa dengan sangat mudah menggunakan kedua tangannya. Namun, dia tidak menghentikan latihan hariannya. Karena kalau dia sudah bisa melatih dirinya hingga mampu memegang perisai satu per satu dengan satu tangan, dia pasti akan merasa jauh lebih tenang!"
+        },
+        {
+          "store": "vstring",
+          "key": "1498425",
+          "jp": "シャルル村の保護者たちは子どもに「御霊さまはいつだって聞いている」、だから嘘を吐いてはいけないと言い聞かせている。しかし、あるときカタルは嘘を吐き、テララが野菜を食べていないことを隠した。そのあとは良心の呵責に耐えかねて、大狼の像のまえでしばらく懺悔をしたという。",
+          "en": "The adults of Charlulu Village teach the children, \"The Great Spirit is always listening,\" so they must never tell lies. Yet one day, Katalua lied to cover up that Terara hadn't eaten her vegetables. Afterward, unable to bear the guilt, she apparently knelt before the Great Wolf statue for quite a while to confess.",
+          "id": "Para pengasuh Desa Charlulu memperingatkan anak-anak bahwa \"Dewa Roh selalu mendengarkan\", jadi mereka tidak boleh berbohong. Namun, suatu ketika Karl berbohong dan menyembunyikan fakta bahwa Terara tidak memakan sayurnya. Setelah itu, karena tidak tahan oleh rasa bersalah di hati nuraninya, dia pergi ke depan patung serigala besar untuk bertobat sejenak."
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "ルビーナ",
+      "en": "Ruby",
+      "id": "Ruby",
+      "en_aliases": [
+        "Ruby"
+      ],
+      "id_aliases": [
+        "Ruby"
+      ],
+      "mentions_total": 141,
+      "exact_matches": 1,
+      "en_consistent_hits": 140,
+      "en_consistency_pct": 99.3,
+      "id_consistent_hits": 140,
       "id_consistency_pct": 99.3,
       "sample_ids": [
         {
           "store": "vstring",
-          "key": "1496630",
-          "jp": "フリス",
-          "en": "Fleece",
-          "id": "Fleece"
+          "key": "1498199",
+          "jp": "ルビーナ",
+          "en": "Ruby",
+          "id": "Ruby"
         },
         {
           "store": "vstring",
-          "key": "1495687",
-          "jp": "フリスへようこそ",
-          "en": "Welcome to Fleece",
-          "id": "Selamat datang di Fleece"
+          "key": "1496513",
+          "jp": "ルビーナを使用して、弾薬を1000発発射する",
+          "en": "Use Ruby to fire 1,000 rounds of ammo",
+          "id": "Gunakan Ruby untuk menembakkan 1000 peluru"
         },
         {
           "store": "vstring",
-          "key": "1495688",
-          "jp": "メインストーリー「フリスへようこそ」をクリアする",
-          "en": "Complete the Main Story \"Welcome to Fleece\"",
-          "id": "Selesaikan cerita utama \"Selamat datang di Fleece\""
+          "key": "1498343",
+          "jp": "ルビーナは幼いころから銃を最高の遊び道具と思っていた。祖父のものだった彫刻がびっしりと施された古い銃を、いつも手際よく分解しては組み立て直していた。\n銃の内部の精巧な機械構造を楽しむことは、ルビーナの幼少期の大きな楽しみのひとつだったのである。",
+          "en": "Ever since she was little, Ruby thought firearms were the greatest toys around. She was always deftly taking apart and reassembling her grandfather's old, intricately engraved gun.\nMarveling at the delicate clockwork mechanics inside a firearm was one of the greatest joys of Ruby's childhood.",
+          "id": "Ruby sudah menganggap senjata sebagai mainan terbaik sejak kecil. Ia selalu dengan cekatan membongkar dan merakit ulang senjata tua milik kakeknya yang dipenuhi ukiran rumit.\nMenikmati struktur mekanik rumit di dalam senjata adalah salah satu kesenangan besar di masa kecil Ruby."
         }
       ]
     },
     {
       "category": "Characters & Factions",
-      "jp": "シャルル",
-      "en": "Charlulu",
-      "id": "Charlulu",
+      "jp": "ペイペイ",
+      "en": "PeiPei",
+      "id": "PeiPei",
       "en_aliases": [
-        "Charlulu",
-        "Charlu"
+        "PeiPei"
       ],
       "id_aliases": [
-        "Charlulu",
-        "Charlu"
+        "PeiPei"
       ],
-      "mentions_total": 670,
+      "mentions_total": 196,
       "exact_matches": 1,
-      "en_consistent_hits": 582,
-      "en_consistency_pct": 86.9,
-      "id_consistent_hits": 647,
-      "id_consistency_pct": 96.6,
+      "en_consistent_hits": 192,
+      "en_consistency_pct": 98,
+      "id_consistent_hits": 195,
+      "id_consistency_pct": 99.5,
       "sample_ids": [
         {
           "store": "vstring",
-          "key": "1529573",
-          "jp": "シャルル",
-          "en": "Charlulu",
-          "id": "Charlulu"
+          "key": "1498190",
+          "jp": "ペイペイ",
+          "en": "PeiPei",
+          "id": "PeiPei"
         },
         {
           "store": "vstring",
-          "key": "1495673",
-          "jp": "シャルル村へようこそ！",
-          "en": "Welcome to Charlulu Village!",
-          "id": "Selamat datang di Desa Charlulu!"
+          "key": "1496519",
+          "jp": "ペイペイを使用して、「陰陽合一」効果中に溜めたチャージ攻撃を100回発動する",
+          "en": "Use PeiPei to trigger Charged Attacks 100 times while under the \"Yin-Yang Harmony\" effect",
+          "id": "Gunakan PeiPei untuk memicu serangan Charged yang dikumpulkan sebanyak 100 kali selama efek \"Penyatuan Yin Yang\""
         },
         {
           "store": "vstring",
-          "key": "1495674",
-          "jp": "シャルル村に到着する",
-          "en": "Arrive at Charlulu Village",
-          "id": "Tiba di Desa Charlulu"
+          "key": "1498189",
+          "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
+          "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "源千代",
+      "en": "Minamoto Chiyo",
+      "id": "Minamoto Chiyo",
+      "en_aliases": [
+        "Minamoto Chiyo"
+      ],
+      "id_aliases": [
+        "Minamoto Chiyo"
+      ],
+      "mentions_total": 53,
+      "exact_matches": 1,
+      "en_consistent_hits": 48,
+      "en_consistency_pct": 90.6,
+      "id_consistent_hits": 47,
+      "id_consistency_pct": 88.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498202",
+          "jp": "源千代",
+          "en": "Minamoto Chiyo",
+          "id": "Minamoto Chiyo"
+        },
+        {
+          "store": "vstring",
+          "key": "1496645",
+          "jp": "源千代_鬼火爆発",
+          "en": "Minamoto Chiyo_Will-o'-the-Wisp Explosion",
+          "id": "Minamoto Chiyo - Ledakan Api Iblis"
+        },
+        {
+          "store": "vstring",
+          "key": "1496647",
+          "jp": "源千代_奥義地面炎",
+          "en": "Minamoto Chiyo_Ultimate Ground Flame",
+          "id": "Minamoto Chiyo - Ultimate Api Tanah"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "蘭香子",
+      "en": "Lan Xiangzi",
+      "id": "Lan Xiangzi",
+      "en_aliases": [
+        "Lan Xiangzi"
+      ],
+      "id_aliases": [
+        "Lan Xiangzi"
+      ],
+      "mentions_total": 111,
+      "exact_matches": 1,
+      "en_consistent_hits": 103,
+      "en_consistency_pct": 92.8,
+      "id_consistent_hits": 66,
+      "id_consistency_pct": 59.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498247",
+          "jp": "蘭香子",
+          "en": "Lan Xiangzi",
+          "id": "Lankaizi"
+        },
+        {
+          "store": "vstring",
+          "key": "1496523",
+          "jp": "蘭香子を使用して、召喚物を通じて500,000ダメージを与える",
+          "en": "Use Lan Xiangzi to deal 500,000 DMG through summons",
+          "id": "Gunakan Lan Xiangzi untuk memberikan 500.000 DMG melalui makhluk pemanggilan"
+        },
+        {
+          "store": "vstring",
+          "key": "1496701",
+          "jp": "蘭香子 棺桶",
+          "en": "Lan Xiangzi Coffin",
+          "id": "Peti Mati Ranko"
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "キャスベル",
+      "en": "Cathbelle",
+      "id": "Cathbelle",
+      "en_aliases": [
+        "Cathbelle"
+      ],
+      "id_aliases": [
+        "Cathbelle"
+      ],
+      "mentions_total": 108,
+      "exact_matches": 1,
+      "en_consistent_hits": 108,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 105,
+      "id_consistency_pct": 97.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498235",
+          "jp": "キャスベル",
+          "en": "Cathbelle",
+          "id": "Cathbelle"
+        },
+        {
+          "store": "vstring",
+          "key": "1496515",
+          "jp": "キャスベルを使用して、チャージ攻撃の第3型を300回発動する",
+          "en": "Use Cathbelle to trigger Form 3 of Charged Attack 300 times",
+          "id": "Gunakan Cathbelle untuk memicu Bentuk ke-3 serangan Charged sebanyak 300 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1498463",
+          "jp": "メイド長の指導のもと、キャスベルの振る舞いや仕事ぶりは完璧なものとなった。\n\nだが、彼女の辛辣な言葉がたびたび相対する者の痛いところを突き、相手が顔を覆って逃げ出してしまうことに関しては……さすがのメイド長にも矯正できる範囲を超えているようだ。",
+          "en": "Under the head maid's instruction, Cathbelle's manners and work ethic have become immaculate.\n\nHowever, as for her sharp tongue repeatedly striking where it hurts and sending people fleeing with their faces buried in their hands... even the head maid seems unable to correct that.",
+          "id": "Di bawah bimbingan Kepala Pelayan, tata krama dan etos kerja Cathbelle menjadi sangat sempurna.\n\nAkan tetapi, kata-kata tajamnya yang sering kali menohok titik kelemahan lawan hingga membuat lawan menutup wajah dan kabur terbirit-birit…… tampaknya sudah di luar batas jangkauan koreksi sang Kepala Pelayan sekalipun."
+        }
+      ]
+    },
+    {
+      "category": "Characters & Factions",
+      "jp": "メーツァ",
+      "en": "Metsa",
+      "id": "Metsa",
+      "en_aliases": [
+        "Metsa"
+      ],
+      "id_aliases": [
+        "Metsa"
+      ],
+      "mentions_total": 315,
+      "exact_matches": 2,
+      "en_consistent_hits": 314,
+      "en_consistency_pct": 99.7,
+      "id_consistent_hits": 314,
+      "id_consistency_pct": 99.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498208",
+          "jp": "メーツァ",
+          "en": "Metsa",
+          "id": "Metsa"
+        },
+        {
+          "store": "static_ui",
+          "key": "768F7413",
+          "jp": "メーツァ",
+          "en": "Metsa",
+          "id": "Metsa"
+        },
+        {
+          "store": "vstring",
+          "key": "1496509",
+          "jp": "メーツァを使用して、召喚した「蝶生の種」と「霊木の種」が1000回拾われる",
+          "en": "Use Metsa to have summoned \"Butterfly Seed\" and \"Spiritwood Seed\" picked up 1,000 times",
+          "id": "Gunakan Metsa untuk mengumpulkan \"Benih Kelahiran Kupu-Kupu\" dan \"Benih Pohon Roh\" yang dipanggil sebanyak 1000 kali"
         }
       ]
     },
@@ -2683,8 +3727,8 @@
       ],
       "mentions_total": 597,
       "exact_matches": 2,
-      "en_consistent_hits": 591,
-      "en_consistency_pct": 99,
+      "en_consistent_hits": 592,
+      "en_consistency_pct": 99.2,
       "id_consistent_hits": 595,
       "id_consistency_pct": 99.7,
       "sample_ids": [
@@ -2724,10 +3768,10 @@
       ],
       "mentions_total": 651,
       "exact_matches": 2,
-      "en_consistent_hits": 632,
-      "en_consistency_pct": 97.1,
-      "id_consistent_hits": 612,
-      "id_consistency_pct": 94,
+      "en_consistent_hits": 650,
+      "en_consistency_pct": 99.8,
+      "id_consistent_hits": 651,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -2740,7 +3784,7 @@
           "store": "static_ui",
           "key": "E5A0E335",
           "jp": "ルルカ",
-          "en": "Luluka",
+          "en": "Luruka",
           "id": "Luruka"
         },
         {
@@ -2765,8 +3809,8 @@
       ],
       "mentions_total": 500,
       "exact_matches": 1,
-      "en_consistent_hits": 490,
-      "en_consistency_pct": 98,
+      "en_consistent_hits": 497,
+      "en_consistency_pct": 99.4,
       "id_consistent_hits": 497,
       "id_consistency_pct": 99.4,
       "sample_ids": [
@@ -2888,8 +3932,8 @@
       ],
       "mentions_total": 333,
       "exact_matches": 2,
-      "en_consistent_hits": 331,
-      "en_consistency_pct": 99.4,
+      "en_consistent_hits": 333,
+      "en_consistency_pct": 100,
       "id_consistent_hits": 329,
       "id_consistency_pct": 98.8,
       "sample_ids": [
@@ -3040,6 +4084,1835 @@
       ]
     },
     {
+      "category": "Regions, Camps & Races",
+      "jp": "フリス",
+      "en": "Fleece",
+      "id": "Fleece",
+      "en_aliases": [
+        "Fleece"
+      ],
+      "id_aliases": [
+        "Fleece"
+      ],
+      "mentions_total": 1053,
+      "exact_matches": 1,
+      "en_consistent_hits": 1051,
+      "en_consistency_pct": 99.8,
+      "id_consistent_hits": 1045,
+      "id_consistency_pct": 99.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496630",
+          "jp": "フリス",
+          "en": "Fleece",
+          "id": "Fleece"
+        },
+        {
+          "store": "vstring",
+          "key": "1495687",
+          "jp": "フリスへようこそ",
+          "en": "Welcome to Fleece",
+          "id": "Selamat datang di Fleece"
+        },
+        {
+          "store": "vstring",
+          "key": "1495688",
+          "jp": "メインストーリー「フリスへようこそ」をクリアする",
+          "en": "Complete the Main Story \"Welcome to Fleece\"",
+          "id": "Selesaikan cerita utama \"Selamat datang di Fleece\""
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "都市国家フリス",
+      "en": "Fleece City",
+      "id": "Kota Fleece / Fleece City",
+      "en_aliases": [
+        "Fleece City"
+      ],
+      "id_aliases": [
+        "Kota Fleece",
+        "Fleece City",
+        "Fleece"
+      ],
+      "mentions_total": 32,
+      "exact_matches": 1,
+      "en_consistent_hits": 32,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 32,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496629",
+          "jp": "都市国家フリス",
+          "en": "Fleece City",
+          "id": "Negara Kota Fleece"
+        },
+        {
+          "store": "vstring",
+          "key": "1495949",
+          "jp": "都市国家フリスワープ理論",
+          "en": "Fleece City Warp Theory",
+          "id": "Teori Warp Negara Kota Fleece"
+        },
+        {
+          "store": "vstring",
+          "key": "1495953",
+          "jp": "星旅・都市国家フリス",
+          "en": "Star Journey: Fleece City",
+          "id": "Perjalanan Bintang - Negara Kota Fleece"
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "シャルル",
+      "en": "Charlulu",
+      "id": "Charlulu",
+      "en_aliases": [
+        "Charlulu"
+      ],
+      "id_aliases": [
+        "Charlulu"
+      ],
+      "mentions_total": 670,
+      "exact_matches": 1,
+      "en_consistent_hits": 640,
+      "en_consistency_pct": 95.5,
+      "id_consistent_hits": 647,
+      "id_consistency_pct": 96.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1529573",
+          "jp": "シャルル",
+          "en": "Charlulu",
+          "id": "Charlulu"
+        },
+        {
+          "store": "vstring",
+          "key": "1495673",
+          "jp": "シャルル村へようこそ！",
+          "en": "Welcome to Charlulu Village!",
+          "id": "Selamat datang di Desa Charlulu!"
+        },
+        {
+          "store": "vstring",
+          "key": "1495674",
+          "jp": "シャルル村に到着する",
+          "en": "Arrive at Charlulu Village",
+          "id": "Tiba di Desa Charlulu"
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "芽吹の谷",
+      "en": "Sprout Valley",
+      "id": "Lembah Tunas / Sprout Valley",
+      "en_aliases": [
+        "Sprout Valley"
+      ],
+      "id_aliases": [
+        "Lembah Tunas",
+        "Sprout Valley"
+      ],
+      "mentions_total": 366,
+      "exact_matches": 2,
+      "en_consistent_hits": 366,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 212,
+      "id_consistency_pct": 57.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1496627",
+          "jp": "芽吹の谷",
+          "en": "Sprout Valley",
+          "id": "Lembah Tunas"
+        },
+        {
+          "store": "static_ui",
+          "key": "9324785F",
+          "jp": "芽吹の谷",
+          "en": "Sprout Valley",
+          "id": "Lembah Tunas"
+        },
+        {
+          "store": "vstring",
+          "key": "1495851",
+          "jp": "探索名人・芽吹の谷",
+          "en": "Master Explorer: Sprout Valley",
+          "id": "Master Eksplorasi - Lembah Tunas"
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "エヴァーガーデン",
+      "en": "Garden of Evergreen",
+      "id": "Garden of Evergreen",
+      "en_aliases": [
+        "Garden of Evergreen"
+      ],
+      "id_aliases": [
+        "Garden of Evergreen"
+      ],
+      "mentions_total": 48,
+      "exact_matches": 1,
+      "en_consistent_hits": 48,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 48,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1562230",
+          "jp": "エヴァーガーデン",
+          "en": "Garden of Evergreen",
+          "id": "Garden of Evergreen"
+        },
+        {
+          "store": "vstring",
+          "key": "1498375",
+          "jp": "故郷を離れるまえ、メーツァは『翠緑の英冠』という称号を授けられた。それは彼女の実力が認められた証であり、エヴァーガーデンを守るという責務の象徴でもあった。\n称号授与の儀式のあと、彼女は見知らぬ谷に旅立った。そして故郷とその誉れ高い称号は、歳月のなかに埋もれていった。",
+          "en": "Before leaving her homeland, Metsa was bestowed the title of \"Verdant Crown.\" It was proof that her abilities were recognized, and a symbol of her duty to protect Garden of Evergreen.\nAfter the investiture ceremony, she set off for an unfamiliar valley. Over the years, both her homeland and that honorable title faded into the past.",
+          "id": "Sebelum meninggalkan kampung halamannya, Metsa dianugerahi gelar 'Mahkota Kehormatan Zamrud'. Itu adalah bukti pengakuan atas kemampuannya sekaligus simbol dari tanggung jawab untuk melindungi Garden of Evergreen.\nSetelah upacara pemberian gelar, dia melakukan perjalanan ke lembah yang tidak dikenal. Sejak saat itu, kampung halaman dan gelar kehormatannya terkubur dalam berjalannya waktu."
+        },
+        {
+          "store": "vstring",
+          "key": "1498377",
+          "jp": "当初、エヴァーガーデンはイグドラシルの挿し木が生えているだけの、なにもない荒野に過ぎなかった。彼女は月明かりの下で、数えきれない夜を梢を枕に眠りについた。しかし、ある晩のこと、一羽の渡り鳥の羽根から零れ落ちた花の種がきっかけとなり、この地にガーデンを造ろうと決意した。",
+          "en": "At first, Garden of Evergreen was nothing more than a barren wasteland with only a cutting of Yggdrasil growing there. Beneath the moonlight, she spent countless nights sleeping among the treetops. Then one night, a flower seed fell from the feathers of a passing migratory bird—and that sparked her resolve to build a garden on this land.",
+          "id": "Awalnya, Garden of Evergreen hanyalah sebuah tanah tandus tanpa apa pun selain stek pohon Yggdrasil yang tertancap di sana. Di bawah cahaya rembulan, dia melewatkan malam yang tak terhitung jumlahnya dengan tidur menggunakan pucuk ranting sebagai bantal. Namun, pada suatu malam, dipicu oleh biji bunga yang terjatuh dari sehelai bulu burung migran, dia bertekad untuk membangun sebuah taman di tanah ini."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "風隠れ岩",
+      "en": "Windbreak Weir",
+      "id": "Windbreak Weir / Karang Pelindung Angin",
+      "en_aliases": [
+        "Windbreak Weir"
+      ],
+      "id_aliases": [
+        "Windbreak Weir",
+        "Karang",
+        "Tebing",
+        "Batu"
+      ],
+      "mentions_total": 148,
+      "exact_matches": 1,
+      "en_consistent_hits": 148,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 102,
+      "id_consistency_pct": 68.9,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510244",
+          "jp": "風隠れ岩",
+          "en": "Windbreak Weir",
+          "id": "Batu Tersembunyi Angin"
+        },
+        {
+          "store": "vstring",
+          "key": "1496368",
+          "jp": "風隠れ岩の雛鷹",
+          "en": "Young Hawk of Windbreak Weir",
+          "id": "Elang Muda Batu Tersembunyi Angin"
+        },
+        {
+          "store": "vstring",
+          "key": "1498222",
+          "jp": "みずからの出自を誇る、風隠れ岩出身の翼人の弓使い。\nまだ若いので大きな責任を背負ってはいないが、日々鍛錬に打ち込み、偵察や狩りに勤しむ熱意は部族の精鋭にも勝るほど。\n「な、なによ！飛べなくったって、アタシは最高の戦士になるわ！……絶対に！」",
+          "en": "A proud winged-folk archer hailing from Windbreak Weir.\nThough still young and free of heavy responsibilities, she devotes herself to daily training, and her zeal for scouting and hunting rivals even the tribe's elite.\n\"W-What's your problem?! Even if I can't fly, I'm going to become the greatest warrior! ...You'll see!\"",
+          "id": "Pemanah ras sayap asal Batu Tersembunyi Angin yang bangga akan garis keturunannya.\nKarena masih muda, ia tidak memikul tanggung jawab yang besar, tetapi semangatnya dalam mendedikasikan diri untuk latihan setiap hari, serta tekun dalam pengintaian dan berburu, bahkan melebihi para prajurit elit dari sukunya.\n\" A, apa-apaan! Meskipun tidak bisa terbang, aku akan menjadi prajurit terhebat!……Pasti!\""
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "レーブ",
+      "en": "Lebe",
+      "id": "Lebe",
+      "en_aliases": [
+        "Lebe"
+      ],
+      "id_aliases": [
+        "Lebe"
+      ],
+      "mentions_total": 12,
+      "exact_matches": 1,
+      "en_consistent_hits": 10,
+      "en_consistency_pct": 83.3,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510252",
+          "jp": "レーブ",
+          "en": "Lebe",
+          "id": "Rave"
+        },
+        {
+          "store": "vstring",
+          "key": "1498201",
+          "jp": "レーブの街の片隅で武器屋を営む少女。見事な銃の腕前と独特な武器デザインの美学で知られている。しかし、前衛的なアートスタイルに満ち、まるでギャラリーのようなその店は、武器を買いに来た多くの者に見逃されてしまう。",
+          "en": "A young woman who runs a weapon shop in a quiet corner of Lebe. She is known for her remarkable marksmanship and unique aesthetic in weapon design. However, her shop—filled with avant-garde art and resembling a gallery—is often overlooked by those who actually came looking to buy weapons.",
+          "id": "Gadis yang mengelola toko senjata di sudut Kota Rave. Dikenal karena kemampuan menembaknya yang luar biasa dan estetika desain senjata yang unik. Namun, toko yang penuh dengan gaya seni avan-garde dan menyerupai galeri seni tersebut justru sering dilewatkan oleh banyak orang yang datang untuk membeli senjata."
+        },
+        {
+          "store": "vstring",
+          "key": "1518739",
+          "jp": "<lbcenterDesc><b>失われた一族を求めて</b></lbcenterDesc>……俺はこれまで、砂漠、大海、雪山、そしてオアシスに足跡を残してきた。\n島々が連なってできた都市や空に浮かぶ絶景――美しく危険な災波の蝕を見た。エルフたちが暮らす深い森の楽園で天を衝くイグドラシルも目の当たりにした。\nあれは非常に壮観だった。数多のアズドラーンがイグドラシルの巨大で蒼白い枝のあいだを舞い、その巨木のまえでは雲すらも霞んで見える。エルフの大賢者によれば、イグドラシルの枝は天を貫き、根は世界中に広がっている。森羅万象の英知が集まるこの大樹は、知恵、知識、全知の象徴であるという。\nそんなふうに彼が語るあいだ、俺はウッドエルフの飲みものを味わっていた。歯が溶けるほど甘い蜜水にエルフの味覚を疑い、彼らの歯を心配しながら、俺はその場に相応しい微笑みを浮かべ相槌を打っていた。\n \nそれでも俺は「この世のすべての秘密を解き明かした」などと豪語するつもりはない。俺の冒険はまだ終わっていないのだ。だから、酒場の店主が真剣に「休まないのか？」と聞いてきたとき、俺にしてはめずらしく真面目な顔で答えた。\n「冒険者の命はその足元に続く道とともにある。道が尽きて新たな風景がその目に映らなくなったとき、命も自然と尽きる。俺はまだ生きていたいんだ」\nしかし、彼は首を振ってこう言った。\n「命を繋ぐ方法はまえに進むことだけじゃない。これほど多くの場所を巡り、数え切れない者を見てきたのにまだわからないのか？根を下ろすべき場所に出会えば、自然と足は止まるものだ」\nそして彼は、湯気の立った料理を運んできた。俺はその料理のいくつかを知っていた――ウィンドフィールパイ、ハニーハーベスト、そしてうっとりカボチャパン。どれもフリスの郷土料理だ。フリスは彼の故郷で、長いあいだ離れていても自分が作る故郷の味は変わっていないと胸を張っている。\nそれは、少々無理があるように思えた。材料は同じでも、レーブ産の食材は風土の違いでフリスの味と大きく異なる。しかし、湯気の立つ料理の温もりに触れた俺は反論するのを止め、「そうだな」と呟きながら口に運んだ。\n \n彼の言葉は俺に自分を省みるきっかけを与えた。\nいつだって俺は新しいなにかを求めて旅をしてきた。そして、過去に歩んだ道を振り返ったことは一度もなかった……そんなときだ、かつてともに冒険をした古い友が知らせをくれたのは。\n帝国の支配の余波をかろうじて生き延びた獣人の部族が『故郷』を探す旅に出たという。彼らは獣人最古の『ソザンカと御霊』への信仰を守り続けており、部族にはシャーマンが存在し、とうに失われたと思われていた星脈の守護者と通じる儀式すら受け継いでいるという。\n長いときをひとりで生きてきたが……もしも彼らを見つけられれば、自分の過去や血脈に刻まれた歴史をより深く理解できるかもしれない。\n俺は夜を徹して荷物をまとめ、相棒である幼いグラゴとともに同胞を探す旅に出た。胸には冒険前にいつも感じる高揚感があった。血が騒ぎ、期待に満ちて、これまでの旅となんら変わることはなかった。\n同胞たちと出会ったあと、俺は彼らの旅に加わり、肩を並べて戦い、力を合わせてさまざまな困難を乗り越え、最後にある谷で足を止めた。この美しく豊かな土地と、残りわずかとなった仲間たちを眺めていると、なぜだかあの酒場の店主の言葉が頭から離れなかった。\n「根を下ろすべき場所に出会えば、自然と足は止まるものだ」",
+          "en": "<lbcenterDesc><b>In Search of a Lost Tribe</b></lbcenterDesc>...So far, I've left my footprints across deserts, vast seas, snowcapped peaks, and oases.\nI've seen cities formed by chains of islands and breathtaking vistas suspended in the sky—the beautiful yet perilous Eclipse of the Calamity Tide. I've even beheld Yggdrasil piercing the heavens in the deep woodland paradise where the elves dwell.\nNow that was truly magnificent. Countless Azdran danced among Yggdrasil's colossal, pale-blue branches, and even the clouds seemed to fade beside that towering tree. According to the elven Grand Sage, Yggdrasil's branches pierce the sky while its roots stretch across the entire world. Gatherer of all wisdom under heaven and earth, the great tree stands as a symbol of wisdom, knowledge, and omniscience.\nAs he spoke, I sipped a Wood Elf beverage. Suspicious of elven taste buds over a nectar sweet enough to dissolve my teeth—and genuinely worried for their dental health—I offered a polite smile and nodded along as the moment required.\n\nEven so, I have no intention of boasting that I've \"unlocked every secret of this world.\" My adventure isn't over yet. So when the tavern keeper earnestly asked, \"Aren't you going to take a break?\" I answered with a rare, serious look on my face.\n\"An adventurer's life lies along the road beneath their feet. When the road ends and new sights cease to meet their eyes, their life naturally ends as well. I still want to live.\"\nBut he shook his head and said:\n\"Moving forward isn't the only way to keep living. You've traveled so far and seen countless souls, yet you still don't get it? When you find the place where you're meant to put down roots, your feet will stop on their own.\"\nThen he brought out plates of steaming food. I recognized several of the dishes—Windfeel Pie, Honey Harvest, and Blissful Pumpkin Bread. All of them were specialties of Fleece. Fleece was his homeland, and he proudly declared that even after being away for so long, the taste of home he cooked hadn't changed one bit.\nThat seemed like a bit of a stretch to me. Even with the same recipe, ingredients from Lebe taste vastly different from those in Fleece due to the climate. Still, touched by the warmth of the steaming meal, I held back any rebuttal, murmured \"You're right,\" and took a bite.\n\nHis words gave me a chance to reflect on myself.\nI had always traveled in search of something new, never once looking back at the paths I'd already walked... That was right when an old friend from my past adventures sent me word.\nA Furrians tribe that had barely survived the aftermath of the Empire's rule had set out on a journey in search of their \"homeland.\" They still preserved the oldest Furrians faith in \"Sozanka and the Spirits,\" had a Shaman among their ranks, and had even inherited rituals to commune with the Guardians of the Starveins—rituals long thought lost.\nI'd lived alone for a long time... If I could find them, perhaps I could come to better understand my own past and the history etched into my bloodline.\nI packed through the night and set out in search of my kin alongside my partner, a young Grago. My chest swelled with that familiar thrill before every journey. My blood raced, brimming with anticipation, no different from any adventure before.\nAfter finding my kin, I joined their journey, fought shoulder to shoulder with them, overcame countless hardships together, and at last came to a halt in a certain valley. Looking out over this rich, beautiful land and the few companions remaining at my side, the tavern keeper's words kept echoing in my mind for some reason:\n\"When you find the place where you're meant to put down roots, your feet will stop on their own.\"",
+          "id": "<lbcenterDesc><b>Mencari Klan yang Hilang</b></lbcenterDesc>...Aku telah meninggalkan jejak kaki di gurun, lautan luas, gunung bersalju, dan oasis hingga kini.\nKota-kota yang terbentuk dari gugusan pulau serta pemandangan indah yang melayang di langit――aku telah melihat Erosi Bencana yang indah sekaligus berbahaya. Di surga hutan lebat tempat para Elf tinggal, aku juga menyaksikan dengan mata kepala sendiri Yggdrasil yang menjulang ke langit.\nItu sangat megah. Begitu banyak Asdran yang menari di antara cabang-cabang Yggdrasil yang besar dan pucat keputihan, dan di depan pohon raksasa itu bahkan awan pun tampak kabur. Menurut Tetua Agung Elf, cabang Yggdrasil menembus langit, dan akarnya tersebar di seluruh dunia. Pohon raksasa tempat berkumpulnya kearifan segala hal di alam semesta ini merupakan simbol kebijaksanaan, pengetahuan, dan kemahatahuan.\nSambil dia menceritakan hal itu, aku menikmati minuman Wood Elf. Meragukan indra perasa para Elf karena air madu yang begitu manis hingga melarutkan gigi, serta mengkhawatirkan gigi mereka, aku memasang senyuman yang sesuai sambil mengangguk menyetujui.\n \nMeski begitu, aku sama sekali tidak berniat mengumbar kata-kata sombong seperti \"telah memecahkan semua rahasia di dunia ini\". Petualanganku masih belum berakhir. Oleh karena itu, ketika pemilik kedai bertanya dengan serius, \"Tidak istirahat?\", aku menjawab dengan wajah serius yang jarang aku tunjukkan.\n\"Nyawa seorang petualang berjalan seiring dengan jalan yang membentang di bawah kakinya. Saat jalan itu berakhir dan pemandangan baru tidak lagi terlihat di matanya, nyawa pun akan berakhir dengan sendirinya. Aku masih ingin hidup.\"\nNamun, dia menggelengkan kepala dan berkata.\n\"Cara mempertahankan hidup bukan hanya dengan terus maju. Setelah menjelajahi begitu banyak tempat dan melihat tak terhitung banyaknya orang, apa kamu masih belum mengerti? Jika kamu menemukan tempat untuk berakar, langkah kaki akan berhenti dengan sendirinya.\"\nKemudian, dia membawakan hidangan yang masih beruap. Aku mengenali beberapa hidangan itu――Windfeel Pie, Honey Harvest, dan Roti Labu Memukau. Semuanya adalah hidangan kampung halaman Fleece. Fleece adalah kampung halamannya, dan dia selalu membanggakan diri bahwa rasa masakan kampung halaman buatannya tidak berubah meski telah lama terpisah.\nHal itu rasanya sedikit dipaksakan. Meskipun bahannya sama, bahan makanan asal Leve sangat berbeda jauh dengan rasa Fleece karena perbedaan iklim dan tanah. Namun, merasakan kehangatan dari hidangan yang beruap itu, aku berhenti mendebat dan menggumamkan \"Begitu ya\" sambil menyuapnya ke dalam mulut.\n \nKata-katanya memberiku kesempatan untuk merenungi diri sendiri.\nSelama ini aku selalu bepergian demi mencari sesuatu yang baru. Dan aku sama sekali tidak pernah menengok ke belakang pada jalan yang telah aku lalui di masa lalu... Pada saat itulah, seorang teman lama yang dulu pernah bertualang bersama memberiku kabar.\nDisebutkan bahwa suku ras buas yang nyaris tidak selamat dari sisa-sisa kekuasaan Kekaisaran telah memulai perjalanan untuk mencari 'kampung halaman'. Mereka terus menjaga keyakinan tertua ras buas terhadap 'Sozanka dan Arwah', di suku mereka terdapat Saminah, bahkan mewarisi ritual yang terhubung dengan Penjuru Starlink yang disangka telah lama hilang.\nAku telah hidup seorang diri untuk waktu yang lama... tapi jika aku bisa menemukan mereka, mungkin aku bisa lebih mendalami sejarah yang terukir di masa lalu dan garis keturunkanku.\nAku berkemas sepanjang malam dan memulai perjalanan mencari sesama kaumku bersama Grago kecil yang merupakan partner setiaku. Di dalam dada terdapat kegembiraan yang selalu kurasakan sebelum memulai petualangan. Darahku berdesir, penuh antisipasi, tidak ada bedanya dengan perjalanan-perjalanan sebelumnya.\nSetelah bertemu dengan rekan-rekan sekaumku, aku bergabung dalam perjalanan mereka, bertempur berdampingan, mengerahkan kekuatan untuk mengatasi berbagai kesulitan, dan akhirnya menghentikan langkah di sebuah lembah. Memandang tanah yang indah dan subur ini serta kawan-kawan yang jumlahnya tinggal sedikit itu, entah mengapa perkataan pemilik kedai di kedai tadi terus berputar di kepalaku.\n\"Jika kamu menemukan tempat untuk berakar, langkah kaki akan berhenti dengan sendirinya.\""
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "鏡花州",
+      "en": "Jinghua Cape",
+      "id": "Jinghua Cape / Provinsi Jinghua",
+      "en_aliases": [
+        "Jinghua Cape"
+      ],
+      "id_aliases": [
+        "Jinghua Cape",
+        "Jinghua",
+        "Bunga Cermin"
+      ],
+      "mentions_total": 116,
+      "exact_matches": 1,
+      "en_consistent_hits": 103,
+      "en_consistency_pct": 88.8,
+      "id_consistent_hits": 105,
+      "id_consistency_pct": 90.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510245",
+          "jp": "鏡花州",
+          "en": "Jinghua Cape",
+          "id": "Jinghua Cape"
+        },
+        {
+          "store": "vstring",
+          "key": "1498189",
+          "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
+          "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+        },
+        {
+          "store": "vstring",
+          "key": "1498192",
+          "jp": "大侠に憧れるパンダのパミー。毎日修行に励むと同時に、鏡花州のあまたの食客を魅了する吉逸楼の看板娘でもある。\nそんなペイペイは、自身がどれほどの客を店に招き入れているのかも、陰陽混元の真気が体内をどれだけ巡っているのかも、わかっていないようだ……",
+          "en": "A panda Pammy who dreams of becoming a great martial hero. While training diligently every day, she is also the poster girl of Jiyi Pavilion, captivating countless diners across Jinghua Cape.\nYet PeiPei seems completely unaware of just how many patrons she draws to the restaurant—or how much Primordial Yin-Yang Qi actually flows within her body...",
+          "id": "Pammy si panda yang mengagumi pendekar hebat. Sambil berlatih setiap hari, ia juga merupakan pelayan ikonik Restoran Jiyilou yang memikat banyak tamu di Jinghua Cape.\nNamun, tampaknya PeiPei tidak menyadari berapa banyak tamu yang berhasil ia tarik ke restoran, maupun seberapa besar energi sejati Yin-Yang Hundun yang beredar di dalam tubuhnya……"
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "ロースランサ",
+      "en": "Lors Lains",
+      "id": "Lors Lains",
+      "en_aliases": [
+        "Lors Lains"
+      ],
+      "id_aliases": [
+        "Lors Lains"
+      ],
+      "mentions_total": 62,
+      "exact_matches": 1,
+      "en_consistent_hits": 55,
+      "en_consistency_pct": 88.7,
+      "id_consistent_hits": 50,
+      "id_consistency_pct": 80.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510241",
+          "jp": "ロースランサ",
+          "en": "Lors Lains",
+          "id": "Lors Lains"
+        },
+        {
+          "store": "vstring",
+          "key": "1498207",
+          "jp": "いつも温かな笑顔を浮かべ、春風のように穏やかなウッドエルフの少女。\n故郷のロースランサでは、次世代で随一の弓の使い手と認められ、郷の警備も任されていた期待の新星。\n使命を背負い、新たな旅路をゆくいまも、故郷と同胞の祝福はそよ風のように彼女に寄り添っている。",
+          "en": "A wood elf maiden with an ever-warm smile, as gentle as a spring breeze.\nIn her homeland of Lors Lains, she was recognized as the finest archer of the new generation and entrusted with guarding the village as a rising star.\nEven now, as she walks a new journey bearing her mission, the blessings of her homeland and kin remain beside her like a gentle breeze.",
+          "id": "Gadis elf kayu yang selalu menampilkan senyum hangat dan tenang bagaikan angin musim semi.\nDi kampung halamannya, Lors Lains, ia diakui sebagai pemanah terbaik di generasi mendatang dan merupakan bintang harapan yang dipercaya untuk menjaga keamanan desa.\nMeski mengemban misi dan menempuh perjalanan baru saat ini, berkah dari kampung halaman dan sesama kaumnya tetap menyertainya bagaikan angin sepoi-sepoi."
+        },
+        {
+          "store": "vstring",
+          "key": "1498385",
+          "jp": "ロースランサにいたころ、アビィは傍で生きるウッドエルフたちの食習慣が理解できなかった。アビィからすれば、肉だけ食べていればそれで十分。\nだけど、アビィはいい子なので、ちゃんと言いつけを守って、イグドラシルから抽出された特別な『栄養剤』も食べていた。",
+          "en": "Back in Lors Lains, Abby couldn't understand the eating habits of the Wood Elves living nearby. As far as Abby was concerned, eating nothing but meat was plenty.\nStill, Abby is a good girl, so she obeyed their instructions and dutifully ate the special \"supplements\" extracted from Yggdrasil as well.",
+          "id": "Saat berada di Lors Lains, Abby tidak bisa memahami kebiasaan makan para Wood Elf yang hidup di sisinya. Bagi Abby, makan daging saja sudah lebih dari cukup.\nNamun, karena Abby adalah anak baik, dia patuh mengikuti perintah dan juga memakan 'suplemen nutrisi' khusus yang diekstrak dari Yggdrasil."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "吉逸楼",
+      "en": "Jiyi Pavilion",
+      "id": "Paviliun Jiyi / Jiyi Pavilion",
+      "en_aliases": [
+        "Jiyi Pavilion"
+      ],
+      "id_aliases": [
+        "Paviliun Jiyi",
+        "Jiyi Pavilion",
+        "Menara Jiyi",
+        "Jiyilou"
+      ],
+      "mentions_total": 35,
+      "exact_matches": 0,
+      "en_consistent_hits": 34,
+      "en_consistency_pct": 97.1,
+      "id_consistent_hits": 30,
+      "id_consistency_pct": 85.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1498189",
+          "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
+          "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+        },
+        {
+          "store": "vstring",
+          "key": "1498192",
+          "jp": "大侠に憧れるパンダのパミー。毎日修行に励むと同時に、鏡花州のあまたの食客を魅了する吉逸楼の看板娘でもある。\nそんなペイペイは、自身がどれほどの客を店に招き入れているのかも、陰陽混元の真気が体内をどれだけ巡っているのかも、わかっていないようだ……",
+          "en": "A panda Pammy who dreams of becoming a great martial hero. While training diligently every day, she is also the poster girl of Jiyi Pavilion, captivating countless diners across Jinghua Cape.\nYet PeiPei seems completely unaware of just how many patrons she draws to the restaurant—or how much Primordial Yin-Yang Qi actually flows within her body...",
+          "id": "Pammy si panda yang mengagumi pendekar hebat. Sambil berlatih setiap hari, ia juga merupakan pelayan ikonik Restoran Jiyilou yang memikat banyak tamu di Jinghua Cape.\nNamun, tampaknya PeiPei tidak menyadari berapa banyak tamu yang berhasil ia tarik ke restoran, maupun seberapa besar energi sejati Yin-Yang Hundun yang beredar di dalam tubuhnya……"
+        },
+        {
+          "store": "vstring",
+          "key": "1498317",
+          "jp": "吉逸楼で会計と配膳の仕事を任されるようになってから、ペイペイは以前のようにまとまった時間を修行に当てることができなくなり、別の道を切り開いた――ペイペイが葵花点帳手の技を繰り出すと、あっという間に客の会計が終わるのだった。",
+          "en": "Ever since being entrusted with bookkeeping and waiting tables at Jiyi Pavilion, PeiPei could no longer set aside long hours for training like before, so she forged a new path—when PeiPei unleashes her Sunflower Ledger-Tapping Hand, a customer's bill is settled in the blink of an eye.",
+          "id": "Sejak dipercaya untuk mengurus pembukuan dan penyajian makanan di Restoran Jiyilou, PeiPei tidak lagi dapat mendedikasikan waktu yang utuh untuk berlatih seperti sebelumnya, sehingga ia merintis jalan lain—ketika PeiPei mengeluarkan jurus Teknik Menotok Bunga Matahari, pembukuan para pelanggan selesai dalam sekejap mata."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "アヴァリアン",
+      "en": "Averian",
+      "id": "Averian",
+      "en_aliases": [
+        "Averian"
+      ],
+      "id_aliases": [
+        "Averian"
+      ],
+      "mentions_total": 63,
+      "exact_matches": 1,
+      "en_consistent_hits": 62,
+      "en_consistency_pct": 98.4,
+      "id_consistent_hits": 63,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510243",
+          "jp": "アヴァリアン",
+          "en": "Averian",
+          "id": "Averian"
+        },
+        {
+          "store": "vstring",
+          "key": "1498231",
+          "jp": "エルフ王直属の騎士の少女。気性の荒いペガサスのロイレーを乗りこなすだけでなく、アヴァリアン全体でも持ち上げられる者がすくないとされる重い長槍を軽々と振り回す。同僚たちの間でも、かなり人望が厚い。\n「力が俺たちの何倍もあるってことは、食べる量も……」\nはじめは冗談で言われていたことだが、彼女が大食いであることはいまでは周知の事実となっている。",
+          "en": "A young knight serving directly under the Elven King. Not only does she ride the fierce pegasus Roire with ease, she effortlessly wields a heavy lance that few in all of Averian can even lift. She is also deeply respected among her fellow knights.\n\"If she's several times stronger than us, does that mean she eats several times as much...?\"\nWhat started out as a joke has now become a well-known fact: she has a bottomless appetite.",
+          "id": "Gadis ksatria langsung di bawah Raja Elf. Tidak hanya mahir menunggangi Royrei, pegasus berwatak keras, ia juga dengan ringan mengayunkan tombak panjang berat yang konon hanya sedikit orang di seluruh Averian yang mampu mengangkatnya. Di antara rekan-rekannya pun, ia sangat disegani.\n\" Fakta bahwa kekuatannya beberapa kali lipat dari kita berarti jumlah makannya juga……\"\nAwalnya diucapkan sebagai lelucon, kini fakta bahwa ia seorang pemakan porsi besar telah menjadi rahasia umum."
+        },
+        {
+          "store": "vstring",
+          "key": "1498658",
+          "jp": "アヴァリアンが誇る4名の剣聖。\nそのうちのふたりは、私の両親なの。\n父の剣からは力強さと勇気を、母からは軽やかさと鋭さを学んだわ。\n\nけれど、私の二刀流はどちらとも違う。\n私は、私だけの道を進むのよ。",
+          "en": "Averian prides itself on its Four Sword Saints.\nTwo of them happen to be my parents.\nFrom my father's sword I learned strength and courage; from my mother's, grace and sharpness.\n\nHowever, my dual-blade style is different from both.\nI will walk a path that is mine alone.",
+          "id": "Empat pendekar pedang terhebat yang dibanggakan Averian.\nDua di antaranya adalah orang tuaku.\nAku belajar kekuatan dan keberanian dari pedang Ayah, serta keringanan dan ketajaman dari Ibu.\n\nNamun, gaya dua pedangku berbeda dari keduanya.\nAku melangkah di jalanku sendiri."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "ロージア帝国",
+      "en": "Rosier Empire",
+      "id": "Kekaisaran Rosier",
+      "en_aliases": [
+        "Rosier Empire",
+        "Rosier Imperial"
+      ],
+      "id_aliases": [
+        "Kekaisaran Rosier"
+      ],
+      "mentions_total": 106,
+      "exact_matches": 1,
+      "en_consistent_hits": 104,
+      "en_consistency_pct": 98.1,
+      "id_consistent_hits": 100,
+      "id_consistency_pct": 94.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510236",
+          "jp": "ロージア帝国",
+          "en": "Rosier Empire",
+          "id": "Kekaisaran Rosier"
+        },
+        {
+          "store": "vstring",
+          "key": "1498237",
+          "jp": "フリスの領主の屋敷でメイドをしている、ロージア帝国出身の獣人。手首の枷が外されたところを見た者はおらず、暗い過去を感じさせる。だが、彼女がみずからその話題に触れることはない。",
+          "en": "A Furrian from the Rosier Empire who works as a maid at the Fleece lord's estate. No one has ever seen the shackles removed from her wrists, hinting at a dark past—though she never speaks of it herself.",
+          "id": "Seorang manusia setengah hewan asal Kekaisaran Rosier yang bekerja sebagai pelayan di kediaman penguasa Fleece. Belum pernah ada orang yang melihat belenggu di pergelangan tangannya dilepaskan, menyiratkan masa lalu yang kelam. Namun, ia tidak pernah membahas topik tersebut secara sukarela."
+        },
+        {
+          "store": "vstring",
+          "key": "1498739",
+          "jp": "メイドとしての務めはもちろん、農作業なども得意としております。 \n私はロージア帝国の田舎の出身で……畑の種まきから収穫、穀物庫の管理まで、すべて両親に教わっていますから…… \n\n陽射しの強い昼下がり……両親はパーゴラの木の枠に干し草を敷き詰めて、私を抱き上げ―― \n\n……申し訳ございません。つまらない話をいたしました。",
+          "en": "In addition to my duties as a maid, I am also quite adept at farmwork.\nI hail from the countryside of the Rosier Empire... My parents taught me everything, from sowing and harvesting the fields to tending the granary...\n\nOn sunlit afternoons... my parents would line the wooden frame of the pergola with hay and lift me up—\n\n...My apologies. I have burdened you with trivial reminiscences.",
+          "id": "Tugas sebagai pelayan tentu saja bisa, saya juga mahir dalam pekerjaan ladang dan semacamnya.\nSaya berasal dari pedesaan Kekaisaran Rosier…… mulai dari menabur benih di ladang, panen, hingga mengelola lumbung, semuanya diajarkan oleh orang tua saya……\n\nSore hari yang terik…… orang tua saya menghamparkan jerami di bingkai kayu pergola, lalu mengangkat dan memeluk saya――\n\n……Mohon maaf. Saya membicarakan hal yang tidak penting."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "ロジニア連邦",
+      "en": "Rogenia Union",
+      "id": "Federasi Rogenia",
+      "en_aliases": [
+        "Rogenia Union"
+      ],
+      "id_aliases": [
+        "Federasi Rogenia"
+      ],
+      "mentions_total": 27,
+      "exact_matches": 2,
+      "en_consistent_hits": 25,
+      "en_consistency_pct": 92.6,
+      "id_consistent_hits": 20,
+      "id_consistency_pct": 74.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510237",
+          "jp": "ロジニア連邦",
+          "en": "Rogenia Union",
+          "id": "Federasi Rogenia"
+        },
+        {
+          "store": "static_ui",
+          "key": "5D097238",
+          "jp": "ロジニア連邦",
+          "en": "Rogenia Union",
+          "id": "Federasi Rogenia"
+        },
+        {
+          "store": "vstring",
+          "key": "1498731",
+          "jp": "ロジニア連邦の魔導技術は世界一よ。\n\nただの魔法なんかとはわけが違うんだから、キミも機会を作って試さなきゃ。\n\n安心して、あたしは『魔導の創造主』と呼ばれてるの。\n手取り足取り教えてあげる！",
+          "en": "The Rogenia Union's magitech is the best in the world.\n\nIt's in a completely different league from ordinary magic, so you really have to find a chance to try it out.\n\nDon't worry—they call me the \"Creator of Magitech.\"\nI'll walk you through it step by step!",
+          "id": "Teknologi magister Federasi Rogenia adalah yang nomor satu di dunia.\nIni berbeda dari sihir biasa, jadi kamu juga harus mencari kesempatan untuk mencobanya.\nTenang saja, aku dijuluki sebagai 'Pencipta Magister'.\nAku akan membimbingmu langkah demi langkah!"
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "カルノン療養院",
+      "en": "Carnon Sanatorium",
+      "id": "Sanatorium Carnon",
+      "en_aliases": [
+        "Carnon Sanatorium"
+      ],
+      "id_aliases": [
+        "Sanatorium Carnon"
+      ],
+      "mentions_total": 23,
+      "exact_matches": 1,
+      "en_consistent_hits": 23,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 15,
+      "id_consistency_pct": 65.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1518787",
+          "jp": "カルノン療養院",
+          "en": "Carnon Sanatorium",
+          "id": "Sanatorium Carnon"
+        },
+        {
+          "store": "vstring",
+          "key": "1498240",
+          "jp": "包容力があり、優しく穏やかなカルノン療養院の看護師。だれに対しても平等かつ行き届いたお世話をしてくれるが、\n患者が言うことを聞かないときはやや強引な手段を取ることもある。\nまだ若いが、とても頼れる存在だ。",
+          "en": "A warm, gentle, and compassionate nurse at the Carnon Sanatorium. She provides attentive, impartial care to everyone,\nthough when patients refuse to listen, she isn't above resorting to somewhat forceful methods.\nDespite her youth, she is remarkably dependable.",
+          "id": "Perawat di Rumah Perawatan Carnon yang memiliki daya tampung emosional yang besar, lembut, serta tenang. Ia merawat setiap orang dengan setara dan penuh perhatian, namun ketika pasien tidak mendengarkan, ia terkadang mengambil cara yang agak memaksa.\nMeskipun masih muda, ia adalah sosok yang sangat diandalkan."
+        },
+        {
+          "store": "vstring",
+          "key": "1498746",
+          "jp": "わたしはアニス……カルノン療養院の看護師よ。\nいたいいたいした子がいたら、すぐに教えてちょうだいね？みんなのお世話はわたしがぜーんぶ引き受けるわ。",
+          "en": "I'm Anais... a nurse at Carnon Sanatorium.\nIf anyone has an owie, let me know right away, okay? I'll take gooood care of everyone.",
+          "id": "Aku Anais…… perawat di Sanatorium Carnon.\nKalau ada anak yang kesakitan, segera beritahu aku ya? Aku akan mengurus semua keperluan kalian."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "迷跡の森",
+      "en": "Forest of Lost Traces",
+      "id": "Hutan Jejak Hilang / Forest of Lost Traces",
+      "en_aliases": [
+        "Forest of Lost Traces"
+      ],
+      "id_aliases": [
+        "Hutan Jejak",
+        "Hutan Labirin",
+        "Forest of Lost Traces"
+      ],
+      "mentions_total": 45,
+      "exact_matches": 1,
+      "en_consistent_hits": 35,
+      "en_consistency_pct": 77.8,
+      "id_consistent_hits": 44,
+      "id_consistency_pct": 97.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512455",
+          "jp": "迷跡の森",
+          "en": "Forest of Lost Traces",
+          "id": "Hutan Jejak Tersesat"
+        },
+        {
+          "store": "vstring",
+          "key": "1509212",
+          "jp": "危険な迷跡の森で狩猟を行うには、救援サービス付きの高級狩猟パスを購入する必要がある。\n遊歴イベント『高級狩猟・1』を解放する。\n必要な保証金：<cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\n予想収穫：<cspace=-0.06em><b><color=#71a83f>1,500</color></b></cspace>",
+          "en": "To hunt in the dangerous Forest of Lost Traces, you need to purchase a premium hunting pass with rescue service.\nUnlocks the expedition event \"Premium Hunting 1\".\nRequired deposit: <cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\nExpected yield: <cspace=-0.06em><b><color=#71a83f>1,500</color></b></cspace>",
+          "id": "Untuk melakukan perburuan di Hutan Jejak Tersesat yang berbahaya, Anda perlu membeli Pass Berburu Mewah dengan layanan penyelamatan.\nMembuka event penjelajahan 'Perburuan Mewah 1'.\nDeposit yang diperlukan: <cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\nPerkiraan hasil panen: <cspace=-0.06em><b><color=#71a83f>1.500</color></b></cspace>"
+        },
+        {
+          "store": "vstring",
+          "key": "1509214",
+          "jp": "危険な迷跡の森で狩猟を行うには、救援サービス付きの高級狩猟パスを購入する必要がある。\n遊歴イベント『高級狩猟・2』を解放する。\n必要な保証金：<cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\n予想収穫：<cspace=-0.06em><b><color=#71a83f>2,400</color></b></cspace>",
+          "en": "To hunt in the dangerous Forest of Lost Traces, you need to purchase a Premium Hunting Pass with rescue services included.\nUnlocks the journey event 'Advanced Hunting 2'.\nRequired Deposit: <cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\nExpected Yield: <cspace=-0.06em><b><color=#71a83f>2,400</color></b></cspace>",
+          "id": "Untuk melakukan perburuan di Hutan Jejak Tersesat yang berbahaya, Anda perlu membeli Pass Berburu Mewah dengan layanan penyelamatan.\nMembuka event penjelajahan 'Perburuan Mewah 2'.\nDeposit yang diperlukan: <cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\nPerkiraan hasil panen: <cspace=-0.06em><b><color=#71a83f>2.400</color></b></cspace>"
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "獣人",
+      "en": "Furrian",
+      "id": "Furrian / Manusia Buas",
+      "en_aliases": [
+        "Furrian"
+      ],
+      "id_aliases": [
+        "Furrian",
+        "Manusia Buas",
+        "Beastkin"
+      ],
+      "mentions_total": 244,
+      "exact_matches": 1,
+      "en_consistent_hits": 243,
+      "en_consistency_pct": 99.6,
+      "id_consistent_hits": 155,
+      "id_consistency_pct": 63.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510240",
+          "jp": "獣人",
+          "en": "Furrian",
+          "id": "Furrian"
+        },
+        {
+          "store": "vstring",
+          "key": "1496632",
+          "jp": "谷の南部にある村。オオカミ族に率いられた獣人たちが住んでいる。暮らしやすく、住民はみんな気さくだ。土産に狩った獲物を持っていけば、きっと喜んでくれるだろう。",
+          "en": "A village in the southern part of the valley inhabited by Furrian led by the Wolf Clan. Life here is peaceful and the villagers are warm and friendly. Bring them some freshly hunted game as a gift, and they're sure to welcome it.",
+          "id": "Desa yang terletak di bagian selatan lembah. Dihuni oleh para manusia binatang yang dipimpin oleh kaum Serigala. Tempat ini sangat nyaman untuk ditinggali, dan para penduduknya sangat ramah. Jika kamu membawakan hasil buruan sebagai oleh-oleh, mereka pasti akan senang."
+        },
+        {
+          "store": "vstring",
+          "key": "1498237",
+          "jp": "フリスの領主の屋敷でメイドをしている、ロージア帝国出身の獣人。手首の枷が外されたところを見た者はおらず、暗い過去を感じさせる。だが、彼女がみずからその話題に触れることはない。",
+          "en": "A Furrian from the Rosier Empire who works as a maid at the Fleece lord's estate. No one has ever seen the shackles removed from her wrists, hinting at a dark past—though she never speaks of it herself.",
+          "id": "Seorang manusia setengah hewan asal Kekaisaran Rosier yang bekerja sebagai pelayan di kediaman penguasa Fleece. Belum pernah ada orang yang melihat belenggu di pergelangan tangannya dilepaskan, menyiratkan masa lalu yang kelam. Namun, ia tidak pernah membahas topik tersebut secara sukarela."
+        }
+      ]
+    },
+    {
+      "category": "Regions, Camps & Races",
+      "jp": "パミー",
+      "en": "Pammy",
+      "id": "Pammy",
+      "en_aliases": [
+        "Pammy",
+        "Pammies"
+      ],
+      "id_aliases": [
+        "Pammy"
+      ],
+      "mentions_total": 180,
+      "exact_matches": 1,
+      "en_consistent_hits": 179,
+      "en_consistency_pct": 99.4,
+      "id_consistent_hits": 175,
+      "id_consistency_pct": 97.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1527261",
+          "jp": "パミー",
+          "en": "Pammy",
+          "id": "Pammy"
+        },
+        {
+          "store": "vstring",
+          "key": "1495776",
+          "jp": "ポポにパミー郵便局から追い出される",
+          "en": "Get kicked out of the Pammy Post Office by Popo",
+          "id": "Diursir Popo dari Kantor Pos Pammy"
+        },
+        {
+          "store": "vstring",
+          "key": "1498189",
+          "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
+          "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "異生類",
+      "en": "Unique Class",
+      "id": "Kelas Unik / Unique Class",
+      "en_aliases": [
+        "Unique Class"
+      ],
+      "id_aliases": [
+        "Kelas Unik",
+        "Unique Class",
+        "Xeno"
+      ],
+      "mentions_total": 3,
+      "exact_matches": 1,
+      "en_consistent_hits": 3,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521613",
+          "jp": "異生類",
+          "en": "Unique Class",
+          "id": "Allogenean"
+        },
+        {
+          "store": "static_ui",
+          "key": "B7FD28B0",
+          "jp": "異生類 羽形族",
+          "en": "Unique Class Feather Family",
+          "id": "Makhluk Asing Suku Bersayap"
+        },
+        {
+          "store": "static_ui",
+          "key": "565A9460",
+          "jp": "異生類·翼形族",
+          "en": "Unique Class · Feather Family",
+          "id": "Anomali · Ras Bersayap"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "幻生類",
+      "en": "Fantasy Class",
+      "id": "Kelas Fantasi / Fantasy Class",
+      "en_aliases": [
+        "Fantasy Class"
+      ],
+      "id_aliases": [
+        "Kelas Fantasi",
+        "Fantasy Class",
+        "Ilusi",
+        "Fantom"
+      ],
+      "mentions_total": 1,
+      "exact_matches": 1,
+      "en_consistent_hits": 1,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521618",
+          "jp": "幻生類",
+          "en": "Fantasy Class",
+          "id": "Phantasm-Type"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "獣形族",
+      "en": "Beast Family",
+      "id": "Keluarga Buas / Beast Family",
+      "en_aliases": [
+        "Beast Family"
+      ],
+      "id_aliases": [
+        "Keluarga Buas",
+        "Ras Buas",
+        "Beast Family",
+        "Tipe Buas"
+      ],
+      "mentions_total": 7,
+      "exact_matches": 1,
+      "en_consistent_hits": 7,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521614",
+          "jp": "獣形族",
+          "en": "Beast Family",
+          "id": "Beast-Type"
+        },
+        {
+          "store": "vstring",
+          "key": "1502332",
+          "jp": "獣形族のキボがドロップする軟毛。装備の強化、工芸品の製作など、さまざまな用途がある。",
+          "en": "Soft down dropped by Beast Family Kibo. Used for enhancing equipment, crafting, and more.",
+          "id": "Bulu lembut yang dijatuhkan oleh Kibo jenis Bentuk Hewan. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
+        },
+        {
+          "store": "vstring",
+          "key": "1502333",
+          "jp": "獣形族キボの皮膚に密着して生える綿毛で、保温性と撥水性に優れている。この細やかな軟毛は本来直接手に入れるのが難しい素材だが、獣形族キボは換毛期が長く、簡単に集められるため、入手しやすいキボの素材となっている。\nある知的種族は、キボの毛は一朔に二度生え変わり、一度の換毛が半朔続くと冗談めかして言っている。",
+          "en": "Down that grows close to the skin of Beast Family Kibo, prized for its warmth and water resistance. Though this fine undercoat would normally be hard to obtain directly, Beast Family Kibo have long shedding seasons, making it easy to gather and a common Kibo material.\nOne sentient race likes to joke that Kibo shed their fur twice a moon, with each molt lasting half a moon.",
+          "id": "Bulu lembut yang tumbuh melekat pada kulit Kibo jenis Bentuk Hewan, memiliki insulasi panas dan ketahanan air yang sangat baik. Bulu lembut yang halus ini awalnya merupakan material yang sulit didapat secara langsung, tetapi Kibo jenis Bentuk Hewan memiliki periode pergantian bulu yang panjang dan mudah dikumpulkan, menjadikannya material Kibo yang mudah diperoleh.\nSuatu ras cerdas dengan nada bercanda mengatakan bahwa bulu Kibo tumbuh dua kali dalam satu sasar, dan setiap pergantian bulu berlangsung setengah sasar."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "翼形族",
+      "en": "Feather Family",
+      "id": "Keluarga Sayap / Feather Family",
+      "en_aliases": [
+        "Feather Family"
+      ],
+      "id_aliases": [
+        "Keluarga Sayap",
+        "Ras Bersayap",
+        "Feather Family",
+        "Tipe Sayap"
+      ],
+      "mentions_total": 13,
+      "exact_matches": 1,
+      "en_consistent_hits": 11,
+      "en_consistency_pct": 84.6,
+      "id_consistent_hits": 3,
+      "id_consistency_pct": 23.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521615",
+          "jp": "翼形族",
+          "en": "Feather Family",
+          "id": "Wing-Type"
+        },
+        {
+          "store": "vstring",
+          "key": "1502335",
+          "jp": "翼形族のキボがドロップする羽根。装備の強化、工芸品の製作など、さまざまな用途がある。",
+          "en": "A feather dropped by Feather Family Kibo. Used for enhancing equipment, crafting, and more.",
+          "id": "Bulu sayap yang dijatuhkan oleh Kibo jenis Bentuk Sayap. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
+        },
+        {
+          "store": "vstring",
+          "key": "1502336",
+          "jp": "翼形族のキボの羽根の端にある風切り羽。空を飛翔したいという願いが詰まっている。\n翼形族のキボは生涯を通して風切り羽が成長し続け、新たな風切り羽が生えると古いものは役目を終える。だが、抜け落ちた羽根といえども数え切れない飛行によって磨かれた光は衰えていない。",
+          "en": "A flight feather from the wingtip of a Feather Family Kibo, brimming with the yearning to soar through the skies.\nFeather Family Kibo grow new flight feathers throughout their lives, shedding the old ones as fresh ones emerge. Even when cast off, a feather's sheen—polished by countless flights—never dims.",
+          "id": "Bulu sayap di ujung sayap Kibo jenis Bentuk Sayap, dipenuhi dengan keinginan untuk terbang di langit.\nKibo jenis Bentuk Sayap terus menumbuhkan bulu sayap sepanjang hidup mereka, dan ketika bulu sayap baru tumbuh, bulu yang lama akan purna tugas. Namun, meskipun merupakan bulu yang rontok, kilau yang ditempa oleh penerbangan yang tak terhitung jumlahnya tidak pernah memudar."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "鱗形族",
+      "en": "Scale Family",
+      "id": "Keluarga Sisik / Scale Family",
+      "en_aliases": [
+        "Scale Family"
+      ],
+      "id_aliases": [
+        "Keluarga Sisik",
+        "Ras Bersisik",
+        "Scale Family",
+        "Tipe Sisik"
+      ],
+      "mentions_total": 6,
+      "exact_matches": 1,
+      "en_consistent_hits": 6,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521616",
+          "jp": "鱗形族",
+          "en": "Scale Family",
+          "id": "Scale-Type"
+        },
+        {
+          "store": "vstring",
+          "key": "1502338",
+          "jp": "鱗形族のキボがドロップする鱗。装備の強化などの用途がある。",
+          "en": "A scale dropped by Scale Family Kibo. Used for enhancing equipment and more.",
+          "id": "Sisik yang dijatuhkan oleh Kibo jenis Bentuk Sisik. Memiliki kegunaan seperti peningkatan Equipment."
+        },
+        {
+          "store": "vstring",
+          "key": "1502339",
+          "jp": "鱗形族がさまざまな環境に適応するために備えている硬い鱗。微かな光を放っている。\n一朔ごとに鱗形族のキボの鱗には新たな円の模様がひとつ刻まれる。鱗が放つ光をよく見れば、そこに生きてきた歳月が刻まれているのがわかる。そのため、鱗は『鱗形族の命の手記』とも呼ばれ、彼らを知るための重要な手がかりとなる。",
+          "en": "A hard scale that helps Scale Family Kibo adapt to diverse environments, emitting a faint glow.\nWith each passing moon, a new circular ring is etched onto a Scale Family Kibo's scales. Looking closely at the light they emit reveals the years they have lived, earning these scales the name \"Chronicles of Scale Family Life\" and making them a vital clue to understanding their kind.",
+          "id": "Sisik keras yang dimiliki oleh Kibo jenis Bentuk Sisik untuk beradaptasi dengan berbagai lingkungan. Memancarkan cahaya samar.\nSetiap satu sasar, sebuah pola lingkaran baru terukir di sisik Kibo jenis Bentuk Sisik. Jika kamu memperhatikan cahaya yang dipancarkan oleh sisik tersebut, kamu dapat melihat perjalanan waktu yang telah mereka jalani terukir di sana. Oleh karena itu, sisik juga disebut sebagai 'Catatan Kehidupan Bentuk Sisik', yang menjadi petunjuk penting untuk memahami mereka."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "精鬼族",
+      "en": "Spirit Family",
+      "id": "Keluarga Roh / Spirit Family",
+      "en_aliases": [
+        "Spirit Family"
+      ],
+      "id_aliases": [
+        "Keluarga Roh",
+        "Ras Roh",
+        "Spirit Family",
+        "Tipe Roh"
+      ],
+      "mentions_total": 6,
+      "exact_matches": 1,
+      "en_consistent_hits": 6,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1521620",
+          "jp": "精鬼族",
+          "en": "Spirit Family",
+          "id": "Spirit-Type"
+        },
+        {
+          "store": "vstring",
+          "key": "1502368",
+          "jp": "精鬼族のキボがまれにドロップする晶核。装備の強化、工芸品の製作など、さまざまな用途がある。",
+          "en": "A crystal core rarely dropped by Spirit Family Kibo. Used for enhancing equipment, crafting, and more.",
+          "id": "Inti kristal yang jarang dijatuhkan oleh Kibo jenis Bentuk Roh Halus. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
+        },
+        {
+          "store": "vstring",
+          "key": "1502369",
+          "jp": "精鬼族のキボの凝結した魂。\nこの晶核は精鬼族のキボの『心臓』にあたるもので、体内にある元素力の循環と外界の元素力との交換を受け持っている。凝結した晶核は精鬼族のキボにとって、純粋なエネルギーを蓄えている存在の要となるものである。",
+          "en": "The condensed soul of a Spirit Family Kibo.\nActing as the \"heart\" of a Spirit Family Kibo, this crystal core governs the circulation of elemental power within and its exchange with the outside world. Storing pure energy, it serves as the linchpin of their existence.",
+          "id": "Jiwa Kibo jenis Bentuk Roh Halus yang terkondensasi.\nInti kristal ini adalah 'jantung' dari Kibo jenis Bentuk Roh Halus, yang bertanggung jawab atas sirkulasi kekuatan elemental di dalam tubuh dan pertukaran kekuatan elemental dengan dunia luar. Inti kristal terkondensasi adalah elemen kunci yang menopang keberadaan Kibo jenis Bentuk Roh Halus dalam menyimpan energi murni."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "クロディーメ",
+      "en": "Sheepuff",
+      "id": "Sheepuff",
+      "en_aliases": [
+        "Sheepuff"
+      ],
+      "id_aliases": [
+        "Sheepuff"
+      ],
+      "mentions_total": 121,
+      "exact_matches": 1,
+      "en_consistent_hits": 120,
+      "en_consistency_pct": 99.2,
+      "id_consistent_hits": 109,
+      "id_consistency_pct": 90.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501067",
+          "jp": "クロディーメ",
+          "en": "Sheepuff",
+          "id": "Sheepuff"
+        },
+        {
+          "store": "vstring",
+          "key": "1495733",
+          "jp": "肉食系クロディーメ？",
+          "en": "A Carnivorous Sheepuff?",
+          "id": "Sheepuff Pemakan Daging?"
+        },
+        {
+          "store": "vstring",
+          "key": "1495735",
+          "jp": "クロディーメ型ポポティ",
+          "en": "Sheepuff-Type Popoti",
+          "id": "Popoti Tipe Sheepuff"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "モルフォーレ",
+      "en": "Phantomfly",
+      "id": "Phantomfly",
+      "en_aliases": [
+        "Phantomfly",
+        "Phantomflies"
+      ],
+      "id_aliases": [
+        "Phantomfly"
+      ],
+      "mentions_total": 105,
+      "exact_matches": 4,
+      "en_consistent_hits": 99,
+      "en_consistency_pct": 94.3,
+      "id_consistent_hits": 88,
+      "id_consistency_pct": 83.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501005",
+          "jp": "モルフォーレ",
+          "en": "Phantomfly",
+          "id": "Phantomfly"
+        },
+        {
+          "store": "static_ui",
+          "key": "3C3DF78D",
+          "jp": "モルフォーレ",
+          "en": "Phantomfly",
+          "id": "Phantomfly"
+        },
+        {
+          "store": "vstring",
+          "key": "1495805",
+          "jp": "一騎モルフォーレ当千",
+          "en": "A Phantomfly Match for a Thousand",
+          "id": "Satu Melawan Ribuan Phantomfly"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "キャバード",
+      "en": "Cabbird",
+      "id": "Cabbird",
+      "en_aliases": [
+        "Cabbird"
+      ],
+      "id_aliases": [
+        "Cabbird"
+      ],
+      "mentions_total": 196,
+      "exact_matches": 2,
+      "en_consistent_hits": 192,
+      "en_consistency_pct": 98,
+      "id_consistent_hits": 192,
+      "id_consistency_pct": 98,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1500913",
+          "jp": "キャバード",
+          "en": "Cabbird",
+          "id": "Cabbird"
+        },
+        {
+          "store": "static_ui",
+          "key": "11A7A705",
+          "jp": "キャバード",
+          "en": "Cabbird",
+          "id": "Cabbird"
+        },
+        {
+          "store": "vstring",
+          "key": "1495713",
+          "jp": "キャバード……本当にかわいい……",
+          "en": "Cabbird... So Cute...",
+          "id": "Cabbird... Sangat imut..."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "メテオール",
+      "en": "Staray",
+      "id": "Staray",
+      "en_aliases": [
+        "Staray"
+      ],
+      "id_aliases": [
+        "Staray"
+      ],
+      "mentions_total": 52,
+      "exact_matches": 1,
+      "en_consistent_hits": 51,
+      "en_consistency_pct": 98.1,
+      "id_consistent_hits": 52,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1500941",
+          "jp": "メテオール",
+          "en": "Staray",
+          "id": "Staray"
+        },
+        {
+          "store": "vstring",
+          "key": "1495811",
+          "jp": "一騎メテオール当千",
+          "en": "Staray, Match for a Thousand",
+          "id": "Staray tunggal melawan seribu"
+        },
+        {
+          "store": "vstring",
+          "key": "1495812",
+          "jp": "メテオールの鞍を製造する",
+          "en": "Craft a Staray Saddle",
+          "id": "Membuat pelana Staray"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "モフリーネ",
+      "en": "Downybrinny",
+      "id": "Downybrinny",
+      "en_aliases": [
+        "Downybrinny",
+        "Downybrinnies"
+      ],
+      "id_aliases": [
+        "Downybrinny"
+      ],
+      "mentions_total": 84,
+      "exact_matches": 1,
+      "en_consistent_hits": 78,
+      "en_consistency_pct": 92.9,
+      "id_consistent_hits": 64,
+      "id_consistency_pct": 76.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501048",
+          "jp": "モフリーネ",
+          "en": "Downybrinny",
+          "id": "Mofreene"
+        },
+        {
+          "store": "vstring",
+          "key": "1496157",
+          "jp": "モフリーネとスターリンクする",
+          "en": "Starlink with Downybrinny",
+          "id": "Melakukan Starlink dengan Downybrinny"
+        },
+        {
+          "store": "vstring",
+          "key": "1503802",
+          "jp": "モフリーネの反響",
+          "en": "Downybrinny's Echo",
+          "id": "Gema Downybrinny"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "ナイトフォール",
+      "en": "Vespervamp",
+      "id": "Vespervamp",
+      "en_aliases": [
+        "Vespervamp"
+      ],
+      "id_aliases": [
+        "Vespervamp"
+      ],
+      "mentions_total": 59,
+      "exact_matches": 1,
+      "en_consistent_hits": 59,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 57,
+      "id_consistency_pct": 96.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501058",
+          "jp": "ナイトフォール",
+          "en": "Vespervamp",
+          "id": "Vespervamp"
+        },
+        {
+          "store": "vstring",
+          "key": "1496271",
+          "jp": "フィールドでナイトフォールを倒す",
+          "en": "Defeat Vespervamp in the field",
+          "id": "Mengalahkan Vespervamp di field"
+        },
+        {
+          "store": "vstring",
+          "key": "1496273",
+          "jp": "マップ難易度IIIでナイトフォールを倒す",
+          "en": "Defeat Vespervamp on Map Difficulty III",
+          "id": "Mengalahkan Vespervamp di Peta Kesulitan III"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "モフンガ",
+      "en": "Snowpup",
+      "id": "Snowpup",
+      "en_aliases": [
+        "Snowpup"
+      ],
+      "id_aliases": [
+        "Snowpup"
+      ],
+      "mentions_total": 71,
+      "exact_matches": 1,
+      "en_consistent_hits": 71,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 70,
+      "id_consistency_pct": 98.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1500909",
+          "jp": "モフンガ",
+          "en": "Snowpup",
+          "id": "Snowpup"
+        },
+        {
+          "store": "vstring",
+          "key": "1497281",
+          "jp": "モフンガの掃討",
+          "en": "Snowpup Sweep",
+          "id": "Sapu Bersih Snowpup"
+        },
+        {
+          "store": "vstring",
+          "key": "1501444",
+          "jp": "生まれたてのモフンガを見たことはありますか？\n真っ白で小さくて、まだ上手く歩けなくて、とっても可愛いのです。\nわたし、キボが大好きで……特に新しい命の誕生する瞬間がとても愛おしいんです。\n成長したらどんな姿になるんだろうって……そんなことをずっと考えてしまいます。",
+          "en": "Have you ever seen a newborn Snowpup?\nThey're pure white and tiny, still wobbling when they try to walk—just adorable.\nI love Kibo so much... and especially the moment a new life is born feels so precious to me.\nI always find myself wondering what they'll look like when they grow up...",
+          "id": "Pernahkah kamu melihat Snowpup yang baru lahir?\\ Warnanya putih bersih dan kecil, masih belum bisa berjalan dengan lancar, sungguh sangat imut.\nAku sangat suka Kibo…… terutama saat-saat kelahiran kehidupan baru terasa begitu berharga bagiku.\nKira-kira nanti kalau sudah besar wujudnya akan seperti apa ya…… aku selalu memikirkan hal itu."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "フライリー",
+      "en": "Airay",
+      "id": "Airay",
+      "en_aliases": [
+        "Airay"
+      ],
+      "id_aliases": [
+        "Airay"
+      ],
+      "mentions_total": 25,
+      "exact_matches": 1,
+      "en_consistent_hits": 24,
+      "en_consistency_pct": 96,
+      "id_consistent_hits": 6,
+      "id_consistency_pct": 24,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1500940",
+          "jp": "フライリー",
+          "en": "Airay",
+          "id": "Airay"
+        },
+        {
+          "store": "vstring",
+          "key": "1505136",
+          "jp": "フライリーの翼は長く、しっぽの先端には毒素を蓄える水元素の結晶がある。見た目は笑っているように見えるが、その毒を侮ってはいけない。",
+          "en": "Airay's wings are long, and the tip of its tail holds water elemental crystals that store toxins. Although it looks like it is smiling, you must not underestimate its poison.",
+          "id": "Sayap Airay panjang, dan di ujung ekornya terdapat kristal elemen air yang menyimpan racun. Meskipun penampilannya terlihat seperti sedang tersenyum, racun tersebut tidak boleh diremehkan."
+        },
+        {
+          "store": "vstring",
+          "key": "1514861",
+          "jp": "フライリーのアクティブスキルを3回発動する",
+          "en": "Trigger Airay's Active Skill 3 times",
+          "id": "Gunakan skill aktif Fryly sebanyak 3 kali"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "スカイホーク",
+      "en": "Gusthawk",
+      "id": "Gusthawk",
+      "en_aliases": [
+        "Gusthawk"
+      ],
+      "id_aliases": [
+        "Gusthawk"
+      ],
+      "mentions_total": 147,
+      "exact_matches": 1,
+      "en_consistent_hits": 147,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 146,
+      "id_consistency_pct": 99.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1500938",
+          "jp": "スカイホーク",
+          "en": "Gusthawk",
+          "id": "Gusthawk"
+        },
+        {
+          "store": "vstring",
+          "key": "1495677",
+          "jp": "スカイホーク飛行",
+          "en": "Gusthawk Flight",
+          "id": "Penerbangan Gusthawk"
+        },
+        {
+          "store": "vstring",
+          "key": "1495809",
+          "jp": "一騎スカイホーク当千",
+          "en": "A Gusthawk Match for a Thousand",
+          "id": "Satu Melawan Ribuan Gusthawk"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "リーフォ",
+      "en": "Leafox",
+      "id": "Leafox",
+      "en_aliases": [
+        "Leafox"
+      ],
+      "id_aliases": [
+        "Leafox"
+      ],
+      "mentions_total": 100,
+      "exact_matches": 1,
+      "en_consistent_hits": 95,
+      "en_consistency_pct": 95,
+      "id_consistent_hits": 61,
+      "id_consistency_pct": 61,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501035",
+          "jp": "リーフォ",
+          "en": "Leafox",
+          "id": "Leafho"
+        },
+        {
+          "store": "vstring",
+          "key": "1496118",
+          "jp": "ビリバー/モーモ/リーフォが成長期に進化する",
+          "en": "Evolve Beaver/Flamoo/Leafox into their Adolescent stage",
+          "id": "Beaver/Flamoo/Leafox berkembang ke tahap pertumbuhan"
+        },
+        {
+          "store": "vstring",
+          "key": "1502792",
+          "jp": "星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの反響アイテムを獲得できる。",
+          "en": "Grants the corresponding Kibo Echo item based on whether the Starborn chose Flamoo, Beaver, or Leafox.",
+          "id": "Bergantung pada Flamoo, Beaver, dan Leafox yang dipilih oleh Starborn, kamu dapat memperoleh item resonansi Kibo yang sesuai."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "モーモ",
+      "en": "Flamoo",
+      "id": "Flamoo",
+      "en_aliases": [
+        "Flamoo"
+      ],
+      "id_aliases": [
+        "Flamoo"
+      ],
+      "mentions_total": 102,
+      "exact_matches": 1,
+      "en_consistent_hits": 92,
+      "en_consistency_pct": 90.2,
+      "id_consistent_hits": 102,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501026",
+          "jp": "モーモ",
+          "en": "Flamoo",
+          "id": "Flamoo"
+        },
+        {
+          "store": "vstring",
+          "key": "1496118",
+          "jp": "ビリバー/モーモ/リーフォが成長期に進化する",
+          "en": "Evolve Beaver/Flamoo/Leafox into their Adolescent stage",
+          "id": "Beaver/Flamoo/Leafox berkembang ke tahap pertumbuhan"
+        },
+        {
+          "store": "vstring",
+          "key": "1502792",
+          "jp": "星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの反響アイテムを獲得できる。",
+          "en": "Grants the corresponding Kibo Echo item based on whether the Starborn chose Flamoo, Beaver, or Leafox.",
+          "id": "Bergantung pada Flamoo, Beaver, dan Leafox yang dipilih oleh Starborn, kamu dapat memperoleh item resonansi Kibo yang sesuai."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "モーキュン",
+      "en": "Mokoon",
+      "id": "Mokoon",
+      "en_aliases": [
+        "Mokoon"
+      ],
+      "id_aliases": [
+        "Mokoon"
+      ],
+      "mentions_total": 77,
+      "exact_matches": 1,
+      "en_consistent_hits": 71,
+      "en_consistency_pct": 92.2,
+      "id_consistent_hits": 44,
+      "id_consistency_pct": 57.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501066",
+          "jp": "モーキュン",
+          "en": "Mokoon",
+          "id": "Mokoon"
+        },
+        {
+          "store": "vstring",
+          "key": "1503816",
+          "jp": "モーキュンの反響",
+          "en": "Mokoon's Echo",
+          "id": "Gema Mokoon"
+        },
+        {
+          "store": "vstring",
+          "key": "1503817",
+          "jp": "モーキュンの源脈の育成に使用できる。",
+          "en": "Can be used to nurture the Source Veins of Mokoon.",
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Mokoon."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "スキャーク",
+      "en": "Scareclaw",
+      "id": "Scareclaw",
+      "en_aliases": [
+        "Scareclaw"
+      ],
+      "id_aliases": [
+        "Scareclaw"
+      ],
+      "mentions_total": 50,
+      "exact_matches": 1,
+      "en_consistent_hits": 48,
+      "en_consistency_pct": 96,
+      "id_consistent_hits": 4,
+      "id_consistency_pct": 8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501073",
+          "jp": "スキャーク",
+          "en": "Scareclaw",
+          "id": "Squeak"
+        },
+        {
+          "store": "vstring",
+          "key": "1503824",
+          "jp": "スキャークの反響",
+          "en": "Scareclaw's Echo",
+          "id": "Gema Scleak"
+        },
+        {
+          "store": "vstring",
+          "key": "1503825",
+          "jp": "スキャーク、オータミットの源脈の育成に使用できる。",
+          "en": "Can be used to nurture the Source Veins of Scareclaw and Autumitt.",
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Scleak dan Autumit."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "ピアッド",
+      "en": "Notepole",
+      "id": "Notepole",
+      "en_aliases": [
+        "Notepole"
+      ],
+      "id_aliases": [
+        "Notepole"
+      ],
+      "mentions_total": 35,
+      "exact_matches": 1,
+      "en_consistent_hits": 35,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 34,
+      "id_consistency_pct": 97.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501063",
+          "jp": "ピアッド",
+          "en": "Notepole",
+          "id": "Notepole"
+        },
+        {
+          "store": "vstring",
+          "key": "1502995",
+          "jp": "最近出てきた新しいスタイル。耳がよく、器用な者が、銅片を打ち鳴らす音と『ピアッド』の鳴き声がどこか似ていることに最初に気づいたらしい。",
+          "en": "A recent new style. Apparently, someone sharp-eared and deft was the first to notice that the chime of striking bronze plates bears an uncanny resemblance to a \"Notepole's\" cry.",
+          "id": "Gaya baru yang baru-baru ini muncul. Tampaknya seseorang yang bertelinga tajam dan terampil pertama kali menyadari bahwa suara pecahan tembaga yang dipukul agak mirip dengan suara tangisan 'Notepole'."
+        },
+        {
+          "store": "vstring",
+          "key": "1503814",
+          "jp": "ピアッドの反響",
+          "en": "Notepole's Echo",
+          "id": "Gema Notepole"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "セレーシャ",
+      "en": "Krisha",
+      "id": "Krisha",
+      "en_aliases": [
+        "Krisha"
+      ],
+      "id_aliases": [
+        "Krisha"
+      ],
+      "mentions_total": 55,
+      "exact_matches": 1,
+      "en_consistent_hits": 50,
+      "en_consistency_pct": 90.9,
+      "id_consistent_hits": 47,
+      "id_consistency_pct": 85.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501079",
+          "jp": "セレーシャ",
+          "en": "Krisha",
+          "id": "Krisha"
+        },
+        {
+          "store": "vstring",
+          "key": "1496283",
+          "jp": "フィールドでセレーシャを倒す",
+          "en": "Defeat Krisha in the field",
+          "id": "Mengalahkan Krisha di field"
+        },
+        {
+          "store": "vstring",
+          "key": "1496285",
+          "jp": "マップ難易度IIIでセレーシャを倒す",
+          "en": "Defeat Krisha on Map Difficulty III",
+          "id": "Mengalahkan Krisha di Peta Kesulitan III"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "メーフィ",
+      "en": "Shwoof",
+      "id": "Shwoof",
+      "en_aliases": [
+        "Shwoof"
+      ],
+      "id_aliases": [
+        "Shwoof"
+      ],
+      "mentions_total": 53,
+      "exact_matches": 1,
+      "en_consistent_hits": 53,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 46,
+      "id_consistency_pct": 86.8,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501086",
+          "jp": "メーフィ",
+          "en": "Shwoof",
+          "id": "Shwoof"
+        },
+        {
+          "store": "vstring",
+          "key": "1503836",
+          "jp": "メーフィの反響",
+          "en": "Shwoof's Echo",
+          "id": "Gema Shwoof"
+        },
+        {
+          "store": "vstring",
+          "key": "1503837",
+          "jp": "メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。",
+          "en": "Can be used to nurture the Source Veins of Shwoof, Meefon, and Megalum.",
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Shwoof, Meephon, dan Megalm."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "糖鳥",
+      "en": "Tangtang",
+      "id": "Tangtang",
+      "en_aliases": [
+        "Tangtang"
+      ],
+      "id_aliases": [
+        "Tangtang",
+        "Burung Gula"
+      ],
+      "mentions_total": 6,
+      "exact_matches": 0,
+      "en_consistent_hits": 6,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 4,
+      "id_consistency_pct": 66.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501156",
+          "jp": "糖啾はこのカンフーマスターの一番弟子にして、さいきょーの相棒だ！\n\nはじめて見たときは、サンザシアメが空から落ちてきたかと思ったんだけど……よく見たらまんまるな糖鳥だった……\n\nいまは、サンザシアメよりずっといいと思ってるぞ！だって、アメは食べたらなくなっちゃうけど、糖啾はずっと一緒にいてくれるからな！",
+          "en": "Tangjiu is this kung fu master's number-one disciple and strongest partner!\n\nWhen I first saw it, I thought a candied hawthorn had fallen straight out of the sky... then I took a closer look and realized it was a round little Tangtang...\n\nNow I think it's way better than candied hawthorns! Because once you eat a candy, it's gone, but Tangjiu stays right by my side forever!",
+          "id": "Tangjiu adalah murid pertama sang master kung fu sekaligus partner terkuat!\n\nSaat pertama kali melihatnya, kukira permen manisan hawthorn jatuh dari langit…… tapi begitu kulihat lagi, ternyata itu burung gula yang bulat……\n\nSekarang, kupikir dia jauh lebih baik daripada manisan hawthorn! Karena permen akan habis jika dimakan, tapi Tangjiu akan selalu bersamaku!"
+        },
+        {
+          "store": "vstring",
+          "key": "1518793",
+          "jp": "<lbcenterDesc><b>【フリスハーベストホールオークションハウス】奇物価値保証付き特集オークション　選りすぐりの逸品</b></lbcenterDesc>本オークションでは日常的に使用され、価値が保たれる価値保証付きの品を出品する。競売品はすべてフリスの住民より提供されるものだ。各競売品の価格帯は大きく異なっており、カテゴリーも多岐にわたる。キボ用毛艶柔軟剤半ボトルから、手作りの陶土製品、家伝の彩色琥珀ネックレスまで、あらゆる品が揃っている。\n\n以下に本オークション出品の保証価格付き奇物を紹介：\n\n……\nLot59：テンスハンド　願いの花\n年代：現代\nサイズ：3×2.5×35\n開始価格：900ユニ\n競売品説明：布製の造花一本。花びら9枚、葉8枚付き。花茎は中空のワイヤーが使われており、外側にはふわふわの綿毛で作られた糸が絡みついている。価格保証ができる理由は、頑丈で長持ちする性質、決して枯れない特性、そして十名の所有者を経てきた長い歴史にある。\n<i>枯れない布製の花束は、通常持ち主が大切にしているものの上に置かれ、美しいものが永遠に続くことを願う気持ちが込められている。この花は次々と所有者を変えたが、かつて大切にされ、永遠に残していけるようにと願われた貴重な品々は、いずれもどこかへと消えていった。</i>\n所蔵元：格安花屋<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot78：普通のキボ段ボール\n年代：現代\nサイズ：30×30×40\n開始価格：60ユニ\n競売品説明：愛らしいキボの笑顔が描かれた普通の紙段ボール。サイズは通常サイズよりすこし小さく、角がすこし傷んでいるが、多くのキボが夢見るような最高の寝床となっている。\n<i>ただこれはごく普通の紙箱で、廃品回収店のボスもなぜこれほど人気なのか理解できない。これまで、この段ボールの魔力に抗えるキボは一体もいなかった。かつてオークションに参加した者は、当時の様子を感動的に語った――競売人が箱を開けると、なかにはウミィ1体、ブルーダ1体、スノボウ1体、メロウミー1体そして糖鳥4羽がぎゅうぎゅうに詰まっていたのだ。いつ入ったのかだれも知らない。そして最後にはなんと――巨大なカメレウスまでもが足を押し込もうとしたそうだ。</i>\n所蔵元：廃品回収店<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>……",
+          "en": "<lbcenterDesc><b>[Fleece Harvest Hall Auction House] Guaranteed-Value Curio Special Auction: Handpicked Treasures</b></lbcenterDesc>This auction features guaranteed-value items suitable for everyday use that retain their worth. Every lot has been consigned by residents of Fleece. The items span a wide range of price tiers and categories—from half a bottle of Kibo coat-sheen conditioner to handcrafted clayware and heirloom painted amber necklaces, we have it all.\n\nBelow is a selection of the guaranteed-value curios featured in this auction:\n\n...\nLot 59: Tenth-Hand Wishing Flower\nEra: Modern\nDimensions: 3 × 2.5 × 35\nStarting Bid: 900 Uni\nItem Description: A single artificial cloth flower with 9 petals and 8 leaves. The stem uses hollow wire wrapped in thread spun from fluffy cotton. Its guaranteed value comes from its sturdy, long-lasting construction, its never-wilting nature, and its rich history of passing through ten previous owners.\n<i>Unfading cloth bouquets are usually placed atop something their owner holds dear, embodying the wish that beautiful things may last forever. Though this flower changed hands time and again, every precious keepsake once cherished and wished to endure eternally beneath it has vanished without a trace.</i>\nConsignor: Discount Florist<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot 78: Ordinary Kibo Cardboard Box\nEra: Modern\nDimensions: 30 × 30 × 40\nStarting Bid: 60 Uni\nItem Description: An ordinary cardboard box bearing an adorable drawing of a smiling Kibo. Slightly smaller than standard size with lightly worn corners, it nonetheless serves as the dream bed of countless Kibos.\n<i>It really is just an ordinary cardboard box—even the owner of the salvage shop cannot fathom why it is so wildly popular. Yet to this day, not a single Kibo has been able to resist its magic. One past auction attendee recalled the scene with deep emotion: when the auctioneer opened the lid, packed tightly inside were 1 Umi, 1 Bluda, 1 Snobow, 1 Mellowmy, and 4 Tangtangs. Nobody knew when they had slipped in. And at the very end, even a massive Chameleus tried to squeeze a foot inside!</i>\nConsignor: Salvage Shop<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>...",
+          "id": "<lbcenterDesc><b>【Rumah Lelang Fleece Harvest Hall】Lelang Khusus Jaminan Nilai Benda Aneh: Koleksi Barang Pilihan Unggulan</b></lbcenterDesc>Lelang ini menawarkan barang-barang bersertifikasi jaminan nilai yang digunakan dalam kehidupan sehari-hari dan nilainya terjaga. Semua barang lelang disediakan oleh warga Fleece. Kisaran harga setiap barang lelang sangat bervariasi, dan kategorinya pun sangat luas. Mulai dari setengah botol pelembut kilau bulu Kibo, produk tanah liat buatan tangan, hingga kalung amber berwarna warisan leluhur, segala jenis barang tersedia.\n\nBerikut adalah pengantar untuk benda-benda aneh berharga jaminan yang dilelang kali ini:\n\n……\nLot 59: Tense Hand - Bunga Harapan\nEra: Modern\nUkuran: 3×2,5×35\nHarga Awal: 900 Uni\nDeskripsi Barang Lelang: Setangkai bunga imitasi berbahan kain. Dilengkapi 9 kelopak dan 8 helai daun. Tangkai bunga menggunakan kawat berongga di bagian dalamnya, dan bagian luarnya dililit oleh benang yang terbuat dari bulu halus. Alasan mengapa nilai harganya dapat dijamin adalah karena sifatnya yang kokoh dan tahan lama, tidak pernah layu, serta sejarah panjangnya yang telah melalui sepuluh orang pemilik.\n<i>Buket bunga kain yang tidak pernah layu ini biasanya diletakkan di atas barang-barang yang sangat disayangi oleh pemiliknya, memuat harapan agar hal-hal indah dapat berlangsung selamanya. Bunga ini telah berpindah tangan dari satu pemilik ke pemilik lainnya, namun barang-barang berharga yang dulunya sangat disayangi dan diharapkan dapat bertahan selamanya, semuanya justru lenyap entah ke mana.</i>\nPemilik: Toko Bunga Murah<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner05.png</lbimg>\n\nLot 78: Kotak Kardus Kibo Biasa\nEra: Modern\nUkuran: 30×30×40\nHarga Awal: 60 Uni\nDeskripsi Barang Lelang: Kotak kardus kertas biasa yang digambari senyuman Kibo yang menggemaskan. Ukurannya sedikit lebih kecil dari ukuran normal, dan sudut-sudutnya sedikit rusak, namun kotak ini menjadi tempat tidur terbaik yang diimpikan oleh banyak Kibo.\n<i>Hanya saja ini adalah kotak kertas yang sangat biasa, bos toko barang bekas pun tidak mengerti mengapa kotak ini begitu populer. Hingga saat ini, tidak ada satu pun Kibo yang mampu melawan kekuatan magis dari kardus ini. Seseorang yang pernah berpartisipasi dalam lelang menceritakan suasana saat itu dengan penuh haru—ketika juru lelang membuka kotak tersebut, di dalamnya ternyata berjejal penuh sesak 1 ekor Umy, 1 ekor Blue-da, 1 ekor Snow-bow, 1 ekor Mellow-me, dan 4 ekor Burung Gula. Tidak ada yang tahu kapan mereka masuk ke sana. Dan pada akhirnya, sungguh tidak disangka——bahkan seekor Chameleon besar pun mencoba memaksakan kakinya masuk ke dalam.</i>\nPemilik: Toko Barang Bekas<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>……"
+        },
+        {
+          "store": "vstring",
+          "key": "1521132",
+          "jp": "通常、糖鳥はいつも群れで行動するが、糖啾は方向音痴のため同族についていけず、よくはぐれてしまう。ただ、そのことで焦ることはまったくないようで、悠然と花の蜜を吸い、おなかがいっぱいになると、草むらに倒れ込んでぐっすり眠ってしまう。\nなかなか肝が据わっており、ほかの種族への好奇心が警戒心を上回る。そしてとても幸運なことに、これまで本当の危険や天敵に遭遇したことはない。",
+          "en": "Usually, Tangtangs always move in flocks, but Sugar Chuu has a poor sense of direction and cannot keep up with its kin, often lagging behind. However, it does not seem anxious about this at all, leisurely sipping flower nectar, and once full, collapsing into the grass to sleep soundly. Quite bold, its curiosity toward other races surpasses its caution. And very fortunately, it has never encountered real danger or natural predators.",
+          "id": "Biasanya Sugarbird selalu bepergian dalam kawanan, tetapi Sugarbeak sering tertinggal dan terpisah dari kelompoknya karena buta arah. Namun, ia tampaknya sama sekali tidak merasa cemas karena hal itu, dengan santai mengisap nektar bunga, dan begitu perutnya kenyang, ia akan jatuh ke semak-semak dan tidur pulas.\nMemiliki mental yang cukup kuat, di mana rasa penasarannya terhadap ras lain melebihi rasa kewaspadaannya. Dan yang sangat beruntung, hingga saat ini ia tidak pernah menghadapi bahaya sungguhan atau musuh alami."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "ビリバー",
+      "en": "Beaver",
+      "id": "Beaver",
+      "en_aliases": [
+        "Beaver"
+      ],
+      "id_aliases": [
+        "Beaver"
+      ],
+      "mentions_total": 78,
+      "exact_matches": 1,
+      "en_consistent_hits": 78,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 76,
+      "id_consistency_pct": 97.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501038",
+          "jp": "ビリバー",
+          "en": "Beaver",
+          "id": "Beaver"
+        },
+        {
+          "store": "vstring",
+          "key": "1496118",
+          "jp": "ビリバー/モーモ/リーフォが成長期に進化する",
+          "en": "Evolve Beaver/Flamoo/Leafox into their Adolescent stage",
+          "id": "Beaver/Flamoo/Leafox berkembang ke tahap pertumbuhan"
+        },
+        {
+          "store": "vstring",
+          "key": "1502792",
+          "jp": "星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの反響アイテムを獲得できる。",
+          "en": "Grants the corresponding Kibo Echo item based on whether the Starborn chose Flamoo, Beaver, or Leafox.",
+          "id": "Bergantung pada Flamoo, Beaver, dan Leafox yang dipilih oleh Starborn, kamu dapat memperoleh item resonansi Kibo yang sesuai."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "ボマーク",
+      "en": "Puffershark",
+      "id": "Puffershark",
+      "en_aliases": [
+        "Puffershark"
+      ],
+      "id_aliases": [
+        "Puffershark"
+      ],
+      "mentions_total": 84,
+      "exact_matches": 1,
+      "en_consistent_hits": 84,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 84,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501041",
+          "jp": "ボマーク",
+          "en": "Puffershark",
+          "id": "Puffershark"
+        },
+        {
+          "store": "vstring",
+          "key": "1503798",
+          "jp": "ボマークの反響",
+          "en": "Puffershark's Echo",
+          "id": "Gema Puffershark"
+        },
+        {
+          "store": "vstring",
+          "key": "1503799",
+          "jp": "ボマーク、レイジャーク、メイルジャークの源脈の育成に使用できる。",
+          "en": "Can be used to nurture the Source Veins of Puffershark, Rayjerk, and Mailjerk.",
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Puffershark, Rayjerk, dan Mailjerk."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "青華の幼狐",
+      "en": "Jadefox",
+      "id": "Jadefox / Rubah Muda Qinghua",
+      "en_aliases": [
+        "Jadefox"
+      ],
+      "id_aliases": [
+        "Jadefox",
+        "Qinghua",
+        "Rubah"
+      ],
+      "mentions_total": 39,
+      "exact_matches": 1,
+      "en_consistent_hits": 33,
+      "en_consistency_pct": 84.6,
+      "id_consistent_hits": 34,
+      "id_consistency_pct": 87.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501092",
+          "jp": "青華の幼狐",
+          "en": "Jadefox",
+          "id": "Rubah Muda Qinghua"
+        },
+        {
+          "store": "vstring",
+          "key": "1503842",
+          "jp": "青華の幼狐の反響",
+          "en": "Jadefox's Echo",
+          "id": "Gema Rubah Kecil Bunga Biru"
+        },
+        {
+          "store": "vstring",
+          "key": "1503843",
+          "jp": "青華の幼狐、綺華の霊狐、夢華の九尾の源脈の育成に使用できる。",
+          "en": "Can be used to nurture the Source Veins of Jadefox, Brocade Spirit Fox, or Dreamflame Nine-Tails.",
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Rubah Kecil Bunga Biru, Rubah Roh Qihua, dan Ekor Sembilan Menghihua."
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "ブルーダ",
+      "en": "Bluda",
+      "id": "Bluda",
+      "en_aliases": [
+        "Bluda"
+      ],
+      "id_aliases": [
+        "Bluda"
+      ],
+      "mentions_total": 109,
+      "exact_matches": 1,
+      "en_consistent_hits": 102,
+      "en_consistency_pct": 93.6,
+      "id_consistent_hits": 102,
+      "id_consistency_pct": 93.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1501006",
+          "jp": "ブルーダ",
+          "en": "Bluda",
+          "id": "Bluda"
+        },
+        {
+          "store": "vstring",
+          "key": "1496179",
+          "jp": "ブルーダまたはブルーシィグナ30匹とスターリンクする",
+          "en": "Starlink with 30 Bluda or Blusigna",
+          "id": "Melakukan Starlink dengan 30 Bluda atau Blusigna"
+        },
+        {
+          "store": "vstring",
+          "key": "1503774",
+          "jp": "ブルーダの反響",
+          "en": "Bluda's Echo",
+          "id": "Gema Bluda"
+        }
+      ]
+    },
+    {
       "category": "UI Actions & Modes",
       "jp": "キャンセル",
       "en": "Cancel",
@@ -3166,10 +6039,9 @@
     {
       "category": "UI Actions & Modes",
       "jp": "クイック編成",
-      "en": "Quick Party / Quick Formation",
+      "en": "Quick Formation",
       "id": "Tim Cepat / Formasi Cepat",
       "en_aliases": [
-        "Quick Party",
         "Quick Formation"
       ],
       "id_aliases": [
@@ -3195,7 +6067,7 @@
           "store": "static_ui",
           "key": "AAFE89E1",
           "jp": "クイック編成",
-          "en": "Quick Party",
+          "en": "Quick Formation",
           "id": "Tim Cepat"
         },
         {
@@ -3245,7 +6117,7 @@
           "store": "vstring",
           "key": "1511567",
           "jp": "流光の欠片を消費して、<color={highlight}>星灯り交換所</color>で<color={highlight}>報酬と交換</color>できるのだ。",
-          "en": "You can spend Flowing Light Shards at the <color={highlight}>Starlight Exchange</color> to <color={highlight}>trade for rewards</color>.",
+          "en": "You can spend Starlight Shard at the <color={highlight}>Starlight Exchange</color> to <color={highlight}>trade for rewards</color>.",
           "id": "Kamu dapat mengonsumsi Pecahan Cahaya Aliran untuk <color={highlight}>menukar hadiah</color> di <color={highlight}>Toko Cahaya Bintang</color>."
         }
       ]
@@ -3287,7 +6159,7 @@
           "store": "vstring",
           "key": "1517205",
           "jp": "【プロミリア漫遊記】\nこの漫遊記には、旅人たちがプロミリアで刻んだ足跡が記されている。そして今、あなたの足跡もまたそこに刻まれることになる……\n各シーズンのプロミリア漫遊記が開始されると、ベーシック漫遊記がデフォルトで解放されます。\n星臨者は「プレミアム漫遊記」または「漫遊記追憶」を購入することで、より多くの報酬を獲得できます。\n\n【漫遊記クエスト説明】\n星臨者は漫遊記クエストをクリアすることでマイルポイントを獲得し、漫遊記レベルを上げてより多くの報酬を入手できます。\n漫遊記クエストにはデイリークエスト、ウィークリークエスト、シーズンクエストが含まれます。なお、シーズンクエストのマイルポイントは週間ポイント上限にはカウントされません。\nデイリークエストは毎日サーバー時間 04:00に、ウィークリークエストは毎週月曜日のサーバー時間 04:00に更新されます。\n各シーズンのプロミリア漫遊記は、レベルが上限に達するとそれ以上は上がりません。\n\n【注意事項】\n特殊な状況により「プレミアム漫遊記」や「漫遊記追憶」を重複購入した場合、または「プレミアム漫遊記」から「漫遊記追憶」へアップグレードした場合、即時獲得報酬は重複せず、購入価格相当の星虹が直接返還されます。\n当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。",
-          "en": "[Promilia Travelogue]\nThis travelogue records the footsteps of travelers across Promilia—and now, yours will be inscribed within it as well...\nWhen each season of the Promilia Travelogue begins, the Basic Travelogue is unlocked by default.\nStarborn can purchase the \"Premium Travelogue\" or \"Travelogue Chronicles\" to obtain even more rewards.\n\n[Travelogue Quests]\nStarborn can complete Travelogue Quests to earn Milestone Points and raise their Travelogue Level for more rewards.\nTravelogue Quests include Daily Quests, Weekly Quests, and Season Quests. Milestone Points from Season Quests do not count toward the weekly point cap.\nDaily Quests reset daily at 04:00 Server Time, and Weekly Quests reset every Monday at 04:00 Server Time.\nOnce the Promilia Travelogue reaches its maximum level for a season, it cannot be leveled up further.\n\n[Notes]\nIf you accidentally purchase a duplicate \"Premium Travelogue\" or \"Travelogue Chronicles\" due to special circumstances, or upgrade from \"Premium Travelogue\" to \"Travelogue Chronicles\", instant-grant rewards will not be duplicated; instead, Starbow Crystals equivalent to the purchase price will be refunded directly.\nWhen the current Promilia Travelogue season ends, any unclaimed Travelogue Level rewards will expire. Please keep track of the Travelogue end time.",
+          "en": "[Promilia Travelogue]\nThis travelogue records the footsteps of travelers across Promilia—and now, yours will be inscribed within it as well...\nWhen each season of the Promilia Travelogue begins, the Basic Travelogue is unlocked by default.\nStarborn can purchase the \"Premium Travelogue\" or \"Travelogue Chronicles\" to obtain even more rewards.\n\n[Travelogue Quests]\nStarborn can complete Travelogue Quests to earn Milestone Points and raise their Travelogue Level for more rewards.\nTravelogue Quests include Daily Quests, Weekly Quests, and Season Quests. Milestone Points from Season Quests do not count toward the weekly point cap.\nDaily Quests reset daily at 04:00 Server Time, and Weekly Quests reset every Monday at 04:00 Server Time.\nOnce the Promilia Travelogue reaches its maximum level for a season, it cannot be leveled up further.\n\n[Notes]\nIf you accidentally purchase a duplicate \"Premium Travelogue\" or \"Travelogue Chronicles\" due to special circumstances, or upgrade from \"Premium Travelogue\" to \"Travelogue Chronicles\", instant-grant rewards will not be duplicated; instead, Astral Rainbow Crystals equivalent to the purchase price will be refunded directly.\nWhen the current Promilia Travelogue season ends, any unclaimed Travelogue Level rewards will expire. Please keep track of the Travelogue end time.",
           "id": "[Kronik Penjelajahan Promilia]\nKronik penjelajahan ini mencatat jejak langkah para pelancong di Promilia. Dan sekarang, jejak langkahmu juga akan terukir di sana...\nSaat Kronik Penjelajahan Promilia setiap musim dimulai, Kronik Dasar akan terbuka secara default.\nStarborn dapat memperoleh lebih banyak hadiah dengan membeli \"Kronik Premium\" atau \"Kenangan Kronik\".\n\n[Penjelasan Quest Kronik]\nStarborn dapat memperoleh Poin Mil dengan menyelesaikan Quest Kronik, menaikkan Level Kronik, dan mendapatkan lebih banyak hadiah.\nQuest Kronik mencakup Quest Harian, Quest Mingguan, dan Quest Musim. Perlu dicatat bahwa Poin Mil Quest Musim tidak akan dihitung ke dalam batas poin mingguan.\nQuest harian diperbarui setiap hari pada pukul 04:00 waktu server, dan Quest Mingguan diperbarui setiap hari Senin pukul 04:00 waktu server.\nKronik Penjelajahan Promilia setiap musim tidak akan naik lagi setelah mencapai batas level.\n\n[Catatan]\nJika karena situasi khusus kamu membeli \"Kronik Premium\" atau \"Kenangan Kronik\" secara berulang, atau meningkatkan dari \"Kronik Premium\" ke \"Kenangan Kronik\", hadiah perolehan instan tidak akan diberikan ganda, dan Astral Gem yang setara dengan harga pembelian akan dikembalikan secara langsung.\nSaat Kronik Penjelajahan Promilia periode ini berakhir, jika ada hadiah Level Kronik yang belum diklaim, hadiah tersebut akan hilang. Harap perhatikan waktu berakhirnya Kronik."
         }
       ]
@@ -3298,8 +6170,7 @@
       "jp": "未獲得",
       "occurrences": 7,
       "en_variants": {
-        "Unobtained": 2,
-        "Locked": 5
+        "Not Obtained": 7
       },
       "id_variants": {
         "Belum Didapatkan": 1,
@@ -3531,8 +6402,7 @@
       "jp": "クイック編成",
       "occurrences": 4,
       "en_variants": {
-        "Quick Formation": 1,
-        "Quick Party": 3
+        "Quick Formation": 4
       },
       "id_variants": {
         "Tim Cepat": 2,
@@ -3582,14 +6452,10 @@
       "jp": "モルフォーレ",
       "occurrences": 4,
       "en_variants": {
-        "Morphore": 2,
-        "Morphorette": 1,
-        "Morphoray": 1
+        "Phantomfly": 4
       },
       "id_variants": {
-        "Morphole": 2,
-        "Morpholou": 1,
-        "Morpholette": 1
+        "Phantomfly": 4
       },
       "keys": [
         "vstring:1501005",
@@ -3700,6 +6566,23 @@
         "static_ui:1438221E",
         "static_ui:35242CFF",
         "static_ui:8E1AE2AD"
+      ]
+    },
+    {
+      "jp": "消費",
+      "occurrences": 4,
+      "en_variants": {
+        "Consume": 3,
+        "Cost": 1
+      },
+      "id_variants": {
+        "Konsumsi": 4
+      },
+      "keys": [
+        "vstring:1558486",
+        "static_ui:4AB855FB",
+        "static_ui:BE81245C",
+        "static_ui:F970D027"
       ]
     },
     {
@@ -3818,12 +6701,10 @@
       "jp": "キャバード大集合",
       "occurrences": 3,
       "en_variants": {
-        "Cavard Gathering": 1,
-        "Cabard Gathering": 2
+        "Cabbird Gathering": 3
       },
       "id_variants": {
-        "Kumpulan Cabard": 1,
-        "Kumpul Akbar Cabard": 2
+        "Kumpulan Cabbird": 3
       },
       "keys": [
         "static_ui:6BF9679A",
@@ -3992,8 +6873,7 @@
       "jp": "ストッキングの透明度",
       "occurrences": 3,
       "en_variants": {
-        "Stocking Transparency": 2,
-        "Stocking Opacity": 1
+        "Stocking Transparency": 3
       },
       "id_variants": {
         "Transparansi Stoking": 3
@@ -4057,11 +6937,11 @@
       "jp": "ファイトリーグ",
       "occurrences": 3,
       "en_variants": {
-        "Fight League": 1,
-        "Kibo Fight": 2
+        "Fight League": 3
       },
       "id_variants": {
-        "Kibo Fight": 3
+        "Kibo Fight": 1,
+        "Fight League": 2
       },
       "keys": [
         "vstring:1509874",
@@ -4113,21 +6993,6 @@
         "static_ui:E5D48CA7",
         "static_ui:E5D48CA7+1",
         "static_ui:E5D48CA7+2"
-      ]
-    },
-    {
-      "jp": "プレゼント",
-      "occurrences": 3,
-      "en_variants": {
-        "Gift": 3
-      },
-      "id_variants": {
-        "Hadiah": 3
-      },
-      "keys": [
-        "vstring:1504602",
-        "static_ui:117F5CEF",
-        "static_ui:FD735E8A"
       ]
     }
   ]

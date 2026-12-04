@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseUnityCNBundle } from './unitycn-lib.mjs';
+import { readStaticTextPairs } from './static-text-patcher.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const RUZA_DIR = path.resolve(__dirname, '..');
@@ -39,6 +41,28 @@ function readVStringPool(filePath, key4096) {
   };
 }
 
+function loadStaticJpFromBundle(bundlePath) {
+  const buf = fs.readFileSync(bundlePath);
+  const sig = Buffer.from('UnityFS\0');
+  const map = new Map();
+  let pos = 0;
+  while ((pos = buf.indexOf(sig, pos)) !== -1) {
+    try {
+      const b = parseUnityCNBundle(buf.subarray(pos));
+      const sf = b.readAll();
+      if (sf.includes(Buffer.from('ast_staticTextKeyConfig'))) {
+        const { pairs } = readStaticTextPairs(sf);
+        for (const p of pairs) map.set(p.key, p.val);
+        break;
+      }
+      pos += Math.max(8, b.fsize);
+    } catch {
+      pos += 8;
+    }
+  }
+  return map;
+}
+
 const TERM_DEFS = [
   ['Core System & Progression', 'アズールプロミリア', 'Azur Promilia', 'Azur Promilia', ['Azur Promilia'], ['Azur Promilia']],
   ['Core System & Progression', 'プロミリア', 'Promilia', 'Promilia', ['Promilia'], ['Promilia']],
@@ -47,15 +71,26 @@ const TERM_DEFS = [
   ['Core System & Progression', 'キボファイト', 'Kibo Fight', 'Kibo Fight', ['Kibo Fight'], ['Kibo Fight']],
   ['Core System & Progression', 'アニマ', 'Anima', 'Anima', ['Anima'], ['Anima']],
   ['Core System & Progression', 'スターリンク', 'Starlink', 'Starlink', ['Starlink'], ['Starlink']],
+  ['Core System & Progression', '星識', 'Star Sense', 'Star Sense / Wawasan Bintang', ['Star Sense'], ['Star Sense', 'Wawasan Bintang', 'Starlink']],
+  ['Core System & Progression', '星脈', 'Starvein', 'Starvein / Vena Bintang', ['Starvein'], ['Starvein', 'Vena Bintang', 'Star Vein', 'Leyline']],
+  ['Core System & Progression', '源脈', 'Source Vein', 'Vena Sumber / Source Vein', ['Source Vein'], ['Vena Sumber', 'Source Vein', 'Leyline']],
+  ['Core System & Progression', '弦位', 'Constellation', 'Konstelasi', ['Constellation'], ['Konstelasi', 'Constellation']],
+  ['Core System & Progression', '因子', 'Gene', 'Gen / Faktor', ['Gene'], ['Gen', 'Faktor', 'Gene']],
   ['Core System & Progression', '星祝', 'Star Blessing', 'Star Blessing', ['Star Blessing'], ['Star Blessing']],
   ['Core System & Progression', '原初の潮', 'Primordial Tide', 'Primordial Tide', ['Primordial Tide'], ['Primordial Tide']],
   ['Core System & Progression', '聖樹の楔', 'Sacred Tree Wedge', 'Pasak Pohon Suci / Sacred Tree Wedge', ['Sacred Tree Wedge'], ['Pasak Pohon Suci', 'Sacred Tree Wedge']],
-  ['Core System & Progression', '共鳴', 'Resonance / Attunement', 'Resonansi / Attunement', ['Resonance', 'Attunement'], ['Resonansi', 'Attunement']],
+  ['Core System & Progression', '共鳴', 'Resonance', 'Resonansi', ['Resonance'], ['Resonansi', 'Resonance']],
+  ['Core System & Progression', '調律', 'Attunement', 'Penyelarasan / Attunement', ['Attunement', 'Attune'], ['Penyelarasan', 'Attunement', 'Penyetelan']],
+  ['Core System & Progression', '危機討伐', 'Crisis Subjugation', 'Penaklukan Krisis / Crisis Subjugation', ['Crisis Subjugation'], ['Penaklukan Krisis', 'Crisis Subjugation', 'Penumpasan Krisis']],
 
   ['Items, Currencies & Loot', 'アイテム', 'Item', 'Item', ['Item', 'Items'], ['Item']],
   ['Items, Currencies & Loot', '秘虹晶', 'Astral Gem', 'Astral Gem', ['Astral Gem'], ['Astral Gem']],
+  ['Items, Currencies & Loot', '星虹', 'Astral Rainbow', 'Pelangi Bintang / Astral Rainbow', ['Astral Rainbow'], ['Pelangi Bintang', 'Astral Rainbow', 'Starbow']],
   ['Items, Currencies & Loot', '恩恵石', 'Boonstone', 'Boonstone', ['Boonstone'], ['Boonstone']],
   ['Items, Currencies & Loot', '流光の欠片', 'Starlight Shard', 'Pecahan Cahaya Aliran / Serpihan Cahaya Alir', ['Starlight Shard'], ['Pecahan Cahaya Aliran', 'Serpihan Cahaya Alir', 'Starlight Shard']],
+  ['Items, Currencies & Loot', '無垢な痕跡', 'Pure Trace', 'Jejak Murni', ['Pure Trace'], ['Jejak Murni', 'Pure Trace']],
+  ['Items, Currencies & Loot', '析光の痕跡', 'Refracted Trace', 'Jejak Pembiasan Cahaya', ['Refracted Trace'], ['Jejak Pembiasan', 'Refracted Trace']],
+  ['Items, Currencies & Loot', '煌めく痕跡', 'Gleaming Trace', 'Jejak Berkilau', ['Gleaming Trace'], ['Jejak Berkilau', 'Gleaming Trace']],
   ['Items, Currencies & Loot', 'ユニ', 'Uni', 'Uni', ['Uni'], ['Uni']],
   ['Items, Currencies & Loot', 'レシピ', 'Recipe', 'Resep', ['Recipe'], ['Resep']],
   ['Items, Currencies & Loot', '宝箱', 'Treasure Chest / Chest', 'Peti Harta / Peti', ['Treasure Chest', 'Chest'], ['Peti Harta', 'Peti']],
@@ -64,8 +99,10 @@ const TERM_DEFS = [
   ['Skills, Combat & Timing', 'スキル', 'Skill', 'Skill', ['Skill', 'Skills'], ['Skill']],
   ['Skills, Combat & Timing', '星極スキル', 'Astral Skill', 'Astral Skill / Star Skill', ['Astral Skill'], ['Astral Skill', 'Star Skill']],
   ['Skills, Combat & Timing', '星響スキル', 'Star Resonance Skill', 'Star Resonance Skill', ['Star Resonance Skill'], ['Star Resonance Skill']],
+  ['Skills, Combat & Timing', '星閃スキル', 'Star Flash Skill', 'Star Flash Skill', ['Star Flash Skill'], ['Star Flash Skill', 'Skill Kilat Bintang']],
+  ['Skills, Combat & Timing', '刻印', 'Sigil', 'Sigil / Tanda', ['Sigil'], ['Sigil', 'Tanda', 'Segel', 'Cap']],
   ['Skills, Combat & Timing', '通常攻撃', 'Normal Attack', 'Serangan Normal / Normal Attack', ['Normal Attack'], ['Serangan Normal', 'Normal Attack']],
-  ['Skills, Combat & Timing', 'チャージ攻撃', 'Charged Attack', 'Charged Attack / Serangan Charge', ['Charged Attack', 'Charge Attack'], ['Charged Attack', 'Serangan Charge']],
+  ['Skills, Combat & Timing', 'チャージ攻撃', 'Charged Attack', 'Charged Attack / Serangan Charge', ['Charged Attack'], ['Charged Attack', 'Serangan Charge']],
   ['Skills, Combat & Timing', 'ファイアボール', 'Fireball', 'Bola Api / Fireball', ['Fireball'], ['Bola Api', 'Fireball']],
   ['Skills, Combat & Timing', '火球', 'Fireball', 'Bola Api', ['Fireball'], ['Bola Api', 'Fireball']],
   ['Skills, Combat & Timing', 'ブレイク', 'Break', 'Break', ['Break'], ['Break']],
@@ -80,15 +117,16 @@ const TERM_DEFS = [
   ['Stats & Attributes', '会心ダメージ', 'Crit DMG', 'Crit DMG', ['Crit DMG'], ['Crit DMG']],
   ['Stats & Attributes', '属性ダメージ', 'Elemental DMG', 'DMG Elemen', ['Elemental DMG', 'DMG'], ['DMG Elemen', 'DMG']],
 
-  ['9 Elements', '火属性', 'Fire', 'Api', ['Fire'], ['Api', 'Fire']],
-  ['9 Elements', '水属性', 'Water', 'Air', ['Water'], ['Air', 'Water']],
-  ['9 Elements', '風属性', 'Wind', 'Angin', ['Wind'], ['Angin', 'Wind']],
-  ['9 Elements', '地属性', 'Earth', 'Tanah', ['Earth'], ['Tanah', 'Earth']],
-  ['9 Elements', '雷属性', 'Lightning / Thunder', 'Petir', ['Lightning', 'Thunder'], ['Petir', 'Lightning']],
-  ['9 Elements', '氷属性', 'Ice', 'Es', ['Ice'], ['Es', 'Ice']],
-  ['9 Elements', '木属性', 'Wood', 'Kayu', ['Wood'], ['Kayu', 'Wood']],
-  ['9 Elements', '光属性', 'Light', 'Cahaya', ['Light'], ['Cahaya', 'Light']],
-  ['9 Elements', '闇属性', 'Dark', 'Kegelapan / Gelap', ['Dark'], ['Kegelapan', 'Gelap', 'Dark']],
+  ['Elements', '火属性', 'Fire', 'Api', ['Fire'], ['Api', 'Fire']],
+  ['Elements', '水属性', 'Water', 'Air', ['Water'], ['Air', 'Water']],
+  ['Elements', '風属性', 'Wind', 'Angin', ['Wind'], ['Angin', 'Wind']],
+  ['Elements', '地属性', 'Earth', 'Tanah', ['Earth'], ['Tanah', 'Earth']],
+  ['Elements', '雷属性', 'Lightning', 'Petir', ['Lightning'], ['Petir', 'Lightning']],
+  ['Elements', '氷属性', 'Ice', 'Es', ['Ice'], ['Es', 'Ice']],
+  ['Elements', '木属性', 'Wood', 'Kayu', ['Wood'], ['Kayu', 'Wood']],
+  ['Elements', '光属性', 'Light', 'Cahaya', ['Light'], ['Cahaya', 'Light']],
+  ['Elements', '闇属性', 'Dark', 'Kegelapan / Gelap', ['Dark'], ['Kegelapan', 'Gelap', 'Dark']],
+  ['Elements', '無属性', 'Non-Elemental', 'Non-Elemen', ['Non-Elemental'], ['Non-Elemen', 'Tanpa Elemen', 'Non-Elemental']],
 
   ['Status Effects', '燃焼', 'Burn', 'Terbakar / Bakar', ['Burn'], ['Terbakar', 'Bakar']],
   ['Status Effects', '凍結', 'Frozen / Freeze', 'Beku', ['Frozen', 'Freeze'], ['Beku']],
@@ -100,7 +138,7 @@ const TERM_DEFS = [
   ['Status Effects', '束縛', 'Bind / Bound', 'Terikat / Ikat', ['Bind', 'Bound'], ['Terikat', 'Ikat']],
 
   ['Farm & Life Professions', '農園', 'Farm', 'Ladang', ['Farm'], ['Ladang']],
-  ['Farm & Life Professions', '開墾', 'Kindling / Clearing', 'Pembukaan Lahan', ['Clear', 'Kindling', 'Wasteland', 'Reclaim', 'Reclaim Land'], ['Pembukaan Lahan', 'Buka Lahan', 'Pembukaan', 'Menggarap']],
+  ['Farm & Life Professions', '開墾', 'Clear Land / Land Clearing', 'Pembukaan Lahan', ['Clear Land', 'Land Clearing', 'Clear', 'Reclaim', 'Wasteland'], ['Pembukaan Lahan', 'Buka Lahan', 'Pembukaan', 'Menggarap']],
   ['Farm & Life Professions', 'クラフト', 'Crafting / Craft', 'Craft', ['Craft'], ['Craft']],
   ['Farm & Life Professions', '伐採', 'Logging / Chop', 'Penebangan / Tebang', ['Logging', 'Chop'], ['Menebang', 'Tebang', 'Penebangan', 'Kayu']],
   ['Farm & Life Professions', '水やり', 'Watering', 'Penyiraman / Siram', ['Watering', 'Water'], ['Penyiraman', 'Menyiram', 'Siram']],
@@ -108,8 +146,19 @@ const TERM_DEFS = [
   ['Farm & Life Professions', '鍛造', 'Forging', 'Penempaan / Tempa', ['Forging', 'Forge', 'Cast', 'Casting', 'Smith'], ['Tempa', 'Menempa', 'Coran', 'Penempaan']],
 
   ['Characters & Factions', 'スーニヤ', 'Sunya', 'Sunya', ['Sunya'], ['Sunya']],
-  ['Characters & Factions', 'フリス', 'Frith / Fleece', 'Frith / Fleece', ['Frith', 'Fleece'], ['Frith', 'Fleece']],
-  ['Characters & Factions', 'シャルル', 'Charlulu', 'Charlulu', ['Charlulu', 'Charlu'], ['Charlulu', 'Charlu']],
+  ['Characters & Factions', 'アニス', 'Anais', 'Anais', ['Anais'], ['Anais']],
+  ['Characters & Factions', 'シャル', 'Shalle', 'Shalle', ['Shalle'], ['Shalle'], /(?<![ァ-ヴ])シャル(?!ル)/],
+  ['Characters & Factions', 'ファランタ', 'Faridah', 'Faridah', ['Faridah'], ['Faridah']],
+  ['Characters & Factions', 'ポンポン', 'Pengpeng', 'Pengpeng', ['Pengpeng'], ['Pengpeng']],
+  ['Characters & Factions', 'ミィティ', 'Mitty', 'Mitty', ['Mitty'], ['Mitty']],
+  ['Characters & Factions', 'モーレン', 'Morwyn', 'Morwyn', ['Morwyn'], ['Morwyn']],
+  ['Characters & Factions', 'カタル', 'Katalua', 'Katalua', ['Katalua'], ['Katalua']],
+  ['Characters & Factions', 'ルビーナ', 'Ruby', 'Ruby', ['Ruby'], ['Ruby']],
+  ['Characters & Factions', 'ペイペイ', 'PeiPei', 'PeiPei', ['PeiPei'], ['PeiPei']],
+  ['Characters & Factions', '源千代', 'Minamoto Chiyo', 'Minamoto Chiyo', ['Minamoto Chiyo'], ['Minamoto Chiyo']],
+  ['Characters & Factions', '蘭香子', 'Lan Xiangzi', 'Lan Xiangzi', ['Lan Xiangzi'], ['Lan Xiangzi']],
+  ['Characters & Factions', 'キャスベル', 'Cathbelle', 'Cathbelle', ['Cathbelle'], ['Cathbelle']],
+  ['Characters & Factions', 'メーツァ', 'Metsa', 'Metsa', ['Metsa'], ['Metsa']],
   ['Characters & Factions', 'テララ', 'Terara', 'Terara', ['Terara'], ['Terara']],
   ['Characters & Factions', 'ルルカ', 'Luruka', 'Luruka', ['Luruka'], ['Luruka']],
   ['Characters & Factions', 'アビィ', 'Abby', 'Abby', ['Abby'], ['Abby']],
@@ -120,10 +169,56 @@ const TERM_DEFS = [
   ['Characters & Factions', 'パリリ', 'Pariri', 'Pariri', ['Pariri'], ['Pariri']],
   ['Characters & Factions', 'シロロ', 'Shiroro', 'Shiroro', ['Shiroro'], ['Shiroro']],
 
+  ['Regions, Camps & Races', 'フリス', 'Fleece', 'Fleece', ['Fleece'], ['Fleece']],
+  ['Regions, Camps & Races', '都市国家フリス', 'Fleece City', 'Kota Fleece / Fleece City', ['Fleece City'], ['Kota Fleece', 'Fleece City', 'Fleece']],
+  ['Regions, Camps & Races', 'シャルル', 'Charlulu', 'Charlulu', ['Charlulu'], ['Charlulu']],
+  ['Regions, Camps & Races', '芽吹の谷', 'Sprout Valley', 'Lembah Tunas / Sprout Valley', ['Sprout Valley'], ['Lembah Tunas', 'Sprout Valley']],
+  ['Regions, Camps & Races', 'エヴァーガーデン', 'Garden of Evergreen', 'Garden of Evergreen', ['Garden of Evergreen'], ['Garden of Evergreen']],
+  ['Regions, Camps & Races', '風隠れ岩', 'Windbreak Weir', 'Windbreak Weir / Karang Pelindung Angin', ['Windbreak Weir'], ['Windbreak Weir', 'Karang', 'Tebing', 'Batu']],
+  ['Regions, Camps & Races', 'レーブ', 'Lebe', 'Lebe', ['Lebe'], ['Lebe']],
+  ['Regions, Camps & Races', '鏡花州', 'Jinghua Cape', 'Jinghua Cape / Provinsi Jinghua', ['Jinghua Cape'], ['Jinghua Cape', 'Jinghua', 'Bunga Cermin']],
+  ['Regions, Camps & Races', 'ロースランサ', 'Lors Lains', 'Lors Lains', ['Lors Lains'], ['Lors Lains']],
+  ['Regions, Camps & Races', '吉逸楼', 'Jiyi Pavilion', 'Paviliun Jiyi / Jiyi Pavilion', ['Jiyi Pavilion'], ['Paviliun Jiyi', 'Jiyi Pavilion', 'Menara Jiyi', 'Jiyilou']],
+  ['Regions, Camps & Races', 'アヴァリアン', 'Averian', 'Averian', ['Averian'], ['Averian']],
+  ['Regions, Camps & Races', 'ロージア帝国', 'Rosier Empire', 'Kekaisaran Rosier', ['Rosier Empire', 'Rosier Imperial'], ['Kekaisaran Rosier']],
+  ['Regions, Camps & Races', 'ロジニア連邦', 'Rogenia Union', 'Federasi Rogenia', ['Rogenia Union'], ['Federasi Rogenia']],
+  ['Regions, Camps & Races', 'カルノン療養院', 'Carnon Sanatorium', 'Sanatorium Carnon', ['Carnon Sanatorium'], ['Sanatorium Carnon']],
+  ['Regions, Camps & Races', '迷跡の森', 'Forest of Lost Traces', 'Hutan Jejak Hilang / Forest of Lost Traces', ['Forest of Lost Traces'], ['Hutan Jejak', 'Hutan Labirin', 'Forest of Lost Traces']],
+  ['Regions, Camps & Races', '獣人', 'Furrian', 'Furrian / Manusia Buas', ['Furrian'], ['Furrian', 'Manusia Buas', 'Beastkin']],
+  ['Regions, Camps & Races', 'パミー', 'Pammy', 'Pammy', ['Pammy', 'Pammies'], ['Pammy']],
+
+  ['Kibos & Taxonomy', '異生類', 'Unique Class', 'Kelas Unik / Unique Class', ['Unique Class'], ['Kelas Unik', 'Unique Class', 'Xeno']],
+  ['Kibos & Taxonomy', '幻生類', 'Fantasy Class', 'Kelas Fantasi / Fantasy Class', ['Fantasy Class'], ['Kelas Fantasi', 'Fantasy Class', 'Ilusi', 'Fantom']],
+  ['Kibos & Taxonomy', '獣形族', 'Beast Family', 'Keluarga Buas / Beast Family', ['Beast Family'], ['Keluarga Buas', 'Ras Buas', 'Beast Family', 'Tipe Buas']],
+  ['Kibos & Taxonomy', '翼形族', 'Feather Family', 'Keluarga Sayap / Feather Family', ['Feather Family'], ['Keluarga Sayap', 'Ras Bersayap', 'Feather Family', 'Tipe Sayap']],
+  ['Kibos & Taxonomy', '鱗形族', 'Scale Family', 'Keluarga Sisik / Scale Family', ['Scale Family'], ['Keluarga Sisik', 'Ras Bersisik', 'Scale Family', 'Tipe Sisik']],
+  ['Kibos & Taxonomy', '精鬼族', 'Spirit Family', 'Keluarga Roh / Spirit Family', ['Spirit Family'], ['Keluarga Roh', 'Ras Roh', 'Spirit Family', 'Tipe Roh']],
+  ['Kibos & Taxonomy', 'クロディーメ', 'Sheepuff', 'Sheepuff', ['Sheepuff'], ['Sheepuff']],
+  ['Kibos & Taxonomy', 'モルフォーレ', 'Phantomfly', 'Phantomfly', ['Phantomfly', 'Phantomflies'], ['Phantomfly']],
+  ['Kibos & Taxonomy', 'キャバード', 'Cabbird', 'Cabbird', ['Cabbird'], ['Cabbird']],
+  ['Kibos & Taxonomy', 'メテオール', 'Staray', 'Staray', ['Staray'], ['Staray']],
+  ['Kibos & Taxonomy', 'モフリーネ', 'Downybrinny', 'Downybrinny', ['Downybrinny', 'Downybrinnies'], ['Downybrinny']],
+  ['Kibos & Taxonomy', 'ナイトフォール', 'Vespervamp', 'Vespervamp', ['Vespervamp'], ['Vespervamp']],
+  ['Kibos & Taxonomy', 'モフンガ', 'Snowpup', 'Snowpup', ['Snowpup'], ['Snowpup']],
+  ['Kibos & Taxonomy', 'フライリー', 'Airay', 'Airay', ['Airay'], ['Airay']],
+  ['Kibos & Taxonomy', 'スカイホーク', 'Gusthawk', 'Gusthawk', ['Gusthawk'], ['Gusthawk']],
+  ['Kibos & Taxonomy', 'リーフォ', 'Leafox', 'Leafox', ['Leafox'], ['Leafox']],
+  ['Kibos & Taxonomy', 'モーモ', 'Flamoo', 'Flamoo', ['Flamoo'], ['Flamoo'], /モーモ(?![ーァ-ヴ])/],
+  ['Kibos & Taxonomy', 'モーキュン', 'Mokoon', 'Mokoon', ['Mokoon'], ['Mokoon']],
+  ['Kibos & Taxonomy', 'スキャーク', 'Scareclaw', 'Scareclaw', ['Scareclaw'], ['Scareclaw']],
+  ['Kibos & Taxonomy', 'ピアッド', 'Notepole', 'Notepole', ['Notepole'], ['Notepole']],
+  ['Kibos & Taxonomy', 'セレーシャ', 'Krisha', 'Krisha', ['Krisha'], ['Krisha']],
+  ['Kibos & Taxonomy', 'メーフィ', 'Shwoof', 'Shwoof', ['Shwoof'], ['Shwoof']],
+  ['Kibos & Taxonomy', '糖鳥', 'Tangtang', 'Tangtang', ['Tangtang'], ['Tangtang', 'Burung Gula']],
+  ['Kibos & Taxonomy', 'ビリバー', 'Beaver', 'Beaver', ['Beaver'], ['Beaver']],
+  ['Kibos & Taxonomy', 'ボマーク', 'Puffershark', 'Puffershark', ['Puffershark'], ['Puffershark']],
+  ['Kibos & Taxonomy', '青華の幼狐', 'Jadefox', 'Jadefox / Rubah Muda Qinghua', ['Jadefox'], ['Jadefox', 'Qinghua', 'Rubah']],
+  ['Kibos & Taxonomy', 'ブルーダ', 'Bluda', 'Bluda', ['Bluda'], ['Bluda']],
+
   ['UI Actions & Modes', 'キャンセル', 'Cancel', 'Batal', ['Cancel'], ['Batal']],
   ['UI Actions & Modes', '詳細', 'Details', 'Detail', ['Details', 'Detail'], ['Detail']],
   ['UI Actions & Modes', 'ショップ', 'Shop', 'Toko', ['Shop'], ['Toko']],
-  ['UI Actions & Modes', 'クイック編成', 'Quick Party / Quick Formation', 'Tim Cepat / Formasi Cepat', ['Quick Party', 'Quick Formation'], ['Tim Cepat', 'Formasi Cepat', 'Susunan Tim Cepat']],
+  ['UI Actions & Modes', 'クイック編成', 'Quick Formation', 'Tim Cepat / Formasi Cepat', ['Quick Formation'], ['Tim Cepat', 'Formasi Cepat', 'Susunan Tim Cepat']],
   ['UI Actions & Modes', '星灯り交換所', 'Starlight Exchange', 'Toko Cahaya Bintang / Starlight Exchange', ['Starlight Exchange'], ['Toko Cahaya Bintang', 'Toko Penukaran Cahaya Bintang', 'Starlight Exchange']],
   ['UI Actions & Modes', 'プロミリア漫遊記', 'Promilia Travelogue', 'Kronik Penjelajahan Promilia', ['Promilia Travelogue'], ['Kronik Penjelajahan Promilia', 'Kronik Promilia']],
 ];
@@ -132,7 +227,7 @@ function containsAny(text, list) {
   const lower = text.toLowerCase();
   return list.some((pat) => {
     const p = pat.toLowerCase();
-    if (/^[a-z0-9 ]+$/.test(p)) {
+    if (/^[a-z0-9 -]+$/.test(p)) {
       const esc = p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const suffix = p.length >= 4 ? '(?:s|es|ed|ing)?' : '';
       return new RegExp(`(^|[^a-z0-9])${esc}${suffix}([^a-z0-9]|$)`, 'i').test(text);
@@ -146,11 +241,18 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
   const r3330Vs = path.join(WORKSPACE_DIR, 'backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r');
   const r3273Vs = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
   const getVs = readVStringPool(fs.existsSync(r3330Vs) ? r3330Vs : r3273Vs, key4096);
-  const jpSMap = new Map();
-  for (const f of fs.readdirSync(path.join(WORKSPACE_DIR, 'work/static_chunks_in')).sort()) {
-    for (const it of loadJson(path.join(WORKSPACE_DIR, 'work/static_chunks_in', f))) {
-      jpSMap.set(it.key, it.jp);
+
+  const staticDir = path.join(WORKSPACE_DIR, 'work/static_chunks_in');
+  const r3330Static = path.join(WORKSPACE_DIR, 'backups/r3330236/qdfevq5hs3qgubrgdwoyua.r');
+  let jpSMap = new Map();
+  if (fs.existsSync(staticDir)) {
+    for (const f of fs.readdirSync(staticDir).sort()) {
+      for (const it of loadJson(path.join(staticDir, f))) {
+        jpSMap.set(it.key, it.jp);
+      }
     }
+  } else if (fs.existsSync(r3330Static)) {
+    jpSMap = loadStaticJpFromBundle(r3330Static);
   }
 
   const rows = [];
@@ -170,13 +272,14 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
   }
 
   const terms = [];
-  for (const [category, jp, enCanonical, idCanonical, enAliases, idAliases] of TERM_DEFS) {
+  for (const [category, jp, enCanonical, idCanonical, enAliases, idAliases, jpFilter] of TERM_DEFS) {
     const matched = [];
     let exactCount = 0;
     let enHits = 0;
     let idHits = 0;
     for (const r of rows) {
-      if (!r.jp.includes(jp)) continue;
+      const hit = jpFilter ? jpFilter.test(r.jp) : r.jp.includes(jp);
+      if (!hit) continue;
       matched.push(r);
       if (r.jp === jp) exactCount++;
       if (containsAny(r.en, enAliases)) enHits++;
@@ -237,7 +340,7 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
 
   return {
     schema: 1,
-    version: 'v0.9.11',
+    version: 'v0.10.2',
     audited_strings: {
       vstring: Object.keys(enV).filter((k) => !k.startsWith('_')).length,
       static_ui: Object.keys(enS).filter((k) => !k.startsWith('_')).length,
@@ -256,22 +359,22 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
 }
 
 function renderGlossaryMarkdown(data) {
-  const lines = [];
-  lines.push(`# Ruza-Lang Glossary & Vocabulary Consistency Index (\`${data.version}\`)`);
-  lines.push('');
-  lines.push(`Indexed directly against **\`${data.audited_strings.total.toLocaleString('en-US')}\` trilingual strings** (\`${data.audited_strings.vstring.toLocaleString('en-US')}\` \`VStringPool\` + \`${data.audited_strings.static_ui.toLocaleString('en-US')}\` \`Static UI KeyConfig\`) across [\`patches/full-en-3219598.json\`](patches/full-en-3219598.json), [\`patches/full-id-3219598.json\`](patches/full-id-3219598.json), [\`patches/static-ui-en-3219598.json\`](patches/static-ui-en-3219598.json), and [\`patches/static-ui-id-3219598.json\`](patches/static-ui-id-3219598.json).`);
-  lines.push('');
-  lines.push(`- **Indexed Canonical Terms:** \`${data.summary.indexed_terms}\` across \`9\` categories (\`${data.summary.total_term_mentions.toLocaleString('en-US')}\` total cross-corpus occurrences)`);
-  lines.push(`- **Weighted Cross-Corpus Consistency:** **\`${data.summary.weighted_en_consistency_pct}%\` EN** · **\`${data.summary.weighted_id_consistency_pct}%\` ID**`);
-  lines.push(`- **Machine-Readable Raw Data:** [\`patches/glossary-index.json\`](patches/glossary-index.json) (verify anytime with \`node tools/index-glossary.mjs --verify\`)`);
-  lines.push('');
-
   const byCat = new Map();
   for (const t of data.terms) {
     const arr = byCat.get(t.category) || [];
     arr.push(t);
     byCat.set(t.category, arr);
   }
+
+  const lines = [];
+  lines.push(`# Ruza-Lang Glossary & Vocabulary Consistency Index (\`${data.version}\`)`);
+  lines.push('');
+  lines.push(`Indexed directly against **\`${data.audited_strings.total.toLocaleString('en-US')}\` trilingual strings** (\`${data.audited_strings.vstring.toLocaleString('en-US')}\` \`VStringPool\` + \`${data.audited_strings.static_ui.toLocaleString('en-US')}\` \`Static UI KeyConfig\`) across [\`patches/full-en-3219598.json\`](patches/full-en-3219598.json), [\`patches/full-id-3219598.json\`](patches/full-id-3219598.json), [\`patches/static-ui-en-3219598.json\`](patches/static-ui-en-3219598.json), and [\`patches/static-ui-id-3219598.json\`](patches/static-ui-id-3219598.json).`);
+  lines.push('');
+  lines.push(`- **Indexed Canonical Terms:** \`${data.summary.indexed_terms}\` across \`${byCat.size}\` categories (\`${data.summary.total_term_mentions.toLocaleString('en-US')}\` total cross-corpus occurrences)`);
+  lines.push(`- **Weighted Cross-Corpus Consistency:** **\`${data.summary.weighted_en_consistency_pct}%\` EN** · **\`${data.summary.weighted_id_consistency_pct}%\` ID**`);
+  lines.push(`- **Machine-Readable Raw Data:** [\`patches/glossary-index.json\`](patches/glossary-index.json) (verify anytime with \`node tools/index-glossary.mjs --verify\`)`);
+  lines.push('');
 
   for (const [cat, items] of byCat.entries()) {
     lines.push(`## ${cat}`);
@@ -321,10 +424,13 @@ const enS = loadJson(path.join(PATCHES_DIR, 'static-ui-en-3219598.json'));
 const idS = loadJson(path.join(PATCHES_DIR, 'static-ui-id-3219598.json'));
 
 const verifyOnly = process.argv.includes('--verify');
-const origBundle = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
+const r3330Vs = path.join(WORKSPACE_DIR, 'backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r');
+const r3273Vs = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
 const staticDir = path.join(WORKSPACE_DIR, 'work/static_chunks_in');
+const r3330Static = path.join(WORKSPACE_DIR, 'backups/r3330236/qdfevq5hs3qgubrgdwoyua.r');
+const hasRawSources = (fs.existsSync(r3330Vs) || fs.existsSync(r3273Vs)) && (fs.existsSync(staticDir) || fs.existsSync(r3330Static));
 
-if (!verifyOnly && fs.existsSync(origBundle) && fs.existsSync(staticDir)) {
+if (!verifyOnly && hasRawSources) {
   const indexData = buildIndexFromRawSources(enV, idV, enS, idS);
   fs.writeFileSync(INDEX_PATH, JSON.stringify(indexData, null, 2) + '\n', 'utf8');
   fs.writeFileSync(GLOSSARY_MD_PATH, renderGlossaryMarkdown(indexData), 'utf8');
