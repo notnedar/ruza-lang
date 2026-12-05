@@ -3,7 +3,7 @@
 Indexed directly against **`79,485` trilingual strings** (`76,350` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
 
 - **Indexed Canonical Terms:** `147` across `11` categories (`34,400` total cross-corpus occurrences)
-- **Weighted Cross-Corpus Consistency:** **`98%` EN** · **`93.5%` ID**
+- **Weighted Cross-Corpus Consistency:** **`95.7%` EN** · **`92.2%` ID**
 - **Machine-Readable Raw Data:** [`patches/glossary-index.json`](patches/glossary-index.json) (verify anytime with `node tools/index-glossary.mjs --verify`)
 
 ## Core System & Progression
@@ -15,14 +15,14 @@ Indexed directly against **`79,485` trilingual strings** (`76,350` `VStringPool`
 | 星臨者 | **Starborn** | **Starborn** | 2233 | 99.4% | 98.9% | `vstring:1495768`, `vstring:1496386`, `vstring:1496438` |
 | キボ | **Kibo** | **Kibo** | 4251 | 99.7% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
 | キボファイト | **Kibo Fight** | **Kibo Fight** | 379 | 100.0% | 99.2% | `vstring:1510001`, `static_ui:5C5219C0`, `vstring:1496325` |
-| アニマ | **Anima** | **Anima** | 217 | 99.1% | 98.6% | `vstring:1504448`, `static_ui:49DE5EC4`, `vstring:1496610` |
+| アニマ | **Anima** | **Anima** | 217 | 72.8% | 71.4% | `vstring:1504448`, `static_ui:49DE5EC4`, `vstring:1505484` |
 | スターリンク | **Starlink** | **Starlink** | 458 | 99.6% | 99.3% | `vstring:1504630`, `vstring:1495966`, `vstring:1495968` |
 | 星識 | **Star Sense** | **Star Sense / Wawasan Bintang** | 111 | 82.0% | 32.4% | `static_ui:268CCE80`, `vstring:1496056`, `vstring:1496058` |
-| 星脈 | **Starvein** | **Starvein / Vena Bintang** | 249 | 86.7% | 30.9% | `vstring:1562475`, `static_ui:A4717978`, `vstring:1495948` |
+| 星脈 | **Starvein** | **Starvein / Vena Bintang** | 249 | 85.1% | 29.3% | `vstring:1562475`, `static_ui:A4717978`, `vstring:1495948` |
 | 源脈 | **Source Vein** | **Vena Sumber / Source Vein** | 178 | 95.5% | 82.0% | `vstring:1561120`, `vstring:1496171`, `vstring:1496173` |
 | 弦位 | **Constellation** | **Konstelasi** | 46 | 100.0% | 4.3% | `vstring:1521920`, `vstring:1521922`, `vstring:1521924` |
-| 因子 | **Gene** | **Gen / Faktor** | 314 | 89.2% | 99.0% | `vstring:1560670`, `static_ui:F3DA8DB4`, `vstring:1496165` |
-| 星祝 | **Star Blessing** | **Star Blessing** | 190 | 100.0% | 100.0% | `vstring:1503143`, `vstring:1496080`, `vstring:1496082` |
+| 因子 | **Gene** | **Gen / Faktor** | 314 | 63.1% | 99.0% | `vstring:1560670`, `static_ui:F3DA8DB4`, `vstring:1496165` |
+| 星祝 | **Star Blessing** | **Star Blessing** | 190 | 43.2% | 42.6% | `vstring:1503143`, `vstring:1502149`, `vstring:1503126` |
 | 原初の潮 | **Primordial Tide** | **Primordial Tide** | 36 | 100.0% | 97.2% | `vstring:1502156`, `vstring:1496608`, `vstring:1496619` |
 | 聖樹の楔 | **Sacred Tree Wedge** | **Pasak Pohon Suci / Sacred Tree Wedge** | 102 | 100.0% | 73.5% | `vstring:1503924`, `vstring:1527495`, `vstring:1527496` |
 | 共鳴 | **Resonance** | **Resonansi** | 226 | 80.1% | 80.5% | `vstring:1495193`, `vstring:1495374`, `vstring:1495375` |
@@ -38,8 +38,8 @@ Indexed directly against **`79,485` trilingual strings** (`76,350` `VStringPool`
 | 星虹 | **Astral Rainbow** | **Pelangi Bintang / Astral Rainbow** | 21 | 100.0% | 4.8% | `vstring:1504712`, `vstring:1504453`, `vstring:1517203` |
 | 恩恵石 | **Boonstone** | **Boonstone** | 72 | 100.0% | 100.0% | `vstring:1562813`, `vstring:1495745`, `vstring:1495746` |
 | 流光の欠片 | **Starlight Shard** | **Pecahan Cahaya Aliran / Serpihan Cahaya Alir** | 17 | 100.0% | 47.1% | `vstring:1504825`, `vstring:1511566`, `vstring:1511567` |
-| 無垢な痕跡 | **Pure Trace** | **Jejak Murni** | 9 | 88.9% | 100.0% | `vstring:1502824`, `vstring:1509986`, `vstring:1509988` |
-| 析光の痕跡 | **Refracted Trace** | **Jejak Pembiasan Cahaya** | 4 | 100.0% | 25.0% | `vstring:1502832`, `vstring:1509992`, `vstring:1510000` |
+| 無垢な痕跡 | **Pure Trace** | **Jejak Murni** | 9 | 77.8% | 88.9% | `vstring:1502824`, `vstring:1509986`, `vstring:1509988` |
+| 析光の痕跡 | **Refracted Trace** | **Jejak Pembiasan Cahaya** | 4 | 75.0% | 0.0% | `vstring:1502832`, `vstring:1509992`, `vstring:1510000` |
 | 煌めく痕跡 | **Gleaming Trace** | **Jejak Berkilau** | 5 | 80.0% | 100.0% | `vstring:1502829`, `vstring:1507265`, `vstring:1517211` |
 | ユニ | **Uni** | **Uni** | 328 | 78.7% | 90.5% | `vstring:1504671`, `vstring:1502149`, `vstring:1507276` |
 | レシピ | **Recipe** | **Resep** | 124 | 100.0% | 96.0% | `vstring:1512965`, `vstring:1502855`, `vstring:1504221` |
@@ -50,16 +50,16 @@ Indexed directly against **`79,485` trilingual strings** (`76,350` `VStringPool`
 
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| スキル | **Skill** | **Skill** | 2061 | 100.0% | 99.5% | `vstring:1504835`, `static_ui:699143B1`, `vstring:1495194` |
-| 星極スキル | **Astral Skill** | **Astral Skill / Star Skill** | 188 | 99.5% | 61.2% | `vstring:1519380`, `vstring:1495210`, `vstring:1495229` |
-| 星響スキル | **Star Resonance Skill** | **Star Resonance Skill** | 216 | 99.5% | 79.2% | `vstring:1510305`, `static_ui:BE9A7AEA`, `vstring:1495208` |
-| 星閃スキル | **Star Flash Skill** | **Star Flash Skill** | 105 | 90.5% | 43.8% | `vstring:1526781`, `static_ui:1988451D`, `vstring:1495202` |
-| 刻印 | **Sigil** | **Sigil / Tanda** | 476 | 96.4% | 61.1% | `vstring:1497107`, `vstring:1495192`, `vstring:1495204` |
+| スキル | **Skill** | **Skill** | 2061 | 88.7% | 92.0% | `vstring:1504835`, `static_ui:699143B1`, `vstring:1495619` |
+| 星極スキル | **Astral Skill** | **Astral Skill / Star Skill** | 188 | 61.7% | 51.6% | `vstring:1519380`, `vstring:1502075`, `vstring:1509390` |
+| 星響スキル | **Star Resonance Skill** | **Star Resonance Skill** | 216 | 66.7% | 65.3% | `vstring:1510305`, `static_ui:BE9A7AEA`, `vstring:1496655` |
+| 星閃スキル | **Star Flash Skill** | **Star Flash Skill** | 105 | 55.2% | 36.2% | `vstring:1526781`, `static_ui:1988451D`, `vstring:1510361` |
+| 刻印 | **Sigil** | **Sigil / Tanda** | 476 | 96.4% | 68.5% | `vstring:1497107`, `vstring:1495192`, `vstring:1495204` |
 | 通常攻撃 | **Normal Attack** | **Serangan Normal / Normal Attack** | 215 | 91.6% | 91.2% | `vstring:1496978`, `static_ui:0FDF0266`, `vstring:1495190` |
-| チャージ攻撃 | **Charged Attack** | **Charged Attack / Serangan Charge** | 294 | 99.7% | 64.3% | `vstring:1496980`, `vstring:1495190`, `vstring:1495202` |
+| チャージ攻撃 | **Charged Attack** | **Charged Attack / Serangan Charge** | 294 | 59.5% | 43.9% | `vstring:1496980`, `vstring:1496687`, `vstring:1496688` |
 | ファイアボール | **Fireball** | **Bola Api / Fireball** | 54 | 100.0% | 100.0% | `vstring:1523144`, `vstring:1497642`, `vstring:1497650` |
 | 火球 | **Fireball** | **Bola Api** | 12 | 100.0% | 100.0% | `vstring:1523145`, `vstring:1523147`, `vstring:1523148` |
-| ブレイク | **Break** | **Break** | 288 | 97.2% | 100.0% | `vstring:1496984`, `vstring:1495186`, `vstring:1495198` |
+| ブレイク | **Break** | **Break** | 288 | 96.5% | 99.3% | `vstring:1496984`, `vstring:1495186`, `vstring:1495206` |
 | アーマーブレイク | **Armor Break** | **Armor Break** | 22 | 100.0% | 100.0% | `vstring:1497762`, `vstring:1526494`, `vstring:1526495` |
 | ジャストガード | **Perfect Guard** | **Perfect Guard** | 40 | 100.0% | 100.0% | `vstring:1526784`, `vstring:1496401`, `vstring:1496403` |
 | ジャストパリィ | **Perfect Parry** | **Perfect Parry** | 33 | 97.0% | 100.0% | `vstring:1526827`, `vstring:1496401`, `vstring:1496403` |
@@ -107,7 +107,7 @@ Indexed directly against **`79,485` trilingual strings** (`76,350` `VStringPool`
 
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| 農園 | **Farm** | **Ladang** | 719 | 99.7% | 97.1% | `vstring:1504613`, `static_ui:mainMenu_home`, `vstring:1495291` |
+| 農園 | **Farm** | **Ladang** | 719 | 98.5% | 95.8% | `vstring:1504613`, `static_ui:mainMenu_home`, `vstring:1495291` |
 | 開墾 | **Clear Land / Land Clearing** | **Pembukaan Lahan** | 58 | 69.0% | 27.6% | `vstring:1559019`, `static_ui:7EF5043D`, `vstring:1495785` |
 | クラフト | **Crafting / Craft** | **Craft** | 20 | 90.0% | 50.0% | `vstring:1495260`, `vstring:1495941`, `vstring:1495942` |
 | 伐採 | **Logging / Chop** | **Penebangan / Tebang** | 43 | 93.0% | 88.4% | `vstring:1504616`, `vstring:1495865`, `vstring:1495866` |
@@ -259,7 +259,7 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | ストッキングの透明度 | 3 | `Stocking Transparency` (3x) | `Transparansi Stoking` (3x) | `vstring:1558145`, `static_ui:26F0741B`, `static_ui:BAB7B56A` |
 | すべて | 3 | `All` (3x) | `Semua` (3x) | `vstring:1504586`, `static_ui:0F54D2FF`, `static_ui:A8B0C204` |
 | パック内容 | 3 | `Pack Contents` (3x) | `Isi Paket` (3x) | `vstring:1560250`, `static_ui:54B464DE`, `static_ui:AECEE7DE` |
-| ピックアップに指定するアニマを1つ選ぶ | 3 | `Choose 1 Anima to designate as pickup` (1x), `Select one Anima to specify for rate-up` (1x), `Select 1 Anima to specify for rate-up` (1x) | `Pilih 1 Anima untuk ditentukan sebagai Pilihan Utama.` (1x), `Pilih 1 Anima untuk ditentukan sebagai pilihan utama` (1x), `Pilih 1 Anima untuk ditentukan sebagai Pick-up` (1x) | `vstring:1663644`, `static_ui:5F8A70DB`, `static_ui:4BE02EA1` |
+| ピックアップに指定するアニマを1つ選ぶ | 3 | `Choose 1 Anima to designate as pickup` (1x), `Select one Soul Essence to specify for rate-up` (1x), `Select 1 Soul Essence to specify for rate-up` (1x) | `Pilih 1 Anima untuk ditentukan sebagai Pilihan Utama.` (1x), `Pilih 1 Soul Essence untuk ditentukan sebagai pilihan utama` (1x), `Pilih 1 Soul Essence untuk ditentukan sebagai Pick-up` (1x) | `vstring:1663644`, `static_ui:5F8A70DB`, `static_ui:4BE02EA1` |
 | ファイトリーグ | 3 | `Fight League` (3x) | `Kibo Fight` (1x), `Fight League` (2x) | `vstring:1509874`, `static_ui:1ADF4E99`, `static_ui:1F4A41E7` |
 | フィルター | 3 | `Filter` (3x) | `Filter` (3x) | `vstring:1521746`, `static_ui:807D41C3`, `static_ui:C2FE6253` |
 | プリセット | 3 | `Preset` (3x) | `Preset` (1x), `Prasetel` (2x) | `vstring:1558178`, `static_ui:05B8CE8B+1`, `static_ui:9CDFCE42` |
@@ -274,14 +274,14 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | 星臨者 → **Starborn** | `vstring:1495768` | 『星臨者の広く知られた千の偉大な事実』を読む | Read "A Thousand Widely Known Great Facts About the Starborn" | Membaca 'Seribu Fakta Hebat Starborn yang Dikenal Luas' |
 | キボ → **Kibo** | `vstring:1504605` | キボ | Kibo | Kibo |
 | キボファイト → **Kibo Fight** | `vstring:1510001` | キボファイト | Kibo Fight | Kibo Fight |
-| アニマ → **Anima** | `vstring:1504448` | アニマ | Anima | Anima |
+| アニマ → **Anima** | `vstring:1504448` | アニマ | Soul Essence | Soul Essence |
 | スターリンク → **Starlink** | `vstring:1504630` | スターリンク | Starlink | Starlink |
 | 星識 → **Star Sense** | `static_ui:268CCE80` | 星識 | Star Sense | Wawasan Bintang |
 | 星脈 → **Starvein** | `vstring:1562475` | 星脈 | Starvein | Nadi Bintang |
 | 源脈 → **Source Vein** | `vstring:1561120` | 源脈 | Source Vein | Vena Sumber |
 | 弦位 → **Constellation** | `vstring:1521920` | 寒悠悠の弦位「宝物発見！」を解放で獲得 | Obtained by unlocking Han Youyou's Constellation Level "Treasure Found!" | Didapat dengan membuka Chord Level Han Youyou "Menemukan Harta Karun!" |
 | 因子 → **Gene** | `vstring:1560670` | 因子 | Gene | Faktor |
-| 星祝 → **Star Blessing** | `vstring:1503143` | 星祝 | Star Blessing | Star Blessing |
+| 星祝 → **Star Blessing** | `vstring:1503143` | 星祝 | Starbless | Starbless |
 | 原初の潮 → **Primordial Tide** | `vstring:1502156` | 原初の潮 | Primordial Tide | Primordial Tide |
 | 聖樹の楔 → **Sacred Tree Wedge** | `vstring:1503924` | 聖樹の楔 | Sacred Tree Wedge | Pasak Pohon Suci |
 | 共鳴 → **Resonance** | `vstring:1495193` | 共鳴 | Resonance | Resonansi |
@@ -292,8 +292,8 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | 星虹 → **Astral Rainbow** | `vstring:1504712` | 星虹 | Astral Rainbow | Pelangi Bintang |
 | 恩恵石 → **Boonstone** | `vstring:1562813` | 恩恵石 | Boonstone | Boonstone |
 | 流光の欠片 → **Starlight Shard** | `vstring:1504825` | 流光の欠片 | Starlight Shard | Serpihan Cahaya Alir |
-| 無垢な痕跡 → **Pure Trace** | `vstring:1502824` | 無垢な痕跡 | Pure Trace | Jejak Murni |
-| 析光の痕跡 → **Refracted Trace** | `vstring:1502832` | 析光の痕跡 | Refracted Trace | Jejak Pembiasan Cahaya |
+| 無垢な痕跡 → **Pure Trace** | `vstring:1502824` | 無垢な痕跡 | Pure Memory Trace | Jejak Kenangan Murni |
+| 析光の痕跡 → **Refracted Trace** | `vstring:1502832` | 析光の痕跡 | Refracted Memory Trace | Jejak Kenangan Terbias |
 | 煌めく痕跡 → **Gleaming Trace** | `vstring:1502829` | 煌めく痕跡 | Gleaming Trace | Jejak Berkilau |
 | ユニ → **Uni** | `vstring:1504671` | ユニ | Uni | Uni |
 | レシピ → **Recipe** | `vstring:1512965` | レシピ | Recipe | Resep |
@@ -302,10 +302,10 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | スキル → **Skill** | `vstring:1504835` | スキル | Skill | Skill |
 | 星極スキル → **Astral Skill** | `vstring:1519380` | 星極スキル | Astral Skill | Star Skill |
 | 星響スキル → **Star Resonance Skill** | `vstring:1510305` | 星響スキル | Star Resonance Skill | Star Resonance Skill |
-| 星閃スキル → **Star Flash Skill** | `vstring:1526781` | 星閃スキル | Star Flash Skill | Star Flash Skill |
-| 刻印 → **Sigil** | `vstring:1497107` | 刻印 | Sigil | Stempel |
+| 星閃スキル → **Star Flash Skill** | `vstring:1526781` | 星閃スキル | Starlink Art | Starlink Art |
+| 刻印 → **Sigil** | `vstring:1497107` | 刻印 | Sigil | Sigil |
 | 通常攻撃 → **Normal Attack** | `vstring:1496978` | 通常攻撃 | Normal Attack | Serangan Normal |
-| チャージ攻撃 → **Charged Attack** | `vstring:1496980` | チャージ攻撃 | Charged Attack | Serangan Charge |
+| チャージ攻撃 → **Charged Attack** | `vstring:1496980` | チャージ攻撃 | Heavy Attack | Serangan Berat |
 | ファイアボール → **Fireball** | `vstring:1523144` | ファイアボール | Fireball | Bola Api |
 | 火球 → **Fireball** | `vstring:1523145` | 火球爆撃 | Fireball Bombardment | Bombardir Bola Api |
 | ブレイク → **Break** | `vstring:1496984` | ブレイク | Break | Break |
@@ -315,8 +315,8 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | ジャスト回避 → **Perfect Dodge** | `vstring:1510370` | ジャスト回避 | Perfect Dodge | Perfect Dodge |
 | 攻撃力 → **ATK / Attack** | `vstring:1495586` | 攻撃力 | ATK | ATK |
 | 防御力 → **DEF / Defense** | `vstring:1495611` | 防御力 | DEF | DEF |
-| 会心率 → **Crit Rate** | `vstring:1495594` | 会心率 | Crit Rate | Crit Rate |
-| 会心ダメージ → **Crit DMG** | `vstring:1495595` | 会心ダメージ | Crit DMG | Crit DMG |
+| 会心率 → **Crit Rate** | `vstring:1495594` | 会心率 | CRIT Rate | CRIT Rate |
+| 会心ダメージ → **Crit DMG** | `vstring:1495595` | 会心ダメージ | CRIT DMG | CRIT DMG |
 | 属性ダメージ → **Elemental DMG** | `vstring:1495182` | チーム全体の風属性ダメージが<color=#EF903D>20%</color>増加する。 | Increases Wind DMG for the entire party by <color=#EF903D>20%</color>. | Meningkatkan DMG Elemen Angin seluruh tim sebesar <color=#EF903D>20%<... |
 | 火属性 → **Fire** | `vstring:1505084` | 火属性 | Fire | Atribut Api |
 | 水属性 → **Water** | `vstring:1505091` | 水属性 | Water | Atribut Air |
@@ -334,7 +334,7 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | 腐食 → **Corrosion** | `vstring:1497280` | 腐食 | Corrosion | Korosi |
 | 裂傷 → **Laceration** | `vstring:1497385` | 裂傷 | Laceration | Luka Robek |
 | 湿潤 → **Wet** | `vstring:1525823` | 敵にダメージを与えた時、自身が「湿潤」状態なら、「湿潤」を消費し、自身の位置に水竜巻を1つ生成して、敵に<color=#02a0e9>水属... | When dealing damage to an enemy while under the Wet state, consumes W... | Saat memberikan DMG kepada musuh, jika diri sendiri berada dalam stat... |
-| 麻痺 → **Paralyzed / Paralysis** | `vstring:1497473` | 麻痺 | Paralyzed | Lumpuh |
+| 麻痺 → **Paralyzed / Paralysis** | `vstring:1497473` | 麻痺 | Paralysis | Lumpuh |
 | 束縛 → **Bind / Bound** | `vstring:1497602` | 防護束縛 | Protective Bind | Ikatan Pelindung |
 | 農園 → **Farm** | `vstring:1504613` | 農園 | Farm | Ladang |
 | 開墾 → **Clear Land / Land Clearing** | `vstring:1559019` | 開墾 | Clear Land | Buka Lahan |

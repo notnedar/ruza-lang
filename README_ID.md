@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.4`)
+# Ruza-Lang (`v0.10.5`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,11 +16,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.4`
+## Yang Baru di `v0.10.5`
 
-- **Perbaikan Label Filter & UI *CN-Interned* yang Terlewat (`+21` `EN` & `ID`):** Menerjemahkan label Jepang yang tersisa di popup filter Equipment/Kibo (**Rarity:** `Purple`/`Ungu`, `Gold`/`Emas`; **Elemental:** `Fire`/`Api`, `Earth`/`Tanah`, `Wood`/`Kayu`, `Water`/`Air`, `Lightning`/`Petir`, `Light`/`Cahaya`) plus 13 label UI *CN-interned* lainnya (`Pemrosesan`, `Fisik`, `Sihir`, `Kecil`, `Besar`, `Senjata`, `Ekspresi`, `Khusus`, `Resistensi`, `Kebal`, `Racun`, `Tambah`, `15 dtk`) dengan fallback Slack Relocation otomatis di Rust (PC) & Kotlin (Android).
-- **Dock Desktop Lebih Rapi & Floating PC Options Pill:** Frosted-glass **`PC`** floating pill bar di atas dock `84px` (`Gambar UI · ID` & `Compact font`, otomatis tersembunyi di Android) dengan tombol `Translate News` dan `Pasang Patch` sejajar rapi.
-- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.956` string PC** / **`79.485` string Android** (`147` istilah glosarium kanonis), **`158`** tekstur UI bilingual opsional di PC, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Penyelarasan Database Komunitas di Seluruh 12 Kategori Gameplay (`1.689` ID Unik · `EN` & `ID`):** Menyelaraskan nama, deskripsi, dan istilah mekanik pada **Accessories & Equipment Sets** (nama set, efek 2/4-Set, Resonance), **Soul Essences**, **Kibo** (codex, evolusi, factor/gene, famili), **Skill Kibo & Karakter**, **Eggs & Saddles**, **Combat Keywords & Buff**, **Food & Dishes**, **Fishing & Bacaan**, **Items**, **Homestead** (bangunan, talent, tanaman, order), **Achievements**, dan **Static UI** agar seragam dengan referensi database komunitas.
+- **Polish Filter & UI (`PC` & `Android`):** Mencakup seluruh `21` label filter & UI *CN-interned* (`Purple`/`Gold`, seluruh 8 elemen, `Pemrosesan`, `Fisik`, `Sihir`, dll.), dock desktop ramping `84px` dengan floating glass **`PC`** options pill bar, serta paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `6` revisi.
+- **Dukungan Penuh Klien `r3330236` (`PC` & `Android`):** **`79.956` string PC** / **`79.485` string Android**, **`158`** tekstur UI bilingual opsional di PC, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.4</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.5</code>)</b></summary>
+
+- **`v0.10.5`:** Menerapkan ronde review database komunitas 12 kategori (`1.689` ID unik: `1.595` `vstring_en`, `1.424` `vstring_id`, `34` `static_ui_en`, `36` `static_ui_id`) mencakup Kibo Codex/Factors (`207` EN / `161` ID), Skill Kibo & Karakter (`310` EN / `296` ID), Eggs & Saddles (`61` EN / `10` ID), Soul Essences (`142` EN / `134` ID), Accessories & Set/Efek (`85` EN / `98` ID), Combat Keywords & Buff (`199` EN / `159` ID), Food & Dishes (`305` EN / `305` ID), Fishing & Bacaan (`8` EN / `6` ID), Items (`172` EN / `174` ID), Homestead (`31` EN / `25` ID), Achievements (`75` EN / `56` ID), dan Static UI (`34` EN / `36` ID). Repack ulang `vstring_{en,id}.bin.gz` (`RZV2`, `76.350` entri) & `static_ui_{en,id}.bin.gz` (`3.135` entri) dengan delta tepat `0 B` dan paritas SHA-256 bit-identik Rust ↔ Kotlin terverifikasi di seluruh `6` revisi.
 
 - **`v0.10.4`:** Menyelamatkan `21` string UI Jepang yang ter-intern di blok CN `VStringPool` (`id < 1.495.181`): label filter Equipment/Kibo (`#637676` `紫`, `#637680` `金`, `#650942` `火`, `#636364` `地`, `#636362` `木`, `#650946` `水`, `#636357` `雷`, `#650947` `光`) + `13` istilah UI terkait (`#1000602` `加工`, `#668666` `物理`, `#668668` `魔法`, `#704537` `小`, `#704539` `大`, `#857649` `武器`, `#854085` `表情`, `#886288` `特殊`, `#924270` `耐性`, `#637721` `免疫`, `#616992` `中毒`, `#1061566` `追加`, `#646334` `15秒`), menaikkan total menjadi `76.350` `VStringPool` / `79.956` PC / `79.485` Android. Menambahkan fallback Small-Span Slack Relocation deterministik (`<= 64` ID cocok) di Rust (`patch_engine.rs`) & Kotlin (`PatchEngine.kt`) dengan paritas SHA-256 bit-identik terverifikasi di semua `6` revisi.
 

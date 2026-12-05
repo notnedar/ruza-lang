@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.4`)
+# Ruza-Lang (`v0.10.5`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,11 +16,11 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.4`
+## What's New in `v0.10.5`
 
-- **Fixed Untranslated Filter & Interned UI Labels (`+21` `EN` & `ID`):** Translated the remaining Japanese labels in Equipment/Kibo filter popups (**Rarity:** `Purple`/`Ungu`, `Gold`/`Emas`; **Elemental:** `Fire`/`Api`, `Earth`/`Tanah`, `Wood`/`Kayu`, `Water`/`Air`, `Lightning`/`Petir`, `Light`/`Cahaya`) plus 13 companion CN-interned UI labels (`Processing`, `Physical`, `Magic`, `Small`, `Large`, `Weapon`, `Expression`, `Special`, `Resistance`, `Immune`, `Poison`, `Add`, `15s`) with automatic small-span Slack Relocation across both Rust (PC) & Kotlin (Android).
-- **Slim Desktop Launcher Dock & Floating PC Options Bar:** Frosted-glass **`PC`** floating pill bar above the `84px` bottom dock (`UI images · EN/ID` & `Compact font`, auto-hidden on Android) with evenly aligned `Translate News` and `Install Patch` buttons.
-- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,956` PC** / **`79,485` Android** strings (`147` canonical glossary terms), **`158`** optional bilingual PC UI textures, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Community Database Alignment Across All 12 Gameplay Categories (`1,689` Unique IDs · `EN` & `ID`):** Aligned names, descriptions, and mechanics across **Accessories & Equipment Sets** (names, 2-pc/4-pc set effects, Resonance), **Soul Essences**, **Kibo** (codex, evolutions, factors/genes, families), **Kibo & Character Skills**, **Eggs & Saddles**, **Combat Keywords & Buffs**, **Food & Dishes**, **Fishing & Books**, **Items**, **Homestead** (buildings, talents, crops, orders), **Achievements**, and **Static UI** with community database conventions.
+- **Filter & UI Polish (`PC` & `Android`):** Includes all `21` rescued CN-interned filter & UI labels (`Purple`/`Gold`, all 8 elements, `Processing`, `Physical`, `Magic`, etc.), slim `84px` desktop launcher dock with floating glass **`PC`** options pill bar, and bit-identical Rust ↔ Kotlin SHA-256 parity across all `6` historical revisions.
+- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,956` PC** / **`79,485` Android** strings, **`158`** optional bilingual PC UI textures, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.4</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.5</code>)</b></summary>
+
+- **`v0.10.5`:** Applied a 12-category community database review pass (`1,689` unique IDs: `1,595` `vstring_en`, `1,424` `vstring_id`, `34` `static_ui_en`, `36` `static_ui_id`) aligning Kibo Codex/Factors (`207` EN / `161` ID), Kibo & Character Skills (`310` EN / `296` ID), Eggs & Saddles (`61` EN / `10` ID), Soul Essences (`142` EN / `134` ID), Accessories & Equipment Sets/Effects (`85` EN / `98` ID), Combat Keywords & Buffs (`199` EN / `159` ID), Food & Dishes (`305` EN / `305` ID), Fishing & Books (`8` EN / `6` ID), Items (`172` EN / `174` ID), Homestead (`31` EN / `25` ID), Achievements (`75` EN / `56` ID), and Static UI (`34` EN / `36` ID). Repacked `vstring_{en,id}.bin.gz` (`RZV2`, `76,350` entries) and `static_ui_{en,id}.bin.gz` (`3,135` entries) with exact `0 B` delta and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `6` historical revisions.
 
 - **`v0.10.4`:** Rescued `21` CN-interned Japanese UI strings from `VStringPool` (`id < 1,495,181`): Equipment/Kibo filter labels (`#637676` `紫`, `#637680` `金`, `#650942` `火`, `#636364` `地`, `#636362` `木`, `#650946` `水`, `#636357` `雷`, `#650947` `光`) + `13` companion UI terms (`#1000602` `加工`, `#668666` `物理`, `#668668` `魔法`, `#704537` `小`, `#704539` `大`, `#857649` `武器`, `#854085` `表情`, `#886288` `特殊`, `#924270` `耐性`, `#637721` `免疫`, `#616992` `中毒`, `#1061566` `追加`, `#646334` `15秒`), raising totals to `76,350` `VStringPool` / `79,956` PC / `79,485` Android. Added deterministic small-span Slack Relocation fallback (`<= 64` matched IDs) in both Rust (`patch_engine.rs`) & Kotlin (`PatchEngine.kt`) with bit-identical SHA-256 parity verified across all `6` historical revisions.
 

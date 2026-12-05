@@ -10,8 +10,8 @@
     "indexed_terms": 147,
     "repeated_standalone_labels": 112,
     "total_term_mentions": 34400,
-    "weighted_en_consistency_pct": 98,
-    "weighted_id_consistency_pct": 93.5
+    "weighted_en_consistency_pct": 95.7,
+    "weighted_id_consistency_pct": 92.2
   },
   "terms": [
     {
@@ -132,8 +132,8 @@
           "store": "vstring",
           "key": "1496438",
           "jp": "真の星臨者は星極スキルを振り返らない",
-          "en": "True Starborn Never Look Back at Astral Skills",
-          "id": "Starborn Sejati Tidak Pernah Menoleh pada Astral Skill"
+          "en": "True Starborn Never Look Back at Stardecree Art",
+          "id": "Starborn Sejati Tidak Pernah Menoleh pada Stardecree Art"
         }
       ]
     },
@@ -173,8 +173,8 @@
           "store": "vstring",
           "key": "1495194",
           "jp": "キボ特殊スキルを発動した後、チーム全体の星極チャージが<color=#EF903D>5</color>増加する。",
-          "en": "After using a Kibo Special Skill, increases Astral Charge for the entire party by <color=#EF903D>5</color>.",
-          "id": "Setelah melancarkan Kibo Special Skill, memulihkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>5</color>."
+          "en": "After using a Kibo Art, increases Stardecree Charge for the entire party by <color=#EF903D>5</color>.",
+          "id": "Setelah melancarkan Kibo Art, memulihkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>5</color>."
         }
       ]
     },
@@ -232,31 +232,31 @@
       ],
       "mentions_total": 217,
       "exact_matches": 2,
-      "en_consistent_hits": 215,
-      "en_consistency_pct": 99.1,
-      "id_consistent_hits": 214,
-      "id_consistency_pct": 98.6,
+      "en_consistent_hits": 158,
+      "en_consistency_pct": 72.8,
+      "id_consistent_hits": 155,
+      "id_consistency_pct": 71.4,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1504448",
           "jp": "アニマ",
-          "en": "Anima",
-          "id": "Anima"
+          "en": "Soul Essence",
+          "id": "Soul Essence"
         },
         {
           "store": "static_ui",
           "key": "49DE5EC4",
           "jp": "アニマ",
-          "en": "Anima",
-          "id": "Anima"
+          "en": "Soul Essence",
+          "id": "Soul Essence"
         },
         {
           "store": "vstring",
-          "key": "1496610",
-          "jp": "アニマを1回レベルアップする",
-          "en": "Level up an Anima 1 time",
-          "id": "Tingkatkan level Anima 1 kali"
+          "key": "1505484",
+          "jp": "このアニマは装備済みです。",
+          "en": "This Anima is already equipped.",
+          "id": "Anima ini sudah dilengkapi."
         }
       ]
     },
@@ -360,10 +360,10 @@
       ],
       "mentions_total": 249,
       "exact_matches": 2,
-      "en_consistent_hits": 216,
-      "en_consistency_pct": 86.7,
-      "id_consistent_hits": 77,
-      "id_consistency_pct": 30.9,
+      "en_consistent_hits": 212,
+      "en_consistency_pct": 85.1,
+      "id_consistent_hits": 73,
+      "id_consistency_pct": 29.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -488,8 +488,8 @@
       ],
       "mentions_total": 314,
       "exact_matches": 2,
-      "en_consistent_hits": 280,
-      "en_consistency_pct": 89.2,
+      "en_consistent_hits": 198,
+      "en_consistency_pct": 63.1,
       "id_consistent_hits": 311,
       "id_consistency_pct": 99,
       "sample_ids": [
@@ -529,31 +529,31 @@
       ],
       "mentions_total": 190,
       "exact_matches": 1,
-      "en_consistent_hits": 190,
-      "en_consistency_pct": 100,
-      "id_consistent_hits": 190,
-      "id_consistency_pct": 100,
+      "en_consistent_hits": 82,
+      "en_consistency_pct": 43.2,
+      "id_consistent_hits": 81,
+      "id_consistency_pct": 42.6,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1503143",
           "jp": "星祝",
-          "en": "Star Blessing",
-          "id": "Star Blessing"
+          "en": "Starbless",
+          "id": "Starbless"
         },
         {
           "store": "vstring",
-          "key": "1496080",
-          "jp": "1名のキャラクターの星祝を昇臨度XIIにする",
-          "en": "Raise 1 character's Star Blessing to Ascension Rank XII",
-          "id": "Tingkatkan Star Blessing 1 Karakter ke Ascend XII"
+          "key": "1502149",
+          "jp": "以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、普通の星脈結晶×1",
+          "en": "Grants 1 random item from the following: Uni ×1000, Basic Star Blessing Box ×1, or Ordinary Starvein Crystal ×1.",
+          "id": "Dapatkan 1 item secara acak dari item berikut: Uni x1000, Kotak Star Blessing - Pemula x1, Kristal Pembuluh Bintang Biasa x1"
         },
         {
           "store": "vstring",
-          "key": "1496082",
-          "jp": "5名のキャラクターの星祝を昇臨度XIIにする",
-          "en": "Raise 5 characters' Star Blessing to Ascension Rank XII",
-          "id": "Tingkatkan Star Blessing 5 Karakter ke Ascend XII"
+          "key": "1503126",
+          "jp": "珍しい星祝が収められた精巧なギフトボックス。指定のボス星祝アイテムを選択して獲得できる。",
+          "en": "An exquisite gift box containing rare Star Blessings. Open to choose and obtain a specified Boss Starbless item.",
+          "id": "Kotak hadiah indah berisi Starbless langka. Dapat dipilih dan diperoleh item Starbless Boss yang ditentukan."
         }
       ]
     },
@@ -993,17 +993,17 @@
       ],
       "mentions_total": 9,
       "exact_matches": 1,
-      "en_consistent_hits": 8,
-      "en_consistency_pct": 88.9,
-      "id_consistent_hits": 9,
-      "id_consistency_pct": 100,
+      "en_consistent_hits": 7,
+      "en_consistency_pct": 77.8,
+      "id_consistent_hits": 8,
+      "id_consistency_pct": 88.9,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1502824",
           "jp": "無垢な痕跡",
-          "en": "Pure Trace",
-          "id": "Jejak Murni"
+          "en": "Pure Memory Trace",
+          "id": "Jejak Kenangan Murni"
         },
         {
           "store": "vstring",
@@ -1035,17 +1035,17 @@
       ],
       "mentions_total": 4,
       "exact_matches": 1,
-      "en_consistent_hits": 4,
-      "en_consistency_pct": 100,
-      "id_consistent_hits": 1,
-      "id_consistency_pct": 25,
+      "en_consistent_hits": 3,
+      "en_consistency_pct": 75,
+      "id_consistent_hits": 0,
+      "id_consistency_pct": 0,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1502832",
           "jp": "析光の痕跡",
-          "en": "Refracted Trace",
-          "id": "Jejak Pembiasan Cahaya"
+          "en": "Refracted Memory Trace",
+          "id": "Jejak Kenangan Terbias"
         },
         {
           "store": "vstring",
@@ -1286,10 +1286,10 @@
       ],
       "mentions_total": 2061,
       "exact_matches": 2,
-      "en_consistent_hits": 2060,
-      "en_consistency_pct": 100,
-      "id_consistent_hits": 2051,
-      "id_consistency_pct": 99.5,
+      "en_consistent_hits": 1828,
+      "en_consistency_pct": 88.7,
+      "id_consistent_hits": 1897,
+      "id_consistency_pct": 92,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1307,10 +1307,10 @@
         },
         {
           "store": "vstring",
-          "key": "1495194",
-          "jp": "キボ特殊スキルを発動した後、チーム全体の星極チャージが<color=#EF903D>5</color>増加する。",
-          "en": "After using a Kibo Special Skill, increases Astral Charge for the entire party by <color=#EF903D>5</color>.",
-          "id": "Setelah melancarkan Kibo Special Skill, memulihkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>5</color>."
+          "key": "1495619",
+          "jp": "スキルクールタイム短縮%",
+          "en": "Skill Cooldown Reduction%",
+          "id": "Pengurangan Cooldown Skill%"
         }
       ]
     },
@@ -1328,10 +1328,10 @@
       ],
       "mentions_total": 188,
       "exact_matches": 1,
-      "en_consistent_hits": 187,
-      "en_consistency_pct": 99.5,
-      "id_consistent_hits": 115,
-      "id_consistency_pct": 61.2,
+      "en_consistent_hits": 116,
+      "en_consistency_pct": 61.7,
+      "id_consistent_hits": 97,
+      "id_consistency_pct": 51.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1342,17 +1342,17 @@
         },
         {
           "store": "vstring",
-          "key": "1495210",
-          "jp": "チーム全体のEX強度が<color=#EF903D>10%</color>上昇する。\n星極スキルを発動した後、チャージ攻撃ダメージが<color=#EF903D>20%</color>増加する（効果時間：<color=#EF903D>15</color>秒）。",
-          "en": "Increases EX Intensity for the entire party by <color=#EF903D>10%</color>.\nAfter using an Astral Skill, increases Charged Attack DMG by <color=#EF903D>20%</color> (Duration: <color=#EF903D>15</color>s).",
-          "id": "Meningkatkan EX Intensity seluruh tim sebesar <color=#EF903D>10%</color>.\nSetelah melancarkan Astral Skill, DMG Charged Attack meningkat sebesar <color=#EF903D>20%</color> (durasi efek: <color=#EF903D>15</color> detik)."
+          "key": "1502075",
+          "jp": "所持している<color=#d2915d>風の刻印</color>の数に応じて、チーム全体の星極スキルの星極チャージ回復効率がわずかに上昇する。\n消費した<color=#d2915d>風の刻印</color>の数に応じて、ターゲットに風EXダメージを1回与え、自身の星極チャージをわずかに回復する。",
+          "en": "Slightly increases Astral Charge recovery efficiency for the entire team's Astral Skills based on the number of <color=#d2915d>Wind Sigils</color> held.\nDeals 1 instance of Wind EX DMG to the target and slightly restores own Astral Charge based on the number of <color=#d2915d>Wind Sigils</color> consumed.",
+          "id": "Berdasarkan jumlah <color=#d2915d>Segel Angin</color> yang dimiliki, efisiensi pemulihan Star Resonance Skill seluruh tim akan sedikit meningkat.\nMengonsumsi <color=#d2915d>Segel Angin</color> akan memberikan DMG EX Angin 1 kali kepada target, serta memulihkan sedikit Star Resonance Skill milik diri sendiri."
         },
         {
           "store": "vstring",
-          "key": "1495229",
-          "jp": "キャラクターが星響スキルまたは星極スキルを発動した後、自身の通常攻撃ダメージが<color=#EF903D>20%</color>増加する（最大<color=#EF903D>2</color>スタック、効果時間：<color=#EF903D>30</color>秒）。",
-          "en": "After a character uses a Star Resonance Skill or Astral Skill, increases their Normal Attack DMG by <color=#EF903D>20%</color> (max <color=#EF903D>2</color> stacks, Duration: <color=#EF903D>30</color>s).",
-          "id": "Setelah karakter melancarkan Star Resonance Skill atau Astral Skill, DMG Normal Attack milik sendiri meningkat sebesar <color=#EF903D>20%</color> (maksimal <color=#EF903D>2</color> stack, durasi efek: <color=#EF903D>30</color> detik)."
+          "key": "1509390",
+          "jp": "星閃スキルが発動した後、そのたびにチーム全体の星極スキルのダメージが80%増加する（効果時間：15秒）。",
+          "en": "Each time an Astral Flash Skill is triggered, the team's Astral Skill damage increases by 80% (duration: 15s).",
+          "id": "Setiap kali Skill Kilau Bintang dilancarkan, DMG Astral Skill seluruh tim meningkat 80% (durasi: 15 detik)."
         }
       ]
     },
@@ -1369,10 +1369,10 @@
       ],
       "mentions_total": 216,
       "exact_matches": 2,
-      "en_consistent_hits": 215,
-      "en_consistency_pct": 99.5,
-      "id_consistent_hits": 171,
-      "id_consistency_pct": 79.2,
+      "en_consistent_hits": 144,
+      "en_consistency_pct": 66.7,
+      "id_consistent_hits": 141,
+      "id_consistency_pct": 65.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1385,15 +1385,15 @@
           "store": "static_ui",
           "key": "BE9A7AEA",
           "jp": "星響スキル",
-          "en": "Star Resonance Skill",
-          "id": "Star Resonance Skill"
+          "en": "Starcall Art",
+          "id": "Starcall Art"
         },
         {
           "store": "vstring",
-          "key": "1495208",
-          "jp": "増幅または支援のキャラクターが星響スキルを発動した後、チーム全体の被ダメージが<color=#EF903D>50%</color>減少する（効果時間：<color=#EF903D>20</color>秒）。",
-          "en": "After an Amplify or Support character uses a Star Resonance Skill, reduces DMG taken by the entire party by <color=#EF903D>50%</color> (Duration: <color=#EF903D>20</color>s).",
-          "id": "Setelah karakter tipe Amps atau Support melancarkan Astral Skill, DMG yang diterima seluruh tim berkurang sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>20</color> detik)."
+          "key": "1496655",
+          "jp": "ルルカ 星響スキル - うさぎ",
+          "en": "Luruka Star Resonance Skill - Rabbit",
+          "id": "Luruka - Star Resonance Skill - Kelinci"
         }
       ]
     },
@@ -1411,31 +1411,31 @@
       ],
       "mentions_total": 105,
       "exact_matches": 2,
-      "en_consistent_hits": 95,
-      "en_consistency_pct": 90.5,
-      "id_consistent_hits": 46,
-      "id_consistency_pct": 43.8,
+      "en_consistent_hits": 58,
+      "en_consistency_pct": 55.2,
+      "id_consistent_hits": 38,
+      "id_consistency_pct": 36.2,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1526781",
           "jp": "星閃スキル",
-          "en": "Star Flash Skill",
-          "id": "Star Flash Skill"
+          "en": "Starlink Art",
+          "id": "Starlink Art"
         },
         {
           "store": "static_ui",
           "key": "1988451D",
           "jp": "星閃スキル",
-          "en": "Star Flash Skill",
-          "id": "Astral Skill"
+          "en": "Starlink Art",
+          "id": "Starlink Art"
         },
         {
           "store": "vstring",
-          "key": "1495202",
-          "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
-          "en": "Performing a Charged Attack within 3s after using a Star Flash Skill increases Astral Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
-          "id": "Melakukan Charged Attack dalam waktu 3 detik setelah melancarkan Starlink Skill akan meningkatkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
+          "key": "1510361",
+          "jp": "星閃スキル・登場",
+          "en": "Star Flash Skill - Entry",
+          "id": "Skill Starflash - Masuk"
         }
       ]
     },
@@ -1457,29 +1457,29 @@
       "exact_matches": 1,
       "en_consistent_hits": 459,
       "en_consistency_pct": 96.4,
-      "id_consistent_hits": 291,
-      "id_consistency_pct": 61.1,
+      "id_consistent_hits": 326,
+      "id_consistency_pct": 68.5,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1497107",
           "jp": "刻印",
           "en": "Sigil",
-          "id": "Stempel"
+          "id": "Sigil"
         },
         {
           "store": "vstring",
           "key": "1495192",
           "jp": "刻印を獲得した後、チーム全体の与ダメージが<color=#EF903D>8%</color>増加する（最大<color=#EF903D>3</color>スタック、効果時間：<color=#EF903D>24</color>秒）。",
           "en": "After gaining a Sigil, increases DMG dealt by the entire party by <color=#EF903D>8%</color> (max <color=#EF903D>3</color> stacks, Duration: <color=#EF903D>24</color>s).",
-          "id": "Setelah mendapatkan Ukiran, meningkatkan DMG yang diberikan seluruh tim sebesar <color=#EF903D>8%</color> (maksimal <color=#EF903D>3</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
+          "id": "Setelah mendapatkan Sigil, meningkatkan DMG yang diberikan seluruh tim sebesar <color=#EF903D>8%</color> (maksimal <color=#EF903D>3</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
         },
         {
           "store": "vstring",
           "key": "1495204",
           "jp": "刻印を付与するたびに、EX強度が<color=#EF903D>50</color>上昇する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>24</color>秒）。",
-          "en": "Each time a Sigil is applied, increases EX Intensity by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>24</color>s).",
-          "id": "Setiap kali memberikan Ukiran, EX Intensity meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
+          "en": "Each time a Sigil is applied, increases Overlimit Power by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>24</color>s).",
+          "id": "Setiap kali memberikan Sigil, Kekuatan Overlimit meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
         }
       ]
     },
@@ -1520,8 +1520,8 @@
           "store": "vstring",
           "key": "1495190",
           "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
-          "en": "When the active character deals Crit DMG, their Normal Attack DMG and Charged Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
-          "id": "Saat karakter yang dikendalikan memberikan Crit DMG, DMG Normal Attack dan DMG Charged Attack milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+          "en": "When the active character deals CRIT DMG, their Normal Attack DMG and Heavy Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
+          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Normal Attack dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
         }
       ]
     },
@@ -1539,31 +1539,31 @@
       ],
       "mentions_total": 294,
       "exact_matches": 1,
-      "en_consistent_hits": 293,
-      "en_consistency_pct": 99.7,
-      "id_consistent_hits": 189,
-      "id_consistency_pct": 64.3,
+      "en_consistent_hits": 175,
+      "en_consistency_pct": 59.5,
+      "id_consistent_hits": 129,
+      "id_consistency_pct": 43.9,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1496980",
           "jp": "チャージ攻撃",
-          "en": "Charged Attack",
-          "id": "Serangan Charge"
+          "en": "Heavy Attack",
+          "id": "Serangan Berat"
         },
         {
           "store": "vstring",
-          "key": "1495190",
-          "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
-          "en": "When the active character deals Crit DMG, their Normal Attack DMG and Charged Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
-          "id": "Saat karakter yang dikendalikan memberikan Crit DMG, DMG Normal Attack dan DMG Charged Attack milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+          "key": "1496687",
+          "jp": "寒悠悠チャージ攻撃1 - 爆弾爆発",
+          "en": "Han Youyou Charged Attack 1 - Bomb Explosion",
+          "id": "Serangan Charge 1 Han Youyou - Ledakan Bom"
         },
         {
           "store": "vstring",
-          "key": "1495202",
-          "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
-          "en": "Performing a Charged Attack within 3s after using a Star Flash Skill increases Astral Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
-          "id": "Melakukan Charged Attack dalam waktu 3 detik setelah melancarkan Starlink Skill akan meningkatkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
+          "key": "1496688",
+          "jp": "寒悠悠チャージ攻撃2 - 爆弾爆発",
+          "en": "Han Youyou Charged Attack 2 - Bomb Explosion",
+          "id": "Serangan Charge 2 Han Youyou - Ledakan Bom"
         }
       ]
     },
@@ -1664,10 +1664,10 @@
       ],
       "mentions_total": 288,
       "exact_matches": 1,
-      "en_consistent_hits": 280,
-      "en_consistency_pct": 97.2,
-      "id_consistent_hits": 288,
-      "id_consistency_pct": 100,
+      "en_consistent_hits": 278,
+      "en_consistency_pct": 96.5,
+      "id_consistent_hits": 286,
+      "id_consistency_pct": 99.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1680,15 +1680,15 @@
           "store": "vstring",
           "key": "1495186",
           "jp": "チーム全体のブレイク効率が<color=#EF903D>30%</color>上昇する。",
-          "en": "Increases Break Efficiency for the entire party by <color=#EF903D>30%</color>.",
-          "id": "Meningkatkan efisiensi Break seluruh tim sebesar <color=#EF903D>30%</color>."
+          "en": "Increases Stance Break Efficiency for the entire party by <color=#EF903D>30%</color>.",
+          "id": "Meningkatkan Efisiensi Stance Break seluruh tim sebesar <color=#EF903D>30%</color>."
         },
         {
           "store": "vstring",
-          "key": "1495198",
-          "jp": "エネミーがブレイクしている間、そのエネミーの被ダメージ増幅倍率が<color=#EF903D>220%</color>になる。",
-          "en": "While an enemy is in Break, its DMG Taken amplification multiplier becomes <color=#EF903D>220%</color>.",
-          "id": "Selama musuh berada dalam status Break, pengali amplifikasi DMG yang diterima musuh tersebut menjadi <color=#EF903D>220%</color>."
+          "key": "1495206",
+          "jp": "キボ特殊スキルを発動した後、操作キャラクターのブレイク効率が<color=#EF903D>30%</color>上昇する（効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "After using a Kibo Art, increases the active character's Stance Break Efficiency by <color=#EF903D>30%</color> (Duration: <color=#EF903D>15</color>s).",
+          "id": "Setelah melancarkan Kibo Art, meningkatkan Efisiensi Stance Break karakter yang dikendalikan sebesar <color=#EF903D>30%</color> (durasi efek: <color=#EF903D>15</color> detik)."
         }
       ]
     },
@@ -1965,22 +1965,22 @@
           "store": "vstring",
           "key": "1495594",
           "jp": "会心率",
-          "en": "Crit Rate",
-          "id": "Crit Rate"
+          "en": "CRIT Rate",
+          "id": "CRIT Rate"
         },
         {
           "store": "vstring",
           "key": "1495188",
           "jp": "チーム全体の会心率が<color=#EF903D>15%</color>上昇し、会心ダメージが<color=#EF903D>30%</color>増加する。",
-          "en": "Increases Crit Rate by <color=#EF903D>15%</color> and Crit DMG by <color=#EF903D>30%</color> for the entire party.",
-          "id": "Meningkatkan Crit Rate seluruh tim sebesar <color=#EF903D>15%</color> dan Crit DMG sebesar <color=#EF903D>30%</color>."
+          "en": "Increases CRIT Rate by <color=#EF903D>15%</color> and CRIT DMG by <color=#EF903D>30%</color> for the entire party.",
+          "id": "Meningkatkan CRIT Rate seluruh tim sebesar <color=#EF903D>15%</color> dan CRIT DMG sebesar <color=#EF903D>30%</color>."
         },
         {
           "store": "vstring",
           "key": "1495222",
           "jp": "キャラクターが通常攻撃またはチャージ攻撃を発動した時、自身の会心率が<color=#fff06d>2%</color>上昇し、会心ダメージが<color=#fff06d>4%</color>増加する（最大<color=#fff06d>6</color>スタック、効果時間：<color=#fff06d>12</color>秒）。",
-          "en": "When a character uses a Normal Attack or Charged Attack, increases their Crit Rate by <color=#fff06d>2%</color> and Crit DMG by <color=#fff06d>4%</color> (max <color=#fff06d>6</color> stacks, Duration: <color=#fff06d>12</color>s).",
-          "id": "Saat karakter melancarkan Normal Attack atau Charged Attack, Crit Rate milik sendiri meningkat sebesar <color=#fff06d>2%</color> dan Crit DMG meningkat sebesar <color=#fff06d>4%</color> (maksimal <color=#fff06d>6</color> stack, durasi efek: <color=#fff06d>12</color> detik)."
+          "en": "When a character uses a Normal Attack or Heavy Attack, increases their CRIT Rate by <color=#fff06d>2%</color> and CRIT DMG by <color=#fff06d>4%</color> (max <color=#fff06d>6</color> stacks, Duration: <color=#fff06d>12</color>s).",
+          "id": "Saat karakter melancarkan Normal Attack atau Serangan Berat, CRIT Rate milik sendiri meningkat sebesar <color=#fff06d>2%</color> dan CRIT DMG meningkat sebesar <color=#fff06d>4%</color> (maksimal <color=#fff06d>6</color> stack, durasi efek: <color=#fff06d>12</color> detik)."
         }
       ]
     },
@@ -2006,22 +2006,22 @@
           "store": "vstring",
           "key": "1495595",
           "jp": "会心ダメージ",
-          "en": "Crit DMG",
-          "id": "Crit DMG"
+          "en": "CRIT DMG",
+          "id": "CRIT DMG"
         },
         {
           "store": "vstring",
           "key": "1495188",
           "jp": "チーム全体の会心率が<color=#EF903D>15%</color>上昇し、会心ダメージが<color=#EF903D>30%</color>増加する。",
-          "en": "Increases Crit Rate by <color=#EF903D>15%</color> and Crit DMG by <color=#EF903D>30%</color> for the entire party.",
-          "id": "Meningkatkan Crit Rate seluruh tim sebesar <color=#EF903D>15%</color> dan Crit DMG sebesar <color=#EF903D>30%</color>."
+          "en": "Increases CRIT Rate by <color=#EF903D>15%</color> and CRIT DMG by <color=#EF903D>30%</color> for the entire party.",
+          "id": "Meningkatkan CRIT Rate seluruh tim sebesar <color=#EF903D>15%</color> dan CRIT DMG sebesar <color=#EF903D>30%</color>."
         },
         {
           "store": "vstring",
           "key": "1495190",
           "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
-          "en": "When the active character deals Crit DMG, their Normal Attack DMG and Charged Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
-          "id": "Saat karakter yang dikendalikan memberikan Crit DMG, DMG Normal Attack dan DMG Charged Attack milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+          "en": "When the active character deals CRIT DMG, their Normal Attack DMG and Heavy Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
+          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Normal Attack dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
         }
       ]
     },
@@ -2224,8 +2224,8 @@
           "store": "vstring",
           "key": "1495214",
           "jp": "キャラクターが光属性ダメージまたは地属性ダメージを与えた時、自身の会心ダメージが<color=#EF903D>50%</color>増加する（効果時間：<color=#EF903D>10</color>秒）。",
-          "en": "When a character deals Light DMG or Earth DMG, increases their Crit DMG by <color=#EF903D>50%</color> (Duration: <color=#EF903D>10</color>s).",
-          "id": "Saat karakter memberikan DMG Elemen Cahaya atau DMG Elemen Tanah, Crit DMG milik sendiri meningkat sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>10</color> detik)."
+          "en": "When a character deals Light DMG or Earth DMG, increases their CRIT DMG by <color=#EF903D>50%</color> (Duration: <color=#EF903D>10</color>s).",
+          "id": "Saat karakter memberikan DMG Elemen Cahaya atau DMG Elemen Tanah, CRIT DMG milik sendiri meningkat sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>10</color> detik)."
         },
         {
           "store": "vstring",
@@ -2392,15 +2392,15 @@
           "store": "vstring",
           "key": "1495212",
           "jp": "キャラクターが風属性EXまたは光属性EXを発動した時、自身のEX強度が<color=#EF903D>50</color>上昇する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>18</color>秒）。",
-          "en": "When a character triggers Wind EX or Light EX, increases their EX Intensity by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>18</color>s).",
-          "id": "Saat karakter melancarkan EX Elemen Angin atau EX Elemen Cahaya, EX Intensity milik sendiri meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>18</color> detik)."
+          "en": "When a character triggers Wind EX or Light EX, increases their Overlimit Power by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>18</color>s).",
+          "id": "Saat karakter melancarkan EX Elemen Angin atau EX Elemen Cahaya, Kekuatan Overlimit milik sendiri meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>18</color> detik)."
         },
         {
           "store": "vstring",
           "key": "1495214",
           "jp": "キャラクターが光属性ダメージまたは地属性ダメージを与えた時、自身の会心ダメージが<color=#EF903D>50%</color>増加する（効果時間：<color=#EF903D>10</color>秒）。",
-          "en": "When a character deals Light DMG or Earth DMG, increases their Crit DMG by <color=#EF903D>50%</color> (Duration: <color=#EF903D>10</color>s).",
-          "id": "Saat karakter memberikan DMG Elemen Cahaya atau DMG Elemen Tanah, Crit DMG milik sendiri meningkat sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>10</color> detik)."
+          "en": "When a character deals Light DMG or Earth DMG, increases their CRIT DMG by <color=#EF903D>50%</color> (Duration: <color=#EF903D>10</color>s).",
+          "id": "Saat karakter memberikan DMG Elemen Cahaya atau DMG Elemen Tanah, CRIT DMG milik sendiri meningkat sebesar <color=#EF903D>50%</color> (durasi efek: <color=#EF903D>10</color> detik)."
         }
       ]
     },
@@ -2767,7 +2767,7 @@
           "store": "vstring",
           "key": "1497473",
           "jp": "麻痺",
-          "en": "Paralyzed",
+          "en": "Paralysis",
           "id": "Lumpuh"
         },
         {
@@ -2842,10 +2842,10 @@
       ],
       "mentions_total": 719,
       "exact_matches": 3,
-      "en_consistent_hits": 717,
-      "en_consistency_pct": 99.7,
-      "id_consistent_hits": 698,
-      "id_consistency_pct": 97.1,
+      "en_consistent_hits": 708,
+      "en_consistency_pct": 98.5,
+      "id_consistent_hits": 689,
+      "id_consistency_pct": 95.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3251,8 +3251,8 @@
           "store": "vstring",
           "key": "1496487",
           "jp": "シャルを使用して、チャージ攻撃を1000回発動する",
-          "en": "Use Shalle to trigger Charged Attacks 1,000 times",
-          "id": "Gunakan Charlulu untuk memicu serangan Charged sebanyak 1000 kali"
+          "en": "Use Shalle to trigger Heavy Attack 1,000 times",
+          "id": "Gunakan Charlulu untuk memicu Serangan Berat sebanyak 1000 kali"
         },
         {
           "store": "vstring",
@@ -3538,8 +3538,8 @@
           "store": "vstring",
           "key": "1496519",
           "jp": "ペイペイを使用して、「陰陽合一」効果中に溜めたチャージ攻撃を100回発動する",
-          "en": "Use PeiPei to trigger Charged Attacks 100 times while under the \"Yin-Yang Harmony\" effect",
-          "id": "Gunakan PeiPei untuk memicu serangan Charged yang dikumpulkan sebanyak 100 kali selama efek \"Penyatuan Yin Yang\""
+          "en": "Use PeiPei to trigger Heavy Attack 100 times while under the \"Yin-Yang Harmony\" effect",
+          "id": "Gunakan PeiPei untuk memicu Serangan Berat yang dikumpulkan sebanyak 100 kali selama efek \"Penyatuan Yin Yang\""
         },
         {
           "store": "vstring",
@@ -3661,8 +3661,8 @@
           "store": "vstring",
           "key": "1496515",
           "jp": "キャスベルを使用して、チャージ攻撃の第3型を300回発動する",
-          "en": "Use Cathbelle to trigger Form 3 of Charged Attack 300 times",
-          "id": "Gunakan Cathbelle untuk memicu Bentuk ke-3 serangan Charged sebanyak 300 kali"
+          "en": "Use Cathbelle to trigger Form 3 of Heavy Attack 300 times",
+          "id": "Gunakan Cathbelle untuk memicu Bentuk ke-3 Serangan Berat sebanyak 300 kali"
         },
         {
           "store": "vstring",
@@ -3750,8 +3750,8 @@
           "store": "vstring",
           "key": "1496491",
           "jp": "テララを使用して、派生チャージ攻撃でHPを200,000回復する",
-          "en": "Use Terara to restore 200,000 HP with Follow-up Charged Attacks",
-          "id": "Gunakan Terara untuk memulihkan 200.000 HP dengan serangan Charged turunan"
+          "en": "Use Terara to restore 200,000 HP with Follow-up Heavy Attack",
+          "id": "Gunakan Terara untuk memulihkan 200.000 HP dengan Serangan Berat turunan"
         }
       ]
     },
@@ -3866,8 +3866,8 @@
           "store": "vstring",
           "key": "1496497",
           "jp": "寒悠悠を使用して、「焔火」効果を持つ敵にチャージ攻撃を500回命中させる",
-          "en": "Use Han Youyou to hit enemies affected by \"Blazing Flame\" with Charged Attacks 500 times",
-          "id": "Gunakan Han Youyou untuk mengenainya dengan serangan Charged sebanyak 500 kali pada musuh yang memiliki efek \"Api Menyala\""
+          "en": "Use Han Youyou to hit enemies affected by \"Blazing Flame\" with Heavy Attack 500 times",
+          "id": "Gunakan Han Youyou untuk mengenainya dengan Serangan Berat sebanyak 500 kali pada musuh yang memiliki efek \"Api Menyala\""
         },
         {
           "store": "vstring",
@@ -4162,7 +4162,7 @@
           "store": "vstring",
           "key": "1495953",
           "jp": "星旅・都市国家フリス",
-          "en": "Star Journey: Fleece City",
+          "en": "Starjourney: Fleece City",
           "id": "Perjalanan Bintang - Negara Kota Fleece"
         }
       ]
@@ -4245,7 +4245,7 @@
           "store": "vstring",
           "key": "1495851",
           "jp": "探索名人・芽吹の谷",
-          "en": "Master Explorer: Sprout Valley",
+          "en": "Field Survey Ace: Sprout Valley",
           "id": "Master Eksplorasi - Lembah Tunas"
         }
       ]
@@ -6919,13 +6919,13 @@
       "occurrences": 3,
       "en_variants": {
         "Choose 1 Anima to designate as pickup": 1,
-        "Select one Anima to specify for rate-up": 1,
-        "Select 1 Anima to specify for rate-up": 1
+        "Select one Soul Essence to specify for rate-up": 1,
+        "Select 1 Soul Essence to specify for rate-up": 1
       },
       "id_variants": {
         "Pilih 1 Anima untuk ditentukan sebagai Pilihan Utama.": 1,
-        "Pilih 1 Anima untuk ditentukan sebagai pilihan utama": 1,
-        "Pilih 1 Anima untuk ditentukan sebagai Pick-up": 1
+        "Pilih 1 Soul Essence untuk ditentukan sebagai pilihan utama": 1,
+        "Pilih 1 Soul Essence untuk ditentukan sebagai Pick-up": 1
       },
       "keys": [
         "vstring:1663644",
