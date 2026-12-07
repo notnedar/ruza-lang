@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.5`)
+# Ruza-Lang (`v0.10.6`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,11 +16,11 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.5`
+## What's New in `v0.10.6`
 
-- **Community Database Alignment Across All 12 Gameplay Categories (`1,689` Unique IDs · `EN` & `ID`):** Aligned names, descriptions, and mechanics across **Accessories & Equipment Sets** (names, 2-pc/4-pc set effects, Resonance), **Soul Essences**, **Kibo** (codex, evolutions, factors/genes, families), **Kibo & Character Skills**, **Eggs & Saddles**, **Combat Keywords & Buffs**, **Food & Dishes**, **Fishing & Books**, **Items**, **Homestead** (buildings, talents, crops, orders), **Achievements**, and **Static UI** with community database conventions.
-- **Filter & UI Polish (`PC` & `Android`):** Includes all `21` rescued CN-interned filter & UI labels (`Purple`/`Gold`, all 8 elements, `Processing`, `Physical`, `Magic`, etc.), slim `84px` desktop launcher dock with floating glass **`PC`** options pill bar, and bit-identical Rust ↔ Kotlin SHA-256 parity across all `6` historical revisions.
-- **Full `r3330236` Client Localization (`PC` & `Android`):** **`79,956` PC** / **`79,485` Android** strings, **`158`** optional bilingual PC UI textures, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Client Update `r3386147` Full Localization (`+562` New `EN` & `ID` Strings):** Translated all `562` new `VStringPool` strings in `2ehfsggkj5zn2ax4j3za.r` (`1,668,079` entries) covering Chiyo's Counter (`返技`) Training Event, new story chapter recaps & quest dialogue, new Kibo eggs & hatching guides, and UI labels — raising verified coverage to **`76,912` `VStringPool`** / **`80,518` PC** / **`80,047` Android** strings (`0 B` delta across all `7` historical revisions).
+- **Updated UI Image Bundle Sync (`r3386147`):** Registered hotfix bundle `rj33ghqrzprt095o8qu58w.r` (which supersedes `hl6fvlixb4lhqhh81icn0q.r` in `r3386147`), keeping all **`158`** optional bilingual PC UI textures patched across **`27` PC bundles** (`241` sub-bundles / `266` slots).
+- **Full `r3386147` Client Support (`PC` & `Android`):** Includes `12`-category community database alignment, `21` rescued CN-interned filter & UI labels, slim `84px` desktop launcher dock, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -28,7 +28,7 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## Preview & Usage Demo
 
-### Translated UI Images Showcase (`EN & ID · 158 Textures across 26 PC Bundles`)
+### Translated UI Images Showcase (`EN & ID · 158 Textures across 27 PC Bundles`)
 
 ![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
@@ -67,13 +67,13 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ## Features / Fitur
 
 - **Bilingual Switch (`EN` / `ID`):** Toggle between **English** and **Bahasa Indonesia** directly inside the GUI (Windows & Android) — switches both the app interface and the target localization pack.
-- **PC 4-Store Localization Pipeline (`79,956` strings):**
-  - `VStringPool` — `76,350` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
+- **PC 4-Store Localization Pipeline (`80,518` strings):**
+  - `VStringPool` — `76,912` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
   - `Static UI KeyConfig` — `3,135` strings (prefab labels, buttons, headers, notices — dynamically discovered)
   - `StaticPackage CSV` — `113` strings (startup & updater messages)
   - `resources.assets` — `358` strings (fallback startup & SDK UI)
 - **Bilingual Translated UI Images (`158` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/RGBA32 texture repacking across `26` PC bundles (`240` sub-bundles / `265` texture slots) for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
-- **Android 2-Bundle Pipeline (`79,485` strings · `99.4%` coverage):** `VStringPool` (`76,350`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
+- **Android 2-Bundle Pipeline (`80,047` strings · `99.4%` coverage):** `VStringPool` (`76,912`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
 - **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`20` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
 - **Process Guard:** Checks whether target client/launcher processes are running (PC & Android) and blocks patching, news translation, or rollback until closed.
 - **One-Click Rollback:** Saves verified original backups automatically before patching and restores exact original SHA-256 hashes anytime.
@@ -124,9 +124,9 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 ## Glossary, Vocabulary & Consistency Index
 
-To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`79,485` trilingual strings** (`76,350` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
+To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`80,047` trilingual strings** (`76,912` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
 
-- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`78` canonical terms across `9` categories · `27,201` total occurrences · weighted **`98%` EN** / **`97%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
+- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` canonical terms across `11` categories · `35,084` total occurrences · weighted **`95.8%` EN** / **`92.4%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
 - **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.5</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.6</code>)</b></summary>
+
+- **`v0.10.6`:** Client resource update `r3386147` (`2ehfsggkj5zn2ax4j3za.r` `VStringPool`, `1,668,079` entries, `0` middle edits; `Static UI KeyConfig` `qdfevq5hs3qgubrgdwoyua.r` unchanged) — translated `+562` new `EN`/`ID` tail strings (`#1667517`–`#1668078`: Chiyo Counter Training event, story chapter recaps & quests, new Kibo eggs & hatching info, UI labels), raising verified totals to `76,912` `VStringPool` / `80,518` PC / `80,047` Android (`147` glossary terms, `35,084` mentions, `95.8%` EN / `92.4%` ID). Registered updated hotfix UI bundle `rj33ghqrzprt095o8qu58w.r` in `PC_UI_IMAGE_SPECS` (`27` bundles / `241` sub-bundles / `266` slots), synced `EXPECTED_RES_REVISION = "3386147"`, bumped Android APK (`versionCode = 1006`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `7` historical revisions.
 
 - **`v0.10.5`:** Applied a 12-category community database review pass (`1,689` unique IDs: `1,595` `vstring_en`, `1,424` `vstring_id`, `34` `static_ui_en`, `36` `static_ui_id`) aligning Kibo Codex/Factors (`207` EN / `161` ID), Kibo & Character Skills (`310` EN / `296` ID), Eggs & Saddles (`61` EN / `10` ID), Soul Essences (`142` EN / `134` ID), Accessories & Equipment Sets/Effects (`85` EN / `98` ID), Combat Keywords & Buffs (`199` EN / `159` ID), Food & Dishes (`305` EN / `305` ID), Fishing & Books (`8` EN / `6` ID), Items (`172` EN / `174` ID), Homestead (`31` EN / `25` ID), Achievements (`75` EN / `56` ID), and Static UI (`34` EN / `36` ID). Repacked `vstring_{en,id}.bin.gz` (`RZV2`, `76,350` entries) and `static_ui_{en,id}.bin.gz` (`3,135` entries) with exact `0 B` delta and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `6` historical revisions.
 

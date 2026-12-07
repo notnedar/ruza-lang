@@ -71,8 +71,8 @@ class PatchEngineTest {
     fun testUniversalRzv2TableCount() {
         val enMap = PatchEngine.buildVStringHashTable(loader, PatchLang.EN)
         val idMap = PatchEngine.buildVStringHashTable(loader, PatchLang.ID)
-        assertEquals(76350, enMap.size)
-        assertEquals(76350, idMap.size)
+        assertEquals(76912, enMap.size)
+        assertEquals(76912, idMap.size)
     }
 
     @Test
@@ -239,6 +239,23 @@ class PatchEngineTest {
                     assertEquals(3135, uiCnt)
                     assertEquals(uiOrig.size, uiOut.size)
                     assertEquals(expUi, CryptoLz4.sha256Bytes(uiOut))
+                }
+            }
+        }
+
+        val r3386Dir = listOf(File("../../../backups/r3386147"), File("../../backups/r3386147")).firstOrNull { it.isDirectory }
+        if (r3386Dir != null) {
+            val vs3386 = File(r3386Dir, "2ehfsggkj5zn2ax4j3za.r")
+            if (vs3386.isFile) {
+                assertEquals(1668079, PatchEngine.probeVStringFile(vs3386, loader.load("mmap_key_4096.bin")))
+                for ((lang, expVs) in listOf(
+                    Pair(PatchLang.EN, "0D47DEB30289C4717063E2E69D8FB0C7997ABC0F4645392B710D85FE1BCBE081"),
+                    Pair(PatchLang.ID, "B7B21F8A181DC35BE4AE827430B8225B89F5BE9CBCA4E79862B7F94773F3F5A3"),
+                )) {
+                    val vsBuf = vs3386.readBytes()
+                    val vsCnt = PatchEngine.patchAndroidVStringInPlace(vsBuf, loader, lang, { _, _ -> }) { _, _ -> }
+                    assertEquals(76912, vsCnt)
+                    assertEquals(expVs, CryptoLz4.sha256Bytes(vsBuf))
                 }
             }
         }
