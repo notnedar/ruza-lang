@@ -238,10 +238,11 @@ function containsAny(text, list) {
 
 function buildIndexFromRawSources(enV, idV, enS, idS) {
   const key4096 = fs.readFileSync(path.join(RES_DIR, 'mmap_key_4096.bin'));
+  const r3421Vs = path.join(WORKSPACE_DIR, 'backups/r3421686/sz51p396fgnnjrwmhx9tyq.r');
   const r3386Vs = path.join(WORKSPACE_DIR, 'backups/r3386147/2ehfsggkj5zn2ax4j3za.r');
   const r3330Vs = path.join(WORKSPACE_DIR, 'backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r');
   const r3273Vs = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
-  const getVs = readVStringPool(fs.existsSync(r3386Vs) ? r3386Vs : (fs.existsSync(r3330Vs) ? r3330Vs : r3273Vs), key4096);
+  const getVs = readVStringPool(fs.existsSync(r3421Vs) ? r3421Vs : (fs.existsSync(r3386Vs) ? r3386Vs : (fs.existsSync(r3330Vs) ? r3330Vs : r3273Vs)), key4096);
 
   const staticDir = path.join(WORKSPACE_DIR, 'work/static_chunks_in');
   const r3330Static = path.join(WORKSPACE_DIR, 'backups/r3330236/qdfevq5hs3qgubrgdwoyua.r');
@@ -341,7 +342,7 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
 
   return {
     schema: 1,
-    version: 'v0.10.6',
+    version: 'v0.10.7',
     audited_strings: {
       vstring: Object.keys(enV).filter((k) => !k.startsWith('_')).length,
       static_ui: Object.keys(enS).filter((k) => !k.startsWith('_')).length,
@@ -425,12 +426,13 @@ const enS = loadJson(path.join(PATCHES_DIR, 'static-ui-en-3219598.json'));
 const idS = loadJson(path.join(PATCHES_DIR, 'static-ui-id-3219598.json'));
 
 const verifyOnly = process.argv.includes('--verify');
+const r3421Vs = path.join(WORKSPACE_DIR, 'backups/r3421686/sz51p396fgnnjrwmhx9tyq.r');
 const r3386Vs = path.join(WORKSPACE_DIR, 'backups/r3386147/2ehfsggkj5zn2ax4j3za.r');
 const r3330Vs = path.join(WORKSPACE_DIR, 'backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r');
 const r3273Vs = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
 const staticDir = path.join(WORKSPACE_DIR, 'work/static_chunks_in');
 const r3330Static = path.join(WORKSPACE_DIR, 'backups/r3330236/qdfevq5hs3qgubrgdwoyua.r');
-const hasRawSources = (fs.existsSync(r3386Vs) || fs.existsSync(r3330Vs) || fs.existsSync(r3273Vs)) && (fs.existsSync(staticDir) || fs.existsSync(r3330Static));
+const hasRawSources = (fs.existsSync(r3421Vs) || fs.existsSync(r3386Vs) || fs.existsSync(r3330Vs) || fs.existsSync(r3273Vs)) && (fs.existsSync(staticDir) || fs.existsSync(r3330Static));
 
 if (!verifyOnly && hasRawSources) {
   const indexData = buildIndexFromRawSources(enV, idV, enS, idS);

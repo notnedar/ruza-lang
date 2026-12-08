@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.6`)
+# Ruza-Lang (`v0.10.7`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,11 +16,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.6`
+## Yang Baru di `v0.10.7`
 
-- **Lokalisasi Penuh Update Klien `r3386147` (`+562` String Baru `EN` & `ID`):** Menerjemahkan seluruh `562` string baru di `VStringPool` `2ehfsggkj5zn2ax4j3za.r` (`1.668.079` entri) mencakup Event Latihan Teknik Balasan (`返技`) Chiyo, rekap chapter cerita & dialog quest, telur Kibo baru & panduan penetasan, serta label UI — menaikkan cakupan terverifikasi menjadi **`76.912` `VStringPool`** / **`80.518` PC** / **`80.047` Android** (`0 B` delta di seluruh `7` revisi historis).
-- **Sinkronisasi Bundle Gambar UI (`r3386147`):** Mendaftarkan bundle hotfix baru `rj33ghqrzprt095o8qu58w.r` (pengganti `hl6fvlixb4lhqhh81icn0q.r` di `r3386147`), menjaga seluruh **`158`** tekstur UI bilingual PC tetap aktif di **`27` bundle PC** (`241` sub-bundle / `266` slot).
-- **Dukungan Penuh Klien `r3386147` (`PC` & `Android`):** Mencakup penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Lokalisasi Penuh Update Klien `r3421686` (`+16` String Baru `EN` & `ID`):** Menerjemahkan seluruh `16` string baru di `VStringPool` `sz51p396fgnnjrwmhx9tyq.r` (`1.668.120` entri) mencakup Pratinjau Observasi Chiyo 17 Desember (`観測開催予告`) serta dialog intro penantang & Grandmaster Maple di Kibo Fight — menaikkan cakupan terverifikasi menjadi **`76.928` `VStringPool`** / **`80.534` PC** / **`80.063` Android** (`0 B` delta di seluruh `8` revisi historis).
+- **Terjemahan Atlas UI `HomeScience` (`160` Tekstur UI Bilingual PC):** Menerjemahkan `習得完了` (plus sisa CN `习得成功`) di atlas `HomeScience` (`#7097` / `#1675`) menjadi **`MASTERED`** (`EN`) dan **`DIKUASAI`** (`ID`), menaikkan `ui_images_{en,id}.bin.gz` menjadi **`160` tekstur di `27` bundle PC** (`243` sub-bundle / `268` slot, tepat `0 B` delta).
+- **Dukungan Penuh Klien `r3421686` (`PC` & `Android`):** Mencakup lokalisasi event Latihan Teknik Balasan Chiyo (`r3386147`), penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -28,7 +28,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 158 Tekstur di 27 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 160 Tekstur di 27 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -67,13 +67,13 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ## Fitur Utama
 
 - **Ganti Bahasa Instan (`EN` / `ID`):** Pilih **English** atau **Bahasa Indonesia** langsung di dalam aplikasi (Windows & Android) — mengubah bahasa antarmuka aplikasi sekaligus bahasa patch target.
-- **Pipeline 4-Store PC (`80.518` string):**
-  - `VStringPool` — `76.912` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
+- **Pipeline 4-Store PC (`80.534` string):**
+  - `VStringPool` — `76.928` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
-- **Gambar UI Terjemahan Bilingual (`158` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `26` bundle PC (`240` sub-bundle / `265` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
-- **Pipeline 2-Bundle Android (`80.047` string · cakupan `99,4%`):** `VStringPool` (`76.912`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
+- **Gambar UI Terjemahan Bilingual (`160` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `27` bundle PC (`243` sub-bundle / `268` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
+- **Pipeline 2-Bundle Android (`80.063` string · cakupan `99,4%`):** `VStringPool` (`76.928`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
 - **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`20` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
 - **Rollback Sekali Klik:** Backup file asli otomatis disimpan sebelum patch pertama dan dapat dikembalikan ke Original JP kapan saja dengan verifikasi SHA-256.
@@ -124,9 +124,9 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 ## Indeks Glosarium, Kosakata & Konsistensi Istilah
 
-Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`80.047` string trilingual** (`76.912` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
+Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`80.063` string trilingual** (`76.928` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
 
-- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.084` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,4%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
+- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.085` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,4%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
 - **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.6</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.7</code>)</b></summary>
+
+- **`v0.10.7`:** Update resource klien `r3421686` (`sz51p396fgnnjrwmhx9tyq.r` `VStringPool`, `1.668.120` entri, `0` ubahan tengah; `Static UI KeyConfig` tidak berubah) — menerjemahkan `+16` string ekor baru `EN`/`ID` (`#1668104`–`#1668119`: Pratinjau Observasi Chiyo 17 Des & dialog intro penantang/Grandmaster Maple Kibo Fight), menaikkan total terverifikasi menjadi `76.928` `VStringPool` / `80.534` PC / `80.063` Android (`147` istilah glosarium, `35.085` kemunculan, `95,8%` EN / `92,4%` ID). Menambahkan terjemahan SpriteAtlas `HomeScience` (`#7097` / `#1675`: `習得完了` & `习得成功` → `MASTERED` / `DIKUASAI`), menaikkan gambar UI PC bilingual menjadi `160` tekstur di `27` bundle (`243` sub-bundle / `268` slot, tepat `0 B` delta), bump APK Android (`versionCode = 1007`), dan verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `8` revisi historis.
 
 - **`v0.10.6`:** Update resource klien `r3386147` (`2ehfsggkj5zn2ax4j3za.r` `VStringPool`, `1.668.079` entri, `0` ubahan tengah; `Static UI KeyConfig` `qdfevq5hs3qgubrgdwoyua.r` tidak berubah) — menerjemahkan `+562` string ekor baru `EN`/`ID` (`#1667517`–`#1668078`: event Latihan Teknik Balasan Chiyo, rekap chapter & quest cerita, telur Kibo baru & info penetasan, label UI), menaikkan total terverifikasi menjadi `76.912` `VStringPool` / `80.518` PC / `80.047` Android (`147` istilah glosarium, `35.084` kemunculan, `95,8%` EN / `92,4%` ID). Mendaftarkan bundle hotfix UI baru `rj33ghqrzprt095o8qu58w.r` di `PC_UI_IMAGE_SPECS` (`27` bundle / `241` sub-bundle / `266` slot), sinkronisasi `EXPECTED_RES_REVISION = "3386147"`, bump APK Android (`versionCode = 1006`), dan verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `7` revisi historis.
 

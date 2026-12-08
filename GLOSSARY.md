@@ -1,8 +1,8 @@
-# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.6`)
+# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.7`)
 
-Indexed directly against **`80,047` trilingual strings** (`76,912` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
+Indexed directly against **`80,063` trilingual strings** (`76,928` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
 
-- **Indexed Canonical Terms:** `147` across `11` categories (`35,084` total cross-corpus occurrences)
+- **Indexed Canonical Terms:** `147` across `11` categories (`35,085` total cross-corpus occurrences)
 - **Weighted Cross-Corpus Consistency:** **`95.8%` EN** · **`92.4%` ID**
 - **Machine-Readable Raw Data:** [`patches/glossary-index.json`](patches/glossary-index.json) (verify anytime with `node tools/index-glossary.mjs --verify`)
 
@@ -147,7 +147,7 @@ Indexed directly against **`80,047` trilingual strings** (`76,912` `VStringPool`
 
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| フリス | **Fleece** | **Fleece** | 1079 | 99.8% | 99.3% | `vstring:1496630`, `vstring:1495687`, `vstring:1495688` |
+| フリス | **Fleece** | **Fleece** | 1080 | 99.8% | 99.3% | `vstring:1496630`, `vstring:1495687`, `vstring:1495688` |
 | 都市国家フリス | **Fleece City** | **Kota Fleece / Fleece City** | 32 | 100.0% | 100.0% | `vstring:1496629`, `vstring:1495949`, `vstring:1495953` |
 | シャルル | **Charlulu** | **Charlulu** | 688 | 95.6% | 96.7% | `vstring:1529573`, `vstring:1495673`, `vstring:1495674` |
 | 芽吹の谷 | **Sprout Valley** | **Lembah Tunas / Sprout Valley** | 379 | 100.0% | 59.4% | `vstring:1496627`, `static_ui:9324785F`, `vstring:1495851` |

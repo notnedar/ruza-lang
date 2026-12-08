@@ -51,7 +51,7 @@ impl FontMode {
     }
 }
 
-pub const VSTRING_STRINGS: usize = 76912;
+pub const VSTRING_STRINGS: usize = 76928;
 pub const STATIC_UI_STRINGS: usize = 3135;
 pub const STATIC_PKG_STRINGS: usize = 113;
 pub const RESOURCES_STRINGS: usize = 358;
@@ -60,7 +60,7 @@ pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS;
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
-pub const EXPECTED_RES_REVISION: &str = "3386147";
+pub const EXPECTED_RES_REVISION: &str = "3421686";
 pub const EXPECTED_BUILD_GUID: &str = "6310abcfe75841bcac713c29234fe986";
 
 // Verified Android client metadata (r3273851 / r3219596+, v1.0.0 — universal hotfix-proof engine)
@@ -131,6 +131,7 @@ pub const VSTRING_ORIG_SHAS: &[&str] = &[
     "E3773AEA6277EF094E00BAFDC803CAD37E89A96F2A077EEDD524D5ACE8F57226", // PC r3299062
     "DE108554C38E466CCC9366752F1DC2D5A2E01B0ABB60ED4392F1C26835290F0B", // PC r3330236
     "D8969FA79445591B2A03B2AE8CC4ED02B5DD78922E021A65516A5B875874BE57",
+    "48611C9DDEEFE751AA7506E6DD27E059F3E2FF7593DD42DEB837A2FCF65072B7",
 ];
 pub const STATIC_UI_ORIG_SHAS: &[&str] = &[
     "701F04842F5156DA177BD4946A1CF9B7C055F2A614003C2C13C8567FA14E0FC3", // PC r3219598
@@ -172,6 +173,7 @@ pub const VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "944CED2DCCDE336083D48FA3B48FE94F8ADF92E86080E82C2BF3B10761516257",
     "0FA92FD695EAF4EF46CE9FF0B033B1485656FE7B70CE649520181E420E1426EC",
     "0D47DEB30289C4717063E2E69D8FB0C7997ABC0F4645392B710D85FE1BCBE081",
+    "273A8243E8D56DAF834445135D6210294E6808251977C026224CB56BD07D8F26",
 ];
 pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "ED57A17D9C884CE436C81533D1A772C30AEE3FBCD85093C694B6973097BB904F", // v0.9.0 PC r3219598
@@ -199,6 +201,7 @@ pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "944BF7EDDCDC10BDB92CA4617C61DF87629DE5ABF66F584C9F613A317773F0F5",
     "062E7DCC10003C91746DC655E4CCD382B8076A99ED518A8DCF1C767C581BB146",
     "B7B21F8A181DC35BE4AE827430B8225B89F5BE9CBCA4E79862B7F94773F3F5A3",
+    "5F994608D7FE249DDA7CFEFA3657E9CA9B5AD98B22BDF7F93C2FD169DFCEDCFD",
 ];
 pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "8679E44FF0EA0493F464201DD26AC9D4185935CB3A98F99649559066C492BFDA", // v0.9.0 PC r3219598
@@ -5353,6 +5356,24 @@ mod tests {
             }
         }
 
+        let pc_vs_3421 = Path::new("../backups/r3421686/sz51p396fgnnjrwmhx9tyq.r");
+        if pc_vs_3421.is_file() {
+            assert_eq!(probe_vstring_file(pc_vs_3421), Some(1668120));
+            let vs_orig = fs::read(pc_vs_3421).unwrap();
+            for lang in [PatchLang::En, PatchLang::Id] {
+                let (vs_out, vs_cnt) = patch_vstring_universal_bytes(&vs_orig, lang, None, true, &mut noop_log, &mut noop_prog).unwrap();
+                assert_eq!(vs_out.len(), vs_orig.len());
+                assert_eq!(vs_cnt, 76928);
+                let vs_sha = sha256_bytes(&vs_out);
+                let exp_vs = match lang {
+                    PatchLang::En => "273A8243E8D56DAF834445135D6210294E6808251977C026224CB56BD07D8F26",
+                    PatchLang::Id => "5F994608D7FE249DDA7CFEFA3657E9CA9B5AD98B22BDF7F93C2FD169DFCEDCFD",
+                };
+                assert_eq!(vs_sha, exp_vs);
+                println!("PC_r3421686_{}_VSTRING={} (cnt={})", lang.short_code(), vs_sha, vs_cnt);
+            }
+        }
+
         // 3. Android r3219596 originals in %LOCALAPPDATA%\RuzaLang\AndroidBackups\emulator-5554\
         if let Ok(la) = std::env::var("LOCALAPPDATA") {
             let bak = PathBuf::from(la).join(r"RuzaLang\AndroidBackups\emulator-5554");
@@ -5599,7 +5620,7 @@ mod tests {
         let bak_dir = game_dir.join("_ENPatchBackup");
         for lang in [PatchLang::En, PatchLang::Id] {
             let pack = load_rzimg_pack(lang).unwrap();
-            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 158);
+            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 160);
             if !game_dir.is_dir() {
                 continue;
             }
@@ -5623,8 +5644,8 @@ mod tests {
                 println!("UI_IMG_OK [{}] {} subs={} texs={} sha={}", lang.short_code(), fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
             }
             println!("UI_IMG_TOTAL [{}] subs={} texs={}", lang.short_code(), total_subs, total_texs);
-            assert_eq!(total_subs, 241);
-            assert_eq!(total_texs, 266);
+            assert_eq!(total_subs, 243);
+            assert_eq!(total_texs, 268);
         }
     }
 }

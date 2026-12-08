@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag to build & publish (e.g. v0.10.6)"
+        description: "Release tag to build & publish (e.g. v0.10.7)"
         required: true
-        default: "v0.10.6"
+        default: "v0.10.7"
 
 permissions: {}
 
@@ -217,11 +217,11 @@ jobs:
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
           ### What's New in ${RELEASE_TAG}
-          - **Client Update \`r3386147\` Full Localization (\`+562\` New \`EN\` & \`ID\` Strings):** Translated all \`562\` new \`VStringPool\` strings in \`2ehfsggkj5zn2ax4j3za.r\` (\`1,668,079\` entries) covering Chiyo's Counter (\`返技\`) Training Event, story chapter recaps & quest dialogue, new Kibo eggs & hatching guides, and UI labels — raising verified coverage to **\`76,912\` \`VStringPool\`** / **\`80,518\` PC** / **\`80,047\` Android** strings (\`0 B\` delta across all \`7\` historical revisions).
-          - **Updated UI Image Bundle Sync (\`r3386147\`):** Registered hotfix bundle \`rj33ghqrzprt095o8qu58w.r\` (superseding \`hl6fvlixb4lhqhh81icn0q.r\`), keeping all **\`158\`** optional bilingual PC UI textures patched across **\`27\` PC bundles** (\`241\` sub-bundles / \`266\` slots).
-          - **Full \`r3386147\` Client Support (\`PC\` & \`Android\`):** Includes 12-category community database alignment, \`21\` rescued CN-interned filter & UI labels, slim \`84px\` desktop launcher dock, **\`20\`** translated news pages, **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
+          - **Client Update \`r3421686\` Full Localization (\`+16\` New \`EN\` & \`ID\` Strings):** Translated all \`16\` new \`VStringPool\` strings in \`sz51p396fgnnjrwmhx9tyq.r\` (\`1,668,120\` entries) covering the Dec 17 Chiyo Observation Preview (\`観測開催予告\`) and Kibo Fight / Grandmaster Maple challenger battle intros — raising verified coverage to **\`76,928\` \`VStringPool\`** / **\`80,534\` PC** / **\`80,063\` Android** strings (\`0 B\` delta across all \`8\` historical revisions).
+          - **Translated \`HomeScience\` UI Atlas (\`160\` Bilingual PC UI Textures):** Translated \`習得完了\` (plus legacy \`习得成功\`) in \`HomeScience\` (\`#7097\` / \`#1675\`) to **\`MASTERED\`** (\`EN\`) and **\`DIKUASAI\`** (\`ID\`), expanding \`ui_images_{en,id}.bin.gz\` to **\`160\` textures across \`27\` PC bundles** (\`243\` sub-bundles / \`268\` slots, exact \`0 B\` delta).
+          - **Full \`r3421686\` Client Support (\`PC\` & \`Android\`):** Includes \`r3386147\` Chiyo Counter Training localization, 12-category community database alignment, \`21\` rescued CN-interned filter & UI labels, slim \`84px\` desktop launcher dock, **\`20\`** translated news pages, **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
 
-          ### Translated UI Images Showcase (\`EN & ID · 158 Textures across 27 PC Bundles\`)
+          ### Translated UI Images Showcase (\`EN & ID · 160 Textures across 27 PC Bundles\`)
           ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ui-images.jpg?v=0102)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
@@ -263,6 +263,8 @@ jobs:
 
           <details>
           <summary><b>Technical Changelog &amp; Full Release History (v0.5.0 – ${RELEASE_TAG})</b></summary>
+
+          - **\`v0.10.7\`:** Client resource update \`r3421686\` (\`sz51p396fgnnjrwmhx9tyq.r\` \`VStringPool\`, \`1,668,120\` entries, \`0\` middle edits; \`Static UI KeyConfig\` unchanged) — translated \`+16\` new \`EN\`/\`ID\` tail strings (\`#1668104\`–\`#1668119\`: Dec 17 Chiyo Observation Preview & Kibo Fight / Grandmaster Maple challenger intros), raising verified totals to \`76,928\` \`VStringPool\` / \`80,534\` PC / \`80,063\` Android (\`147\` glossary terms, \`35,085\` mentions, \`95.8%\` EN / \`92.4%\` ID). Added translated \`HomeScience\` SpriteAtlas (\`#7097\` / \`#1675\`: \`習得完了\` & \`习得成功\` → \`MASTERED\` / \`DIKUASAI\`), raising bilingual PC UI images to \`160\` textures across \`27\` bundles (\`243\` sub-bundles / \`268\` slots, exact \`0 B\` delta), bumped Android APK (\`versionCode = 1007\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`8\` historical revisions.
 
           - **\`v0.10.6\`:** Client resource update \`r3386147\` (\`2ehfsggkj5zn2ax4j3za.r\` \`VStringPool\`, \`1,668,079\` entries, \`0\` middle edits; \`Static UI KeyConfig\` \`qdfevq5hs3qgubrgdwoyua.r\` unchanged) — translated \`+562\` new \`EN\`/\`ID\` tail strings (\`#1667517\`–\`#1668078\`: Chiyo Counter Training event, story chapter recaps & quests, new Kibo eggs & hatching info, UI labels), raising verified totals to \`76,912\` \`VStringPool\` / \`80,518\` PC / \`80,047\` Android (\`147\` glossary terms, \`35,084\` mentions, \`95.8%\` EN / \`92.4%\` ID). Registered updated hotfix UI bundle \`rj33ghqrzprt095o8qu58w.r\` in \`PC_UI_IMAGE_SPECS\` (\`27\` bundles / \`241\` sub-bundles / \`266\` slots), synced \`EXPECTED_RES_REVISION = "3386147"\`, bumped Android APK (\`versionCode = 1006\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`7\` historical revisions.
 

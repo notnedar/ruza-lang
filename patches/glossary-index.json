@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "v0.10.6",
+  "version": "v0.10.7",
   "audited_strings": {
-    "vstring": 76912,
+    "vstring": 76928,
     "static_ui": 3135,
-    "total": 80047
+    "total": 80063
   },
   "summary": {
     "indexed_terms": 147,
     "repeated_standalone_labels": 112,
-    "total_term_mentions": 35084,
+    "total_term_mentions": 35085,
     "weighted_en_consistency_pct": 95.8,
     "weighted_id_consistency_pct": 92.4
   },
@@ -4094,11 +4094,11 @@
       "id_aliases": [
         "Fleece"
       ],
-      "mentions_total": 1079,
+      "mentions_total": 1080,
       "exact_matches": 1,
-      "en_consistent_hits": 1077,
+      "en_consistent_hits": 1078,
       "en_consistency_pct": 99.8,
-      "id_consistent_hits": 1071,
+      "id_consistent_hits": 1072,
       "id_consistency_pct": 99.3,
       "sample_ids": [
         {
