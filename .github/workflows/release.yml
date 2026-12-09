@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag to build & publish (e.g. v0.10.8)"
+        description: "Release tag to build & publish (e.g. v0.10.9)"
         required: true
-        default: "v0.10.8"
+        default: "v0.10.9"
 
 permissions: {}
 
@@ -217,11 +217,13 @@ jobs:
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
           ### What's New in ${RELEASE_TAG}
-          - **Fixed Clipped Vertical \`TRAINING\` / \`LATIHAN\` & \`TRIAL\` / \`UJIAN\` Sprites (\`#2424\`, \`#8186\`, \`#2423\`, \`#8185\`):** Regenerated compact proportional \`TRAINING\` / \`LATIHAN\` vertical lettering and refitted all four \`trial02\` sprites strictly inside their original Unity tight-UV pixel bounds (\`0\` clipped letters on both Terara \`cul101010\` and Chiyo \`cul104001\` pills).
-          - **Translated \`Scenario\` 4K UI SpriteAtlas (\`162\` Bilingual PC UI Textures across \`29\` Bundles):** Translated \`10\` core Terara Cultivation UI graphics across \`#7349\` (\`waqs7vmxzht4xiobwlcyw.r\`) & \`#5288\` (\`8ju3gnhu2r6xexlriz5w.r\`) — \`休憩\` (\`REST\` / \`REHAT\`), \`縁起\` (\`ORIGINS\` / \`FIRASAT\`), \`試練\` (\`TRIAL\` / \`UJIAN\`), \`邂逅\` (\`ENCOUNTER\` / \`PERTEMUAN\`), \`巡り合わせ\` (\`DESTINY\` / \`TAKDIR\`), \`遊歴終了\` (\`JOURNEY ENDED\` / \`PERJALANAN SELESAI\`), \`終・了\` (\`ENDED\` / \`SELESAI\`), \`確・定\` (\`CONFIRM\` / \`KONFIRMASI\`), \`得点\` (\`SCORE\` / \`SKOR\`), and \`新\` (\`NEW\` / \`BARU\`) — expanding \`ui_images_{en,id}.bin.gz\` to **\`162\` textures across \`29\` PC bundles** (\`245\` sub-bundles / \`270\` slots, exact \`0 B\` delta).
-          - **Full \`r3421686\` Client Support (\`PC\` & \`Android\`):** Includes \`r3421686\` localization (**\`76,928\` \`VStringPool\`** / **\`80,534\` PC** / **\`80,063\` Android** strings), \`HomeScience\` (\`MASTERED\`/\`DIKUASAI\`), 12-category community database alignment, \`21\` rescued CN-interned filter & UI labels, slim \`84px\` desktop launcher dock, **\`20\`** translated news pages, **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
+          - **Full Cultivation, Common & MainCity UI Atlas Sweep (\`170\` Bilingual PC UI Textures across \`30\` Bundles):** Completed a comprehensive \`EN\` & \`ID\` sweep across \`27\` UI graphics (\`252\` sub-bundles / \`278\` slots, exact \`0 B\` delta):
+            - **Chiyo \`Scenario_Cul104001\` (\`#0363\` / \`#7110\`):** All \`13\` labels — \`巡り合わせ\` (\`DESTINY\`/\`TAKDIR\`), \`よき友\` (\`GOOD FRIEND\`/\`SAHABAT\`), \`旅立ち\` (\`DEPARTURE\`/\`BERANGKAT\`), \`大道芸\` (\`STREET SHOW\`/\`PENTAS\`), \`試練\` (\`TRIAL\`/\`UJIAN\`), \`遊歴終了\` (\`JOURNEY ENDED\`/\`PERJALANAN SELESAI\`), \`追憶\` (\`MEMORIES\`/\`KENANGAN\`), \`得点\` (\`SCORE\`/\`SKOR\`), \`新\` (\`NEW\`/\`BARU\`), \`残り\` (\`LEFT\`/\`SISA\`), and \`出征 1/2/3\` (\`SORTIE 1/2/3\`/\`MISI 1/2/3\`).
+            - **Terara \`Scenario\` (\`#7349\` / \`#5288\`) & Start Titles (\`bp3a6oozlibqzuxba8g.r\` \`#7079\`/\`#7080\`):** Remaining \`5\` Terara labels — \`花逢の縁\` (\`BLOSSOM BOND\`/\`IKATAN BUNGA\`), \`もぐもぐ\` (\`MUNCH\`/\`NYAM!\`), \`試練 1/2/3\` (\`TRIAL 1/2/3\`/\`UJIAN 1/2/3\`) — plus standalone start-page calligraphy \`启行\` (\`DEPARTURE\`/\`BERANGKAT\`) and \`縁起\` (\`ORIGINS\`/\`FIRASAT\`).
+            - **Core \`Common\` (\`#0267\` / \`#6159\`) & \`MainCity\` (\`#7099\` / \`#1677\`):** \`獲得！\` (\`OBTAINED!\`/\`DIPEROLEH!\`), \`お試し\` (\`TRIAL\`/\`COBA\`), rarity pills \`レア\`/\`エピック\`/\`レジェンド\` (\`RARE\`/\`EPIC\`/\`LEGEND\` & \`LANGKA\`/\`EPIK\`/\`LEGENDA\`), \`冒险地图\` (\`ADVENTURE MAP\`/\`PETA PETUALANGAN\`), and \`獲得\` (\`OBTAINED\`/\`DIPEROLEH\`).
+          - **Full \`r3421686\` Client Support (\`PC\` & \`Android\`):** Includes \`v0.10.8\` unclipped \`TRAINING\`/\`TRIAL\` & Terara \`Scenario\` labels, \`r3421686\` localization (**\`76,928\` \`VStringPool\`** / **\`80,534\` PC** / **\`80,063\` Android** strings), \`HomeScience\` (\`MASTERED\`/\`DIKUASAI\`), 12-category community database alignment, \`21\` rescued CN-interned filter & UI labels, slim \`84px\` desktop launcher dock, **\`20\`** translated news pages, **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
 
-          ### Translated UI Images Showcase (\`EN & ID · 162 Textures across 29 PC Bundles\`)
+          ### Translated UI Images Showcase (\`EN & ID · 170 Textures across 30 PC Bundles\`)
           ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ui-images.jpg?v=0102)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
@@ -263,6 +265,8 @@ jobs:
 
           <details>
           <summary><b>Technical Changelog &amp; Full Release History (v0.5.0 – ${RELEASE_TAG})</b></summary>
+
+          - **\`v0.10.9\`:** Full Cultivation, \`Common\` & \`MainCity\` bilingual UI atlas sweep (\`27\` UI slots across \`9\` textures): translated all \`13\` Chiyo \`Scenario_Cul104001\` labels (\`#0363\`/\`#7110\`: \`DESTINY\`/\`TAKDIR\`, \`GOOD FRIEND\`/\`SAHABAT\`, \`DEPARTURE\`/\`BERANGKAT\`, \`STREET SHOW\`/\`PENTAS\`, \`TRIAL\`/\`UJIAN\`, \`JOURNEY ENDED\`/\`PERJALANAN SELESAI\`, \`MEMORIES\`/\`KENANGAN\`, \`SCORE\`/\`SKOR\`, \`NEW\`/\`BARU\`, \`LEFT\`/\`SISA\`, \`SORTIE 1–3\`/\`MISI 1–3\`), remaining \`5\` Terara \`Scenario\` labels (\`#7349\`/\`#5288\`: \`BLOSSOM BOND\`/\`IKATAN BUNGA\`, \`MUNCH\`/\`NYAM!\`, \`TRIAL 1–3\`/\`UJIAN 1–3\`), standalone Cultivation start titles (\`bp3a6oozlibqzuxba8g.r\` \`#7079\`/\`#7080\`: \`DEPARTURE\`/\`BERANGKAT\`, \`ORIGINS\`/\`FIRASAT\`), all \`5\` \`Common\` badges (\`#0267\`/\`#6159\`: \`OBTAINED!\`/\`DIPEROLEH!\`, \`TRIAL\`/\`COBA\`, \`RARE\`/\`LANGKA\`, \`EPIC\`/\`EPIK\`, \`LEGEND\`/\`LEGENDA\`), and both \`MainCity\` labels (\`#7099\`/\`#1677\`: \`ADVENTURE MAP\`/\`PETA PETUALANGAN\`, \`OBTAINED\`/\`DIPEROLEH\`). Expanded \`ui_images_{en,id}.bin.gz\` to \`170\` textures across \`30\` PC bundles (\`252\` sub-bundles / \`278\` slots, exact \`0 B\` delta) and bumped Android APK (\`versionCode = 1009\`).
 
           - **\`v0.10.8\`:** Fixed vertical UV-rect clipping on \`TRAINING\`/\`LATIHAN\` (\`#2424\` Terara & \`#8186\` Chiyo) and \`TRIAL\`/\`UJIAN\` (\`#2423\` & \`#8185\`) by regenerating compact proportional vertical lettering and refitting strictly inside original JP sprite UV bounds. Added \`10\` translated Terara \`Scenario\` SpriteAtlas UI labels across \`#7349\` (\`waqs7vmxzht4xiobwlcyw.r\`) & \`#5288\` (\`8ju3gnhu2r6xexlriz5w.r\`): \`休憩\` (\`REST\`/\`REHAT\`), \`縁起\` (\`ORIGINS\`/\`FIRASAT\`), \`試練\` (\`TRIAL\`/\`UJIAN\`), \`邂逅\` (\`ENCOUNTER\`/\`PERTEMUAN\`), \`巡り合わせ\` (\`DESTINY\`/\`TAKDIR\`), \`遊歴終了\` (\`JOURNEY ENDED\`/\`PERJALANAN SELESAI\`), \`終・了\` (\`ENDED\`/\`SELESAI\`), \`確・定\` (\`CONFIRM\`/\`KONFIRMASI\`), \`得点\` (\`SCORE\`/\`SKOR\`), and \`新\` (\`NEW\`/\`BARU\`), expanding bilingual PC UI images to \`162\` textures across \`29\` PC bundles (\`245\` sub-bundles / \`270\` slots, exact \`0 B\` delta) and bumping Android APK (\`versionCode = 1008\`).
 

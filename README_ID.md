@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.8`)
+# Ruza-Lang (`v0.10.9`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,11 +16,13 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.8`
+## Yang Baru di `v0.10.9`
 
-- **Perbaikan Teks Vertikal Terpotong `TRAINING` / `LATIHAN` & `TRIAL` / `UJIAN` (`#2424`, `#8186`, `#2423`, `#8185`):** Membuat ulang tipografi vertikal `TRAINING` / `LATIHAN` yang proporsional dan merapikan keempat sprite `trial02` persis di dalam batas UV asli Unity (`0` huruf terpotong pada pil Terara `cul101010` maupun Chiyo `cul104001`).
-- **Terjemahan Atlas UI 4K `Scenario` (`162` Tekstur UI Bilingual PC di `29` Bundle):** Menerjemahkan `10` label UI utama mode Kultivasi Terara pada `#7349` (`waqs7vmxzht4xiobwlcyw.r`) & `#5288` (`8ju3gnhu2r6xexlriz5w.r`) — `休憩` (`REST` / `REHAT`), `縁起` (`ORIGINS` / `FIRASAT`), `試練` (`TRIAL` / `UJIAN`), `邂逅` (`ENCOUNTER` / `PERTEMUAN`), `巡り合わせ` (`DESTINY` / `TAKDIR`), `遊歴終了` (`JOURNEY ENDED` / `PERJALANAN SELESAI`), `終・了` (`ENDED` / `SELESAI`), `確・定` (`CONFIRM` / `KONFIRMASI`), `得点` (`SCORE` / `SKOR`), dan `新` (`NEW` / `BARU`) — menaikkan `ui_images_{en,id}.bin.gz` menjadi **`162` tekstur di `29` bundle PC** (`245` sub-bundle / `270` slot, tepat `0 B` delta).
-- **Dukungan Penuh Klien `r3421686` (`PC` & `Android`):** Mencakup lokalisasi `r3421686` (**`76.928` `VStringPool`** / **`80.534` PC** / **`80.063` Android**), `HomeScience` (`MASTERED`/`DIKUASAI`), penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Sapu Bersih Atlas UI Kultivasi, Common & MainCity (`170` Tekstur UI Bilingual PC di `30` Bundle):** Menyelesaikan terjemahan `EN` & `ID` untuk seluruh sisa SpriteAtlas UI & judul mandiri dalam game (`27` slot UI di `9` tekstur, `252` sub-bundle / `278` slot, tepat `0 B` delta):
+  - **Kultivasi Chiyo `Scenario_Cul104001` (`#0363` / `#7110`):** Menerjemahkan ke-`13` label — `巡り合わせ` (`DESTINY`/`TAKDIR`), `よき友` (`GOOD FRIEND`/`SAHABAT`), `旅立ち` (`DEPARTURE`/`BERANGKAT`), `大道芸` (`STREET SHOW`/`PENTAS`), `試練` (`TRIAL`/`UJIAN`), `遊歴終了` (`JOURNEY ENDED`/`PERJALANAN SELESAI`), `追憶` (`MEMORIES`/`KENANGAN`), `得点` (`SCORE`/`SKOR`), `新` (`NEW`/`BARU`), `残り` (`LEFT`/`SISA`), serta `出征 1/2/3` (`SORTIE 1/2/3`/`MISI 1/2/3`).
+  - **Kultivasi Terara `Scenario` (`#7349` / `#5288`) & Judul Halaman Awal (`bp3a6oozlibqzuxba8g.r` `#7079`/`#7080`):** Menuntaskan `5` sisa label atlas Terara — `花逢の縁` (`BLOSSOM BOND`/`IKATAN BUNGA`), `もぐもぐ` (`MUNCH`/`NYAM!`), `試練 1/2/3` (`TRIAL 1/2/3`/`UJIAN 1/2/3`) — plus kaligrafi mandiri `启行` (`DEPARTURE`/`BERANGKAT`) dan `縁起` (`ORIGINS`/`FIRASAT`).
+  - **Atlas UI Inti `Common` (`#0267` / `#6159`) & `MainCity` (`#7099` / `#1677`):** Menerjemahkan `獲得！` (`OBTAINED!`/`DIPEROLEH!`), `お試し` (`TRIAL`/`COBA`), lencana kelangkaan `レア`/`エピック`/`レジェンド` (`RARE`/`EPIC`/`LEGEND` & `LANGKA`/`EPIK`/`LEGENDA`, mempertahankan gradasi & kilau pil asli), `冒险地图` (`ADVENTURE MAP`/`PETA PETUALANGAN`), dan `獲得` (`OBTAINED`/`DIPEROLEH`).
+- **Dukungan Penuh Klien `r3421686` (`PC` & `Android`):** Mencakup perbaikan UV `TRAINING`/`TRIAL` & label `Scenario` Terara `v0.10.8`, lokalisasi `r3421686` (**`76.928` `VStringPool`** / **`80.534` PC** / **`80.063` Android**), `HomeScience` (`MASTERED`/`DIKUASAI`), penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -28,7 +30,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 162 Tekstur di 29 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 170 Tekstur di 30 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -189,7 +191,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.8</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.9</code>)</b></summary>
+
+- **`v0.10.9`:** Sapu bersih bilingual atlas UI Kultivasi, `Common` & `MainCity` (`27` slot UI di `9` tekstur): menerjemahkan ke-`13` label `Scenario_Cul104001` Chiyo (`#0363`/`#7110`: `DESTINY`/`TAKDIR`, `GOOD FRIEND`/`SAHABAT`, `DEPARTURE`/`BERANGKAT`, `STREET SHOW`/`PENTAS`, `TRIAL`/`UJIAN`, `JOURNEY ENDED`/`PERJALANAN SELESAI`, `MEMORIES`/`KENANGAN`, `SCORE`/`SKOR`, `NEW`/`BARU`, `LEFT`/`SISA`, `SORTIE 1–3`/`MISI 1–3`), sisa `5` label `Scenario` Terara (`#7349`/`#5288`: `BLOSSOM BOND`/`IKATAN BUNGA`, `MUNCH`/`NYAM!`, `TRIAL 1–3`/`UJIAN 1–3`), judul awal mandiri (`bp3a6oozlibqzuxba8g.r` `#7079`/`#7080`: `DEPARTURE`/`BERANGKAT`, `ORIGINS`/`FIRASAT`), ke-`5` lencana `Common` (`#0267`/`#6159`: `OBTAINED!`/`DIPEROLEH!`, `TRIAL`/`COBA`, `RARE`/`LANGKA`, `EPIC`/`EPIK`, `LEGEND`/`LEGENDA`), serta kedua label `MainCity` (`#7099`/`#1677`: `ADVENTURE MAP`/`PETA PETUALANGAN`, `OBTAINED`/`DIPEROLEH`). Menaikkan `ui_images_{en,id}.bin.gz` menjadi `170` tekstur di `30` bundle PC (`252` sub-bundle / `278` slot, tepat `0 B` delta) serta bump APK Android (`versionCode = 1009`).
 
 - **`v0.10.8`:** Memperbaiki pemotongan batas UV vertikal pada `TRAINING`/`LATIHAN` (`#2424` Terara & `#8186` Chiyo) dan `TRIAL`/`UJIAN` (`#2423` & `#8185`) dengan tipografi vertikal proporsional baru tepat di dalam batas UV asli JP. Menambahkan terjemahan `10` label SpriteAtlas `Scenario` Terara pada `#7349` (`waqs7vmxzht4xiobwlcyw.r`) & `#5288` (`8ju3gnhu2r6xexlriz5w.r`): `休憩` (`REST`/`REHAT`), `縁起` (`ORIGINS`/`FIRASAT`), `試練` (`TRIAL`/`UJIAN`), `邂逅` (`ENCOUNTER`/`PERTEMUAN`), `巡り合わせ` (`DESTINY`/`TAKDIR`), `遊歴終了` (`JOURNEY ENDED`/`PERJALANAN SELESAI`), `終・了` (`ENDED`/`SELESAI`), `確・定` (`CONFIRM`/`KONFIRMASI`), `得点` (`SCORE`/`SKOR`), dan `新` (`NEW`/`BARU`), menaikkan gambar UI PC bilingual menjadi `162` tekstur di `29` bundle PC (`245` sub-bundle / `270` slot, tepat `0 B` delta) serta bump APK Android (`versionCode = 1008`).
 
