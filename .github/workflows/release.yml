@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag to build & publish (e.g. v0.10.7)"
+        description: "Release tag to build & publish (e.g. v0.10.8)"
         required: true
-        default: "v0.10.7"
+        default: "v0.10.8"
 
 permissions: {}
 
@@ -217,11 +217,11 @@ jobs:
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
           ### What's New in ${RELEASE_TAG}
-          - **Client Update \`r3421686\` Full Localization (\`+16\` New \`EN\` & \`ID\` Strings):** Translated all \`16\` new \`VStringPool\` strings in \`sz51p396fgnnjrwmhx9tyq.r\` (\`1,668,120\` entries) covering the Dec 17 Chiyo Observation Preview (\`観測開催予告\`) and Kibo Fight / Grandmaster Maple challenger battle intros — raising verified coverage to **\`76,928\` \`VStringPool\`** / **\`80,534\` PC** / **\`80,063\` Android** strings (\`0 B\` delta across all \`8\` historical revisions).
-          - **Translated \`HomeScience\` UI Atlas (\`160\` Bilingual PC UI Textures):** Translated \`習得完了\` (plus legacy \`习得成功\`) in \`HomeScience\` (\`#7097\` / \`#1675\`) to **\`MASTERED\`** (\`EN\`) and **\`DIKUASAI\`** (\`ID\`), expanding \`ui_images_{en,id}.bin.gz\` to **\`160\` textures across \`27\` PC bundles** (\`243\` sub-bundles / \`268\` slots, exact \`0 B\` delta).
-          - **Full \`r3421686\` Client Support (\`PC\` & \`Android\`):** Includes \`r3386147\` Chiyo Counter Training localization, 12-category community database alignment, \`21\` rescued CN-interned filter & UI labels, slim \`84px\` desktop launcher dock, **\`20\`** translated news pages, **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
+          - **Fixed Clipped Vertical \`TRAINING\` / \`LATIHAN\` & \`TRIAL\` / \`UJIAN\` Sprites (\`#2424\`, \`#8186\`, \`#2423\`, \`#8185\`):** Regenerated compact proportional \`TRAINING\` / \`LATIHAN\` vertical lettering and refitted all four \`trial02\` sprites strictly inside their original Unity tight-UV pixel bounds (\`0\` clipped letters on both Terara \`cul101010\` and Chiyo \`cul104001\` pills).
+          - **Translated \`Scenario\` 4K UI SpriteAtlas (\`162\` Bilingual PC UI Textures across \`29\` Bundles):** Translated \`10\` core Terara Cultivation UI graphics across \`#7349\` (\`waqs7vmxzht4xiobwlcyw.r\`) & \`#5288\` (\`8ju3gnhu2r6xexlriz5w.r\`) — \`休憩\` (\`REST\` / \`REHAT\`), \`縁起\` (\`ORIGINS\` / \`FIRASAT\`), \`試練\` (\`TRIAL\` / \`UJIAN\`), \`邂逅\` (\`ENCOUNTER\` / \`PERTEMUAN\`), \`巡り合わせ\` (\`DESTINY\` / \`TAKDIR\`), \`遊歴終了\` (\`JOURNEY ENDED\` / \`PERJALANAN SELESAI\`), \`終・了\` (\`ENDED\` / \`SELESAI\`), \`確・定\` (\`CONFIRM\` / \`KONFIRMASI\`), \`得点\` (\`SCORE\` / \`SKOR\`), and \`新\` (\`NEW\` / \`BARU\`) — expanding \`ui_images_{en,id}.bin.gz\` to **\`162\` textures across \`29\` PC bundles** (\`245\` sub-bundles / \`270\` slots, exact \`0 B\` delta).
+          - **Full \`r3421686\` Client Support (\`PC\` & \`Android\`):** Includes \`r3421686\` localization (**\`76,928\` \`VStringPool\`** / **\`80,534\` PC** / **\`80,063\` Android** strings), \`HomeScience\` (\`MASTERED\`/\`DIKUASAI\`), 12-category community database alignment, \`21\` rescued CN-interned filter & UI labels, slim \`84px\` desktop launcher dock, **\`20\`** translated news pages, **Compact Font (PC)**, **Dynamic Time-of-Day Sky**, **BYOL**, and **Stable / Test** update channels.
 
-          ### Translated UI Images Showcase (\`EN & ID · 160 Textures across 27 PC Bundles\`)
+          ### Translated UI Images Showcase (\`EN & ID · 162 Textures across 29 PC Bundles\`)
           ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ui-images.jpg?v=0102)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
@@ -263,6 +263,8 @@ jobs:
 
           <details>
           <summary><b>Technical Changelog &amp; Full Release History (v0.5.0 – ${RELEASE_TAG})</b></summary>
+
+          - **\`v0.10.8\`:** Fixed vertical UV-rect clipping on \`TRAINING\`/\`LATIHAN\` (\`#2424\` Terara & \`#8186\` Chiyo) and \`TRIAL\`/\`UJIAN\` (\`#2423\` & \`#8185\`) by regenerating compact proportional vertical lettering and refitting strictly inside original JP sprite UV bounds. Added \`10\` translated Terara \`Scenario\` SpriteAtlas UI labels across \`#7349\` (\`waqs7vmxzht4xiobwlcyw.r\`) & \`#5288\` (\`8ju3gnhu2r6xexlriz5w.r\`): \`休憩\` (\`REST\`/\`REHAT\`), \`縁起\` (\`ORIGINS\`/\`FIRASAT\`), \`試練\` (\`TRIAL\`/\`UJIAN\`), \`邂逅\` (\`ENCOUNTER\`/\`PERTEMUAN\`), \`巡り合わせ\` (\`DESTINY\`/\`TAKDIR\`), \`遊歴終了\` (\`JOURNEY ENDED\`/\`PERJALANAN SELESAI\`), \`終・了\` (\`ENDED\`/\`SELESAI\`), \`確・定\` (\`CONFIRM\`/\`KONFIRMASI\`), \`得点\` (\`SCORE\`/\`SKOR\`), and \`新\` (\`NEW\`/\`BARU\`), expanding bilingual PC UI images to \`162\` textures across \`29\` PC bundles (\`245\` sub-bundles / \`270\` slots, exact \`0 B\` delta) and bumping Android APK (\`versionCode = 1008\`).
 
           - **\`v0.10.7\`:** Client resource update \`r3421686\` (\`sz51p396fgnnjrwmhx9tyq.r\` \`VStringPool\`, \`1,668,120\` entries, \`0\` middle edits; \`Static UI KeyConfig\` unchanged) — translated \`+16\` new \`EN\`/\`ID\` tail strings (\`#1668104\`–\`#1668119\`: Dec 17 Chiyo Observation Preview & Kibo Fight / Grandmaster Maple challenger intros), raising verified totals to \`76,928\` \`VStringPool\` / \`80,534\` PC / \`80,063\` Android (\`147\` glossary terms, \`35,085\` mentions, \`95.8%\` EN / \`92.4%\` ID). Added translated \`HomeScience\` SpriteAtlas (\`#7097\` / \`#1675\`: \`習得完了\` & \`习得成功\` → \`MASTERED\` / \`DIKUASAI\`), raising bilingual PC UI images to \`160\` textures across \`27\` bundles (\`243\` sub-bundles / \`268\` slots, exact \`0 B\` delta), bumped Android APK (\`versionCode = 1007\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`8\` historical revisions.
 

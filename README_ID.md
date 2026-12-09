@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.7`)
+# Ruza-Lang (`v0.10.8`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,11 +16,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.7`
+## Yang Baru di `v0.10.8`
 
-- **Lokalisasi Penuh Update Klien `r3421686` (`+16` String Baru `EN` & `ID`):** Menerjemahkan seluruh `16` string baru di `VStringPool` `sz51p396fgnnjrwmhx9tyq.r` (`1.668.120` entri) mencakup Pratinjau Observasi Chiyo 17 Desember (`観測開催予告`) serta dialog intro penantang & Grandmaster Maple di Kibo Fight — menaikkan cakupan terverifikasi menjadi **`76.928` `VStringPool`** / **`80.534` PC** / **`80.063` Android** (`0 B` delta di seluruh `8` revisi historis).
-- **Terjemahan Atlas UI `HomeScience` (`160` Tekstur UI Bilingual PC):** Menerjemahkan `習得完了` (plus sisa CN `习得成功`) di atlas `HomeScience` (`#7097` / `#1675`) menjadi **`MASTERED`** (`EN`) dan **`DIKUASAI`** (`ID`), menaikkan `ui_images_{en,id}.bin.gz` menjadi **`160` tekstur di `27` bundle PC** (`243` sub-bundle / `268` slot, tepat `0 B` delta).
-- **Dukungan Penuh Klien `r3421686` (`PC` & `Android`):** Mencakup lokalisasi event Latihan Teknik Balasan Chiyo (`r3386147`), penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Perbaikan Teks Vertikal Terpotong `TRAINING` / `LATIHAN` & `TRIAL` / `UJIAN` (`#2424`, `#8186`, `#2423`, `#8185`):** Membuat ulang tipografi vertikal `TRAINING` / `LATIHAN` yang proporsional dan merapikan keempat sprite `trial02` persis di dalam batas UV asli Unity (`0` huruf terpotong pada pil Terara `cul101010` maupun Chiyo `cul104001`).
+- **Terjemahan Atlas UI 4K `Scenario` (`162` Tekstur UI Bilingual PC di `29` Bundle):** Menerjemahkan `10` label UI utama mode Kultivasi Terara pada `#7349` (`waqs7vmxzht4xiobwlcyw.r`) & `#5288` (`8ju3gnhu2r6xexlriz5w.r`) — `休憩` (`REST` / `REHAT`), `縁起` (`ORIGINS` / `FIRASAT`), `試練` (`TRIAL` / `UJIAN`), `邂逅` (`ENCOUNTER` / `PERTEMUAN`), `巡り合わせ` (`DESTINY` / `TAKDIR`), `遊歴終了` (`JOURNEY ENDED` / `PERJALANAN SELESAI`), `終・了` (`ENDED` / `SELESAI`), `確・定` (`CONFIRM` / `KONFIRMASI`), `得点` (`SCORE` / `SKOR`), dan `新` (`NEW` / `BARU`) — menaikkan `ui_images_{en,id}.bin.gz` menjadi **`162` tekstur di `29` bundle PC** (`245` sub-bundle / `270` slot, tepat `0 B` delta).
+- **Dukungan Penuh Klien `r3421686` (`PC` & `Android`):** Mencakup lokalisasi `r3421686` (**`76.928` `VStringPool`** / **`80.534` PC** / **`80.063` Android**), `HomeScience` (`MASTERED`/`DIKUASAI`), penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -28,7 +28,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 160 Tekstur di 27 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 162 Tekstur di 29 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -72,7 +72,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
-- **Gambar UI Terjemahan Bilingual (`160` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `27` bundle PC (`243` sub-bundle / `268` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
+- **Gambar UI Terjemahan Bilingual (`162` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `29` bundle PC (`245` sub-bundle / `270` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
 - **Pipeline 2-Bundle Android (`80.063` string · cakupan `99,4%`):** `VStringPool` (`76.928`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
 - **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`20` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
@@ -189,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.7</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.8</code>)</b></summary>
+
+- **`v0.10.8`:** Memperbaiki pemotongan batas UV vertikal pada `TRAINING`/`LATIHAN` (`#2424` Terara & `#8186` Chiyo) dan `TRIAL`/`UJIAN` (`#2423` & `#8185`) dengan tipografi vertikal proporsional baru tepat di dalam batas UV asli JP. Menambahkan terjemahan `10` label SpriteAtlas `Scenario` Terara pada `#7349` (`waqs7vmxzht4xiobwlcyw.r`) & `#5288` (`8ju3gnhu2r6xexlriz5w.r`): `休憩` (`REST`/`REHAT`), `縁起` (`ORIGINS`/`FIRASAT`), `試練` (`TRIAL`/`UJIAN`), `邂逅` (`ENCOUNTER`/`PERTEMUAN`), `巡り合わせ` (`DESTINY`/`TAKDIR`), `遊歴終了` (`JOURNEY ENDED`/`PERJALANAN SELESAI`), `終・了` (`ENDED`/`SELESAI`), `確・定` (`CONFIRM`/`KONFIRMASI`), `得点` (`SCORE`/`SKOR`), dan `新` (`NEW`/`BARU`), menaikkan gambar UI PC bilingual menjadi `162` tekstur di `29` bundle PC (`245` sub-bundle / `270` slot, tepat `0 B` delta) serta bump APK Android (`versionCode = 1008`).
 
 - **`v0.10.7`:** Update resource klien `r3421686` (`sz51p396fgnnjrwmhx9tyq.r` `VStringPool`, `1.668.120` entri, `0` ubahan tengah; `Static UI KeyConfig` tidak berubah) — menerjemahkan `+16` string ekor baru `EN`/`ID` (`#1668104`–`#1668119`: Pratinjau Observasi Chiyo 17 Des & dialog intro penantang/Grandmaster Maple Kibo Fight), menaikkan total terverifikasi menjadi `76.928` `VStringPool` / `80.534` PC / `80.063` Android (`147` istilah glosarium, `35.085` kemunculan, `95,8%` EN / `92,4%` ID). Menambahkan terjemahan SpriteAtlas `HomeScience` (`#7097` / `#1675`: `習得完了` & `习得成功` → `MASTERED` / `DIKUASAI`), menaikkan gambar UI PC bilingual menjadi `160` tekstur di `27` bundle (`243` sub-bundle / `268` slot, tepat `0 B` delta), bump APK Android (`versionCode = 1007`), dan verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `8` revisi historis.
 

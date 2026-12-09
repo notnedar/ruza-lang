@@ -36,8 +36,8 @@ android {
         applicationId = "com.ruzalang.patcher"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1007
-        versionName = "0.10.7"
+        versionCode = 1008
+        versionName = "0.10.8"
     }
 
     buildFeatures {

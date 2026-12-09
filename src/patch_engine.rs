@@ -102,6 +102,7 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\tprotnz6dm2qze3rcehea.r", "tprotnz6dm2qze3rcehea.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\y62lithgztdtinlijh6qbq.r", "y62lithgztdtinlijh6qbq.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\rj33ghqrzprt095o8qu58w.r", "rj33ghqrzprt095o8qu58w.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\waqs7vmxzht4xiobwlcyw.r", "waqs7vmxzht4xiobwlcyw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),
@@ -119,6 +120,7 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\ajv5ofdivfqxtqddovbw.r", "ajv5ofdivfqxtqddovbw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\hl6fvlixb4lhqhh81icn0q.r", "hl6fvlixb4lhqhh81icn0q.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\hqqoy0ojvzpggukcf5m85w.r", "hqqoy0ojvzpggukcf5m85w.r"),
+    (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\8ju3gnhu2r6xexlriz5w.r", "8ju3gnhu2r6xexlriz5w.r"),
 ];
 
 const JP_SDF_A00_CAB: &str = "CAB-85b17a1d6be0078245e2c5a5522a9a8c";
@@ -5620,7 +5622,7 @@ mod tests {
         let bak_dir = game_dir.join("_ENPatchBackup");
         for lang in [PatchLang::En, PatchLang::Id] {
             let pack = load_rzimg_pack(lang).unwrap();
-            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 160);
+            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 162);
             if !game_dir.is_dir() {
                 continue;
             }
@@ -5644,8 +5646,8 @@ mod tests {
                 println!("UI_IMG_OK [{}] {} subs={} texs={} sha={}", lang.short_code(), fname, sub_cnt, tex_cnt, &sha256_bytes(&out_buf)[..12]);
             }
             println!("UI_IMG_TOTAL [{}] subs={} texs={}", lang.short_code(), total_subs, total_texs);
-            assert_eq!(total_subs, 243);
-            assert_eq!(total_texs, 268);
+            assert_eq!(total_subs, 245);
+            assert_eq!(total_texs, 270);
         }
     }
 }
