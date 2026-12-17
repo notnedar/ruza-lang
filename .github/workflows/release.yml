@@ -196,6 +196,7 @@ jobs:
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
           RUN_URL: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
         run: |
           set -euo pipefail
@@ -263,40 +264,19 @@ jobs:
           - **Security Policy & Payload Audit:** See [\`SECURITY.md\`](https://github.com/notnedar/ruza-lang/blob/main/SECURITY.md) or run \`node tools/verify-resources.mjs\`.
 
           <details>
-          <summary><b>Technical Changelog &amp; Full Release History (v0.5.0 – ${RELEASE_TAG})</b></summary>
+          <summary><b>Technical Changelog &amp; Recent Release History (v0.10.0 – ${RELEASE_TAG})</b></summary>
 
-          - **\`v0.10.10\`:** Major client content update \`r35107087\` / \`r3510740\` (\`ncyzlg8lnuikgnj4o9zwtw.r\`, \`1,695,777\` entries, \`0\` middle edits; \`Static UI KeyConfig\` unchanged) + full \`table_data.bytes\` (\`361\` \`jp\` tables) CN-interned forensic audit + **HideoutGacha** community database cross-check + final live UI graphics sweep. Translated \`+3,955\` new active \`r35107087\` \`EN\`/\`ID\` strings (Minamoto Chiyo story & Cultivation events, holiday skins/sleigh mount, character grades, skills, achievements, items) and rescued all \`43\` active CN-interned JP strings (\`#652757 演奏家\` → \`Performer\`/\`Pemusik\`, \`#669737 岩甲\` → \`Rock Plating\`/\`Lapisan Batu\`, \`#669804 幽火\` → \`Ghostfire\`, \`#1036322 鬼火\` → \`Oni Fire\`/\`Api Oni\` + aligned \`9\` \`Oni Fire\`/\`Ghostfire\` skill descriptions, \`#1024432 爆裂火球\` → \`Bursting Fireball\`, \`#1032214 投石\` → \`Stone Throw\`, \`#1032657 落石\` → \`Falling Rock\`, \`#1035888 暗星\` → \`Darkstar\`, \`#1048042 音波\` → \`Sound Wave\`, \`#932999 星臨者\` → \`Starborn\`, \`#668792 物理防御\` → \`Physical DEF\`/\`DEF Fisik\`, \`#986691 辰王朝\` → \`Chen Dynasty\`/\`Dinasti Chen\`, \`#956050 白英石\` → \`White Quartz\`, \`#669802 心眼\` → \`Mind's Eye\`, \`#1073857 禁呪\` → \`Forbidden Spell\`, elemental wards \`耐火..耐光\`, \`防御弱化\`, \`反震\`, \`pet_dna\` genes, and weekdays \`一/二/三\`) + \`#1658194\` and fixed \`5\` Indonesian weekday strings (\`#1559968..1559972\`), raising verified totals to \`80,927\` \`VStringPool\` / \`84,533\` PC / \`84,062\` Android (\`0\` active untranslated JP text strings remaining; \`147\` glossary terms, \`35,968\` mentions, \`95.8%\` EN / \`92.5%\` ID). Translated the final \`7\` live JP UI graphics (\`BSBattle\` \`#0266\`/\`#6158\`, \`MultiCoopTask\` \`#7100\`/\`#1678\`, \`StarLevel\` \`#1662\`, \`4\` Cultivation \`DXT1/BC1\` hover VFX \`#0097\`–\`#0100\`), registered relocated \`r3510740\` UI bundles (\`6pf3lsgguo3afs5wpexj2a.r\` \`HomeProduct\` & \`w8ovnhnfqac4q9sf64o89a.r\` \`BSBattle\`; \`179\` EN/ID textures across \`32\` PC bundles, exact \`0 B\` delta), synced \`EXPECTED_RES_REVISION = "35107087"\`, bumped Android APK (\`versionCode = 1010\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`9\` historical revisions.
-
-          - **\`v0.10.9\`:** Full Cultivation, \`Common\` & \`MainCity\` bilingual UI atlas sweep (\`27\` UI slots across \`9\` textures): translated all \`13\` Chiyo \`Scenario_Cul104001\` labels (\`#0363\`/\`#7110\`: \`DESTINY\`/\`TAKDIR\`, \`GOOD FRIEND\`/\`SAHABAT\`, \`DEPARTURE\`/\`BERANGKAT\`, \`STREET SHOW\`/\`PENTAS\`, \`TRIAL\`/\`UJIAN\`, \`JOURNEY ENDED\`/\`PERJALANAN SELESAI\`, \`MEMORIES\`/\`KENANGAN\`, \`SCORE\`/\`SKOR\`, \`NEW\`/\`BARU\`, \`LEFT\`/\`SISA\`, \`SORTIE 1–3\`/\`MISI 1–3\`), remaining \`5\` Terara \`Scenario\` labels (\`#7349\`/\`#5288\`: \`BLOSSOM BOND\`/\`IKATAN BUNGA\`, \`MUNCH\`/\`NYAM!\`, \`TRIAL 1–3\`/\`UJIAN 1–3\`), standalone Cultivation start titles (\`bp3a6oozlibqzuxba8g.r\` \`#7079\`/\`#7080\`: \`DEPARTURE\`/\`BERANGKAT\`, \`ORIGINS\`/\`FIRASAT\`), all \`5\` \`Common\` badges (\`#0267\`/\`#6159\`: \`OBTAINED!\`/\`DIPEROLEH!\`, \`TRIAL\`/\`COBA\`, \`RARE\`/\`LANGKA\`, \`EPIC\`/\`EPIK\`, \`LEGEND\`/\`LEGENDA\`), and both \`MainCity\` labels (\`#7099\`/\`#1677\`: \`ADVENTURE MAP\`/\`PETA PETUALANGAN\`, \`OBTAINED\`/\`DIPEROLEH\`). Expanded \`ui_images_{en,id}.bin.gz\` to \`170\` textures across \`30\` PC bundles (\`252\` sub-bundles / \`278\` slots, exact \`0 B\` delta) and bumped Android APK (\`versionCode = 1009\`).
-
-          - **\`v0.10.8\`:** Fixed vertical UV-rect clipping on \`TRAINING\`/\`LATIHAN\` (\`#2424\` Terara & \`#8186\` Chiyo) and \`TRIAL\`/\`UJIAN\` (\`#2423\` & \`#8185\`) by regenerating compact proportional vertical lettering and refitting strictly inside original JP sprite UV bounds. Added \`10\` translated Terara \`Scenario\` SpriteAtlas UI labels across \`#7349\` (\`waqs7vmxzht4xiobwlcyw.r\`) & \`#5288\` (\`8ju3gnhu2r6xexlriz5w.r\`): \`休憩\` (\`REST\`/\`REHAT\`), \`縁起\` (\`ORIGINS\`/\`FIRASAT\`), \`試練\` (\`TRIAL\`/\`UJIAN\`), \`邂逅\` (\`ENCOUNTER\`/\`PERTEMUAN\`), \`巡り合わせ\` (\`DESTINY\`/\`TAKDIR\`), \`遊歴終了\` (\`JOURNEY ENDED\`/\`PERJALANAN SELESAI\`), \`終・了\` (\`ENDED\`/\`SELESAI\`), \`確・定\` (\`CONFIRM\`/\`KONFIRMASI\`), \`得点\` (\`SCORE\`/\`SKOR\`), and \`新\` (\`NEW\`/\`BARU\`), expanding bilingual PC UI images to \`162\` textures across \`29\` PC bundles (\`245\` sub-bundles / \`270\` slots, exact \`0 B\` delta) and bumping Android APK (\`versionCode = 1008\`).
-
-          - **\`v0.10.7\`:** Client resource update \`r3421686\` (\`sz51p396fgnnjrwmhx9tyq.r\` \`VStringPool\`, \`1,668,120\` entries, \`0\` middle edits; \`Static UI KeyConfig\` unchanged) — translated \`+16\` new \`EN\`/\`ID\` tail strings (\`#1668104\`–\`#1668119\`: Dec 17 Chiyo Observation Preview & Kibo Fight / Grandmaster Maple challenger intros), raising verified totals to \`76,928\` \`VStringPool\` / \`80,534\` PC / \`80,063\` Android (\`147\` glossary terms, \`35,085\` mentions, \`95.8%\` EN / \`92.4%\` ID). Added translated \`HomeScience\` SpriteAtlas (\`#7097\` / \`#1675\`: \`習得完了\` & \`习得成功\` → \`MASTERED\` / \`DIKUASAI\`), raising bilingual PC UI images to \`160\` textures across \`27\` bundles (\`243\` sub-bundles / \`268\` slots, exact \`0 B\` delta), bumped Android APK (\`versionCode = 1007\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`8\` historical revisions.
-
-          - **\`v0.10.6\`:** Client resource update \`r3386147\` (\`2ehfsggkj5zn2ax4j3za.r\` \`VStringPool\`, \`1,668,079\` entries, \`0\` middle edits; \`Static UI KeyConfig\` \`qdfevq5hs3qgubrgdwoyua.r\` unchanged) — translated \`+562\` new \`EN\`/\`ID\` tail strings (\`#1667517\`–\`#1668078\`: Chiyo Counter Training event, story chapter recaps & quests, new Kibo eggs & hatching info, UI labels), raising verified totals to \`76,912\` \`VStringPool\` / \`80,518\` PC / \`80,047\` Android (\`147\` glossary terms, \`35,084\` mentions, \`95.8%\` EN / \`92.4%\` ID). Registered updated hotfix UI bundle \`rj33ghqrzprt095o8qu58w.r\` in \`PC_UI_IMAGE_SPECS\` (\`27\` bundles / \`241\` sub-bundles / \`266\` slots), synced \`EXPECTED_RES_REVISION = "3386147"\`, bumped Android APK (\`versionCode = 1006\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`7\` historical revisions.
-
-          - **\`v0.10.5\`:** Applied a 12-category community database review pass (\`1,689\` unique IDs: \`1,595\` \`vstring_en\`, \`1,424\` \`vstring_id\`, \`34\` \`static_ui_en\`, \`36\` \`static_ui_id\`) aligning Kibo Codex/Factors (\`207\` EN / \`161\` ID), Kibo & Character Skills (\`310\` EN / \`296\` ID), Eggs & Saddles (\`61\` EN / \`10\` ID), Soul Essences (\`142\` EN / \`134\` ID), Accessories & Equipment Sets/Effects (\`85\` EN / \`98\` ID), Combat Keywords & Buffs (\`199\` EN / \`159\` ID), Food & Dishes (\`305\` EN / \`305\` ID), Fishing & Books (\`8\` EN / \`6\` ID), Items (\`172\` EN / \`174\` ID), Homestead (\`31\` EN / \`25\` ID), Achievements (\`75\` EN / \`56\` ID), and Static UI (\`34\` EN / \`36\` ID). Repacked \`vstring_{en,id}.bin.gz\` (\`RZV2\`, \`76,350\` entries) and \`static_ui_{en,id}.bin.gz\` (\`3,135\` entries) with exact \`0 B\` delta and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`6\` historical revisions.
-
-          - **\`v0.10.4\`:** Rescued \`21\` CN-interned Japanese UI strings from \`VStringPool\` (\`id < 1,495,181\`): Equipment/Kibo filter labels (\`#637676\` \`紫\`, \`#637680\` \`金\`, \`#650942\` \`火\`, \`#636364\` \`地\`, \`#636362\` \`木\`, \`#650946\` \`水\`, \`#636357\` \`雷\`, \`#650947\` \`光\`) + \`13\` companion UI terms (\`#1000602\` \`加工\`, \`#668666\` \`物理\`, \`#668668\` \`魔法\`, \`#704537\` \`小\`, \`#704539\` \`大\`, \`#857649\` \`武器\`, \`#854085\` \`表情\`, \`#886288\` \`特殊\`, \`#924270\` \`耐性\`, \`#637721\` \`免疫\`, \`#616992\` \`中毒\`, \`#1061566\` \`追加\`, \`#646334\` \`15秒\`), raising totals to \`76,350\` \`VStringPool\` / \`79,956\` PC / \`79,485\` Android. Added deterministic small-span Slack Relocation fallback (\`<= 64\` matched IDs) in both Rust (\`patch_engine.rs\`) & Kotlin (\`PatchEngine.kt\`) with bit-identical SHA-256 parity verified across all \`6\` historical revisions.
-
-          - **\`v0.10.3\`:** Desktop UI dock redesign — replaced the overflowing \`.dock-cta-card\` box (\`99px\` inside \`96px\` dock) with a sleek frosted-glass floating \`#pcOptsFloat\` pill bar (\`PC\` badge + \`UI images · EN/ID ?\` + divider + \`Compact font ?\`, auto-hidden on Android and excluded from frameless window drag) positioned at the bottom-right of \`.hero-canvas\`; slimmed \`--dock-h\` to \`84px\`, matched \`Translate News\` and \`Install Patch\` button heights (\`42px\`), and widened \`.path-strip\` (\`max-width: 264px\`).
-
-          - **\`v0.10.2\`:** Full 80,113-record bilingual audit pass across all 5 stores (\`VStringPool\`: \`5,088\` EN + \`3,409\` ID updated; \`Static UI\`: \`95\` EN + \`34\` ID updated; \`Cached news\` EN/ID; \`PC SDK\` \`resources_diff.bin.gz\`; \`PC UI textures\` EN/ID). Fixed \`183\` shifted/dropped-\`<ruby>\` dialogues, \`248\` EN / \`295\` ID broken escapes, numeric/scaling/element-leak errors, missing \`#\` in \`<color=#ffa200>\`, SDK \`2–16\` limit & \`Contact Support\`, and \`5\` audited UI atlases/banners (\`#5474\` \`LACERATION\`/\`LUKA ROBEK\`, \`#8158\`/\`#8161\` \`OUTFIT PICK!\`/\`KOSTUM PILIHAN\`, \`#0121\` \`D O N E\`/\`U S A I\`, \`#7098\` \`NEXON\`/Hangul removal). Standardized official publisher proper nouns (characters, \`21\` Kibos, \`14\` regions/camps, \`6\` Kibo taxonomy classes/families), \`49\` map labels, and core gameplay terms. Expanded \`glossary-index.json\` & \`GLOSSARY.md\` from \`78\` → \`147\` canonical terms (\`98.0%\` EN / \`93.5%\` ID consistency) and synced Rust & Kotlin bit-identical SHA-256 hashes across all \`6\` historical revisions.
-          - **\`v0.10.1\`:** Added bilingual experimental-feature confirmation modal (\`EN\` & \`ID\`) on \`chkUiImages\` check (Cancel keeps unchecked; Enable persists preference; unchecking stays instant), aligned \`?\` tooltip copy, and reorganized release notes & READMEs into compact What's New + collapsible Technical Changelog.
-          - **\`v0.10.0\`:** Graduated bilingual **Translated UI Images** (\`ui_images_en.bin.gz\` & \`ui_images_id.bin.gz\`, \`144\` source PNGs → \`158\` packed \`RZIMG2\` BC7/DXT5/RGBA32 textures each across \`26\` PC bundles / \`240\` sub-bundles / \`265\` texture slots, exact \`0 B\` delta repack with \`_ENPatchBackup\\*.original\` backups & clean **Rollback JP**): in-combat floating status text (\`#5474\`: \`DODGE/HINDAR\`..\`BLEED/BERDARAH\`), event/gacha/story title logos (*Ashes of Evanescence*, *Kibo Scout Squad*, *War Songs of Elder Spirits*, *Sprouting Journey*, *Peach Jade*, *Festival of Spirits*, *Blades Ring Out!*, *Gift of the Star Sea*, *Shaman's Notes*, *Sozanka Mythology*, *Legend of the Great Wolf*, *Fleece Street News*, *Lumi's Guidance*, *Companion Quest*), *Bond Up!* / \`Favorability\`, *AZUR PROMILIA* login atlas (\`#7098\`), curved World Difficulty badges (\`#0368\`), Raising calligraphy & \`0–5\` brush numerals, \`SpriteAtlas\` stamps (\`PetGene\`, \`PetEvo\`, \`PlayerCardPage\`, \`EntrustTask\`, \`HomeDormitory\`, \`ActivityMain\`, \`AGE ADVISORY\`), and event-intro FX tiles. Added \`Stable\` / \`Test\` update channel selector (default \`Stable\`).
-          - **\`v0.9.11\`:** Client update \`r3330236\` (\`jyr8qxgmluy9lgtxnza8jw.r\` \`VStringPool\`, \`1,667,468\` entries; \`qdfevq5hs3qgubrgdwoyua.r\` \`Static UI KeyConfig\`, \`sub=83,011 B\`), \`+148\` new \`EN\`/\`ID\` strings (\`76,329\` \`VStringPool\` / \`79,935\` PC / \`79,464\` Android), \`EXPECTED_RES_REVISION\` sync, and Rust/Kotlin bit-identical SHA-256 parity tests.
-          - **\`v0.9.10\`:** Clean auto-rollback to Original JP before re-patching across PC, Android ADB, and Android APK (including Compact Font & stale backup refresh).
-          - **\`v0.9.9\`:** \`+4\` translated cached announcements (\`20\` pages total in \`HTTPCache\` + \`Library v3\`) and incremental news backup tracking.
-          - **\`v0.9.8\`:** Client hotfix \`r3299062\` (\`2sgfgjqifruezn3teloqq.r\`, \`1,667,310\` entries) audit, sync & parity verification.
-          - **\`v0.9.7\`:** Dynamic Time-of-Day Launcher Sky (\`Morning\`, \`Day\`, \`Evening\`, \`Night\`, \`0.75s\` crossfade, manual lock in **Files**).
-          - **\`v0.9.6\`:** \`1,200+\` terminology cleanup (\`Star Blessing\`, \`Equipment\`, \`Attunement\`, \`Mounts\` vs \`Vehicles\`, 9 Farm Professions), \`VStringPool\` Slack Allocator for interned \`元素\`, and \`r3283940\` delta-update JP recovery safeguard.
-          - **\`v0.9.5\`:** Dedicated Android APK \`Shizuku\` tab with live status dot, 1-tap Open/Authorize buttons, FAQ, and resume auto-refresh.
-          - **\`v0.9.4\`:** Compact Font \`?\` tooltip (\`EN\`/\`ID\`), CodeQL, Dependabot, OpenSSF Scorecard, ClamAV CI scanning, \`SECURITY.md\`, and \`verify-resources.mjs\`.
-          - **\`v0.9.3\`:** Removed \`167\` raw \`<size=NN%>\` tags across \`Static UI\` & \`VStringPool\` (\`EN\`/\`ID\`).
-          - **\`v0.9.2\`:** Optional \`Compact font (PC Only)\` (\`Barlow Semi Condensed\`, CJK-safe, \`0 B\` delta) and 2-line loading tip wrapping.
-          - **\`v0.9.1\`:** Single-line Gacha button fit fixes, \`2s\` Shizuku \`UserService\` polling + HyperOS/ColorOS guidance, and \`README_ID.md\`.
-          - **\`v0.9.0\`:** Hotfix-proof Universal Engine — dynamic \`.r\` auto-discovery, \`RZV2\` \`FNV-1a64\` content-hash dynamic span repacking, smart hotfix sync, and \`+2,125\` \`r3273853\`/\`r3273851\` strings.
-          - **\`v0.8.x\` – \`v0.5.0\`:** Live process-guard locking, Bring Your Own Language Pack (\`BYOL\` \`.json\` + \`validate-pack.mjs\`), combat timing terminology pass, standalone non-root Android APK (Shizuku/SAF/Direct), Desktop PC/Android ADB selector, and WinHTTP SHA-256 auto-updater.
+          - **\`v0.10.10\`:** Client update \`r35107087\` / \`r3510740\` (\`ncyzlg8lnuikgnj4o9zwtw.r\`, \`+3,955\` new active EN/ID strings: Minamoto Chiyo story & Cultivation, holiday skins/mount, skills, achievements, items) + full \`table_data.bytes\` CN-interned forensic sweep (\`+44\` strings aligned to HideoutGacha: \`Performer\`, \`Rock Plating\`, \`Ghostfire\`, \`Oni Fire\`, \`Bursting Fireball\`, \`Stone Throw\`, \`Falling Rock\`, \`Darkstar\`, \`Sound Wave\`, \`Starborn\`, \`Physical DEF\`, \`Chen Dynasty\`, etc.) → \`80,927\` \`VStringPool\` / \`84,533\` PC / \`84,062\` Android (\`0\` active JP text left). Translated final \`7\` live JP UI graphics (\`BSBattle\`, \`MultiCoopTask\`, \`StarLevel\`, \`4\` Cultivation \`DXT1/BC1\` hover VFX) and registered relocated \`r3510740\` UI bundles (\`6pf3lsgguo3afs5wpexj2a.r\` & \`w8ovnhnfqac4q9sf64o89a.r\`; \`179\` EN/ID textures across \`32\` PC bundles). Android APK \`versionCode = 1010\`; bit-identical Rust ↔ Kotlin SHA-256 parity across all \`9\` revisions.
+          - **\`v0.10.9\`:** Full Cultivation, \`Common\` & \`MainCity\` bilingual UI atlas sweep (\`27\` UI slots across \`9\` textures: Chiyo \`Scenario_Cul104001\`, Terara \`Scenario\`, start titles, \`Common\` rarity badges, \`MainCity\`; \`170\` textures across \`30\` PC bundles, \`versionCode = 1009\`).
+          - **\`v0.10.8\`:** Fixed vertical UV-rect clipping on \`TRAINING\`/\`TRIAL\` sprites and translated \`10\` Terara \`Scenario\` atlas labels (\`162\` textures across \`29\` PC bundles, \`versionCode = 1008\`).
+          - **\`v0.10.7\`:** Client update \`r3421686\` (\`+16\` EN/ID strings) + translated \`HomeScience\` atlas (\`MASTERED\`/\`DIKUASAI\`; \`160\` textures across \`27\` bundles, \`versionCode = 1007\`).
+          - **\`v0.10.6\`:** Client update \`r3386147\` (\`+562\` EN/ID strings: Chiyo Counter Training, story recaps, Kibo eggs) + registered \`rj33ghqrzprt095o8qu58w.r\` (\`versionCode = 1006\`).
+          - **\`v0.10.5\`:** 12-category community database review pass (\`1,689\` unique EN/ID updates across Kibo Codex, Skills, Eggs, Soul Essences, Accessories, Buffs, Food, Items, Homestead, Achievements & Static UI).
+          - **\`v0.10.4\`:** Rescued \`21\` CN-interned JP UI labels + deterministic small-span Slack Relocation fallback in Rust & Kotlin.
+          - **\`v0.10.3\`:** Redesigned slim \`84px\` desktop launcher dock with floating frosted-glass \`#pcOptsFloat\` PC options pill bar.
+          - **\`v0.10.2\`:** Full 80k-record bilingual audit across all 5 stores + \`147\`-term \`GLOSSARY.md\` / \`glossary-index.json\`.
+          - **\`v0.10.1\` – \`v0.10.0\`:** Graduated bilingual **Translated UI Images** (\`EN\` & \`ID\`, \`RZIMG2\`, exact \`0 B\` delta + experimental confirmation modal) and \`Stable\` / \`Test\` update channel selector.
+          - **\`v0.9.11\` – \`v0.5.0\`:** See full history in [\`README.md#technical-changelog\`](https://github.com/notnedar/ruza-lang#technical-changelog).
 
           </details>
 
@@ -306,26 +286,26 @@ jobs:
           # Remove leading indentation added by YAML block scalar
           sed -i 's/^          //' "$NOTES_FILE"
 
-          if gh release view "$RELEASE_TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+          if gh release view "$RELEASE_TAG" --repo "$REPO" >/dev/null 2>&1; then
             gh release upload "$RELEASE_TAG" \
               release-dist/RuzaLangPatcher.exe \
               release-dist/RuzaLangPatcher.apk \
               release-dist/SHA256SUMS.txt \
-              --clobber --repo "${{ github.repository }}"
+              --clobber --repo "$REPO"
             case "$RELEASE_TAG" in
               *-test*|*-alpha*|*-beta*|*-rc*)
                 gh release edit "$RELEASE_TAG" \
                   --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (Test Channel · PC + Android APK)" \
                   --notes-file "$NOTES_FILE" \
                   --prerelease \
-                  --repo "${{ github.repository }}"
+                  --repo "$REPO"
                 ;;
               *)
                 gh release edit "$RELEASE_TAG" \
                   --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
                   --notes-file "$NOTES_FILE" \
                   --prerelease=false \
-                  --repo "${{ github.repository }}"
+                  --repo "$REPO"
                 ;;
             esac
           else
@@ -338,7 +318,7 @@ jobs:
                   --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (Test Channel · PC + Android APK)" \
                   --notes-file "$NOTES_FILE" \
                   --prerelease \
-                  --repo "${{ github.repository }}"
+                  --repo "$REPO"
                 ;;
               *)
                 gh release create "$RELEASE_TAG" \
@@ -347,7 +327,7 @@ jobs:
                   release-dist/SHA256SUMS.txt \
                   --title "$RELEASE_TAG — Ruza-Lang Bilingual Patcher (PC + Android APK)" \
                   --notes-file "$NOTES_FILE" \
-                  --repo "${{ github.repository }}"
+                  --repo "$REPO"
                 ;;
             esac
           fi
