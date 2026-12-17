@@ -2,16 +2,16 @@
   "schema": 1,
   "version": "v0.10.7",
   "audited_strings": {
-    "vstring": 76928,
+    "vstring": 80927,
     "static_ui": 3135,
-    "total": 80063
+    "total": 84062
   },
   "summary": {
     "indexed_terms": 147,
-    "repeated_standalone_labels": 112,
-    "total_term_mentions": 35085,
+    "repeated_standalone_labels": 113,
+    "total_term_mentions": 35968,
     "weighted_en_consistency_pct": 95.8,
-    "weighted_id_consistency_pct": 92.4
+    "weighted_id_consistency_pct": 92.5
   },
   "terms": [
     {
@@ -66,11 +66,11 @@
       "id_aliases": [
         "Promilia"
       ],
-      "mentions_total": 103,
+      "mentions_total": 104,
       "exact_matches": 0,
-      "en_consistent_hits": 102,
+      "en_consistent_hits": 103,
       "en_consistency_pct": 99,
-      "id_consistent_hits": 103,
+      "id_consistent_hits": 104,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -107,13 +107,20 @@
       "id_aliases": [
         "Starborn"
       ],
-      "mentions_total": 2402,
-      "exact_matches": 0,
-      "en_consistent_hits": 2388,
+      "mentions_total": 2474,
+      "exact_matches": 1,
+      "en_consistent_hits": 2460,
       "en_consistency_pct": 99.4,
-      "id_consistent_hits": 2377,
+      "id_consistent_hits": 2449,
       "id_consistency_pct": 99,
       "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "932999",
+          "jp": "星臨者",
+          "en": "Starborn",
+          "id": "Starborn"
+        },
         {
           "store": "vstring",
           "key": "1495768",
@@ -127,13 +134,6 @@
           "jp": "星臨者、もう無理だ……",
           "en": "Starborn, I Can't Go On...",
           "id": "Starborn, sudah tidak sanggup ya..."
-        },
-        {
-          "store": "vstring",
-          "key": "1496438",
-          "jp": "真の星臨者は星極スキルを振り返らない",
-          "en": "True Starborn Never Look Back at Stardecree Art",
-          "id": "Starborn Sejati Tidak Pernah Menoleh pada Stardecree Art"
         }
       ]
     },
@@ -148,11 +148,11 @@
       "id_aliases": [
         "Kibo"
       ],
-      "mentions_total": 4304,
+      "mentions_total": 4404,
       "exact_matches": 3,
-      "en_consistent_hits": 4292,
+      "en_consistent_hits": 4392,
       "en_consistency_pct": 99.7,
-      "id_consistent_hits": 4291,
+      "id_consistent_hits": 4391,
       "id_consistency_pct": 99.7,
       "sample_ids": [
         {
@@ -189,11 +189,11 @@
       "id_aliases": [
         "Kibo Fight"
       ],
-      "mentions_total": 381,
+      "mentions_total": 382,
       "exact_matches": 3,
-      "en_consistent_hits": 381,
+      "en_consistent_hits": 382,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 378,
+      "id_consistent_hits": 379,
       "id_consistency_pct": 99.2,
       "sample_ids": [
         {
@@ -271,11 +271,11 @@
       "id_aliases": [
         "Starlink"
       ],
-      "mentions_total": 465,
+      "mentions_total": 468,
       "exact_matches": 1,
-      "en_consistent_hits": 463,
+      "en_consistent_hits": 466,
       "en_consistency_pct": 99.6,
-      "id_consistent_hits": 462,
+      "id_consistent_hits": 465,
       "id_consistency_pct": 99.4,
       "sample_ids": [
         {
@@ -652,12 +652,12 @@
         "Resonansi",
         "Resonance"
       ],
-      "mentions_total": 227,
+      "mentions_total": 228,
       "exact_matches": 1,
-      "en_consistent_hits": 181,
-      "en_consistency_pct": 79.7,
+      "en_consistent_hits": 182,
+      "en_consistency_pct": 79.8,
       "id_consistent_hits": 182,
-      "id_consistency_pct": 80.2,
+      "id_consistency_pct": 79.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -696,11 +696,11 @@
         "Attunement",
         "Penyetelan"
       ],
-      "mentions_total": 119,
+      "mentions_total": 125,
       "exact_matches": 2,
-      "en_consistent_hits": 119,
+      "en_consistent_hits": 125,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 119,
+      "id_consistent_hits": 125,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -781,12 +781,12 @@
       "id_aliases": [
         "Item"
       ],
-      "mentions_total": 273,
+      "mentions_total": 276,
       "exact_matches": 2,
-      "en_consistent_hits": 264,
+      "en_consistent_hits": 267,
       "en_consistency_pct": 96.7,
-      "id_consistent_hits": 271,
-      "id_consistency_pct": 99.3,
+      "id_consistent_hits": 273,
+      "id_consistency_pct": 98.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1116,12 +1116,12 @@
       "id_aliases": [
         "Uni"
       ],
-      "mentions_total": 336,
+      "mentions_total": 437,
       "exact_matches": 1,
-      "en_consistent_hits": 266,
-      "en_consistency_pct": 79.2,
-      "id_consistent_hits": 305,
-      "id_consistency_pct": 90.8,
+      "en_consistent_hits": 367,
+      "en_consistency_pct": 84,
+      "id_consistent_hits": 406,
+      "id_consistency_pct": 92.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1200,12 +1200,12 @@
         "Peti Harta",
         "Peti"
       ],
-      "mentions_total": 135,
+      "mentions_total": 140,
       "exact_matches": 1,
-      "en_consistent_hits": 134,
+      "en_consistent_hits": 139,
       "en_consistency_pct": 99.3,
-      "id_consistent_hits": 131,
-      "id_consistency_pct": 97,
+      "id_consistent_hits": 136,
+      "id_consistency_pct": 97.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1284,12 +1284,12 @@
       "id_aliases": [
         "Skill"
       ],
-      "mentions_total": 2067,
+      "mentions_total": 2088,
       "exact_matches": 2,
-      "en_consistent_hits": 1834,
-      "en_consistency_pct": 88.7,
-      "id_consistent_hits": 1903,
-      "id_consistency_pct": 92.1,
+      "en_consistent_hits": 1851,
+      "en_consistency_pct": 88.6,
+      "id_consistent_hits": 1920,
+      "id_consistency_pct": 92,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1326,12 +1326,12 @@
         "Astral Skill",
         "Star Skill"
       ],
-      "mentions_total": 188,
+      "mentions_total": 194,
       "exact_matches": 1,
-      "en_consistent_hits": 116,
-      "en_consistency_pct": 61.7,
-      "id_consistent_hits": 97,
-      "id_consistency_pct": 51.6,
+      "en_consistent_hits": 122,
+      "en_consistency_pct": 62.9,
+      "id_consistent_hits": 103,
+      "id_consistency_pct": 53.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1367,12 +1367,12 @@
       "id_aliases": [
         "Star Resonance Skill"
       ],
-      "mentions_total": 216,
+      "mentions_total": 223,
       "exact_matches": 2,
-      "en_consistent_hits": 144,
-      "en_consistency_pct": 66.7,
-      "id_consistent_hits": 141,
-      "id_consistency_pct": 65.3,
+      "en_consistent_hits": 151,
+      "en_consistency_pct": 67.7,
+      "id_consistent_hits": 148,
+      "id_consistency_pct": 66.4,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1409,12 +1409,12 @@
         "Star Flash Skill",
         "Skill Kilat Bintang"
       ],
-      "mentions_total": 105,
+      "mentions_total": 113,
       "exact_matches": 2,
       "en_consistent_hits": 58,
-      "en_consistency_pct": 55.2,
+      "en_consistency_pct": 51.3,
       "id_consistent_hits": 38,
-      "id_consistency_pct": 36.2,
+      "id_consistency_pct": 33.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1453,12 +1453,12 @@
         "Segel",
         "Cap"
       ],
-      "mentions_total": 476,
+      "mentions_total": 484,
       "exact_matches": 1,
-      "en_consistent_hits": 459,
-      "en_consistency_pct": 96.4,
-      "id_consistent_hits": 326,
-      "id_consistency_pct": 68.5,
+      "en_consistent_hits": 467,
+      "en_consistency_pct": 96.5,
+      "id_consistent_hits": 334,
+      "id_consistency_pct": 69,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1495,12 +1495,12 @@
         "Serangan Normal",
         "Normal Attack"
       ],
-      "mentions_total": 215,
+      "mentions_total": 226,
       "exact_matches": 4,
-      "en_consistent_hits": 197,
-      "en_consistency_pct": 91.6,
-      "id_consistent_hits": 196,
-      "id_consistency_pct": 91.2,
+      "en_consistent_hits": 208,
+      "en_consistency_pct": 92,
+      "id_consistent_hits": 207,
+      "id_consistency_pct": 91.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1537,12 +1537,12 @@
         "Charged Attack",
         "Serangan Charge"
       ],
-      "mentions_total": 294,
+      "mentions_total": 300,
       "exact_matches": 1,
-      "en_consistent_hits": 175,
-      "en_consistency_pct": 59.5,
-      "id_consistent_hits": 129,
-      "id_consistency_pct": 43.9,
+      "en_consistent_hits": 180,
+      "en_consistency_pct": 60,
+      "id_consistent_hits": 134,
+      "id_consistency_pct": 44.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1621,13 +1621,20 @@
         "Bola Api",
         "Fireball"
       ],
-      "mentions_total": 12,
+      "mentions_total": 13,
       "exact_matches": 0,
-      "en_consistent_hits": 12,
+      "en_consistent_hits": 13,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 12,
+      "id_consistent_hits": 13,
       "id_consistency_pct": 100,
       "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1024432",
+          "jp": "爆裂火球",
+          "en": "Bursting Fireball",
+          "id": "Bola Api Ledak"
+        },
         {
           "store": "vstring",
           "key": "1523145",
@@ -1641,13 +1648,6 @@
           "jp": "追尾火球",
           "en": "Homing Fireball",
           "id": "Bola Api Pelacak"
-        },
-        {
-          "store": "vstring",
-          "key": "1523148",
-          "jp": "飛散する火球",
-          "en": "Scattering Fireball",
-          "id": "Bola Api Tersebar"
         }
       ]
     },
@@ -1785,11 +1785,11 @@
       "id_aliases": [
         "Perfect Parry"
       ],
-      "mentions_total": 33,
+      "mentions_total": 37,
       "exact_matches": 1,
-      "en_consistent_hits": 32,
-      "en_consistency_pct": 97,
-      "id_consistent_hits": 33,
+      "en_consistent_hits": 36,
+      "en_consistency_pct": 97.3,
+      "id_consistent_hits": 37,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -1870,11 +1870,11 @@
         "Serangan",
         "Serang"
       ],
-      "mentions_total": 1825,
+      "mentions_total": 1837,
       "exact_matches": 2,
-      "en_consistent_hits": 1824,
+      "en_consistent_hits": 1836,
       "en_consistency_pct": 99.9,
-      "id_consistent_hits": 1822,
+      "id_consistent_hits": 1834,
       "id_consistency_pct": 99.8,
       "sample_ids": [
         {
@@ -1954,11 +1954,11 @@
       "id_aliases": [
         "Crit Rate"
       ],
-      "mentions_total": 490,
+      "mentions_total": 492,
       "exact_matches": 1,
-      "en_consistent_hits": 490,
+      "en_consistent_hits": 492,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 489,
+      "id_consistent_hits": 491,
       "id_consistency_pct": 99.8,
       "sample_ids": [
         {
@@ -1995,12 +1995,12 @@
       "id_aliases": [
         "Crit DMG"
       ],
-      "mentions_total": 284,
+      "mentions_total": 287,
       "exact_matches": 1,
-      "en_consistent_hits": 282,
+      "en_consistent_hits": 285,
       "en_consistency_pct": 99.3,
-      "id_consistent_hits": 281,
-      "id_consistency_pct": 98.9,
+      "id_consistent_hits": 284,
+      "id_consistency_pct": 99,
       "sample_ids": [
         {
           "store": "vstring",
@@ -2038,11 +2038,11 @@
         "DMG Elemen",
         "DMG"
       ],
-      "mentions_total": 2469,
+      "mentions_total": 2480,
       "exact_matches": 0,
-      "en_consistent_hits": 2428,
+      "en_consistent_hits": 2439,
       "en_consistency_pct": 98.3,
-      "id_consistent_hits": 2468,
+      "id_consistent_hits": 2479,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2080,11 +2080,11 @@
         "Api",
         "Fire"
       ],
-      "mentions_total": 436,
+      "mentions_total": 437,
       "exact_matches": 1,
-      "en_consistent_hits": 436,
+      "en_consistent_hits": 437,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 436,
+      "id_consistent_hits": 437,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2122,11 +2122,11 @@
         "Air",
         "Water"
       ],
-      "mentions_total": 303,
+      "mentions_total": 305,
       "exact_matches": 1,
-      "en_consistent_hits": 303,
+      "en_consistent_hits": 305,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 303,
+      "id_consistent_hits": 305,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2164,11 +2164,11 @@
         "Angin",
         "Wind"
       ],
-      "mentions_total": 337,
+      "mentions_total": 340,
       "exact_matches": 1,
-      "en_consistent_hits": 337,
+      "en_consistent_hits": 340,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 337,
+      "id_consistent_hits": 340,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2206,11 +2206,11 @@
         "Tanah",
         "Earth"
       ],
-      "mentions_total": 282,
+      "mentions_total": 283,
       "exact_matches": 1,
-      "en_consistent_hits": 282,
+      "en_consistent_hits": 283,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 282,
+      "id_consistent_hits": 283,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2248,11 +2248,11 @@
         "Petir",
         "Lightning"
       ],
-      "mentions_total": 342,
+      "mentions_total": 345,
       "exact_matches": 1,
-      "en_consistent_hits": 332,
+      "en_consistent_hits": 335,
       "en_consistency_pct": 97.1,
-      "id_consistent_hits": 338,
+      "id_consistent_hits": 341,
       "id_consistency_pct": 98.8,
       "sample_ids": [
         {
@@ -2290,11 +2290,11 @@
         "Es",
         "Ice"
       ],
-      "mentions_total": 269,
+      "mentions_total": 272,
       "exact_matches": 1,
-      "en_consistent_hits": 269,
+      "en_consistent_hits": 272,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 269,
+      "id_consistent_hits": 272,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2332,11 +2332,11 @@
         "Kayu",
         "Wood"
       ],
-      "mentions_total": 291,
+      "mentions_total": 292,
       "exact_matches": 1,
-      "en_consistent_hits": 291,
+      "en_consistent_hits": 292,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 284,
+      "id_consistent_hits": 285,
       "id_consistency_pct": 97.6,
       "sample_ids": [
         {
@@ -2374,11 +2374,11 @@
         "Cahaya",
         "Light"
       ],
-      "mentions_total": 245,
+      "mentions_total": 247,
       "exact_matches": 1,
-      "en_consistent_hits": 240,
+      "en_consistent_hits": 242,
       "en_consistency_pct": 98,
-      "id_consistent_hits": 245,
+      "id_consistent_hits": 247,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2417,12 +2417,12 @@
         "Gelap",
         "Dark"
       ],
-      "mentions_total": 282,
+      "mentions_total": 289,
       "exact_matches": 1,
-      "en_consistent_hits": 262,
-      "en_consistency_pct": 92.9,
-      "id_consistent_hits": 281,
-      "id_consistency_pct": 99.6,
+      "en_consistent_hits": 269,
+      "en_consistency_pct": 93.1,
+      "id_consistent_hits": 289,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -2840,11 +2840,11 @@
       "id_aliases": [
         "Ladang"
       ],
-      "mentions_total": 724,
+      "mentions_total": 729,
       "exact_matches": 3,
-      "en_consistent_hits": 713,
+      "en_consistent_hits": 718,
       "en_consistency_pct": 98.5,
-      "id_consistent_hits": 694,
+      "id_consistent_hits": 699,
       "id_consistency_pct": 95.9,
       "sample_ids": [
         {
@@ -3110,12 +3110,12 @@
         "Coran",
         "Penempaan"
       ],
-      "mentions_total": 28,
+      "mentions_total": 29,
       "exact_matches": 1,
-      "en_consistent_hits": 26,
-      "en_consistency_pct": 92.9,
-      "id_consistent_hits": 26,
-      "id_consistency_pct": 92.9,
+      "en_consistent_hits": 27,
+      "en_consistency_pct": 93.1,
+      "id_consistent_hits": 27,
+      "id_consistency_pct": 93.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3151,12 +3151,12 @@
       "id_aliases": [
         "Sunya"
       ],
-      "mentions_total": 345,
+      "mentions_total": 349,
       "exact_matches": 0,
-      "en_consistent_hits": 342,
+      "en_consistent_hits": 346,
       "en_consistency_pct": 99.1,
-      "id_consistent_hits": 326,
-      "id_consistency_pct": 94.5,
+      "id_consistent_hits": 330,
+      "id_consistency_pct": 94.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3192,12 +3192,12 @@
       "id_aliases": [
         "Anais"
       ],
-      "mentions_total": 96,
+      "mentions_total": 97,
       "exact_matches": 1,
-      "en_consistent_hits": 94,
+      "en_consistent_hits": 95,
       "en_consistency_pct": 97.9,
-      "id_consistent_hits": 88,
-      "id_consistency_pct": 91.7,
+      "id_consistent_hits": 89,
+      "id_consistency_pct": 91.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3233,12 +3233,12 @@
       "id_aliases": [
         "Shalle"
       ],
-      "mentions_total": 263,
+      "mentions_total": 287,
       "exact_matches": 1,
-      "en_consistent_hits": 219,
-      "en_consistency_pct": 83.3,
-      "id_consistent_hits": 116,
-      "id_consistency_pct": 44.1,
+      "en_consistent_hits": 243,
+      "en_consistency_pct": 84.7,
+      "id_consistent_hits": 140,
+      "id_consistency_pct": 48.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3356,11 +3356,11 @@
       "id_aliases": [
         "Mitty"
       ],
-      "mentions_total": 396,
+      "mentions_total": 397,
       "exact_matches": 1,
-      "en_consistent_hits": 393,
+      "en_consistent_hits": 394,
       "en_consistency_pct": 99.2,
-      "id_consistent_hits": 393,
+      "id_consistent_hits": 394,
       "id_consistency_pct": 99.2,
       "sample_ids": [
         {
@@ -3397,11 +3397,11 @@
       "id_aliases": [
         "Morwyn"
       ],
-      "mentions_total": 126,
+      "mentions_total": 129,
       "exact_matches": 2,
-      "en_consistent_hits": 126,
+      "en_consistent_hits": 129,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 126,
+      "id_consistent_hits": 129,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -3479,12 +3479,12 @@
       "id_aliases": [
         "Ruby"
       ],
-      "mentions_total": 146,
+      "mentions_total": 176,
       "exact_matches": 1,
-      "en_consistent_hits": 145,
-      "en_consistency_pct": 99.3,
-      "id_consistent_hits": 145,
-      "id_consistency_pct": 99.3,
+      "en_consistent_hits": 175,
+      "en_consistency_pct": 99.4,
+      "id_consistent_hits": 175,
+      "id_consistency_pct": 99.4,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3561,12 +3561,12 @@
       "id_aliases": [
         "Minamoto Chiyo"
       ],
-      "mentions_total": 56,
+      "mentions_total": 148,
       "exact_matches": 1,
-      "en_consistent_hits": 51,
-      "en_consistency_pct": 91.1,
-      "id_consistent_hits": 50,
-      "id_consistency_pct": 89.3,
+      "en_consistent_hits": 143,
+      "en_consistency_pct": 96.6,
+      "id_consistent_hits": 142,
+      "id_consistency_pct": 95.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3725,11 +3725,11 @@
       "id_aliases": [
         "Terara"
       ],
-      "mentions_total": 642,
+      "mentions_total": 648,
       "exact_matches": 2,
-      "en_consistent_hits": 637,
+      "en_consistent_hits": 643,
       "en_consistency_pct": 99.2,
-      "id_consistent_hits": 640,
+      "id_consistent_hits": 646,
       "id_consistency_pct": 99.7,
       "sample_ids": [
         {
@@ -3766,11 +3766,11 @@
       "id_aliases": [
         "Luruka"
       ],
-      "mentions_total": 686,
+      "mentions_total": 687,
       "exact_matches": 2,
-      "en_consistent_hits": 685,
+      "en_consistent_hits": 686,
       "en_consistency_pct": 99.9,
-      "id_consistent_hits": 686,
+      "id_consistent_hits": 687,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -3807,11 +3807,11 @@
       "id_aliases": [
         "Abby"
       ],
-      "mentions_total": 532,
+      "mentions_total": 533,
       "exact_matches": 1,
-      "en_consistent_hits": 529,
+      "en_consistent_hits": 530,
       "en_consistency_pct": 99.4,
-      "id_consistent_hits": 529,
+      "id_consistent_hits": 530,
       "id_consistency_pct": 99.4,
       "sample_ids": [
         {
@@ -3848,12 +3848,12 @@
       "id_aliases": [
         "Han Youyou"
       ],
-      "mentions_total": 138,
+      "mentions_total": 143,
       "exact_matches": 1,
-      "en_consistent_hits": 137,
+      "en_consistent_hits": 142,
       "en_consistency_pct": 99.3,
-      "id_consistent_hits": 135,
-      "id_consistency_pct": 97.8,
+      "id_consistent_hits": 140,
+      "id_consistency_pct": 97.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3889,11 +3889,11 @@
       "id_aliases": [
         "Tushan Xiaoyu"
       ],
-      "mentions_total": 118,
+      "mentions_total": 119,
       "exact_matches": 1,
-      "en_consistent_hits": 118,
+      "en_consistent_hits": 119,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 118,
+      "id_consistent_hits": 119,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -3930,11 +3930,11 @@
       "id_aliases": [
         "Symphoria"
       ],
-      "mentions_total": 357,
+      "mentions_total": 358,
       "exact_matches": 2,
-      "en_consistent_hits": 357,
+      "en_consistent_hits": 358,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 353,
+      "id_consistent_hits": 354,
       "id_consistency_pct": 98.9,
       "sample_ids": [
         {
@@ -3971,11 +3971,11 @@
       "id_aliases": [
         "Romimi"
       ],
-      "mentions_total": 37,
+      "mentions_total": 53,
       "exact_matches": 1,
-      "en_consistent_hits": 37,
+      "en_consistent_hits": 53,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 37,
+      "id_consistent_hits": 53,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -4012,11 +4012,11 @@
       "id_aliases": [
         "Pariri"
       ],
-      "mentions_total": 43,
+      "mentions_total": 50,
       "exact_matches": 1,
-      "en_consistent_hits": 43,
+      "en_consistent_hits": 50,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 43,
+      "id_consistent_hits": 50,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -4053,11 +4053,11 @@
       "id_aliases": [
         "Shiroro"
       ],
-      "mentions_total": 102,
+      "mentions_total": 155,
       "exact_matches": 1,
-      "en_consistent_hits": 100,
-      "en_consistency_pct": 98,
-      "id_consistent_hits": 102,
+      "en_consistent_hits": 153,
+      "en_consistency_pct": 98.7,
+      "id_consistent_hits": 155,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -4094,11 +4094,11 @@
       "id_aliases": [
         "Fleece"
       ],
-      "mentions_total": 1080,
+      "mentions_total": 1146,
       "exact_matches": 1,
-      "en_consistent_hits": 1078,
+      "en_consistent_hits": 1144,
       "en_consistency_pct": 99.8,
-      "id_consistent_hits": 1072,
+      "id_consistent_hits": 1138,
       "id_consistency_pct": 99.3,
       "sample_ids": [
         {
@@ -4220,12 +4220,12 @@
         "Lembah Tunas",
         "Sprout Valley"
       ],
-      "mentions_total": 379,
+      "mentions_total": 382,
       "exact_matches": 2,
-      "en_consistent_hits": 379,
+      "en_consistent_hits": 382,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 225,
-      "id_consistency_pct": 59.4,
+      "id_consistent_hits": 228,
+      "id_consistency_pct": 59.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4389,12 +4389,12 @@
         "Jinghua",
         "Bunga Cermin"
       ],
-      "mentions_total": 118,
+      "mentions_total": 122,
       "exact_matches": 1,
-      "en_consistent_hits": 105,
-      "en_consistency_pct": 89,
-      "id_consistent_hits": 107,
-      "id_consistency_pct": 90.7,
+      "en_consistent_hits": 109,
+      "en_consistency_pct": 89.3,
+      "id_consistent_hits": 111,
+      "id_consistency_pct": 91,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4557,11 +4557,11 @@
       "id_aliases": [
         "Kekaisaran Rosier"
       ],
-      "mentions_total": 111,
+      "mentions_total": 112,
       "exact_matches": 1,
-      "en_consistent_hits": 109,
+      "en_consistent_hits": 110,
       "en_consistency_pct": 98.2,
-      "id_consistent_hits": 105,
+      "id_consistent_hits": 106,
       "id_consistency_pct": 94.6,
       "sample_ids": [
         {
@@ -4598,12 +4598,12 @@
       "id_aliases": [
         "Federasi Rogenia"
       ],
-      "mentions_total": 27,
+      "mentions_total": 28,
       "exact_matches": 2,
-      "en_consistent_hits": 25,
-      "en_consistency_pct": 92.6,
-      "id_consistent_hits": 20,
-      "id_consistency_pct": 74.1,
+      "en_consistent_hits": 26,
+      "en_consistency_pct": 92.9,
+      "id_consistent_hits": 21,
+      "id_consistency_pct": 75,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4639,12 +4639,12 @@
       "id_aliases": [
         "Sanatorium Carnon"
       ],
-      "mentions_total": 24,
+      "mentions_total": 25,
       "exact_matches": 1,
-      "en_consistent_hits": 24,
+      "en_consistent_hits": 25,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 16,
-      "id_consistency_pct": 66.7,
+      "id_consistent_hits": 17,
+      "id_consistency_pct": 68,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4682,12 +4682,12 @@
         "Hutan Labirin",
         "Forest of Lost Traces"
       ],
-      "mentions_total": 48,
+      "mentions_total": 75,
       "exact_matches": 1,
-      "en_consistent_hits": 38,
-      "en_consistency_pct": 79.2,
-      "id_consistent_hits": 47,
-      "id_consistency_pct": 97.9,
+      "en_consistent_hits": 65,
+      "en_consistency_pct": 86.7,
+      "id_consistent_hits": 74,
+      "id_consistency_pct": 98.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4725,12 +4725,12 @@
         "Manusia Buas",
         "Beastkin"
       ],
-      "mentions_total": 256,
+      "mentions_total": 259,
       "exact_matches": 1,
-      "en_consistent_hits": 255,
-      "en_consistency_pct": 99.6,
-      "id_consistent_hits": 167,
-      "id_consistency_pct": 65.2,
+      "en_consistent_hits": 256,
+      "en_consistency_pct": 98.8,
+      "id_consistent_hits": 170,
+      "id_consistency_pct": 65.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4767,12 +4767,12 @@
       "id_aliases": [
         "Pammy"
       ],
-      "mentions_total": 182,
+      "mentions_total": 229,
       "exact_matches": 1,
-      "en_consistent_hits": 181,
-      "en_consistency_pct": 99.5,
-      "id_consistent_hits": 177,
-      "id_consistency_pct": 97.3,
+      "en_consistent_hits": 228,
+      "en_consistency_pct": 99.6,
+      "id_consistent_hits": 224,
+      "id_consistency_pct": 97.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5057,12 +5057,12 @@
       "id_aliases": [
         "Sheepuff"
       ],
-      "mentions_total": 121,
+      "mentions_total": 138,
       "exact_matches": 1,
-      "en_consistent_hits": 120,
-      "en_consistency_pct": 99.2,
-      "id_consistent_hits": 109,
-      "id_consistency_pct": 90.1,
+      "en_consistent_hits": 137,
+      "en_consistency_pct": 99.3,
+      "id_consistent_hits": 126,
+      "id_consistency_pct": 91.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5140,11 +5140,11 @@
       "id_aliases": [
         "Cabbird"
       ],
-      "mentions_total": 197,
+      "mentions_total": 198,
       "exact_matches": 2,
-      "en_consistent_hits": 193,
+      "en_consistent_hits": 194,
       "en_consistency_pct": 98,
-      "id_consistent_hits": 193,
+      "id_consistent_hits": 194,
       "id_consistency_pct": 98,
       "sample_ids": [
         {
@@ -5223,12 +5223,12 @@
       "id_aliases": [
         "Downybrinny"
       ],
-      "mentions_total": 84,
+      "mentions_total": 99,
       "exact_matches": 1,
-      "en_consistent_hits": 78,
-      "en_consistency_pct": 92.9,
-      "id_consistent_hits": 64,
-      "id_consistency_pct": 76.2,
+      "en_consistent_hits": 93,
+      "en_consistency_pct": 93.9,
+      "id_consistent_hits": 79,
+      "id_consistency_pct": 79.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5264,12 +5264,12 @@
       "id_aliases": [
         "Vespervamp"
       ],
-      "mentions_total": 63,
+      "mentions_total": 67,
       "exact_matches": 1,
-      "en_consistent_hits": 63,
+      "en_consistent_hits": 67,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 61,
-      "id_consistency_pct": 96.8,
+      "id_consistent_hits": 65,
+      "id_consistency_pct": 97,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5305,12 +5305,12 @@
       "id_aliases": [
         "Snowpup"
       ],
-      "mentions_total": 74,
+      "mentions_total": 75,
       "exact_matches": 1,
-      "en_consistent_hits": 74,
+      "en_consistent_hits": 75,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 73,
-      "id_consistency_pct": 98.6,
+      "id_consistent_hits": 74,
+      "id_consistency_pct": 98.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5551,12 +5551,12 @@
       "id_aliases": [
         "Scareclaw"
       ],
-      "mentions_total": 50,
+      "mentions_total": 54,
       "exact_matches": 1,
-      "en_consistent_hits": 48,
-      "en_consistency_pct": 96,
-      "id_consistent_hits": 4,
-      "id_consistency_pct": 8,
+      "en_consistent_hits": 52,
+      "en_consistency_pct": 96.3,
+      "id_consistent_hits": 8,
+      "id_consistency_pct": 14.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5592,12 +5592,12 @@
       "id_aliases": [
         "Notepole"
       ],
-      "mentions_total": 35,
+      "mentions_total": 43,
       "exact_matches": 1,
-      "en_consistent_hits": 35,
+      "en_consistent_hits": 43,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 34,
-      "id_consistency_pct": 97.1,
+      "id_consistent_hits": 42,
+      "id_consistency_pct": 97.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5798,11 +5798,11 @@
       "id_aliases": [
         "Puffershark"
       ],
-      "mentions_total": 84,
+      "mentions_total": 90,
       "exact_matches": 1,
-      "en_consistent_hits": 84,
+      "en_consistent_hits": 90,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 84,
+      "id_consistent_hits": 90,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -5882,12 +5882,12 @@
       "id_aliases": [
         "Bluda"
       ],
-      "mentions_total": 109,
+      "mentions_total": 111,
       "exact_matches": 1,
-      "en_consistent_hits": 102,
-      "en_consistency_pct": 93.6,
-      "id_consistent_hits": 102,
-      "id_consistency_pct": 93.6,
+      "en_consistent_hits": 104,
+      "en_consistency_pct": 93.7,
+      "id_consistent_hits": 104,
+      "id_consistency_pct": 93.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5923,12 +5923,12 @@
       "id_aliases": [
         "Batal"
       ],
-      "mentions_total": 58,
+      "mentions_total": 59,
       "exact_matches": 6,
-      "en_consistent_hits": 53,
-      "en_consistency_pct": 91.4,
+      "en_consistent_hits": 54,
+      "en_consistency_pct": 91.5,
       "id_consistent_hits": 12,
-      "id_consistency_pct": 20.7,
+      "id_consistency_pct": 20.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -6006,12 +6006,12 @@
       "id_aliases": [
         "Toko"
       ],
-      "mentions_total": 132,
+      "mentions_total": 135,
       "exact_matches": 4,
-      "en_consistent_hits": 132,
+      "en_consistent_hits": 135,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 127,
-      "id_consistency_pct": 96.2,
+      "id_consistent_hits": 130,
+      "id_consistency_pct": 96.3,
       "sample_ids": [
         {
           "store": "vstring",

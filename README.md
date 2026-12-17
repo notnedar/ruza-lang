@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.9`)
+# Ruza-Lang (`v0.10.10`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,13 +16,12 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.9`
+## What's New in `v0.10.10`
 
-- **Full Cultivation, Common & MainCity UI Atlas Sweep (`170` Bilingual PC UI Textures across `30` Bundles):** Completed a comprehensive `EN` & `ID` sweep of remaining in-game UI SpriteAtlases & standalone titles (`27` UI slots across `9` textures, `252` sub-bundles / `278` slots, exact `0 B` delta):
-  - **Chiyo Cultivation `Scenario_Cul104001` (`#0363` / `#7110`):** Translated all `13` labels — `巡り合わせ` (`DESTINY`/`TAKDIR`), `よき友` (`GOOD FRIEND`/`SAHABAT`), `旅立ち` (`DEPARTURE`/`BERANGKAT`), `大道芸` (`STREET SHOW`/`PENTAS`), `試練` (`TRIAL`/`UJIAN`), `遊歴終了` (`JOURNEY ENDED`/`PERJALANAN SELESAI`), `追憶` (`MEMORIES`/`KENANGAN`), `得点` (`SCORE`/`SKOR`), `新` (`NEW`/`BARU`), `残り` (`LEFT`/`SISA`), and `出征 1/2/3` (`SORTIE 1/2/3`/`MISI 1/2/3`).
-  - **Terara Cultivation `Scenario` (`#7349` / `#5288`) & Start Titles (`bp3a6oozlibqzuxba8g.r` `#7079`/`#7080`):** Finished all `5` remaining Terara atlas labels — `花逢の縁` (`BLOSSOM BOND`/`IKATAN BUNGA`), `もぐもぐ` (`MUNCH`/`NYAM!`), `試練 1/2/3` (`TRIAL 1/2/3`/`UJIAN 1/2/3`) — plus standalone start-page calligraphy `启行` (`DEPARTURE`/`BERANGKAT`) and `縁起` (`ORIGINS`/`FIRASAT`).
-  - **Core `Common` (`#0267` / `#6159`) & `MainCity` (`#7099` / `#1677`) UI Atlases:** Translated `獲得！` (`OBTAINED!`/`DIPEROLEH!`), `お試し` (`TRIAL`/`COBA`), rarity badges `レア`/`エピック`/`レジェンド` (`RARE`/`EPIC`/`LEGEND` & `LANGKA`/`EPIK`/`LEGENDA`, preserving original pill gradients & sparkles), `冒险地图` (`ADVENTURE MAP`/`PETA PETUALANGAN`), and `獲得` (`OBTAINED`/`DIPEROLEH`).
-- **Full `r3421686` Client Support (`PC` & `Android`):** Includes `v0.10.8` unclipped `TRAINING`/`TRIAL` & Terara `Scenario` labels, `r3421686` localization (**`76,928` `VStringPool`** / **`80,534` PC** / **`80,063` Android** strings), `HomeScience` (`MASTERED`/`DIKUASAI`), `12`-category community database alignment, `21` rescued CN-interned filter & UI labels, slim `84px` desktop launcher dock, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Major Client Content Update `r35107087` / `r3510740` (`+3,955` New Active EN & ID Strings · `80,927` `VStringPool` / `84,533` PC / `84,062` Android):** Full localization for the Dec 17/18 update (`ncyzlg8lnuikgnj4o9zwtw.r`, `1,695,777` entries, `0` middle edits; `Static UI KeyConfig` unchanged) — translated **Minamoto Chiyo's** companion storyline & Cultivation events (`game_events_cul_*`), holiday skins & sleigh mount, character grades, skills, achievements, items, and quests, filtering out unused CN developer notes via `table_data.bytes` (`wzgivyixadtyi5g5vw1ja.r`), plus registered relocated `r3510740` UI image bundles (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`).
+- **Complete `table_data.bytes` Forensic Sweep + HideoutGacha Cross-Check (`43` Rescued CN-Interned Active JP Strings · `0` Active JP Text Left):** Audited all `361` live `jp` localization tables and rescued every remaining untranslated active CN-interned string (`id < 1,495,181`), aligned to **HideoutGacha**: **`演奏家`** (`Performer`/`Pemusik`), **`岩甲`** (`Rock Plating`/`Lapisan Batu`), **`幽火`** (`Ghostfire`/`Api Hantu`), **`鬼火`** (`Oni Fire`/`Api Oni` + aligned Chiyo/Kibo skill descriptions), **`爆裂火球`** (`Bursting Fireball`), **`投石`** (`Stone Throw`), **`落石`** (`Falling Rock`), **`暗星`** (`Darkstar`), **`音波`** (`Sound Wave`), **`星臨者`** (`Starborn`, referenced in `17` tables), **`物理防御`** (`Physical DEF`/`DEF Fisik`), **`辰王朝`** (`Chen Dynasty`/`Dinasti Chen`), **`白英石`** (`White Quartz`), **`心眼`** (`Mind's Eye`), **`禁呪`** (`Forbidden Spell`), elemental wards & debuffs (`耐火..耐光`, `防御弱化`, `反震`), Kibo Genes, and weekday keys `一/二/三` (+ fixed Indonesian `四..七` / `{0}曜日、{1}` → `Kamis..Minggu` / `{0}, {1}`).
+- **Final Live UI Graphics Sweep (`179` Bilingual PC UI Textures across `32` Registered Bundles):** Translated the final `7` live JP UI graphics (exact `0 B` delta, supporting `BC7`, `DXT5`, `DXT1/BC1`, and `RGBA32`): **`BSBattle`** (`#0266`/`#6158`: `BERSERK`/`AMUK` & `FRENZY`/`GANAS`), **`MultiCoopTask`** (`#7100`/`#1678`: `FRIEND`/`TEMAN`), **`StarLevel`** (`#1662`: `of STAR`/`of BINTANG`), and `4` Cultivation `DXT1/BC1` hover VFX (`#0097`–`#0100`).
+- **Full `PC` & `Android` Parity (`9` Verified Revisions):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all `9` historical revisions (`r3219596` Android through `r35107087` PC), Android APK `versionCode = 1010`, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -30,7 +29,7 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## Preview & Usage Demo
 
-### Translated UI Images Showcase (`EN & ID · 170 Textures across 30 PC Bundles`)
+### Translated UI Images Showcase (`EN & ID · 179 Textures across 32 PC Bundles`)
 
 ![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
@@ -69,13 +68,13 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ## Features / Fitur
 
 - **Bilingual Switch (`EN` / `ID`):** Toggle between **English** and **Bahasa Indonesia** directly inside the GUI (Windows & Android) — switches both the app interface and the target localization pack.
-- **PC 4-Store Localization Pipeline (`80,534` strings):**
-  - `VStringPool` — `76,928` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
+- **PC 4-Store Localization Pipeline (`84,533` strings):**
+  - `VStringPool` — `80,927` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
   - `Static UI KeyConfig` — `3,135` strings (prefab labels, buttons, headers, notices — dynamically discovered)
   - `StaticPackage CSV` — `113` strings (startup & updater messages)
   - `resources.assets` — `358` strings (fallback startup & SDK UI)
-- **Bilingual Translated UI Images (`162` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/RGBA32 texture repacking across `29` PC bundles (`245` sub-bundles / `270` texture slots) for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
-- **Android 2-Bundle Pipeline (`80,063` strings · `99.4%` coverage):** `VStringPool` (`76,928`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
+- **Bilingual Translated UI Images (`179` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/DXT1/RGBA32 texture repacking across `32` registered PC bundles for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
+- **Android 2-Bundle Pipeline (`84,062` strings · `99.4%` coverage):** `VStringPool` (`80,927`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
 - **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`20` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
 - **Process Guard:** Checks whether target client/launcher processes are running (PC & Android) and blocks patching, news translation, or rollback until closed.
 - **One-Click Rollback:** Saves verified original backups automatically before patching and restores exact original SHA-256 hashes anytime.
@@ -126,9 +125,9 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 ## Glossary, Vocabulary & Consistency Index
 
-To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`80,063` trilingual strings** (`76,928` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
+To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`84,062` trilingual strings** (`80,927` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
 
-- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` canonical terms across `11` categories · `35,085` total occurrences · weighted **`95.8%` EN** / **`92.4%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
+- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` canonical terms across `11` categories · `35,968` total occurrences · weighted **`95.8%` EN** / **`92.5%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
 - **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -191,7 +190,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.9</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.10</code>)</b></summary>
+
+- **`v0.10.10`:** Major client content update `r35107087` / `r3510740` (`ncyzlg8lnuikgnj4o9zwtw.r`, `1,695,777` entries, `0` middle edits; `Static UI KeyConfig` unchanged) + full `table_data.bytes` (`361` `jp` tables) CN-interned forensic audit + **HideoutGacha** community database cross-check + final live UI graphics sweep. Translated `+3,955` new active `r35107087` `EN`/`ID` strings (Minamoto Chiyo story & Cultivation events, holiday skins/sleigh mount, character grades, skills, achievements, items) and rescued all `43` active CN-interned JP strings (`#652757 演奏家` → `Performer`/`Pemusik`, `#669737 岩甲` → `Rock Plating`/`Lapisan Batu`, `#669804 幽火` → `Ghostfire`, `#1036322 鬼火` → `Oni Fire`/`Api Oni` + aligned `9` `Oni Fire`/`Ghostfire` skill descriptions, `#1024432 爆裂火球` → `Bursting Fireball`, `#1032214 投石` → `Stone Throw`, `#1032657 落石` → `Falling Rock`, `#1035888 暗星` → `Darkstar`, `#1048042 音波` → `Sound Wave`, `#932999 星臨者` → `Starborn`, `#668792 物理防御` → `Physical DEF`/`DEF Fisik`, `#986691 辰王朝` → `Chen Dynasty`/`Dinasti Chen`, `#956050 白英石` → `White Quartz`, `#669802 心眼` → `Mind's Eye`, `#1073857 禁呪` → `Forbidden Spell`, elemental wards `耐火..耐光`, `防御弱化`, `反震`, `pet_dna` genes, and weekdays `一/二/三`) + `#1658194` and fixed `5` Indonesian weekday strings (`#1559968..1559972`), raising verified totals to `80,927` `VStringPool` / `84,533` PC / `84,062` Android (`0` active untranslated JP text strings remaining; `147` glossary terms, `35,968` mentions, `95.8%` EN / `92.5%` ID). Translated the final `7` live JP UI graphics (`BSBattle` `#0266`/`#6158`, `MultiCoopTask` `#7100`/`#1678`, `StarLevel` `#1662`, `4` Cultivation `DXT1/BC1` hover VFX `#0097`–`#0100`), registered relocated `r3510740` UI bundles (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`; `179` EN/ID textures across `32` PC bundles, exact `0 B` delta), synced `EXPECTED_RES_REVISION = "35107087"`, bumped Android APK (`versionCode = 1010`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `9` historical revisions.
 
 - **`v0.10.9`:** Full Cultivation, `Common` & `MainCity` bilingual UI atlas sweep (`27` UI slots across `9` textures): translated all `13` Chiyo `Scenario_Cul104001` labels (`#0363`/`#7110`: `DESTINY`/`TAKDIR`, `GOOD FRIEND`/`SAHABAT`, `DEPARTURE`/`BERANGKAT`, `STREET SHOW`/`PENTAS`, `TRIAL`/`UJIAN`, `JOURNEY ENDED`/`PERJALANAN SELESAI`, `MEMORIES`/`KENANGAN`, `SCORE`/`SKOR`, `NEW`/`BARU`, `LEFT`/`SISA`, `SORTIE 1–3`/`MISI 1–3`), remaining `5` Terara `Scenario` labels (`#7349`/`#5288`: `BLOSSOM BOND`/`IKATAN BUNGA`, `MUNCH`/`NYAM!`, `TRIAL 1–3`/`UJIAN 1–3`), standalone Cultivation start titles (`bp3a6oozlibqzuxba8g.r` `#7079`/`#7080`: `DEPARTURE`/`BERANGKAT`, `ORIGINS`/`FIRASAT`), all `5` `Common` badges (`#0267`/`#6159`: `OBTAINED!`/`DIPEROLEH!`, `TRIAL`/`COBA`, `RARE`/`LANGKA`, `EPIC`/`EPIK`, `LEGEND`/`LEGENDA`), and both `MainCity` labels (`#7099`/`#1677`: `ADVENTURE MAP`/`PETA PETUALANGAN`, `OBTAINED`/`DIPEROLEH`). Expanded `ui_images_{en,id}.bin.gz` to `170` textures across `30` PC bundles (`252` sub-bundles / `278` slots, exact `0 B` delta) and bumped Android APK (`versionCode = 1009`).
 

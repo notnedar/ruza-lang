@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.9`)
+# Ruza-Lang (`v0.10.10`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,13 +16,12 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.9`
+## Yang Baru di `v0.10.10`
 
-- **Sapu Bersih Atlas UI Kultivasi, Common & MainCity (`170` Tekstur UI Bilingual PC di `30` Bundle):** Menyelesaikan terjemahan `EN` & `ID` untuk seluruh sisa SpriteAtlas UI & judul mandiri dalam game (`27` slot UI di `9` tekstur, `252` sub-bundle / `278` slot, tepat `0 B` delta):
-  - **Kultivasi Chiyo `Scenario_Cul104001` (`#0363` / `#7110`):** Menerjemahkan ke-`13` label — `巡り合わせ` (`DESTINY`/`TAKDIR`), `よき友` (`GOOD FRIEND`/`SAHABAT`), `旅立ち` (`DEPARTURE`/`BERANGKAT`), `大道芸` (`STREET SHOW`/`PENTAS`), `試練` (`TRIAL`/`UJIAN`), `遊歴終了` (`JOURNEY ENDED`/`PERJALANAN SELESAI`), `追憶` (`MEMORIES`/`KENANGAN`), `得点` (`SCORE`/`SKOR`), `新` (`NEW`/`BARU`), `残り` (`LEFT`/`SISA`), serta `出征 1/2/3` (`SORTIE 1/2/3`/`MISI 1/2/3`).
-  - **Kultivasi Terara `Scenario` (`#7349` / `#5288`) & Judul Halaman Awal (`bp3a6oozlibqzuxba8g.r` `#7079`/`#7080`):** Menuntaskan `5` sisa label atlas Terara — `花逢の縁` (`BLOSSOM BOND`/`IKATAN BUNGA`), `もぐもぐ` (`MUNCH`/`NYAM!`), `試練 1/2/3` (`TRIAL 1/2/3`/`UJIAN 1/2/3`) — plus kaligrafi mandiri `启行` (`DEPARTURE`/`BERANGKAT`) dan `縁起` (`ORIGINS`/`FIRASAT`).
-  - **Atlas UI Inti `Common` (`#0267` / `#6159`) & `MainCity` (`#7099` / `#1677`):** Menerjemahkan `獲得！` (`OBTAINED!`/`DIPEROLEH!`), `お試し` (`TRIAL`/`COBA`), lencana kelangkaan `レア`/`エピック`/`レジェンド` (`RARE`/`EPIC`/`LEGEND` & `LANGKA`/`EPIK`/`LEGENDA`, mempertahankan gradasi & kilau pil asli), `冒险地图` (`ADVENTURE MAP`/`PETA PETUALANGAN`), dan `獲得` (`OBTAINED`/`DIPEROLEH`).
-- **Dukungan Penuh Klien `r3421686` (`PC` & `Android`):** Mencakup perbaikan UV `TRAINING`/`TRIAL` & label `Scenario` Terara `v0.10.8`, lokalisasi `r3421686` (**`76.928` `VStringPool`** / **`80.534` PC** / **`80.063` Android**), `HomeScience` (`MASTERED`/`DIKUASAI`), penyelarasan database komunitas 12 kategori, `21` label filter & UI *CN-interned*, dock desktop ramping `84px`, **`20`** halaman pengumuman in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Update Konten Besar Klien `r35107087` / `r3510740` (`+3.955` String Aktif Baru EN & ID · `80.927` `VStringPool` / `84.533` PC / `84.062` Android):** Lokalisasi penuh update 17/18 Des (`ncyzlg8lnuikgnj4o9zwtw.r`, `1.695.777` entri, `0` ubahan tengah; `Static UI KeyConfig` tetap) — menerjemahkan cerita pendamping & event Kultivasi **Minamoto Chiyo** (`game_events_cul_*`), skin & kereta luncur Natal, grade karakter, skill, achievement, item, dan quest (menyaring catatan dev CN lewat `table_data.bytes` `wzgivyixadtyi5g5vw1ja.r`), serta mendaftarkan `2` bundle UI yang berpindah lokasi di `r3510740` (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`).
+- **Audit Forensik Penuh `table_data.bytes` + Cross-Check HideoutGacha (`43` String JP *CN-Interned* Diselamatkan · `0` Sisa Teks JP Aktif):** Membedah seluruh `361` tabel lokalisasi `jp` aktif dan menyelamatkan seluruh string *CN-interned* (`id < 1.495.181`) sekaligus diselaraskan dengan **HideoutGacha**: **`演奏家`** (`Performer`/`Pemusik`), **`岩甲`** (`Rock Plating`/`Lapisan Batu`), **`幽火`** (`Ghostfire`/`Api Hantu`), **`鬼火`** (`Oni Fire`/`Api Oni` + penyelarasan deskripsi skill Chiyo/Kibo), **`爆裂火球`** (`Bursting Fireball`), **`投石`** (`Stone Throw`), **`落石`** (`Falling Rock`), **`暗星`** (`Darkstar`), **`音波`** (`Sound Wave`), **`星臨者`** (`Starborn`, dipakai di `17` tabel), **`物理防御`** (`Physical DEF`/`DEF Fisik`), **`辰王朝`** (`Chen Dynasty`/`Dinasti Chen`), **`白英石`** (`White Quartz`), **`心眼`** (`Mind's Eye`), **`禁呪`** (`Forbidden Spell`), ward elemen & debuff (`耐火..耐光`, `防御弱化`, `反震`), Gen Kibo, serta hari `一/二/三` (+ perbaikan ID `四..七` / `{0}曜日、{1}` → `Kamis..Minggu` / `{0}, {1}`).
+- **Sapu Bersih Akhir Grafis UI (`179` Tekstur UI Bilingual PC di `32` Bundle Terdaftar):** Menerjemahkan `7` grafis UI JP aktif terakhir (delta tepat `0 B`, mendukung `BC7`, `DXT5`, `DXT1/BC1`, dan `RGBA32`): **`BSBattle`** (`#0266`/`#6158`: `BERSERK`/`AMUK` & `FRENZY`/`GANAS`), **`MultiCoopTask`** (`#7100`/`#1678`: `FRIEND`/`TEMAN`), **`StarLevel`** (`#1662`: `of STAR`/`of BINTANG`), dan `4` VFX hover Kultivasi `DXT1/BC1` (`#0097`–`#0100`).
+- **Paritas Penuh `PC` & `Android` (`9` Revisi Terverifikasi):** Paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `9` revisi historis (`r3219596` Android hingga `r35107087` PC), APK Android `versionCode = 1010`, **`20`** halaman berita in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -30,7 +29,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 170 Tekstur di 30 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 179 Tekstur di 32 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -69,13 +68,13 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ## Fitur Utama
 
 - **Ganti Bahasa Instan (`EN` / `ID`):** Pilih **English** atau **Bahasa Indonesia** langsung di dalam aplikasi (Windows & Android) — mengubah bahasa antarmuka aplikasi sekaligus bahasa patch target.
-- **Pipeline 4-Store PC (`80.534` string):**
-  - `VStringPool` — `76.928` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
+- **Pipeline 4-Store PC (`84.533` string):**
+  - `VStringPool` — `80.927` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
-- **Gambar UI Terjemahan Bilingual (`162` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/RGBA32 dengan ukuran identik `0 B` delta di `29` bundle PC (`245` sub-bundle / `270` slot tekstur) untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
-- **Pipeline 2-Bundle Android (`80.063` string · cakupan `99,4%`):** `VStringPool` (`76.928`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
+- **Gambar UI Terjemahan Bilingual (`179` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/DXT1/RGBA32 dengan ukuran identik `0 B` delta di `32` bundle PC terdaftar untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
+- **Pipeline 2-Bundle Android (`84.062` string · cakupan `99,4%`):** `VStringPool` (`80.927`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
 - **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`20` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
 - **Rollback Sekali Klik:** Backup file asli otomatis disimpan sebelum patch pertama dan dapat dikembalikan ke Original JP kapan saja dengan verifikasi SHA-256.
@@ -126,9 +125,9 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 ## Indeks Glosarium, Kosakata & Konsistensi Istilah
 
-Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`80.063` string trilingual** (`76.928` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
+Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`84.062` string trilingual** (`80.927` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
 
-- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.085` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,4%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
+- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.968` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,5%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
 - **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -191,7 +190,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.9</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.10</code>)</b></summary>
+
+- **`v0.10.10`:** Update konten besar klien `r35107087` / `r3510740` (`ncyzlg8lnuikgnj4o9zwtw.r`, `1.695.777` entri, `0` ubahan tengah; `Static UI KeyConfig` tetap) + audit forensik penuh `table_data.bytes` (`361` tabel `jp`) + cross-check database komunitas **HideoutGacha** + sapu bersih akhir grafis UI aktif. Menerjemahkan `+3.955` string aktif baru `r35107087` `EN`/`ID` (cerita & event Kultivasi Minamoto Chiyo, skin & kereta luncur Natal, grade karakter, skill, achievement, item) dan menyelamatkan ke-`43` string JP *CN-interned* (`#652757 演奏家` → `Performer`/`Pemusik`, `#669737 岩甲` → `Rock Plating`/`Lapisan Batu`, `#669804 幽火` → `Ghostfire`, `#1036322 鬼火` → `Oni Fire`/`Api Oni` + penyelarasan `9` deskripsi skill `Oni Fire`/`Ghostfire`, `#1024432 爆裂火球` → `Bursting Fireball`, `#1032214 投石` → `Stone Throw`, `#1032657 落石` → `Falling Rock`, `#1035888 暗星` → `Darkstar`, `#1048042 音波` → `Sound Wave`, `#932999 星臨者` → `Starborn`, `#668792 物理防御` → `Physical DEF`/`DEF Fisik`, `#986691 辰王朝` → `Chen Dynasty`/`Dinasti Chen`, `#956050 白英石` → `White Quartz`, `#669802 心眼` → `Mind's Eye`, `#1073857 禁呪` → `Forbidden Spell`, ward elemen `耐火..耐光`, `防御弱化`, `反震`, gen `pet_dna`, serta hari `一/二/三`) + `#1658194` dan memperbaiki `5` string nama hari Indonesia (`#1559968..1559972`), menaikkan total teks terverifikasi menjadi `80.927` `VStringPool` / `84.533` PC / `84.062` Android (`0` string teks JP aktif tersisa; `147` istilah glosarium, `35.968` kemunculan, `95,8%` EN / `92,5%` ID). Menerjemahkan `7` grafis UI JP aktif terakhir (`BSBattle` `#0266`/`#6158`, `MultiCoopTask` `#7100`/`#1678`, `StarLevel` `#1662`, `4` VFX hover Kultivasi `DXT1/BC1` `#0097`–`#0100`), mendaftarkan bundle UI `r3510740` baru (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`; `179` tekstur EN/ID di `32` bundle PC, tepat `0 B` delta), sinkronisasi `EXPECTED_RES_REVISION = "35107087"`, bump APK Android (`versionCode = 1010`), dan verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `9` revisi historis.
 
 - **`v0.10.9`:** Sapu bersih bilingual atlas UI Kultivasi, `Common` & `MainCity` (`27` slot UI di `9` tekstur): menerjemahkan ke-`13` label `Scenario_Cul104001` Chiyo (`#0363`/`#7110`: `DESTINY`/`TAKDIR`, `GOOD FRIEND`/`SAHABAT`, `DEPARTURE`/`BERANGKAT`, `STREET SHOW`/`PENTAS`, `TRIAL`/`UJIAN`, `JOURNEY ENDED`/`PERJALANAN SELESAI`, `MEMORIES`/`KENANGAN`, `SCORE`/`SKOR`, `NEW`/`BARU`, `LEFT`/`SISA`, `SORTIE 1–3`/`MISI 1–3`), sisa `5` label `Scenario` Terara (`#7349`/`#5288`: `BLOSSOM BOND`/`IKATAN BUNGA`, `MUNCH`/`NYAM!`, `TRIAL 1–3`/`UJIAN 1–3`), judul awal mandiri (`bp3a6oozlibqzuxba8g.r` `#7079`/`#7080`: `DEPARTURE`/`BERANGKAT`, `ORIGINS`/`FIRASAT`), ke-`5` lencana `Common` (`#0267`/`#6159`: `OBTAINED!`/`DIPEROLEH!`, `TRIAL`/`COBA`, `RARE`/`LANGKA`, `EPIC`/`EPIK`, `LEGEND`/`LEGENDA`), serta kedua label `MainCity` (`#7099`/`#1677`: `ADVENTURE MAP`/`PETA PETUALANGAN`, `OBTAINED`/`DIPEROLEH`). Menaikkan `ui_images_{en,id}.bin.gz` menjadi `170` tekstur di `30` bundle PC (`252` sub-bundle / `278` slot, tepat `0 B` delta) serta bump APK Android (`versionCode = 1009`).
 
