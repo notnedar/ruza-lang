@@ -140,11 +140,27 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq clamav
+          sudo apt-get install -y -qq clamav jq
           sudo systemctl stop clamav-freshclam 2>/dev/null || true
-          sudo freshclam --quiet || true
-          clamscan --infected --no-summary release-dist/RuzaLangPatcher.exe release-dist/RuzaLangPatcher.apk
-          echo "ClamAV scan clean (0 threats detected)."
+          sudo sed -i 's/^NotifyClamd/#NotifyClamd/' /etc/clamav/freshclam.conf
+          sudo freshclam --stdout || true
+          test -n "$(find /var/lib/clamav -maxdepth 1 \( -name '*.cvd' -o -name '*.cld' \) -print -quit)"
+          clamscan --max-filesize=250M --max-scansize=400M --stdout \
+            release-dist/RuzaLangPatcher.exe release-dist/RuzaLangPatcher.apk | tee "$RUNNER_TEMP/clamav.log"
+          grep -q 'RuzaLangPatcher\.exe: OK$' "$RUNNER_TEMP/clamav.log"
+          grep -q 'RuzaLangPatcher\.apk: OK$' "$RUNNER_TEMP/clamav.log"
+          grep -q '^Scanned files: 2$' "$RUNNER_TEMP/clamav.log"
+          grep -q '^Infected files: 0$' "$RUNNER_TEMP/clamav.log"
+          awk -F': ' '/^Data scanned:/{split($2,a," "); exit !(a[1]+0 >= 80)}' "$RUNNER_TEMP/clamav.log"
+          CLAM_VIRUSES=$(awk -F': ' '/^Known viruses:/{print $2}' "$RUNNER_TEMP/clamav.log")
+          CLAM_SCANNED=$(awk -F': ' '/^Data scanned:/{print $2}' "$RUNNER_TEMP/clamav.log")
+          echo "CLAMAV_SUMMARY=0/2 threats · ${CLAM_SCANNED} scanned · ${CLAM_VIRUSES} signatures" >> "$GITHUB_ENV"
+          {
+            echo "### ClamAV Scan Summary"
+            echo '```'
+            cat "$RUNNER_TEMP/clamav.log"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Generate combined SHA256SUMS.txt
         run: |
@@ -171,20 +187,85 @@ jobs:
             echo "APK_MB=$APK_MB"
           } >> "$GITHUB_ENV"
 
-      - name: Submit to VirusTotal (optional if VT_API_KEY secret is configured)
+      - name: Submit to VirusTotal & fetch scan results
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
         run: |
-          if [ -n "$VT_API_KEY" ]; then
-            for f in release-dist/RuzaLangPatcher.exe release-dist/RuzaLangPatcher.apk; do
-              echo "Submitting $f to VirusTotal..."
-              curl -sS -X POST "https://www.virustotal.com/api/v3/files" \
-                -H "x-apikey: $VT_API_KEY" \
-                -F "file=@$f" >/dev/null || echo "VirusTotal upload skipped for $f"
+          set -euo pipefail
+          vt_req() {
+            local out
+            out=$(curl -sS --connect-timeout 30 --max-time 300 -w "\n%{http_code}" -H "x-apikey: $VT_API_KEY" "$@") || out=$'\n000'
+            VT_CODE=$(printf '%s\n' "$out" | tail -n1)
+            VT_BODY=$(printf '%s\n' "$out" | sed '$d')
+          }
+          vt_record() {
+            echo "$1=$2" >> "$GITHUB_ENV"
+            echo "| \`$3\` | $4 | [$5]($6) |" >> "$RUNNER_TEMP/vt_summary.md"
+          }
+          vt_scan_file() {
+            local file="$1" sha="$2" label="$3" out_var="$4"
+            local gui="https://www.virustotal.com/gui/file/${sha}"
+            if [ -z "$VT_API_KEY" ]; then
+              echo "${label}: VT_API_KEY secret not set; skipping automatic upload."
+              vt_record "$out_var" "[VirusTotal Lookup](${gui})" "$label" "Skipped (\`VT_API_KEY\` secret not set)" "Lookup" "$gui"
+              return 0
+            fi
+            vt_req "https://www.virustotal.com/api/v3/files/${sha}"
+            if [ "$VT_CODE" = "200" ]; then
+              local mal susp total
+              mal=$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.last_analysis_stats.malicious // 0')
+              susp=$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.last_analysis_stats.suspicious // 0')
+              total=$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.last_analysis_stats | ((.malicious//0)+(.suspicious//0)+(.undetected//0)+(.harmless//0)) // 0')
+              if [ "$total" -gt 0 ]; then
+                echo "${label}: VirusTotal report ready (${mal}/${total} malicious, ${susp} suspicious)"
+                vt_record "$out_var" "[VirusTotal: ${mal}/${total}](${gui})" "$label" "${mal}/${total} malicious (${susp} suspicious)" "Report" "$gui"
+                return 0
+              fi
+            fi
+            local fsize upload_url aid
+            fsize=$(stat -c%s "$file")
+            if [ "$fsize" -gt 33554432 ]; then
+              vt_req "https://www.virustotal.com/api/v3/files/upload_url"
+              if [ "$VT_CODE" != "200" ]; then
+                echo "VirusTotal upload_url failed for ${label} (HTTP ${VT_CODE}): ${VT_BODY}"
+                vt_record "$out_var" "[VirusTotal Lookup](${gui})" "$label" "Upload URL error (HTTP ${VT_CODE})" "Lookup" "$gui"
+                return 0
+              fi
+              upload_url=$(printf '%s' "$VT_BODY" | jq -r '.data // empty')
+            else
+              upload_url="https://www.virustotal.com/api/v3/files"
+            fi
+            echo "Uploading ${label} (${fsize} B) to VirusTotal..."
+            vt_req -X POST -F "file=@${file}" "$upload_url"
+            if [ "$VT_CODE" != "200" ]; then
+              echo "VirusTotal upload failed for ${label} (HTTP ${VT_CODE}): ${VT_BODY}"
+              vt_record "$out_var" "[VirusTotal Lookup](${gui})" "$label" "Upload error (HTTP ${VT_CODE})" "Lookup" "$gui"
+              return 0
+            fi
+            aid=$(printf '%s' "$VT_BODY" | jq -r '.data.id // empty')
+            echo "${label} submitted (analysis id: ${aid}). Waiting for analysis..."
+            for _ in 1 2 3 4 5 6; do
+              sleep 20
+              vt_req "https://www.virustotal.com/api/v3/analyses/${aid}"
+              if [ "$VT_CODE" = "200" ] && [ "$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.status // empty')" = "completed" ]; then
+                local mal susp total
+                mal=$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.stats.malicious // 0')
+                susp=$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.stats.suspicious // 0')
+                total=$(printf '%s' "$VT_BODY" | jq -r '.data.attributes.stats | ((.malicious//0)+(.suspicious//0)+(.undetected//0)+(.harmless//0)) // 0')
+                echo "${label}: VirusTotal scan complete (${mal}/${total} malicious, ${susp} suspicious)"
+                vt_record "$out_var" "[VirusTotal: ${mal}/${total}](${gui})" "$label" "${mal}/${total} malicious (${susp} suspicious)" "Report" "$gui"
+                return 0
+              fi
             done
-          else
-            echo "VT_API_KEY secret not set; publishing direct SHA-256 VirusTotal lookup links."
-          fi
+            echo "${label}: submitted to VirusTotal (analysis still running)"
+            vt_record "$out_var" "[VirusTotal Report (Scanning)](${gui})" "$label" "Submitted (analysis in progress)" "Report" "$gui"
+          }
+
+          printf '### VirusTotal Scan Summary\n| File | Status | Link |\n| :--- | :--- | :--- |\n' > "$RUNNER_TEMP/vt_summary.md"
+          vt_scan_file "release-dist/RuzaLangPatcher.exe" "$EXE_SHA256" "RuzaLangPatcher.exe" "EXE_VT_LINK"
+          if [ -n "$VT_API_KEY" ]; then sleep 16; fi
+          vt_scan_file "release-dist/RuzaLangPatcher.apk" "$APK_SHA256" "RuzaLangPatcher.apk" "APK_VT_LINK"
+          cat "$RUNNER_TEMP/vt_summary.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Attest build provenance (Windows + Android)
         uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be # v2
@@ -251,10 +332,10 @@ jobs:
           | ![Star Journey Record — Original](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey.jpg) | ![Star Journey Record — Compact](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ingame-journey-barlow.jpg) |
 
           ### Verified GitHub Actions Builds, Security & Provenance
-          Both binaries were compiled directly on GitHub's hosted runners (\`windows-latest\` & \`ubuntu-latest\`) from the public source tree in this commit, scanned with **ClamAV** (0 threats), and signed with **GitHub Build Provenance Attestation**:
-          - **Workflow Run:** [View full build & ClamAV scan log](${RUN_URL})
-          - **Windows x64:** \`RuzaLangPatcher.exe\` (${EXE_MB} MB) — SHA-256: \`${EXE_SHA256}\` · [VirusTotal Report](https://www.virustotal.com/gui/file/${EXE_SHA256})
-          - **Android APK:** \`RuzaLangPatcher.apk\` (${APK_MB} MB) — SHA-256: \`${APK_SHA256}\` · [VirusTotal Report](https://www.virustotal.com/gui/file/${APK_SHA256})
+          Both binaries were compiled directly on GitHub's hosted runners (\`windows-latest\` & \`ubuntu-latest\`) from the public source tree in this commit, scanned with **ClamAV** (${CLAMAV_SUMMARY}), and signed with **GitHub Build Provenance Attestation**:
+          - **Workflow Run:** [View full build, ClamAV & VirusTotal scan log](${RUN_URL})
+          - **Windows x64:** \`RuzaLangPatcher.exe\` (${EXE_MB} MB) — SHA-256: \`${EXE_SHA256}\` · ${EXE_VT_LINK}
+          - **Android APK:** \`RuzaLangPatcher.apk\` (${APK_MB} MB) — SHA-256: \`${APK_SHA256}\` · ${APK_VT_LINK}
           - **Verify build attestation locally:**
             \`\`\`bash
             gh attestation verify RuzaLangPatcher.exe --owner notnedar
