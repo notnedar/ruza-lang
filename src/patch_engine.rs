@@ -60,7 +60,7 @@ pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS;
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
-pub const EXPECTED_RES_REVISION: &str = "35107087";
+pub const EXPECTED_RES_REVISION: &str = "35381908";
 pub const EXPECTED_BUILD_GUID: &str = "6310abcfe75841bcac713c29234fe986";
 
 // Verified Android client metadata (r3273851 / r3219596+, v1.0.0 — universal hotfix-proof engine)
@@ -105,6 +105,7 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\waqs7vmxzht4xiobwlcyw.r", "waqs7vmxzht4xiobwlcyw.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\6pf3lsgguo3afs5wpexj2a.r", "6pf3lsgguo3afs5wpexj2a.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\w8ovnhnfqac4q9sf64o89a.r", "w8ovnhnfqac4q9sf64o89a.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\lhj2ipjcrxigsn1vjfrgng.r", "lhj2ipjcrxigsn1vjfrgng.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),

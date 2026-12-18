@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.10`)
+# Ruza-Lang (`v0.10.11`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,12 +16,11 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.10`
+## What's New in `v0.10.11`
 
-- **Major Client Content Update `r35107087` / `r3510740` (`+3,955` New Active EN & ID Strings · `80,927` `VStringPool` / `84,533` PC / `84,062` Android):** Full localization for the Dec 17/18 update (`ncyzlg8lnuikgnj4o9zwtw.r`, `1,695,777` entries, `0` middle edits; `Static UI KeyConfig` unchanged) — translated **Minamoto Chiyo's** companion storyline & Cultivation events (`game_events_cul_*`), holiday skins & sleigh mount, character grades, skills, achievements, items, and quests, filtering out unused CN developer notes via `table_data.bytes` (`wzgivyixadtyi5g5vw1ja.r`), plus registered relocated `r3510740` UI image bundles (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`).
-- **Complete `table_data.bytes` Forensic Sweep + HideoutGacha Cross-Check (`43` Rescued CN-Interned Active JP Strings · `0` Active JP Text Left):** Audited all `361` live `jp` localization tables and rescued every remaining untranslated active CN-interned string (`id < 1,495,181`), aligned to **HideoutGacha**: **`演奏家`** (`Performer`/`Pemusik`), **`岩甲`** (`Rock Plating`/`Lapisan Batu`), **`幽火`** (`Ghostfire`/`Api Hantu`), **`鬼火`** (`Oni Fire`/`Api Oni` + aligned Chiyo/Kibo skill descriptions), **`爆裂火球`** (`Bursting Fireball`), **`投石`** (`Stone Throw`), **`落石`** (`Falling Rock`), **`暗星`** (`Darkstar`), **`音波`** (`Sound Wave`), **`星臨者`** (`Starborn`, referenced in `17` tables), **`物理防御`** (`Physical DEF`/`DEF Fisik`), **`辰王朝`** (`Chen Dynasty`/`Dinasti Chen`), **`白英石`** (`White Quartz`), **`心眼`** (`Mind's Eye`), **`禁呪`** (`Forbidden Spell`), elemental wards & debuffs (`耐火..耐光`, `防御弱化`, `反震`), Kibo Genes, and weekday keys `一/二/三` (+ fixed Indonesian `四..七` / `{0}曜日、{1}` → `Kamis..Minggu` / `{0}, {1}`).
-- **Final Live UI Graphics Sweep (`179` Bilingual PC UI Textures across `32` Registered Bundles):** Translated the final `7` live JP UI graphics (exact `0 B` delta, supporting `BC7`, `DXT5`, `DXT1/BC1`, and `RGBA32`): **`BSBattle`** (`#0266`/`#6158`: `BERSERK`/`AMUK` & `FRENZY`/`GANAS`), **`MultiCoopTask`** (`#7100`/`#1678`: `FRIEND`/`TEMAN`), **`StarLevel`** (`#1662`: `of STAR`/`of BINTANG`), and `4` Cultivation `DXT1/BC1` hover VFX (`#0097`–`#0100`).
-- **Full `PC` & `Android` Parity (`9` Verified Revisions):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all `9` historical revisions (`r3219596` Android through `r35107087` PC), Android APK `versionCode = 1010`, **`20`** translated news pages, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Client Update `r35381908` / `r3538223` Compatibility & Relocated UI Bundle (`33` Registered PC Bundles):** Audited the Dec 19 hotfix (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `0` `VStringPool` or `Static UI` string changes; `43` updated `default_package` bundles / `859` Texture2Ds scanned), synced `EXPECTED_RES_REVISION = "35381908"`, and registered relocated Cultivation UI bundle **`lhj2ipjcrxigsn1vjfrgng.r`** (which superseded `bp3a6oozlibqzuxba8g.r` with `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`, preserving all `179` bilingual PC UI textures across `33` registered bundles at exact `0 B` delta).
+- **Cached In-Game Announcements Refresh (`+10` Bilingual News Pages · `30` Total):** Translated `10` new official announcements into **English** & **Bahasa Indonesia** (`news_en.bin.gz` / `news_id.bin.gz` — `30` pages total), including the **Minamoto Chiyo** banner (*Astral Cord Observation: Blade of the Hidden Flame*), **Letter from the Development Team** (`Ver.1.1` roadmap), **Skill Fixes & Apology Compensation**, **Kibo Scout Squad** event, **Profile Card** resumption, and Nov 30 – Dec 9 data update changelogs.
+- **Full `PC` & `Android` Parity (`9` Verified Revisions · `80,927` `VStringPool` / `84,533` PC / `84,062` Android):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all `9` historical revisions (`r3219596` Android through `r35107087`/`r35381908` PC), `0` active JP strings left (`147` glossary terms, `35,968` mentions), Android APK `versionCode = 1011`, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -29,7 +28,7 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## Preview & Usage Demo
 
-### Translated UI Images Showcase (`EN & ID · 179 Textures across 32 PC Bundles`)
+### Translated UI Images Showcase (`EN & ID · 179 Textures across 33 PC Bundles`)
 
 ![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
@@ -190,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.10</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.11</code>)</b></summary>
+
+- **`v0.10.11`:** Client hotfix update `r35381908` / `r3538223` (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `VStringPool`, `table_data.bytes`, `Static UI KeyConfig`, `StaticPackage`, and `resources.assets` unchanged; `43` updated `default_package` bundles / `859` Texture2Ds scanned with `0` new untranslated JP UI graphics). Registered relocated Cultivation UI bundle `lhj2ipjcrxigsn1vjfrgng.r` in `PC_UI_IMAGE_SPECS` (superseding `bp3a6oozlibqzuxba8g.r`, preserving `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`; `179` EN/ID textures across `33` registered PC bundles at exact `0 B` delta), synced `EXPECTED_RES_REVISION = "35381908"`, translated `+10` new official in-game Cached News announcements (`news_en.bin.gz` / `news_id.bin.gz`: `20` → `30` pages including Minamoto Chiyo's banner, Dev Letter `Ver.1.1` roadmap, Skill Fixes & Apology, Kibo Scout Squad, Profile Card resumption, and Nov 30 – Dec 9 hotfix notes), and bumped Android APK (`versionCode = 1011`).
 
 - **`v0.10.10`:** Major client content update `r35107087` / `r3510740` (`ncyzlg8lnuikgnj4o9zwtw.r`, `1,695,777` entries, `0` middle edits; `Static UI KeyConfig` unchanged) + full `table_data.bytes` (`361` `jp` tables) CN-interned forensic audit + **HideoutGacha** community database cross-check + final live UI graphics sweep. Translated `+3,955` new active `r35107087` `EN`/`ID` strings (Minamoto Chiyo story & Cultivation events, holiday skins/sleigh mount, character grades, skills, achievements, items) and rescued all `43` active CN-interned JP strings (`#652757 演奏家` → `Performer`/`Pemusik`, `#669737 岩甲` → `Rock Plating`/`Lapisan Batu`, `#669804 幽火` → `Ghostfire`, `#1036322 鬼火` → `Oni Fire`/`Api Oni` + aligned `9` `Oni Fire`/`Ghostfire` skill descriptions, `#1024432 爆裂火球` → `Bursting Fireball`, `#1032214 投石` → `Stone Throw`, `#1032657 落石` → `Falling Rock`, `#1035888 暗星` → `Darkstar`, `#1048042 音波` → `Sound Wave`, `#932999 星臨者` → `Starborn`, `#668792 物理防御` → `Physical DEF`/`DEF Fisik`, `#986691 辰王朝` → `Chen Dynasty`/`Dinasti Chen`, `#956050 白英石` → `White Quartz`, `#669802 心眼` → `Mind's Eye`, `#1073857 禁呪` → `Forbidden Spell`, elemental wards `耐火..耐光`, `防御弱化`, `反震`, `pet_dna` genes, and weekdays `一/二/三`) + `#1658194` and fixed `5` Indonesian weekday strings (`#1559968..1559972`), raising verified totals to `80,927` `VStringPool` / `84,533` PC / `84,062` Android (`0` active untranslated JP text strings remaining; `147` glossary terms, `35,968` mentions, `95.8%` EN / `92.5%` ID). Translated the final `7` live JP UI graphics (`BSBattle` `#0266`/`#6158`, `MultiCoopTask` `#7100`/`#1678`, `StarLevel` `#1662`, `4` Cultivation `DXT1/BC1` hover VFX `#0097`–`#0100`), registered relocated `r3510740` UI bundles (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`; `179` EN/ID textures across `32` PC bundles, exact `0 B` delta), synced `EXPECTED_RES_REVISION = "35107087"`, bumped Android APK (`versionCode = 1010`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `9` historical revisions.
 

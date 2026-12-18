@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.10`)
+# Ruza-Lang (`v0.10.11`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,12 +16,11 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.10`
+## Yang Baru di `v0.10.11`
 
-- **Update Konten Besar Klien `r35107087` / `r3510740` (`+3.955` String Aktif Baru EN & ID · `80.927` `VStringPool` / `84.533` PC / `84.062` Android):** Lokalisasi penuh update 17/18 Des (`ncyzlg8lnuikgnj4o9zwtw.r`, `1.695.777` entri, `0` ubahan tengah; `Static UI KeyConfig` tetap) — menerjemahkan cerita pendamping & event Kultivasi **Minamoto Chiyo** (`game_events_cul_*`), skin & kereta luncur Natal, grade karakter, skill, achievement, item, dan quest (menyaring catatan dev CN lewat `table_data.bytes` `wzgivyixadtyi5g5vw1ja.r`), serta mendaftarkan `2` bundle UI yang berpindah lokasi di `r3510740` (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`).
-- **Audit Forensik Penuh `table_data.bytes` + Cross-Check HideoutGacha (`43` String JP *CN-Interned* Diselamatkan · `0` Sisa Teks JP Aktif):** Membedah seluruh `361` tabel lokalisasi `jp` aktif dan menyelamatkan seluruh string *CN-interned* (`id < 1.495.181`) sekaligus diselaraskan dengan **HideoutGacha**: **`演奏家`** (`Performer`/`Pemusik`), **`岩甲`** (`Rock Plating`/`Lapisan Batu`), **`幽火`** (`Ghostfire`/`Api Hantu`), **`鬼火`** (`Oni Fire`/`Api Oni` + penyelarasan deskripsi skill Chiyo/Kibo), **`爆裂火球`** (`Bursting Fireball`), **`投石`** (`Stone Throw`), **`落石`** (`Falling Rock`), **`暗星`** (`Darkstar`), **`音波`** (`Sound Wave`), **`星臨者`** (`Starborn`, dipakai di `17` tabel), **`物理防御`** (`Physical DEF`/`DEF Fisik`), **`辰王朝`** (`Chen Dynasty`/`Dinasti Chen`), **`白英石`** (`White Quartz`), **`心眼`** (`Mind's Eye`), **`禁呪`** (`Forbidden Spell`), ward elemen & debuff (`耐火..耐光`, `防御弱化`, `反震`), Gen Kibo, serta hari `一/二/三` (+ perbaikan ID `四..七` / `{0}曜日、{1}` → `Kamis..Minggu` / `{0}, {1}`).
-- **Sapu Bersih Akhir Grafis UI (`179` Tekstur UI Bilingual PC di `32` Bundle Terdaftar):** Menerjemahkan `7` grafis UI JP aktif terakhir (delta tepat `0 B`, mendukung `BC7`, `DXT5`, `DXT1/BC1`, dan `RGBA32`): **`BSBattle`** (`#0266`/`#6158`: `BERSERK`/`AMUK` & `FRENZY`/`GANAS`), **`MultiCoopTask`** (`#7100`/`#1678`: `FRIEND`/`TEMAN`), **`StarLevel`** (`#1662`: `of STAR`/`of BINTANG`), dan `4` VFX hover Kultivasi `DXT1/BC1` (`#0097`–`#0100`).
-- **Paritas Penuh `PC` & `Android` (`9` Revisi Terverifikasi):** Paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `9` revisi historis (`r3219596` Android hingga `r35107087` PC), APK Android `versionCode = 1010`, **`20`** halaman berita in-game, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Kompatibilitas Update Klien `r35381908` / `r3538223` & Bundle UI Relokasi (`33` Bundle PC Terdaftar):** Mengaudit hotfix 19 Des (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `0` perubahan teks `VStringPool` maupun `Static UI`; `43` bundle `default_package` / `859` Texture2D dipindai), menyinkronkan `EXPECTED_RES_REVISION = "35381908"`, serta mendaftarkan bundle UI Kultivasi yang pindah lokasi **`lhj2ipjcrxigsn1vjfrgng.r`** (menggantikan `bp3a6oozlibqzuxba8g.r` berisi `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`, menjaga seluruh `179` tekstur UI bilingual PC di `33` bundle terdaftar dengan delta tepat `0 B`).
+- **Pembaruan Berita In-Game (`+10` Halaman Berita Bilingual · Total `30`):** Menerjemahkan `10` pengumuman resmi terbaru ke **Bahasa Inggris** & **Bahasa Indonesia** (`news_en.bin.gz` / `news_id.bin.gz` — total `30` halaman), termasuk banner **Minamoto Chiyo** (*Observasi Senar Bintang: Pedang Berhati Bara*), **Surat dari Tim Pengembang** (roadmap `Ver.1.1`), **Perbaikan Sebagian Skill & Kompensasi**, event **Pengintai Kibo**, pembukaan kembali **Kartu Profil**, dan catatan update 30 Nov – 9 Des.
+- **Paritas Penuh `PC` & `Android` (`9` Revisi Terverifikasi · `80.927` `VStringPool` / `84.533` PC / `84.062` Android):** Paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `9` revisi historis (`r3219596` Android hingga `r35107087`/`r35381908` PC), `0` teks JP aktif tersisa (`147` istilah glosarium, `35.968` kemunculan), APK Android `versionCode = 1011`, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -29,7 +28,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 179 Tekstur di 32 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 179 Tekstur di 33 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -190,7 +189,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.10</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.11</code>)</b></summary>
+
+- **`v0.10.11`:** Update hotfix klien `r35381908` / `r3538223` (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `VStringPool`, `table_data.bytes`, `Static UI KeyConfig`, `StaticPackage`, dan `resources.assets` tidak berubah; `43` bundle `default_package` / `859` Texture2D dipindai dengan `0` grafis UI JP baru). Mendaftarkan bundle UI Kultivasi relokasi `lhj2ipjcrxigsn1vjfrgng.r` di `PC_UI_IMAGE_SPECS` (menggantikan `bp3a6oozlibqzuxba8g.r`, menjaga `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`; `179` tekstur EN/ID di `33` bundle PC terdaftar dengan delta tepat `0 B`), sinkronisasi `EXPECTED_RES_REVISION = "35381908"`, menerjemahkan `+10` pengumuman resmi Cached News baru (`news_en.bin.gz` / `news_id.bin.gz`: `20` → `30` halaman mencakup banner Minamoto Chiyo, Surat Tim Pengembang roadmap `Ver.1.1`, Perbaikan Skill & Kompensasi, Pengintai Kibo, Kartu Profil, dan catatan update 30 Nov – 9 Des), serta bump APK Android (`versionCode = 1011`).
 
 - **`v0.10.10`:** Update konten besar klien `r35107087` / `r3510740` (`ncyzlg8lnuikgnj4o9zwtw.r`, `1.695.777` entri, `0` ubahan tengah; `Static UI KeyConfig` tetap) + audit forensik penuh `table_data.bytes` (`361` tabel `jp`) + cross-check database komunitas **HideoutGacha** + sapu bersih akhir grafis UI aktif. Menerjemahkan `+3.955` string aktif baru `r35107087` `EN`/`ID` (cerita & event Kultivasi Minamoto Chiyo, skin & kereta luncur Natal, grade karakter, skill, achievement, item) dan menyelamatkan ke-`43` string JP *CN-interned* (`#652757 演奏家` → `Performer`/`Pemusik`, `#669737 岩甲` → `Rock Plating`/`Lapisan Batu`, `#669804 幽火` → `Ghostfire`, `#1036322 鬼火` → `Oni Fire`/`Api Oni` + penyelarasan `9` deskripsi skill `Oni Fire`/`Ghostfire`, `#1024432 爆裂火球` → `Bursting Fireball`, `#1032214 投石` → `Stone Throw`, `#1032657 落石` → `Falling Rock`, `#1035888 暗星` → `Darkstar`, `#1048042 音波` → `Sound Wave`, `#932999 星臨者` → `Starborn`, `#668792 物理防御` → `Physical DEF`/`DEF Fisik`, `#986691 辰王朝` → `Chen Dynasty`/`Dinasti Chen`, `#956050 白英石` → `White Quartz`, `#669802 心眼` → `Mind's Eye`, `#1073857 禁呪` → `Forbidden Spell`, ward elemen `耐火..耐光`, `防御弱化`, `反震`, gen `pet_dna`, serta hari `一/二/三`) + `#1658194` dan memperbaiki `5` string nama hari Indonesia (`#1559968..1559972`), menaikkan total teks terverifikasi menjadi `80.927` `VStringPool` / `84.533` PC / `84.062` Android (`0` string teks JP aktif tersisa; `147` istilah glosarium, `35.968` kemunculan, `95,8%` EN / `92,5%` ID). Menerjemahkan `7` grafis UI JP aktif terakhir (`BSBattle` `#0266`/`#6158`, `MultiCoopTask` `#7100`/`#1678`, `StarLevel` `#1662`, `4` VFX hover Kultivasi `DXT1/BC1` `#0097`–`#0100`), mendaftarkan bundle UI `r3510740` baru (`6pf3lsgguo3afs5wpexj2a.r` `HomeProduct` & `w8ovnhnfqac4q9sf64o89a.r` `BSBattle`; `179` tekstur EN/ID di `32` bundle PC, tepat `0 B` delta), sinkronisasi `EXPECTED_RES_REVISION = "35107087"`, bump APK Android (`versionCode = 1010`), dan verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `9` revisi historis.
 
