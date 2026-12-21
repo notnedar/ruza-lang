@@ -16,11 +16,14 @@ android/local.properties
 *.keystore
 *.p12
 
-# Local game backups & working caches (never commit game assets)
+# Local game backups, research reports & working caches (never commit)
 /backups/
+/reports/
 /work/
 *.original
 *.log
+*.pcapng
+*.pcap
 
 # OS / Editor files
 .DS_Store

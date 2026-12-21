@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.11`)
+# Ruza-Lang (`v0.10.12`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,11 +16,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.11`
+## What's New in `v0.10.12`
 
-- **Client Update `r35381908` / `r3538223` Compatibility & Relocated UI Bundle (`33` Registered PC Bundles):** Audited the Dec 19 hotfix (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `0` `VStringPool` or `Static UI` string changes; `43` updated `default_package` bundles / `859` Texture2Ds scanned), synced `EXPECTED_RES_REVISION = "35381908"`, and registered relocated Cultivation UI bundle **`lhj2ipjcrxigsn1vjfrgng.r`** (which superseded `bp3a6oozlibqzuxba8g.r` with `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`, preserving all `179` bilingual PC UI textures across `33` registered bundles at exact `0 B` delta).
-- **Cached In-Game Announcements Refresh (`+10` Bilingual News Pages · `30` Total):** Translated `10` new official announcements into **English** & **Bahasa Indonesia** (`news_en.bin.gz` / `news_id.bin.gz` — `30` pages total), including the **Minamoto Chiyo** banner (*Astral Cord Observation: Blade of the Hidden Flame*), **Letter from the Development Team** (`Ver.1.1` roadmap), **Skill Fixes & Apology Compensation**, **Kibo Scout Squad** event, **Profile Card** resumption, and Nov 30 – Dec 9 data update changelogs.
-- **Full `PC` & `Android` Parity (`9` Verified Revisions · `80,927` `VStringPool` / `84,533` PC / `84,062` Android):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all `9` historical revisions (`r3219596` Android through `r35107087`/`r35381908` PC), `0` active JP strings left (`147` glossary terms, `35,968` mentions), Android APK `versionCode = 1011`, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Client Update `r35620693` Compatibility & Relocated UI Bundles (`35` Registered PC Bundles):** Audited the Dec 21 client update (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1,695,781` entries: `+4` internal UUIDs, `0` new JP strings; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `0` new JP strings; `73` updated `default_package` bundles / `931` Texture2Ds scanned with `0` new untranslated JP UI graphics), synced `EXPECTED_RES_REVISION = "35620693"`, registered the new `VStringPool` original/patched SHA-256 hashes, and registered `2` relocated Cultivation UI bundles (**`mqkebdtyzkgjscgwc3rhka.r`** superseding `lhj2ipjcrxigsn1vjfrgng.r` & **`zr75k3hncyt5gaqtyt3w.r`** superseding `rj33ghqrzprt095o8qu58w.r`, preserving all `179` bilingual PC UI textures across `35` registered bundles at exact `0 B` delta).
+- **Full `PC` & `Android` Parity (`10` Verified Revisions · `80,927` `VStringPool` / `84,533` PC / `84,062` Android):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all `10` historical revisions (`r3219596` Android through `r35620693` PC), `0` active JP strings left (`147` glossary terms, `35,968` mentions), `30` bilingual Cached News pages, Android APK `versionCode = 1012`, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -28,7 +27,7 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## Preview & Usage Demo
 
-### Translated UI Images Showcase (`EN & ID · 179 Textures across 33 PC Bundles`)
+### Translated UI Images Showcase (`EN & ID · 179 Textures across 35 PC Bundles`)
 
 ![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
@@ -189,7 +188,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.11</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.12</code>)</b></summary>
+
+- **`v0.10.12`:** Client update `r35620693` (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1,695,781` entries, `0` middle edits, `+4` internal UUID tail entries `#1695777`–`#1695780`, `0` new JP strings; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `21` numeric/ID bytes changed, `0` new JP strings; `Static UI KeyConfig`, `StaticPackage`, `resources.assets`, and `30` Cached News pages unchanged; `73` updated `default_package` bundles / `931` Texture2Ds scanned with `0` new untranslated JP UI graphics). Registered `futodiwdymk1u5kszj6w.r` original/patched SHA-256 hashes, synced `EXPECTED_RES_REVISION = "35620693"`, registered `2` relocated Cultivation UI bundles in `PC_UI_IMAGE_SPECS` (`mqkebdtyzkgjscgwc3rhka.r` superseding `lhj2ipjcrxigsn1vjfrgng.r` & `zr75k3hncyt5gaqtyt3w.r` superseding `rj33ghqrzprt095o8qu58w.r`; `179` EN/ID textures across `35` registered PC bundles at exact `0 B` delta), bumped Android APK (`versionCode = 1012`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `10` historical revisions.
 
 - **`v0.10.11`:** Client hotfix update `r35381908` / `r3538223` (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `VStringPool`, `table_data.bytes`, `Static UI KeyConfig`, `StaticPackage`, and `resources.assets` unchanged; `43` updated `default_package` bundles / `859` Texture2Ds scanned with `0` new untranslated JP UI graphics). Registered relocated Cultivation UI bundle `lhj2ipjcrxigsn1vjfrgng.r` in `PC_UI_IMAGE_SPECS` (superseding `bp3a6oozlibqzuxba8g.r`, preserving `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`; `179` EN/ID textures across `33` registered PC bundles at exact `0 B` delta), synced `EXPECTED_RES_REVISION = "35381908"`, translated `+10` new official in-game Cached News announcements (`news_en.bin.gz` / `news_id.bin.gz`: `20` → `30` pages including Minamoto Chiyo's banner, Dev Letter `Ver.1.1` roadmap, Skill Fixes & Apology, Kibo Scout Squad, Profile Card resumption, and Nov 30 – Dec 9 hotfix notes), and bumped Android APK (`versionCode = 1011`).
 

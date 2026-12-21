@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.11`)
+# Ruza-Lang (`v0.10.12`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,11 +16,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.11`
+## Yang Baru di `v0.10.12`
 
-- **Kompatibilitas Update Klien `r35381908` / `r3538223` & Bundle UI Relokasi (`33` Bundle PC Terdaftar):** Mengaudit hotfix 19 Des (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `0` perubahan teks `VStringPool` maupun `Static UI`; `43` bundle `default_package` / `859` Texture2D dipindai), menyinkronkan `EXPECTED_RES_REVISION = "35381908"`, serta mendaftarkan bundle UI Kultivasi yang pindah lokasi **`lhj2ipjcrxigsn1vjfrgng.r`** (menggantikan `bp3a6oozlibqzuxba8g.r` berisi `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`, menjaga seluruh `179` tekstur UI bilingual PC di `33` bundle terdaftar dengan delta tepat `0 B`).
-- **Pembaruan Berita In-Game (`+10` Halaman Berita Bilingual · Total `30`):** Menerjemahkan `10` pengumuman resmi terbaru ke **Bahasa Inggris** & **Bahasa Indonesia** (`news_en.bin.gz` / `news_id.bin.gz` — total `30` halaman), termasuk banner **Minamoto Chiyo** (*Observasi Senar Bintang: Pedang Berhati Bara*), **Surat dari Tim Pengembang** (roadmap `Ver.1.1`), **Perbaikan Sebagian Skill & Kompensasi**, event **Pengintai Kibo**, pembukaan kembali **Kartu Profil**, dan catatan update 30 Nov – 9 Des.
-- **Paritas Penuh `PC` & `Android` (`9` Revisi Terverifikasi · `80.927` `VStringPool` / `84.533` PC / `84.062` Android):** Paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `9` revisi historis (`r3219596` Android hingga `r35107087`/`r35381908` PC), `0` teks JP aktif tersisa (`147` istilah glosarium, `35.968` kemunculan), APK Android `versionCode = 1011`, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Kompatibilitas Update Klien `r35620693` & Bundle UI Relokasi (`35` Bundle PC Terdaftar):** Mengaudit update klien 21 Des (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1.695.781` entri: `+4` UUID internal, `0` string JP baru; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `0` string JP baru; `73` bundle `default_package` / `931` Texture2D dipindai dengan `0` grafis UI JP baru), menyinkronkan `EXPECTED_RES_REVISION = "35620693"`, mendaftarkan hash SHA-256 asli/terpatch `VStringPool` baru, serta mendaftarkan `2` bundle UI Kultivasi yang pindah lokasi (**`mqkebdtyzkgjscgwc3rhka.r`** menggantikan `lhj2ipjcrxigsn1vjfrgng.r` & **`zr75k3hncyt5gaqtyt3w.r`** menggantikan `rj33ghqrzprt095o8qu58w.r`, menjaga seluruh `179` tekstur UI bilingual PC di `35` bundle terdaftar dengan delta tepat `0 B`).
+- **Paritas Penuh `PC` & `Android` (`10` Revisi Terverifikasi · `80.927` `VStringPool` / `84.533` PC / `84.062` Android):** Paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `10` revisi historis (`r3219596` Android hingga `r35620693` PC), `0` teks JP aktif tersisa (`147` istilah glosarium, `35.968` kemunculan), `30` halaman Cached News bilingual, APK Android `versionCode = 1012`, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -28,7 +27,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 179 Tekstur di 33 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 179 Tekstur di 35 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -189,7 +188,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.11</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.12</code>)</b></summary>
+
+- **`v0.10.12`:** Update klien `r35620693` (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1.695.781` entri, `0` ubahan tengah, `+4` UUID internal di ekor `#1695777`–`#1695780`, `0` string JP baru; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `21` byte angka/ID berubah, `0` string JP baru; `Static UI KeyConfig`, `StaticPackage`, `resources.assets`, dan `30` halaman Cached News tidak berubah; `73` bundle `default_package` / `931` Texture2D dipindai dengan `0` grafis UI JP baru). Mendaftarkan hash SHA-256 asli/terpatch `futodiwdymk1u5kszj6w.r`, sinkronisasi `EXPECTED_RES_REVISION = "35620693"`, mendaftarkan `2` bundle UI Kultivasi relokasi di `PC_UI_IMAGE_SPECS` (`mqkebdtyzkgjscgwc3rhka.r` menggantikan `lhj2ipjcrxigsn1vjfrgng.r` & `zr75k3hncyt5gaqtyt3w.r` menggantikan `rj33ghqrzprt095o8qu58w.r`; `179` tekstur EN/ID di `35` bundle PC terdaftar dengan delta tepat `0 B`), bump APK Android (`versionCode = 1012`), serta verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `10` revisi historis.
 
 - **`v0.10.11`:** Update hotfix klien `r35381908` / `r3538223` (`0release_raw_base_package_35381908.bytes` / `0release_default_package_3538223.bytes`: `VStringPool`, `table_data.bytes`, `Static UI KeyConfig`, `StaticPackage`, dan `resources.assets` tidak berubah; `43` bundle `default_package` / `859` Texture2D dipindai dengan `0` grafis UI JP baru). Mendaftarkan bundle UI Kultivasi relokasi `lhj2ipjcrxigsn1vjfrgng.r` di `PC_UI_IMAGE_SPECS` (menggantikan `bp3a6oozlibqzuxba8g.r`, menjaga `tex_cul104001_main_word_01` & `tex_cul101010_startpage01_hz_yuanqi`; `179` tekstur EN/ID di `33` bundle PC terdaftar dengan delta tepat `0 B`), sinkronisasi `EXPECTED_RES_REVISION = "35381908"`, menerjemahkan `+10` pengumuman resmi Cached News baru (`news_en.bin.gz` / `news_id.bin.gz`: `20` → `30` halaman mencakup banner Minamoto Chiyo, Surat Tim Pengembang roadmap `Ver.1.1`, Perbaikan Skill & Kompensasi, Pengintai Kibo, Kartu Profil, dan catatan update 30 Nov – 9 Des), serta bump APK Android (`versionCode = 1011`).
 

@@ -293,5 +293,22 @@ class PatchEngineTest {
                 }
             }
         }
+
+        val r3562Dir = listOf(File("../../../backups/r35620693"), File("../../backups/r35620693")).firstOrNull { it.isDirectory }
+        if (r3562Dir != null) {
+            val vs3562 = File(r3562Dir, "futodiwdymk1u5kszj6w.r")
+            if (vs3562.isFile) {
+                assertEquals(1695781, PatchEngine.probeVStringFile(vs3562, loader.load("mmap_key_4096.bin")))
+                for ((lang, expVs) in listOf(
+                    Pair(PatchLang.EN, "1478B3E09184BEB1C56AB56A706C0252B6A0B543E4F50E3A9E925AAC3904AC76"),
+                    Pair(PatchLang.ID, "F994D27C5D2C6AE83BB78960BE89CF233F3FD2E5EFBB3E5557C8160D8193A706"),
+                )) {
+                    val vsBuf = vs3562.readBytes()
+                    val vsCnt = PatchEngine.patchAndroidVStringInPlace(vsBuf, loader, lang, { _, _ -> }) { _, _ -> }
+                    assertEquals(80927, vsCnt)
+                    assertEquals(expVs, CryptoLz4.sha256Bytes(vsBuf))
+                }
+            }
+        }
     }
 }
