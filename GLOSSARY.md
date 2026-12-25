@@ -1,8 +1,8 @@
-# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.7`)
+# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.13`)
 
-Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
+Indexed directly against **`84,097` trilingual strings** (`80,962` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
 
-- **Indexed Canonical Terms:** `147` across `11` categories (`35,968` total cross-corpus occurrences)
+- **Indexed Canonical Terms:** `147` across `11` categories (`35,991` total cross-corpus occurrences)
 - **Weighted Cross-Corpus Consistency:** **`95.8%` EN** · **`92.5%` ID**
 - **Machine-Readable Raw Data:** [`patches/glossary-index.json`](patches/glossary-index.json) (verify anytime with `node tools/index-glossary.mjs --verify`)
 
@@ -13,7 +13,7 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | アズールプロミリア | **Azur Promilia** | **Azur Promilia** | 13 | 100.0% | 100.0% | `vstring:1496230`, `vstring:1496234`, `vstring:1519040` |
 | プロミリア | **Promilia** | **Promilia** | 104 | 99.0% | 100.0% | `vstring:1496230`, `vstring:1496234`, `vstring:1498659` |
 | 星臨者 | **Starborn** | **Starborn** | 2474 | 99.4% | 99.0% | `vstring:932999`, `vstring:1495768`, `vstring:1496386` |
-| キボ | **Kibo** | **Kibo** | 4404 | 99.7% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
+| キボ | **Kibo** | **Kibo** | 4407 | 99.7% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
 | キボファイト | **Kibo Fight** | **Kibo Fight** | 382 | 100.0% | 99.2% | `vstring:1510001`, `static_ui:5C5219C0`, `vstring:1496325` |
 | アニマ | **Anima** | **Anima** | 218 | 72.9% | 71.6% | `vstring:1504448`, `static_ui:49DE5EC4`, `vstring:1505484` |
 | スターリンク | **Starlink** | **Starlink** | 468 | 99.6% | 99.4% | `vstring:1504630`, `vstring:1495966`, `vstring:1495968` |
@@ -23,7 +23,7 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | 弦位 | **Constellation** | **Konstelasi** | 46 | 100.0% | 4.3% | `vstring:1521920`, `vstring:1521922`, `vstring:1521924` |
 | 因子 | **Gene** | **Gen / Faktor** | 314 | 63.1% | 99.0% | `vstring:1560670`, `static_ui:F3DA8DB4`, `vstring:1496165` |
 | 星祝 | **Star Blessing** | **Star Blessing** | 190 | 43.2% | 42.6% | `vstring:1503143`, `vstring:1502149`, `vstring:1503126` |
-| 原初の潮 | **Primordial Tide** | **Primordial Tide** | 36 | 100.0% | 97.2% | `vstring:1502156`, `vstring:1496608`, `vstring:1496619` |
+| 原初の潮 | **Primordial Tide** | **Primordial Tide** | 37 | 100.0% | 97.3% | `vstring:1502156`, `vstring:1496608`, `vstring:1496619` |
 | 聖樹の楔 | **Sacred Tree Wedge** | **Pasak Pohon Suci / Sacred Tree Wedge** | 109 | 100.0% | 75.2% | `vstring:1503924`, `vstring:1527495`, `vstring:1527496` |
 | 共鳴 | **Resonance** | **Resonansi** | 228 | 79.8% | 79.8% | `vstring:1495193`, `vstring:1495374`, `vstring:1495375` |
 | 調律 | **Attunement** | **Penyelarasan / Attunement** | 125 | 100.0% | 100.0% | `vstring:1502931`, `static_ui:E4A2FB18`, `vstring:1496650` |
@@ -50,12 +50,12 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| スキル | **Skill** | **Skill** | 2088 | 88.6% | 92.0% | `vstring:1504835`, `static_ui:699143B1`, `vstring:1495619` |
-| 星極スキル | **Astral Skill** | **Astral Skill / Star Skill** | 194 | 62.9% | 53.1% | `vstring:1519380`, `vstring:1502075`, `vstring:1509390` |
+| スキル | **Skill** | **Skill** | 2089 | 88.7% | 92.0% | `vstring:1504835`, `static_ui:699143B1`, `vstring:1495619` |
+| 星極スキル | **Astral Skill** | **Astral Skill / Star Skill** | 195 | 63.1% | 53.3% | `vstring:1519380`, `vstring:1502075`, `vstring:1509390` |
 | 星響スキル | **Star Resonance Skill** | **Star Resonance Skill** | 223 | 67.7% | 66.4% | `vstring:1510305`, `static_ui:BE9A7AEA`, `vstring:1496655` |
 | 星閃スキル | **Star Flash Skill** | **Star Flash Skill** | 113 | 51.3% | 33.6% | `vstring:1526781`, `static_ui:1988451D`, `vstring:1510361` |
 | 刻印 | **Sigil** | **Sigil / Tanda** | 484 | 96.5% | 69.0% | `vstring:1497107`, `vstring:1495192`, `vstring:1495204` |
-| 通常攻撃 | **Normal Attack** | **Serangan Normal / Normal Attack** | 226 | 92.0% | 91.6% | `vstring:1496978`, `static_ui:0FDF0266`, `vstring:1495190` |
+| 通常攻撃 | **Normal Attack** | **Serangan Normal / Normal Attack** | 227 | 92.1% | 91.6% | `vstring:1496978`, `static_ui:0FDF0266`, `vstring:1495190` |
 | チャージ攻撃 | **Charged Attack** | **Charged Attack / Serangan Charge** | 300 | 60.0% | 44.7% | `vstring:1496980`, `vstring:1496687`, `vstring:1496688` |
 | ファイアボール | **Fireball** | **Bola Api / Fireball** | 54 | 100.0% | 100.0% | `vstring:1523144`, `vstring:1497642`, `vstring:1497650` |
 | 火球 | **Fireball** | **Bola Api** | 13 | 100.0% | 100.0% | `vstring:1024432`, `vstring:1523145`, `vstring:1523147` |
@@ -80,13 +80,13 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
 | 火属性 | **Fire** | **Api** | 437 | 100.0% | 100.0% | `vstring:1505084`, `vstring:1495184`, `vstring:1495196` |
-| 水属性 | **Water** | **Air** | 305 | 100.0% | 100.0% | `vstring:1505091`, `vstring:1495603`, `vstring:1495623` |
-| 風属性 | **Wind** | **Angin** | 340 | 100.0% | 100.0% | `vstring:1505085`, `vstring:1495182`, `vstring:1495196` |
-| 地属性 | **Earth** | **Tanah** | 283 | 100.0% | 100.0% | `vstring:1505087`, `vstring:1495214`, `vstring:1495600` |
-| 雷属性 | **Lightning** | **Petir** | 345 | 97.1% | 98.8% | `vstring:1505092`, `vstring:1495604`, `vstring:1495615` |
+| 水属性 | **Water** | **Air** | 306 | 100.0% | 100.0% | `vstring:1505091`, `vstring:1495603`, `vstring:1495623` |
+| 風属性 | **Wind** | **Angin** | 341 | 100.0% | 100.0% | `vstring:1505085`, `vstring:1495182`, `vstring:1495196` |
+| 地属性 | **Earth** | **Tanah** | 284 | 100.0% | 100.0% | `vstring:1505087`, `vstring:1495214`, `vstring:1495600` |
+| 雷属性 | **Lightning** | **Petir** | 346 | 97.1% | 98.8% | `vstring:1505092`, `vstring:1495604`, `vstring:1495615` |
 | 氷属性 | **Ice** | **Es** | 272 | 100.0% | 100.0% | `vstring:1505089`, `vstring:1495602`, `vstring:1495618` |
-| 木属性 | **Wood** | **Kayu** | 292 | 100.0% | 97.6% | `vstring:1505088`, `vstring:1495601`, `vstring:1495625` |
-| 光属性 | **Light** | **Cahaya** | 247 | 98.0% | 100.0% | `vstring:1505093`, `vstring:1495212`, `vstring:1495214` |
+| 木属性 | **Wood** | **Kayu** | 293 | 100.0% | 97.6% | `vstring:1505088`, `vstring:1495601`, `vstring:1495625` |
+| 光属性 | **Light** | **Cahaya** | 248 | 98.0% | 100.0% | `vstring:1505093`, `vstring:1495212`, `vstring:1495214` |
 | 闇属性 | **Dark** | **Kegelapan / Gelap** | 289 | 93.1% | 100.0% | `vstring:1505094`, `vstring:1495218`, `vstring:1495606` |
 | 無属性 | **Non-Elemental** | **Non-Elemen** | 118 | 93.2% | 98.3% | `vstring:1505096`, `vstring:1495597`, `vstring:1495627` |
 
@@ -113,7 +113,7 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | 伐採 | **Logging / Chop** | **Penebangan / Tebang** | 43 | 93.0% | 88.4% | `vstring:1504616`, `vstring:1495865`, `vstring:1495866` |
 | 水やり | **Watering** | **Penyiraman / Siram** | 41 | 100.0% | 73.2% | `vstring:1512709`, `static_ui:017560E0`, `vstring:1495925` |
 | 採掘 | **Mining** | **Pertambangan / Tambang** | 49 | 91.8% | 46.9% | `vstring:1495871`, `vstring:1495872`, `vstring:1495874` |
-| 鍛造 | **Forging** | **Penempaan / Tempa** | 29 | 93.1% | 93.1% | `vstring:1512746`, `vstring:1495361`, `vstring:1495937` |
+| 鍛造 | **Forging** | **Penempaan / Tempa** | 30 | 93.3% | 93.3% | `vstring:1512746`, `vstring:1495361`, `vstring:1495937` |
 
 ## Characters & Factions
 
@@ -121,15 +121,15 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
 | スーニヤ | **Sunya** | **Sunya** | 349 | 99.1% | 94.6% | `vstring:1496797`, `vstring:1503922`, `vstring:1505281` |
 | アニス | **Anais** | **Anais** | 97 | 97.9% | 91.8% | `vstring:1498238`, `vstring:1496517`, `vstring:1496702` |
-| シャル | **Shalle** | **Shalle** | 287 | 84.7% | 48.8% | `vstring:1498229`, `vstring:1496487`, `vstring:1496670` |
+| シャル | **Shalle** | **Shalle** | 291 | 84.9% | 49.5% | `vstring:1498229`, `vstring:1496487`, `vstring:1496670` |
 | ファランタ | **Faridah** | **Faridah** | 184 | 100.0% | 100.0% | `vstring:1498232`, `vstring:1496499`, `vstring:1496682` |
 | ポンポン | **Pengpeng** | **Pengpeng** | 122 | 96.7% | 86.9% | `vstring:1498187`, `vstring:1496503`, `vstring:1498305` |
 | ミィティ | **Mitty** | **Mitty** | 397 | 99.2% | 99.2% | `vstring:1498220`, `vstring:1495698`, `vstring:1496505` |
 | モーレン | **Morwyn** | **Morwyn** | 129 | 100.0% | 100.0% | `vstring:1498226`, `static_ui:C3BF3750`, `vstring:1495897` |
 | カタル | **Katalua** | **Katalua** | 141 | 93.6% | 82.3% | `vstring:1498223`, `vstring:1498423`, `vstring:1498425` |
-| ルビーナ | **Ruby** | **Ruby** | 176 | 99.4% | 99.4% | `vstring:1498199`, `vstring:1496513`, `vstring:1498343` |
+| ルビーナ | **Ruby** | **Ruby** | 177 | 99.4% | 99.4% | `vstring:1498199`, `vstring:1496513`, `vstring:1498343` |
 | ペイペイ | **PeiPei** | **PeiPei** | 196 | 98.0% | 99.5% | `vstring:1498190`, `vstring:1496519`, `vstring:1498189` |
-| 源千代 | **Minamoto Chiyo** | **Minamoto Chiyo** | 148 | 96.6% | 95.9% | `vstring:1498202`, `vstring:1496645`, `vstring:1496647` |
+| 源千代 | **Minamoto Chiyo** | **Minamoto Chiyo** | 149 | 96.6% | 96.0% | `vstring:1498202`, `vstring:1496645`, `vstring:1496647` |
 | 蘭香子 | **Lan Xiangzi** | **Lan Xiangzi** | 117 | 93.2% | 61.5% | `vstring:1498247`, `vstring:1496523`, `vstring:1496701` |
 | キャスベル | **Cathbelle** | **Cathbelle** | 110 | 100.0% | 97.3% | `vstring:1498235`, `vstring:1496515`, `vstring:1498463` |
 | メーツァ | **Metsa** | **Metsa** | 328 | 99.7% | 99.7% | `vstring:1498208`, `static_ui:768F7413`, `vstring:1496509` |
@@ -141,13 +141,13 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | シンフォーリア | **Symphoria** | **Symphoria** | 358 | 100.0% | 98.9% | `vstring:1498205`, `static_ui:599743C3`, `vstring:1496493` |
 | ロミミ | **Romimi** | **Romimi** | 53 | 100.0% | 100.0% | `vstring:1507351`, `vstring:1507352`, `vstring:1507353` |
 | パリリ | **Pariri** | **Pariri** | 50 | 100.0% | 100.0% | `vstring:1507343`, `vstring:1507344`, `vstring:1507345` |
-| シロロ | **Shiroro** | **Shiroro** | 155 | 98.7% | 100.0% | `vstring:1507339`, `vstring:1507604`, `vstring:1507606` |
+| シロロ | **Shiroro** | **Shiroro** | 156 | 98.7% | 100.0% | `vstring:1507339`, `vstring:1507604`, `vstring:1507606` |
 
 ## Regions, Camps & Races
 
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| フリス | **Fleece** | **Fleece** | 1146 | 99.8% | 99.3% | `vstring:1496630`, `vstring:1495687`, `vstring:1495688` |
+| フリス | **Fleece** | **Fleece** | 1147 | 99.8% | 99.3% | `vstring:1496630`, `vstring:1495687`, `vstring:1495688` |
 | 都市国家フリス | **Fleece City** | **Kota Fleece / Fleece City** | 32 | 100.0% | 100.0% | `vstring:1496629`, `vstring:1495949`, `vstring:1495953` |
 | シャルル | **Charlulu** | **Charlulu** | 688 | 95.6% | 96.7% | `vstring:1529573`, `vstring:1495673`, `vstring:1495674` |
 | 芽吹の谷 | **Sprout Valley** | **Lembah Tunas / Sprout Valley** | 382 | 100.0% | 59.7% | `vstring:1496627`, `static_ui:9324785F`, `vstring:1495851` |
@@ -176,7 +176,7 @@ Indexed directly against **`84,062` trilingual strings** (`80,927` `VStringPool`
 | 鱗形族 | **Scale Family** | **Keluarga Sisik / Scale Family** | 6 | 100.0% | 0.0% | `vstring:1521616`, `vstring:1502338`, `vstring:1502339` |
 | 精鬼族 | **Spirit Family** | **Keluarga Roh / Spirit Family** | 6 | 100.0% | 0.0% | `vstring:1521620`, `vstring:1502368`, `vstring:1502369` |
 | クロディーメ | **Sheepuff** | **Sheepuff** | 138 | 99.3% | 91.3% | `vstring:1501067`, `vstring:1495733`, `vstring:1495735` |
-| モルフォーレ | **Phantomfly** | **Phantomfly** | 110 | 94.5% | 84.5% | `vstring:1501005`, `static_ui:3C3DF78D`, `vstring:1495805` |
+| モルフォーレ | **Phantomfly** | **Phantomfly** | 111 | 94.6% | 84.7% | `vstring:1501005`, `static_ui:3C3DF78D`, `vstring:1495805` |
 | キャバード | **Cabbird** | **Cabbird** | 198 | 98.0% | 98.0% | `vstring:1500913`, `static_ui:11A7A705`, `vstring:1495713` |
 | メテオール | **Staray** | **Staray** | 52 | 98.1% | 100.0% | `vstring:1500941`, `vstring:1495811`, `vstring:1495812` |
 | モフリーネ | **Downybrinny** | **Downybrinny** | 99 | 93.9% | 79.8% | `vstring:1501048`, `vstring:1496157`, `vstring:1503802` |
@@ -255,7 +255,6 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | スキップ | 3 | `Skip` (3x) | `Lewati` (3x) | `vstring:1559944`, `static_ui:92636E8C`, `static_ui:95390B1C` |
 | スタミナ | 3 | `Stamina` (3x) | `Stamina` (3x) | `vstring:1561405`, `static_ui:087FFA94`, `static_ui:FD5F3954` |
 | スタンド | 3 | `Stand` (3x) | `Stand Pajangan` (1x), `Stan` (2x) | `vstring:1558080`, `static_ui:01820770`, `static_ui:8266A6AE` |
-| ステータス | 3 | `Stats` (3x) | `Statistik` (3x) | `vstring:1665106`, `static_ui:3EFC50E5`, `static_ui:7211E045` |
 | ストッキングの透明度 | 3 | `Stocking Transparency` (3x) | `Transparansi Stoking` (3x) | `vstring:1558145`, `static_ui:26F0741B`, `static_ui:BAB7B56A` |
 | すべて | 3 | `All` (3x) | `Semua` (3x) | `vstring:1504586`, `static_ui:0F54D2FF`, `static_ui:A8B0C204` |
 | パック内容 | 3 | `Pack Contents` (3x) | `Isi Paket` (3x) | `vstring:1560250`, `static_ui:54B464DE`, `static_ui:AECEE7DE` |
@@ -264,6 +263,7 @@ Exact short UI strings appearing multiple times across `VStringPool` & `Static U
 | フィルター | 3 | `Filter` (3x) | `Filter` (3x) | `vstring:1521746`, `static_ui:807D41C3`, `static_ui:C2FE6253` |
 | プリセット | 3 | `Preset` (3x) | `Preset` (1x), `Prasetel` (2x) | `vstring:1558178`, `static_ui:05B8CE8B+1`, `static_ui:9CDFCE42` |
 | プレイヤーが操作中…… | 3 | `Player operating...` (3x) | `Pemain sedang mengoperasikan...` (3x) | `static_ui:E5D48CA7`, `static_ui:E5D48CA7+1`, `static_ui:E5D48CA7+2` |
+| プレゼント | 3 | `Gift` (3x) | `Hadiah` (3x) | `vstring:1504602`, `static_ui:117F5CEF`, `static_ui:FD735E8A` |
 
 ## Raw Data String Examples (Ctrl+F in `patches/`)
 

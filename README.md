@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.12`)
+# Ruza-Lang (`v0.10.13`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,10 +16,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.12`
+## What's New in `v0.10.13`
 
-- **Client Update `r35620693` Compatibility & Relocated UI Bundles (`35` Registered PC Bundles):** Audited the Dec 21 client update (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1,695,781` entries: `+4` internal UUIDs, `0` new JP strings; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `0` new JP strings; `73` updated `default_package` bundles / `931` Texture2Ds scanned with `0` new untranslated JP UI graphics), synced `EXPECTED_RES_REVISION = "35620693"`, registered the new `VStringPool` original/patched SHA-256 hashes, and registered `2` relocated Cultivation UI bundles (**`mqkebdtyzkgjscgwc3rhka.r`** superseding `lhj2ipjcrxigsn1vjfrgng.r` & **`zr75k3hncyt5gaqtyt3w.r`** superseding `rj33ghqrzprt095o8qu58w.r`, preserving all `179` bilingual PC UI textures across `35` registered bundles at exact `0 B` delta).
-- **Full `PC` & `Android` Parity (`10` Verified Revisions · `80,927` `VStringPool` / `84,533` PC / `84,062` Android):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all `10` historical revisions (`r3219596` Android through `r35620693` PC), `0` active JP strings left (`147` glossary terms, `35,968` mentions), `30` bilingual Cached News pages, Android APK `versionCode = 1012`, **Compact Font**, **Dynamic Sky**, **BYOL**, and **Stable/Test** update channels.
+- **Client Update `r36073714` Full Bilingual Localization (`+35` VStringPool · `10` Static UI Keys · `+8` Cached News → `38`):** Audited and translated the Dec 25 update (`vloposkmugjanwktsvtwa.r` `VStringPool`, `1,695,888` entries: `+35` new EN/ID strings covering *Fortune's Eve Tales* / *Kisah Malam Berkah* 3-day check-in, Chiyo's *Hellfire* / *Api Neraka* notes, homestead lighting & farm controls; `tn6gmjhd75nmmsa0ib5exa.r` `Static UI KeyConfig`: `10` updated keys including `Divine Beast · Phantomfly`, character/ambient lighting, preview, low-quality ingredient priority; `+8` new official Cached News announcements → `38` pages total), synced `EXPECTED_RES_REVISION = "36073714"`, and raised verified totals to **`80,962` `VStringPool` / `84,568` PC / `84,097` Android** (`147` glossary terms, `35,991` mentions, `95.8%` EN / `92.5%` ID).
+- **New Event Banner, Updated SpriteAtlases & `6` Relocated Bundles (`183` Textures across `41` Registered PC Bundles):** Translated the new 3-day New Year check-in title (`tex_attendance2d_3day_350003_text_01` *迎福の宵語り* → *Fortune's Eve Tales* / *Kisah Malam Berkah* `#8269`), updated all `3` repacked SpriteAtlases (`HomeProduct-42d7d5dd` `#8270`, `MainCity-b4ab9041` `#8271`, `Common-f16215bc` `#8272`), registered `6` new/relocated `r36073714` bundles (`tn6gmjhd75nmmsa0ib5exa.r`, `jilibz9vxifkvnxlt7zala.r`, `ui91u0vmgmha1xh9mzylw.r`, `rzrw053jvbyjafdm5udybg.r`, `j7ywacu4kr7pbeoipe4xg.r`, `rcht05l8lypcpapmdzoh4q.r`; exact `0 B` delta), bumped Android APK (`versionCode = 1013`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all **`11` historical revisions**.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -27,7 +27,7 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ## Preview & Usage Demo
 
-### Translated UI Images Showcase (`EN & ID · 179 Textures across 35 PC Bundles`)
+### Translated UI Images Showcase (`EN & ID · 183 Textures across 41 PC Bundles`)
 
 ![Translated UI Images Showcase](docs/sample-ui-images.jpg)
 
@@ -66,14 +66,14 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 ## Features / Fitur
 
 - **Bilingual Switch (`EN` / `ID`):** Toggle between **English** and **Bahasa Indonesia** directly inside the GUI (Windows & Android) — switches both the app interface and the target localization pack.
-- **PC 4-Store Localization Pipeline (`84,533` strings):**
-  - `VStringPool` — `80,927` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
+- **PC 4-Store Localization Pipeline (`84,568` strings):**
+  - `VStringPool` — `80,962` strings (dialogue, quests, skills, items, settings — hotfix-proof content-hash matched)
   - `Static UI KeyConfig` — `3,135` strings (prefab labels, buttons, headers, notices — dynamically discovered)
   - `StaticPackage CSV` — `113` strings (startup & updater messages)
   - `resources.assets` — `358` strings (fallback startup & SDK UI)
-- **Bilingual Translated UI Images (`179` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/DXT1/RGBA32 texture repacking across `32` registered PC bundles for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
-- **Android 2-Bundle Pipeline (`84,062` strings · `99.4%` coverage):** `VStringPool` (`80,927`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
-- **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`20` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
+- **Bilingual Translated UI Images (`183` textures each in `EN` & `ID` · Optional PC Feature):** Exact `0 B` delta BC7/DXT5/DXT1/RGBA32 texture repacking across `41` registered PC bundles for event logos, combat floating status text, gacha banners, chapter headers, and UI atlases — toggleable anytime with automatic JP rollback.
+- **Android 2-Bundle Pipeline (`84,097` strings · `99.4%` coverage):** `VStringPool` (`80,962`) + `Static UI KeyConfig` (`3,135`) + Android Cached News (`EN` / `ID`) — zero root, zero APK re-signing, and automatic hotfix sync.
+- **Dedicated Translate News (`EN` / `ID`) Button:** Translates cached in-game announcement HTML pages (`38` pages in `HTTPCache` + `Library v3`) with automatic backup restore on Rollback.
 - **Process Guard:** Checks whether target client/launcher processes are running (PC & Android) and blocks patching, news translation, or rollback until closed.
 - **One-Click Rollback:** Saves verified original backups automatically before patching and restores exact original SHA-256 hashes anytime.
 - **Exact-Size Asset Repacking:** Preserves identical file byte sizes across all targets using exact-size LZ4HC tuning and round-trip integrity checks.
@@ -123,9 +123,9 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 ## Glossary, Vocabulary & Consistency Index
 
-To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`84,062` trilingual strings** (`80,927` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
+To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`84,097` trilingual strings** (`80,962` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
 
-- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` canonical terms across `11` categories · `35,968` total occurrences · weighted **`95.8%` EN** / **`92.5%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
+- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` canonical terms across `11` categories · `35,991` total occurrences · weighted **`95.8%` EN** / **`92.5%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
 - **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -188,7 +188,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.12</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.13</code>)</b></summary>
+
+- **`v0.10.13`:** Client update `r36073714` (`vloposkmugjanwktsvtwa.r` `VStringPool`, `1,695,888` entries, `0` middle edits, `+35` new active JP strings `#1695853`–`#1695887` + `#1691982` EN alignment; `tn6gmjhd75nmmsa0ib5exa.r` `Static UI KeyConfig`, `off=420062`, `size=82990`: `10` updated JP keys translated EN/ID; `+8` new Cached News announcements → `38` pages in `news_{en,id}.bin.gz`; `72` updated `default_package` bundles audited). Translated new 3-day event title `tex_attendance2d_3day_350003_text_01` (*迎福の宵語り* → *Fortune's Eve Tales* / *Kisah Malam Berkah* `#8269`) and updated all `3` repacked SpriteAtlases (`HomeProduct-42d7d5dd` `#8270`, `MainCity-b4ab9041` `#8271`, `Common-f16215bc` `#8272`), raising `ui_images_{en,id}.bin.gz` to `183` textures (`242/242` sub-bundles verified at exact `0 B` delta). Registered `6` new/relocated `r36073714` PC bundles (`tn6gmjhd75nmmsa0ib5exa.r`, `jilibz9vxifkvnxlt7zala.r`, `ui91u0vmgmha1xh9mzylw.r`, `rzrw053jvbyjafdm5udybg.r`, `j7ywacu4kr7pbeoipe4xg.r`, `rcht05l8lypcpapmdzoh4q.r`; `41` registered PC bundles total), synced `EXPECTED_RES_REVISION = "36073714"`, raised verified totals to `80,962` `VStringPool` / `84,568` PC / `84,097` Android (`147` glossary terms, `35,991` mentions), bumped Android APK (`versionCode = 1013`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `11` historical revisions.
 
 - **`v0.10.12`:** Client update `r35620693` (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1,695,781` entries, `0` middle edits, `+4` internal UUID tail entries `#1695777`–`#1695780`, `0` new JP strings; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `21` numeric/ID bytes changed, `0` new JP strings; `Static UI KeyConfig`, `StaticPackage`, `resources.assets`, and `30` Cached News pages unchanged; `73` updated `default_package` bundles / `931` Texture2Ds scanned with `0` new untranslated JP UI graphics). Registered `futodiwdymk1u5kszj6w.r` original/patched SHA-256 hashes, synced `EXPECTED_RES_REVISION = "35620693"`, registered `2` relocated Cultivation UI bundles in `PC_UI_IMAGE_SPECS` (`mqkebdtyzkgjscgwc3rhka.r` superseding `lhj2ipjcrxigsn1vjfrgng.r` & `zr75k3hncyt5gaqtyt3w.r` superseding `rj33ghqrzprt095o8qu58w.r`; `179` EN/ID textures across `35` registered PC bundles at exact `0 B` delta), bumped Android APK (`versionCode = 1012`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `10` historical revisions.
 

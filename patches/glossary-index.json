@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "v0.10.7",
+  "version": "v0.10.13",
   "audited_strings": {
-    "vstring": 80927,
+    "vstring": 80962,
     "static_ui": 3135,
-    "total": 84062
+    "total": 84097
   },
   "summary": {
     "indexed_terms": 147,
     "repeated_standalone_labels": 113,
-    "total_term_mentions": 35968,
+    "total_term_mentions": 35991,
     "weighted_en_consistency_pct": 95.8,
     "weighted_id_consistency_pct": 92.5
   },
@@ -148,11 +148,11 @@
       "id_aliases": [
         "Kibo"
       ],
-      "mentions_total": 4404,
+      "mentions_total": 4407,
       "exact_matches": 3,
-      "en_consistent_hits": 4392,
+      "en_consistent_hits": 4395,
       "en_consistency_pct": 99.7,
-      "id_consistent_hits": 4391,
+      "id_consistent_hits": 4394,
       "id_consistency_pct": 99.7,
       "sample_ids": [
         {
@@ -568,12 +568,12 @@
       "id_aliases": [
         "Primordial Tide"
       ],
-      "mentions_total": 36,
+      "mentions_total": 37,
       "exact_matches": 1,
-      "en_consistent_hits": 36,
+      "en_consistent_hits": 37,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 35,
-      "id_consistency_pct": 97.2,
+      "id_consistent_hits": 36,
+      "id_consistency_pct": 97.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1284,11 +1284,11 @@
       "id_aliases": [
         "Skill"
       ],
-      "mentions_total": 2088,
+      "mentions_total": 2089,
       "exact_matches": 2,
-      "en_consistent_hits": 1851,
-      "en_consistency_pct": 88.6,
-      "id_consistent_hits": 1920,
+      "en_consistent_hits": 1852,
+      "en_consistency_pct": 88.7,
+      "id_consistent_hits": 1921,
       "id_consistency_pct": 92,
       "sample_ids": [
         {
@@ -1326,12 +1326,12 @@
         "Astral Skill",
         "Star Skill"
       ],
-      "mentions_total": 194,
+      "mentions_total": 195,
       "exact_matches": 1,
-      "en_consistent_hits": 122,
-      "en_consistency_pct": 62.9,
-      "id_consistent_hits": 103,
-      "id_consistency_pct": 53.1,
+      "en_consistent_hits": 123,
+      "en_consistency_pct": 63.1,
+      "id_consistent_hits": 104,
+      "id_consistency_pct": 53.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1495,11 +1495,11 @@
         "Serangan Normal",
         "Normal Attack"
       ],
-      "mentions_total": 226,
+      "mentions_total": 227,
       "exact_matches": 4,
-      "en_consistent_hits": 208,
-      "en_consistency_pct": 92,
-      "id_consistent_hits": 207,
+      "en_consistent_hits": 209,
+      "en_consistency_pct": 92.1,
+      "id_consistent_hits": 208,
       "id_consistency_pct": 91.6,
       "sample_ids": [
         {
@@ -2122,11 +2122,11 @@
         "Air",
         "Water"
       ],
-      "mentions_total": 305,
+      "mentions_total": 306,
       "exact_matches": 1,
-      "en_consistent_hits": 305,
+      "en_consistent_hits": 306,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 305,
+      "id_consistent_hits": 306,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2164,11 +2164,11 @@
         "Angin",
         "Wind"
       ],
-      "mentions_total": 340,
+      "mentions_total": 341,
       "exact_matches": 1,
-      "en_consistent_hits": 340,
+      "en_consistent_hits": 341,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 340,
+      "id_consistent_hits": 341,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2206,11 +2206,11 @@
         "Tanah",
         "Earth"
       ],
-      "mentions_total": 283,
+      "mentions_total": 284,
       "exact_matches": 1,
-      "en_consistent_hits": 283,
+      "en_consistent_hits": 284,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 283,
+      "id_consistent_hits": 284,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -2248,11 +2248,11 @@
         "Petir",
         "Lightning"
       ],
-      "mentions_total": 345,
+      "mentions_total": 346,
       "exact_matches": 1,
-      "en_consistent_hits": 335,
+      "en_consistent_hits": 336,
       "en_consistency_pct": 97.1,
-      "id_consistent_hits": 341,
+      "id_consistent_hits": 342,
       "id_consistency_pct": 98.8,
       "sample_ids": [
         {
@@ -2332,11 +2332,11 @@
         "Kayu",
         "Wood"
       ],
-      "mentions_total": 292,
+      "mentions_total": 293,
       "exact_matches": 1,
-      "en_consistent_hits": 292,
+      "en_consistent_hits": 293,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 285,
+      "id_consistent_hits": 286,
       "id_consistency_pct": 97.6,
       "sample_ids": [
         {
@@ -2374,11 +2374,11 @@
         "Cahaya",
         "Light"
       ],
-      "mentions_total": 247,
+      "mentions_total": 248,
       "exact_matches": 1,
-      "en_consistent_hits": 242,
+      "en_consistent_hits": 243,
       "en_consistency_pct": 98,
-      "id_consistent_hits": 247,
+      "id_consistent_hits": 248,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -3110,12 +3110,12 @@
         "Coran",
         "Penempaan"
       ],
-      "mentions_total": 29,
+      "mentions_total": 30,
       "exact_matches": 1,
-      "en_consistent_hits": 27,
-      "en_consistency_pct": 93.1,
-      "id_consistent_hits": 27,
-      "id_consistency_pct": 93.1,
+      "en_consistent_hits": 28,
+      "en_consistency_pct": 93.3,
+      "id_consistent_hits": 28,
+      "id_consistency_pct": 93.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3233,12 +3233,12 @@
       "id_aliases": [
         "Shalle"
       ],
-      "mentions_total": 287,
+      "mentions_total": 291,
       "exact_matches": 1,
-      "en_consistent_hits": 243,
-      "en_consistency_pct": 84.7,
-      "id_consistent_hits": 140,
-      "id_consistency_pct": 48.8,
+      "en_consistent_hits": 247,
+      "en_consistency_pct": 84.9,
+      "id_consistent_hits": 144,
+      "id_consistency_pct": 49.5,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3479,11 +3479,11 @@
       "id_aliases": [
         "Ruby"
       ],
-      "mentions_total": 176,
+      "mentions_total": 177,
       "exact_matches": 1,
-      "en_consistent_hits": 175,
+      "en_consistent_hits": 176,
       "en_consistency_pct": 99.4,
-      "id_consistent_hits": 175,
+      "id_consistent_hits": 176,
       "id_consistency_pct": 99.4,
       "sample_ids": [
         {
@@ -3561,12 +3561,12 @@
       "id_aliases": [
         "Minamoto Chiyo"
       ],
-      "mentions_total": 148,
+      "mentions_total": 149,
       "exact_matches": 1,
-      "en_consistent_hits": 143,
+      "en_consistent_hits": 144,
       "en_consistency_pct": 96.6,
-      "id_consistent_hits": 142,
-      "id_consistency_pct": 95.9,
+      "id_consistent_hits": 143,
+      "id_consistency_pct": 96,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4053,11 +4053,11 @@
       "id_aliases": [
         "Shiroro"
       ],
-      "mentions_total": 155,
+      "mentions_total": 156,
       "exact_matches": 1,
-      "en_consistent_hits": 153,
+      "en_consistent_hits": 154,
       "en_consistency_pct": 98.7,
-      "id_consistent_hits": 155,
+      "id_consistent_hits": 156,
       "id_consistency_pct": 100,
       "sample_ids": [
         {
@@ -4094,11 +4094,11 @@
       "id_aliases": [
         "Fleece"
       ],
-      "mentions_total": 1146,
+      "mentions_total": 1147,
       "exact_matches": 1,
-      "en_consistent_hits": 1144,
+      "en_consistent_hits": 1145,
       "en_consistency_pct": 99.8,
-      "id_consistent_hits": 1138,
+      "id_consistent_hits": 1139,
       "id_consistency_pct": 99.3,
       "sample_ids": [
         {
@@ -5099,12 +5099,12 @@
       "id_aliases": [
         "Phantomfly"
       ],
-      "mentions_total": 110,
+      "mentions_total": 111,
       "exact_matches": 4,
-      "en_consistent_hits": 104,
-      "en_consistency_pct": 94.5,
-      "id_consistent_hits": 93,
-      "id_consistency_pct": 84.5,
+      "en_consistent_hits": 105,
+      "en_consistency_pct": 94.6,
+      "id_consistent_hits": 94,
+      "id_consistency_pct": 84.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -6855,21 +6855,6 @@
       ]
     },
     {
-      "jp": "ステータス",
-      "occurrences": 3,
-      "en_variants": {
-        "Stats": 3
-      },
-      "id_variants": {
-        "Statistik": 3
-      },
-      "keys": [
-        "vstring:1665106",
-        "static_ui:3EFC50E5",
-        "static_ui:7211E045"
-      ]
-    },
-    {
       "jp": "ストッキングの透明度",
       "occurrences": 3,
       "en_variants": {
@@ -6993,6 +6978,21 @@
         "static_ui:E5D48CA7",
         "static_ui:E5D48CA7+1",
         "static_ui:E5D48CA7+2"
+      ]
+    },
+    {
+      "jp": "プレゼント",
+      "occurrences": 3,
+      "en_variants": {
+        "Gift": 3
+      },
+      "id_variants": {
+        "Hadiah": 3
+      },
+      "keys": [
+        "vstring:1504602",
+        "static_ui:117F5CEF",
+        "static_ui:FD735E8A"
       ]
     }
   ]

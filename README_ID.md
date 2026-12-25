@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.12`)
+# Ruza-Lang (`v0.10.13`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,10 +16,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.12`
+## Yang Baru di `v0.10.13`
 
-- **Kompatibilitas Update Klien `r35620693` & Bundle UI Relokasi (`35` Bundle PC Terdaftar):** Mengaudit update klien 21 Des (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1.695.781` entri: `+4` UUID internal, `0` string JP baru; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `0` string JP baru; `73` bundle `default_package` / `931` Texture2D dipindai dengan `0` grafis UI JP baru), menyinkronkan `EXPECTED_RES_REVISION = "35620693"`, mendaftarkan hash SHA-256 asli/terpatch `VStringPool` baru, serta mendaftarkan `2` bundle UI Kultivasi yang pindah lokasi (**`mqkebdtyzkgjscgwc3rhka.r`** menggantikan `lhj2ipjcrxigsn1vjfrgng.r` & **`zr75k3hncyt5gaqtyt3w.r`** menggantikan `rj33ghqrzprt095o8qu58w.r`, menjaga seluruh `179` tekstur UI bilingual PC di `35` bundle terdaftar dengan delta tepat `0 B`).
-- **Paritas Penuh `PC` & `Android` (`10` Revisi Terverifikasi · `80.927` `VStringPool` / `84.533` PC / `84.062` Android):** Paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `10` revisi historis (`r3219596` Android hingga `r35620693` PC), `0` teks JP aktif tersisa (`147` istilah glosarium, `35.968` kemunculan), `30` halaman Cached News bilingual, APK Android `versionCode = 1012`, **Compact Font**, **Latar Langit Dinamis**, **BYOL**, dan kanal **Stable/Test**.
+- **Lokalisasi Penuh Update Klien `r36073714` (`+35` VStringPool · `10` Kunci Static UI · `+8` Cached News → `38`):** Mengaudit dan menerjemahkan update 25 Des (`vloposkmugjanwktsvtwa.r` `VStringPool`, `1.695.888` entri: `+35` string EN/ID baru mencakup event check-in 3 hari *Kisah Malam Berkah* / *Fortune's Eve Tales*, catatan *Api Neraka* Chiyo, kontrol pencahayaan & ladang; `tn6gmjhd75nmmsa0ib5exa.r` `Static UI KeyConfig`: `10` kunci diperbarui termasuk `Binatang Suci · Phantomfly`, pencahayaan karakter/lingkungan, pratinjau, prioritas bahan kualitas rendah; `+8` pengumuman Cached News resmi baru → `38` halaman), menyinkronkan `EXPECTED_RES_REVISION = "36073714"`, dan menaikkan total terverifikasi ke **`80.962` `VStringPool` / `84.568` PC / `84.097` Android** (`147` istilah glosarium, `35.991` kemunculan, `95,8%` EN / `92,5%` ID).
+- **Banner Event Baru, Pembaruan SpriteAtlas & `6` Bundle Relokasi (`183` Tekstur di `41` Bundle PC Terdaftar):** Menerjemahkan judul event check-in 3 hari Tahun Baru (`tex_attendance2d_3day_350003_text_01` *迎福の宵語り* → *Kisah Malam Berkah* / *Fortune's Eve Tales* `#8269`), memperbarui ke-`3` SpriteAtlas yang berubah hash (`HomeProduct-42d7d5dd` `#8270`, `MainCity-b4ab9041` `#8271`, `Common-f16215bc` `#8272`), mendaftarkan `6` bundle baru/relokasi `r36073714` (`tn6gmjhd75nmmsa0ib5exa.r`, `jilibz9vxifkvnxlt7zala.r`, `ui91u0vmgmha1xh9mzylw.r`, `rzrw053jvbyjafdm5udybg.r`, `j7ywacu4kr7pbeoipe4xg.r`, `rcht05l8lypcpapmdzoh4q.r`; delta tepat `0 B`), bump APK Android (`versionCode = 1013`), serta memverifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh **`11` revisi historis**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -27,7 +27,7 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ## Preview & Demo Pemakaian
 
-### Showcase Gambar UI Terjemahan (`EN & ID · 179 Tekstur di 35 Bundle PC`)
+### Showcase Gambar UI Terjemahan (`EN & ID · 183 Tekstur di 41 Bundle PC`)
 
 ![Showcase Gambar UI Terjemahan](docs/sample-ui-images.jpg)
 
@@ -66,14 +66,14 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 ## Fitur Utama
 
 - **Ganti Bahasa Instan (`EN` / `ID`):** Pilih **English** atau **Bahasa Indonesia** langsung di dalam aplikasi (Windows & Android) — mengubah bahasa antarmuka aplikasi sekaligus bahasa patch target.
-- **Pipeline 4-Store PC (`84.533` string):**
-  - `VStringPool` — `80.927` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
+- **Pipeline 4-Store PC (`84.568` string):**
+  - `VStringPool` — `80.962` string (dialog, quest, skill, item, pengaturan — dicocokkan lewat content-hash anti-hotfix)
   - `Static UI KeyConfig` — `3.135` string (tombol prefab, tab, header, notifikasi — dideteksi dinamis)
   - `StaticPackage CSV` — `113` string (pesan boot & updater)
   - `resources.assets` — `358` string (fallback startup & SDK UI)
-- **Gambar UI Terjemahan Bilingual (`179` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/DXT1/RGBA32 dengan ukuran identik `0 B` delta di `32` bundle PC terdaftar untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
-- **Pipeline 2-Bundle Android (`84.062` string · cakupan `99,4%`):** `VStringPool` (`80.927`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
-- **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`20` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
+- **Gambar UI Terjemahan Bilingual (`183` tekstur masing-masing `EN` & `ID` · Opsional Khusus PC):** Repacking tekstur BC7/DXT5/DXT1/RGBA32 dengan ukuran identik `0 B` delta di `41` bundle PC terdaftar untuk logo event, teks status combat, banner gacha, judul chapter, dan atlas UI — bisa dinyalakan/dimatikan kapan saja dengan rollback JP otomatis.
+- **Pipeline 2-Bundle Android (`84.097` string · cakupan `99,4%`):** `VStringPool` (`80.962`) + `Static UI KeyConfig` (`3.135`) + Cache Berita Android (`EN` / `ID`) — tanpa root, tanpa re-sign APK game, dan sinkron otomatis terhadap hotfix.
+- **Tombol Translate News (`EN` / `ID`):** Menerjemahkan halaman HTML pengumuman in-game yang tersimpan di cache (`38` halaman di `HTTPCache` + `Library v3`), ikut kembali ke asli saat Rollback.
 - **Process Guard Aktif:** Mendeteksi apakah game atau launcher sedang berjalan (PC & Android) lalu mengunci tombol patch, news, dan rollback sampai game ditutup penuh.
 - **Rollback Sekali Klik:** Backup file asli otomatis disimpan sebelum patch pertama dan dapat dikembalikan ke Original JP kapan saja dengan verifikasi SHA-256.
 - **Repacking Ukuran Byte Identik:** Menjaga ukuran file aset 100% sama persis menggunakan kompresi LZ4HC exact-size dan verifikasi round-trip.
@@ -123,9 +123,9 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 ## Indeks Glosarium, Kosakata & Konsistensi Istilah
 
-Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`84.062` string trilingual** (`80.927` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
+Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`84.097` string trilingual** (`80.962` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
 
-- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.968` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,5%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
+- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.991` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,5%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
 - **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -188,7 +188,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.12</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.13</code>)</b></summary>
+
+- **`v0.10.13`:** Update klien `r36073714` (`vloposkmugjanwktsvtwa.r` `VStringPool`, `1.695.888` entri, `0` ubahan tengah, `+35` string JP aktif baru `#1695853`–`#1695887` + penyelarasan EN `#1691982`; `tn6gmjhd75nmmsa0ib5exa.r` `Static UI KeyConfig`, `off=420062`, `size=82990`: `10` kunci JP diperbarui diterjemahkan EN/ID; `+8` pengumuman Cached News baru → `38` halaman di `news_{en,id}.bin.gz`; `72` bundle `default_package` diaudit). Menerjemahkan judul event 3 hari baru `tex_attendance2d_3day_350003_text_01` (*迎福の宵語り* → *Kisah Malam Berkah* / *Fortune's Eve Tales* `#8269`) dan memperbarui ke-`3` SpriteAtlas yang berubah hash (`HomeProduct-42d7d5dd` `#8270`, `MainCity-b4ab9041` `#8271`, `Common-f16215bc` `#8272`), menaikkan `ui_images_{en,id}.bin.gz` menjadi `183` tekstur (`242/242` sub-bundle terverifikasi dengan delta tepat `0 B`). Mendaftarkan `6` bundle PC baru/relokasi `r36073714` (`tn6gmjhd75nmmsa0ib5exa.r`, `jilibz9vxifkvnxlt7zala.r`, `ui91u0vmgmha1xh9mzylw.r`, `rzrw053jvbyjafdm5udybg.r`, `j7ywacu4kr7pbeoipe4xg.r`, `rcht05l8lypcpapmdzoh4q.r`; total `41` bundle PC terdaftar), sinkronisasi `EXPECTED_RES_REVISION = "36073714"`, menaikkan total terverifikasi menjadi `80.962` `VStringPool` / `84.568` PC / `84.097` Android (`147` istilah glosarium, `35.991` kemunculan), bump APK Android (`versionCode = 1013`), serta verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `11` revisi historis.
 
 - **`v0.10.12`:** Update klien `r35620693` (`futodiwdymk1u5kszj6w.r` `VStringPool`, `1.695.781` entri, `0` ubahan tengah, `+4` UUID internal di ekor `#1695777`–`#1695780`, `0` string JP baru; `sftfl1t09wdbld0ftsz5eq.r` `table_data.bytes`: `21` byte angka/ID berubah, `0` string JP baru; `Static UI KeyConfig`, `StaticPackage`, `resources.assets`, dan `30` halaman Cached News tidak berubah; `73` bundle `default_package` / `931` Texture2D dipindai dengan `0` grafis UI JP baru). Mendaftarkan hash SHA-256 asli/terpatch `futodiwdymk1u5kszj6w.r`, sinkronisasi `EXPECTED_RES_REVISION = "35620693"`, mendaftarkan `2` bundle UI Kultivasi relokasi di `PC_UI_IMAGE_SPECS` (`mqkebdtyzkgjscgwc3rhka.r` menggantikan `lhj2ipjcrxigsn1vjfrgng.r` & `zr75k3hncyt5gaqtyt3w.r` menggantikan `rj33ghqrzprt095o8qu58w.r`; `179` tekstur EN/ID di `35` bundle PC terdaftar dengan delta tepat `0 B`), bump APK Android (`versionCode = 1012`), serta verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `10` revisi historis.
 

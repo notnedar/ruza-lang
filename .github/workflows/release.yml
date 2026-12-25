@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag to build & publish (e.g. v0.10.12)"
+        description: "Release tag to build & publish (e.g. v0.10.13)"
         required: true
-        default: "v0.10.12"
+        default: "v0.10.13"
 
 permissions: {}
 
@@ -299,10 +299,10 @@ jobs:
           | **Android (Universal APK)** | \`RuzaLangPatcher.apk\` | ${APK_MB} MB | Android 8–17 · No PC, No Root (Shizuku / SAF / Direct) |
 
           ### What's New in ${RELEASE_TAG}
-          - **Client Update \`r35620693\` & Relocated UI Bundles (\`35\` Registered PC Bundles):** Audited the Dec 21 update (\`futodiwdymk1u5kszj6w.r\` \`VStringPool\`, \`1,695,781\` entries: \`+4\` internal UUIDs, \`0\` new JP strings; \`sftfl1t09wdbld0ftsz5eq.r\` \`table_data.bytes\`: \`0\` new JP strings; \`73\` updated \`default_package\` bundles / \`931\` Texture2Ds scanned), synced \`EXPECTED_RES_REVISION = "35620693"\`, registered \`futodiwdymk1u5kszj6w.r\` original/patched hashes, and registered \`2\` relocated Cultivation UI bundles (**\`mqkebdtyzkgjscgwc3rhka.r\`** & **\`zr75k3hncyt5gaqtyt3w.r\`**; all \`179\` bilingual PC UI textures intact across \`35\` PC bundles at exact \`0 B\` delta).
-          - **Full \`PC\` & \`Android\` Parity (\`10\` Verified Revisions · \`80,927\` \`VStringPool\` / \`84,533\` PC / \`84,062\` Android):** Bit-identical Rust ↔ Kotlin SHA-256 parity across all \`10\` historical revisions (\`r3219596\` Android through \`r35620693\` PC), \`0\` active JP text left (\`147\` glossary terms), \`30\` bilingual Cached News pages, Android APK \`versionCode = 1012\`, **Compact Font (PC)**, **Dynamic Sky**, **BYOL**, and **Stable / Test** channels.
+          - **Client Update \`r36073714\` Full Bilingual Localization (\`+35\` VStringPool · \`10\` Static UI Keys · \`+8\` Cached News → \`38\`):** Audited & translated the Dec 25 update (\`vloposkmugjanwktsvtwa.r\` \`VStringPool\`, \`1,695,888\` entries: \`+35\` new EN/ID strings; \`tn6gmjhd75nmmsa0ib5exa.r\` \`Static UI KeyConfig\`: \`10\` updated keys; \`+8\` new official Cached News pages → \`38\` total), synced \`EXPECTED_RES_REVISION = "36073714"\`, and raised totals to \`80,962\` \`VStringPool\` / \`84,568\` PC / \`84,097\` Android (\`147\` glossary terms, \`35,991\` mentions).
+          - **New Event Banner, Updated SpriteAtlases & \`6\` Relocated Bundles (\`183\` Textures across \`41\` PC Bundles):** Translated \`tex_attendance2d_3day_350003_text_01\` (*Fortune's Eve Tales* / *Kisah Malam Berkah*), updated \`HomeProduct-42d7d5dd\`, \`MainCity-b4ab9041\` & \`Common-f16215bc\`, registered \`6\` new/relocated \`r36073714\` bundles (\`41\` registered PC bundles, exact \`0 B\` delta), bumped Android APK (\`versionCode = 1013\`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all \`11\` historical revisions.
 
-          ### Translated UI Images Showcase (\`EN & ID · 179 Textures across 35 PC Bundles\`)
+          ### Translated UI Images Showcase (\`EN & ID · 183 Textures across 41 PC Bundles\`)
           ![Translated UI Images Showcase](https://raw.githubusercontent.com/notnedar/ruza-lang/main/docs/sample-ui-images.jpg?v=0102)
 
           ### Standalone Android APK Preview (BlueStacks / Mobile)
@@ -345,6 +345,7 @@ jobs:
           <details>
           <summary><b>Technical Changelog &amp; Recent Release History (v0.10.0 – ${RELEASE_TAG})</b></summary>
 
+          - **\`v0.10.13\`:** Client update \`r36073714\` (\`vloposkmugjanwktsvtwa.r\` \`VStringPool\`, \`1,695,888\` entries: \`+35\` EN/ID strings; \`tn6gmjhd75nmmsa0ib5exa.r\` \`Static UI KeyConfig\`: \`10\` updated keys; \`+8\` Cached News → \`38\` pages; \`72\` updated \`default_package\` bundles audited) — translated \`tex_attendance2d_3day_350003_text_01\` (*Fortune's Eve Tales* / *Kisah Malam Berkah*) & updated \`HomeProduct-42d7d5dd\`, \`MainCity-b4ab9041\`, \`Common-f16215bc\` (\`183\` EN/ID textures across \`41\` registered PC bundles), synced \`EXPECTED_RES_REVISION = "36073714"\`, raised totals to \`80,962\` \`VStringPool\` / \`84,568\` PC / \`84,097\` Android, verified bit-identical Rust ↔ Kotlin SHA-256 across all \`11\` historical revisions, and bumped Android APK (\`versionCode = 1013\`).
           - **\`v0.10.12\`:** Client update \`r35620693\` (\`futodiwdymk1u5kszj6w.r\` \`VStringPool\`, \`1,695,781\` entries: \`+4\` internal UUIDs, \`0\` new JP strings; \`73\` updated \`default_package\` bundles audited) — synced \`EXPECTED_RES_REVISION = "35620693"\`, registered \`2\` relocated Cultivation UI bundles (\`mqkebdtyzkgjscgwc3rhka.r\` & \`zr75k3hncyt5gaqtyt3w.r\`; \`179\` EN/ID textures across \`35\` PC bundles), verified bit-identical Rust ↔ Kotlin SHA-256 across all \`10\` historical revisions, and bumped Android APK (\`versionCode = 1012\`).
           - **\`v0.10.11\`:** Client hotfix \`r35381908\` / \`r3538223\` (\`0\` text changes; \`43\` updated \`default_package\` bundles audited) — synced \`EXPECTED_RES_REVISION = "35381908"\`, registered relocated Cultivation UI bundle \`lhj2ipjcrxigsn1vjfrgng.r\` (\`179\` EN/ID textures across \`33\` PC bundles), translated \`+10\` new bilingual Cached News announcements (\`20\` → \`30\` pages: Chiyo banner, Dev Letter \`Ver.1.1\` roadmap, Skill Fixes & Apology, Kibo Scout Squad, Nov 30 – Dec 9 updates), and bumped Android APK (\`versionCode = 1011\`).
           - **\`v0.10.10\`:** Client update \`r35107087\` / \`r3510740\` (\`+3,955\` EN/ID strings: Minamoto Chiyo story & Cultivation, holiday skins/mount) + full \`table_data.bytes\` CN-interned sweep (\`+44\` strings aligned to HideoutGacha) → \`80,927\` \`VStringPool\` / \`84,533\` PC / \`84,062\` Android (\`0\` active JP text left) + final \`7\` UI graphics & relocated bundles (\`179\` textures across \`32\` bundles, \`versionCode = 1010\`).
