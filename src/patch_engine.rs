@@ -51,7 +51,7 @@ impl FontMode {
     }
 }
 
-pub const VSTRING_STRINGS: usize = 80962;
+pub const VSTRING_STRINGS: usize = 80969;
 pub const STATIC_UI_STRINGS: usize = 3135;
 pub const STATIC_PKG_STRINGS: usize = 113;
 pub const RESOURCES_STRINGS: usize = 358;
@@ -60,7 +60,7 @@ pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS;
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
-pub const EXPECTED_RES_REVISION: &str = "36073714";
+pub const EXPECTED_RES_REVISION: &str = "36345835";
 pub const EXPECTED_BUILD_GUID: &str = "6310abcfe75841bcac713c29234fe986";
 
 // Verified Android client metadata (r3273851 / r3219596+, v1.0.0 — universal hotfix-proof engine)
@@ -115,6 +115,9 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\rzrw053jvbyjafdm5udybg.r", "rzrw053jvbyjafdm5udybg.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\j7ywacu4kr7pbeoipe4xg.r", "j7ywacu4kr7pbeoipe4xg.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\rcht05l8lypcpapmdzoh4q.r", "rcht05l8lypcpapmdzoh4q.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\ybizsajhbzee2nq8x5niw.r", "ybizsajhbzee2nq8x5niw.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\axxoz4cxbdeldy4d5l1fq.r", "axxoz4cxbdeldy4d5l1fq.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\umhifbjegqjd6kqf8vyxua.r", "umhifbjegqjd6kqf8vyxua.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),
@@ -150,6 +153,7 @@ pub const VSTRING_ORIG_SHAS: &[&str] = &[
     "189B2B3AAEE725415F34708ABE609C9059C932A442197C6DC999C4B38BFB1989",
     "CA1DF6EF4FC26E903BB17EED3CCE0B8836C5EBC73040E1C272E3F43874A9F071",
     "517EB947CF4C465F2A0C74827D3CA2F293E1F4E7ADB8C7700F61E79A0F30A659",
+    "712718FE6E74240926EF511289337E683079CC8BA0C7B698282D73326403019D",
 ];
 pub const STATIC_UI_ORIG_SHAS: &[&str] = &[
     "701F04842F5156DA177BD4946A1CF9B7C055F2A614003C2C13C8567FA14E0FC3", // PC r3219598
@@ -204,6 +208,7 @@ pub const VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "548B1D1A685CBEED2F8FCB10CD829C30DD9A6E768871E504A343D30F620E65FA",
     "CAB8C271FE4CA810BB9B46A5D9D9F0A8423DEFE39044CC7723545C64D4ADC6F7",
     "85A7129FF479FE21450733CC24C3020C9DB864B7AC5884B1FB5E910804FE2965",
+    "65D176C6B26F87A8B80000EDB5A9ECEB7F59561A3B6D87D0948E426266ACD6D1",
 ];
 pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "ED57A17D9C884CE436C81533D1A772C30AEE3FBCD85093C694B6973097BB904F", // v0.9.0 PC r3219598
@@ -241,6 +246,7 @@ pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "D9AA1316DEC06E12AC666C5FC1D2E186EA9B7672C2A4855C141EC00CAD0A31E0",
     "F994D27C5D2C6AE83BB78960BE89CF233F3FD2E5EFBB3E5557C8160D8193A706",
     "98C0E7339D6EB7D2079596D8D608A0BF4B8511E70870F3F0096752FD6C7AEFE0",
+    "D71264776B6A3B3039C4B12004446AFE23E6E02D55619AFEAF72AB8E9C573441",
 ];
 pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "8679E44FF0EA0493F464201DD26AC9D4185935CB3A98F99649559066C492BFDA", // v0.9.0 PC r3219598
@@ -5541,6 +5547,24 @@ mod tests {
             }
         }
 
+        let pc_vs_3634 = Path::new("../backups/r36345835/c3rqbbhyn3opcm5hhykd0q.r");
+        if pc_vs_3634.is_file() {
+            assert_eq!(probe_vstring_file(pc_vs_3634), Some(1695978));
+            let vs_orig = fs::read(pc_vs_3634).unwrap();
+            for lang in [PatchLang::En, PatchLang::Id] {
+                let (vs_out, vs_cnt) = patch_vstring_universal_bytes(&vs_orig, lang, None, true, &mut noop_log, &mut noop_prog).unwrap();
+                assert_eq!(vs_out.len(), vs_orig.len());
+                assert_eq!(vs_cnt, 80969);
+                let vs_sha = sha256_bytes(&vs_out);
+                let exp_vs = match lang {
+                    PatchLang::En => "65D176C6B26F87A8B80000EDB5A9ECEB7F59561A3B6D87D0948E426266ACD6D1",
+                    PatchLang::Id => "D71264776B6A3B3039C4B12004446AFE23E6E02D55619AFEAF72AB8E9C573441",
+                };
+                assert_eq!(vs_sha, exp_vs);
+                println!("PC_r36345835_{}_VSTRING={} (cnt={})", lang.short_code(), vs_sha, vs_cnt);
+            }
+        }
+
         // 3. Android r3219596 originals in %LOCALAPPDATA%\RuzaLang\AndroidBackups\emulator-5554\
         if let Ok(la) = std::env::var("LOCALAPPDATA") {
             let bak = PathBuf::from(la).join(r"RuzaLang\AndroidBackups\emulator-5554");
@@ -5787,7 +5811,7 @@ mod tests {
         let bak_dir = game_dir.join("_ENPatchBackup");
         for lang in [PatchLang::En, PatchLang::Id] {
             let pack = load_rzimg_pack(lang).unwrap();
-            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 183);
+            assert_eq!(pack.values().map(|v| v.len()).sum::<usize>(), 185);
             if !game_dir.is_dir() {
                 continue;
             }

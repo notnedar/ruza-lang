@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "v0.10.13",
+  "version": "v0.10.14",
   "audited_strings": {
-    "vstring": 80962,
+    "vstring": 80969,
     "static_ui": 3135,
-    "total": 84097
+    "total": 84104
   },
   "summary": {
     "indexed_terms": 147,
     "repeated_standalone_labels": 113,
-    "total_term_mentions": 35991,
+    "total_term_mentions": 35993,
     "weighted_en_consistency_pct": 95.8,
     "weighted_id_consistency_pct": 92.5
   },
@@ -148,11 +148,11 @@
       "id_aliases": [
         "Kibo"
       ],
-      "mentions_total": 4407,
+      "mentions_total": 4408,
       "exact_matches": 3,
-      "en_consistent_hits": 4395,
+      "en_consistent_hits": 4396,
       "en_consistency_pct": 99.7,
-      "id_consistent_hits": 4394,
+      "id_consistent_hits": 4395,
       "id_consistency_pct": 99.7,
       "sample_ids": [
         {
@@ -822,11 +822,11 @@
       "id_aliases": [
         "Astral Gem"
       ],
-      "mentions_total": 22,
+      "mentions_total": 23,
       "exact_matches": 1,
-      "en_consistent_hits": 22,
+      "en_consistent_hits": 23,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 22,
+      "id_consistent_hits": 23,
       "id_consistency_pct": 100,
       "sample_ids": [
         {

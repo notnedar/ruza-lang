@@ -1,8 +1,8 @@
-# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.13`)
+# Ruza-Lang Glossary & Vocabulary Consistency Index (`v0.10.14`)
 
-Indexed directly against **`84,097` trilingual strings** (`80,962` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
+Indexed directly against **`84,104` trilingual strings** (`80,969` `VStringPool` + `3,135` `Static UI KeyConfig`) across [`patches/full-en-3219598.json`](patches/full-en-3219598.json), [`patches/full-id-3219598.json`](patches/full-id-3219598.json), [`patches/static-ui-en-3219598.json`](patches/static-ui-en-3219598.json), and [`patches/static-ui-id-3219598.json`](patches/static-ui-id-3219598.json).
 
-- **Indexed Canonical Terms:** `147` across `11` categories (`35,991` total cross-corpus occurrences)
+- **Indexed Canonical Terms:** `147` across `11` categories (`35,993` total cross-corpus occurrences)
 - **Weighted Cross-Corpus Consistency:** **`95.8%` EN** · **`92.5%` ID**
 - **Machine-Readable Raw Data:** [`patches/glossary-index.json`](patches/glossary-index.json) (verify anytime with `node tools/index-glossary.mjs --verify`)
 
@@ -13,7 +13,7 @@ Indexed directly against **`84,097` trilingual strings** (`80,962` `VStringPool`
 | アズールプロミリア | **Azur Promilia** | **Azur Promilia** | 13 | 100.0% | 100.0% | `vstring:1496230`, `vstring:1496234`, `vstring:1519040` |
 | プロミリア | **Promilia** | **Promilia** | 104 | 99.0% | 100.0% | `vstring:1496230`, `vstring:1496234`, `vstring:1498659` |
 | 星臨者 | **Starborn** | **Starborn** | 2474 | 99.4% | 99.0% | `vstring:932999`, `vstring:1495768`, `vstring:1496386` |
-| キボ | **Kibo** | **Kibo** | 4407 | 99.7% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
+| キボ | **Kibo** | **Kibo** | 4408 | 99.7% | 99.7% | `vstring:1504605`, `static_ui:A129BAD1`, `vstring:1495194` |
 | キボファイト | **Kibo Fight** | **Kibo Fight** | 382 | 100.0% | 99.2% | `vstring:1510001`, `static_ui:5C5219C0`, `vstring:1496325` |
 | アニマ | **Anima** | **Anima** | 218 | 72.9% | 71.6% | `vstring:1504448`, `static_ui:49DE5EC4`, `vstring:1505484` |
 | スターリンク | **Starlink** | **Starlink** | 468 | 99.6% | 99.4% | `vstring:1504630`, `vstring:1495966`, `vstring:1495968` |
@@ -34,7 +34,7 @@ Indexed directly against **`84,097` trilingual strings** (`80,962` `VStringPool`
 | JP Term | Canonical EN | Canonical ID | Mentions | EN % | ID % | Sample Raw String IDs |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
 | アイテム | **Item** | **Item** | 276 | 96.7% | 98.9% | `vstring:1504450`, `static_ui:DE24BFB7`, `vstring:1495898` |
-| 秘虹晶 | **Astral Gem** | **Astral Gem** | 22 | 100.0% | 100.0% | `vstring:1504669`, `vstring:1509986`, `vstring:1509994` |
+| 秘虹晶 | **Astral Gem** | **Astral Gem** | 23 | 100.0% | 100.0% | `vstring:1504669`, `vstring:1509986`, `vstring:1509994` |
 | 星虹 | **Astral Rainbow** | **Pelangi Bintang / Astral Rainbow** | 21 | 100.0% | 4.8% | `vstring:1504712`, `vstring:1504453`, `vstring:1517203` |
 | 恩恵石 | **Boonstone** | **Boonstone** | 76 | 100.0% | 100.0% | `vstring:1562813`, `vstring:1495745`, `vstring:1495746` |
 | 流光の欠片 | **Starlight Shard** | **Pecahan Cahaya Aliran / Serpihan Cahaya Alir** | 18 | 100.0% | 50.0% | `vstring:1504825`, `vstring:1511566`, `vstring:1511567` |
