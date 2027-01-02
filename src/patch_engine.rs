@@ -51,7 +51,7 @@ impl FontMode {
     }
 }
 
-pub const VSTRING_STRINGS: usize = 80969;
+pub const VSTRING_STRINGS: usize = 80973;
 pub const STATIC_UI_STRINGS: usize = 3135;
 pub const STATIC_PKG_STRINGS: usize = 113;
 pub const RESOURCES_STRINGS: usize = 358;
@@ -60,7 +60,7 @@ pub const ANDROID_TOTAL_STRINGS: usize = VSTRING_STRINGS + STATIC_UI_STRINGS;
 
 // Verified client build metadata for version sync checks
 pub const EXPECTED_CLIENT_VERSION: &str = "1.0.2";
-pub const EXPECTED_RES_REVISION: &str = "36345835";
+pub const EXPECTED_RES_REVISION: &str = "36941668";
 pub const EXPECTED_BUILD_GUID: &str = "6310abcfe75841bcac713c29234fe986";
 
 // Verified Android client metadata (r3273851 / r3219596+, v1.0.0 — universal hotfix-proof engine)
@@ -118,6 +118,7 @@ const PC_UI_IMAGE_SPECS: &[(&str, &str)] = &[
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\ybizsajhbzee2nq8x5niw.r", "ybizsajhbzee2nq8x5niw.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\axxoz4cxbdeldy4d5l1fq.r", "axxoz4cxbdeldy4d5l1fq.r"),
     (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\umhifbjegqjd6kqf8vyxua.r", "umhifbjegqjd6kqf8vyxua.r"),
+    (r"AzurPromiliaJP_Data\.res\default_package\BundleFiles\owotfw8k5eldf7b2egka.r", "owotfw8k5eldf7b2egka.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\tqells6pca8ieju9qlbuw.r", "tqells6pca8ieju9qlbuw.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\gjz0cq0xzgmawcz2estyow.r", "gjz0cq0xzgmawcz2estyow.r"),
     (r"AzurPromiliaJP_Data\StreamingAssets\.res\default_package\elqxmtdnvdcizik2uxq5ng.r", "elqxmtdnvdcizik2uxq5ng.r"),
@@ -154,6 +155,7 @@ pub const VSTRING_ORIG_SHAS: &[&str] = &[
     "CA1DF6EF4FC26E903BB17EED3CCE0B8836C5EBC73040E1C272E3F43874A9F071",
     "517EB947CF4C465F2A0C74827D3CA2F293E1F4E7ADB8C7700F61E79A0F30A659",
     "712718FE6E74240926EF511289337E683079CC8BA0C7B698282D73326403019D",
+    "CFAEEB2284EDF2BF8B3D75E03578FA184ADE6F3858B7267063A53EADE2B2B438",
 ];
 pub const STATIC_UI_ORIG_SHAS: &[&str] = &[
     "701F04842F5156DA177BD4946A1CF9B7C055F2A614003C2C13C8567FA14E0FC3", // PC r3219598
@@ -209,6 +211,7 @@ pub const VSTRING_KNOWN_EN_SHAS: &[&str] = &[
     "CAB8C271FE4CA810BB9B46A5D9D9F0A8423DEFE39044CC7723545C64D4ADC6F7",
     "85A7129FF479FE21450733CC24C3020C9DB864B7AC5884B1FB5E910804FE2965",
     "65D176C6B26F87A8B80000EDB5A9ECEB7F59561A3B6D87D0948E426266ACD6D1",
+    "1D1F83AFAC1AA591B7E872D1FF0C3778087AE41AFF55C43C0F921D2DEF97445E",
 ];
 pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "ED57A17D9C884CE436C81533D1A772C30AEE3FBCD85093C694B6973097BB904F", // v0.9.0 PC r3219598
@@ -247,6 +250,7 @@ pub const VSTRING_KNOWN_ID_SHAS: &[&str] = &[
     "F994D27C5D2C6AE83BB78960BE89CF233F3FD2E5EFBB3E5557C8160D8193A706",
     "98C0E7339D6EB7D2079596D8D608A0BF4B8511E70870F3F0096752FD6C7AEFE0",
     "D71264776B6A3B3039C4B12004446AFE23E6E02D55619AFEAF72AB8E9C573441",
+    "A170BAF16D27B291A6B04A47F6F8ED0556196142143D5BAC834C8ECFD1E19F20",
 ];
 pub const STATIC_UI_KNOWN_EN_SHAS: &[&str] = &[
     "8679E44FF0EA0493F464201DD26AC9D4185935CB3A98F99649559066C492BFDA", // v0.9.0 PC r3219598
@@ -5562,6 +5566,24 @@ mod tests {
                 };
                 assert_eq!(vs_sha, exp_vs);
                 println!("PC_r36345835_{}_VSTRING={} (cnt={})", lang.short_code(), vs_sha, vs_cnt);
+            }
+        }
+
+        let pc_vs_3694 = Path::new("../backups/r36941668/x9b7yzhh5iiwkv5v6y2cpq.r");
+        if pc_vs_3694.is_file() {
+            assert_eq!(probe_vstring_file(pc_vs_3694), Some(1696005));
+            let vs_orig = fs::read(pc_vs_3694).unwrap();
+            for lang in [PatchLang::En, PatchLang::Id] {
+                let (vs_out, vs_cnt) = patch_vstring_universal_bytes(&vs_orig, lang, None, true, &mut noop_log, &mut noop_prog).unwrap();
+                assert_eq!(vs_out.len(), vs_orig.len());
+                assert_eq!(vs_cnt, 80973);
+                let vs_sha = sha256_bytes(&vs_out);
+                let exp_vs = match lang {
+                    PatchLang::En => "1D1F83AFAC1AA591B7E872D1FF0C3778087AE41AFF55C43C0F921D2DEF97445E",
+                    PatchLang::Id => "A170BAF16D27B291A6B04A47F6F8ED0556196142143D5BAC834C8ECFD1E19F20",
+                };
+                assert_eq!(vs_sha, exp_vs);
+                println!("PC_r36941668_{}_VSTRING={} (cnt={})", lang.short_code(), vs_sha, vs_cnt);
             }
         }
 

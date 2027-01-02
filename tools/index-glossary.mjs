@@ -238,6 +238,7 @@ function containsAny(text, list) {
 
 function buildIndexFromRawSources(enV, idV, enS, idS) {
   const key4096 = fs.readFileSync(path.join(RES_DIR, 'mmap_key_4096.bin'));
+  const r3694Vs = path.join(WORKSPACE_DIR, 'backups/r36941668/x9b7yzhh5iiwkv5v6y2cpq.r');
   const r3634Vs = path.join(WORKSPACE_DIR, 'backups/r36345835/c3rqbbhyn3opcm5hhykd0q.r');
   const r3607Vs = path.join(WORKSPACE_DIR, 'backups/r36073714/vloposkmugjanwktsvtwa.r');
   const r3510Vs = path.join(WORKSPACE_DIR, 'backups/r3510740/ncyzlg8lnuikgnj4o9zwtw.r');
@@ -245,7 +246,7 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
   const r3386Vs = path.join(WORKSPACE_DIR, 'backups/r3386147/2ehfsggkj5zn2ax4j3za.r');
   const r3330Vs = path.join(WORKSPACE_DIR, 'backups/r3330236/jyr8qxgmluy9lgtxnza8jw.r');
   const r3273Vs = path.join(WORKSPACE_DIR, 'backups/r3273853/heqmts9lcjdvbupu0x2wpg.r.original');
-  const getVs = readVStringPool(fs.existsSync(r3634Vs) ? r3634Vs : (fs.existsSync(r3607Vs) ? r3607Vs : (fs.existsSync(r3510Vs) ? r3510Vs : (fs.existsSync(r3421Vs) ? r3421Vs : (fs.existsSync(r3386Vs) ? r3386Vs : (fs.existsSync(r3330Vs) ? r3330Vs : r3273Vs))))), key4096);
+  const getVs = readVStringPool(fs.existsSync(r3694Vs) ? r3694Vs : (fs.existsSync(r3634Vs) ? r3634Vs : (fs.existsSync(r3607Vs) ? r3607Vs : (fs.existsSync(r3510Vs) ? r3510Vs : (fs.existsSync(r3421Vs) ? r3421Vs : (fs.existsSync(r3386Vs) ? r3386Vs : (fs.existsSync(r3330Vs) ? r3330Vs : r3273Vs)))))), key4096);
 
   const staticDir = path.join(WORKSPACE_DIR, 'work/static_chunks_in');
   const r3607Static = path.join(WORKSPACE_DIR, 'backups/r36073714/tn6gmjhd75nmmsa0ib5exa.r');
@@ -348,7 +349,7 @@ function buildIndexFromRawSources(enV, idV, enS, idS) {
 
   return {
     schema: 1,
-    version: 'v0.10.14',
+    version: 'v0.10.15',
     audited_strings: {
       vstring: Object.keys(enV).filter((k) => !k.startsWith('_')).length,
       static_ui: Object.keys(enS).filter((k) => !k.startsWith('_')).length,

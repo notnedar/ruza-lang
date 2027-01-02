@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "v0.10.14",
+  "version": "v0.10.15",
   "audited_strings": {
-    "vstring": 80969,
+    "vstring": 80973,
     "static_ui": 3135,
-    "total": 84104
+    "total": 84108
   },
   "summary": {
     "indexed_terms": 147,
