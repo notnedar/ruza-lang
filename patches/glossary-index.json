@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "v0.10.15",
+  "version": "v0.10.16",
   "audited_strings": {
     "vstring": 80973,
     "static_ui": 3135,
     "total": 84108
   },
   "summary": {
-    "indexed_terms": 147,
+    "indexed_terms": 175,
     "repeated_standalone_labels": 113,
-    "total_term_mentions": 35993,
-    "weighted_en_consistency_pct": 95.8,
-    "weighted_id_consistency_pct": 92.5
+    "total_term_mentions": 38058,
+    "weighted_en_consistency_pct": 96.5,
+    "weighted_id_consistency_pct": 93.7
   },
   "terms": [
     {
@@ -111,8 +111,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 2460,
       "en_consistency_pct": 99.4,
-      "id_consistent_hits": 2449,
-      "id_consistency_pct": 99,
+      "id_consistent_hits": 2451,
+      "id_consistency_pct": 99.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -150,10 +150,10 @@
       ],
       "mentions_total": 4408,
       "exact_matches": 3,
-      "en_consistent_hits": 4396,
-      "en_consistency_pct": 99.7,
-      "id_consistent_hits": 4395,
-      "id_consistency_pct": 99.7,
+      "en_consistent_hits": 4399,
+      "en_consistency_pct": 99.8,
+      "id_consistent_hits": 4400,
+      "id_consistency_pct": 99.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -174,7 +174,7 @@
           "key": "1495194",
           "jp": "キボ特殊スキルを発動した後、チーム全体の星極チャージが<color=#EF903D>5</color>増加する。",
           "en": "After using a Kibo Art, increases Stardecree Charge for the entire party by <color=#EF903D>5</color>.",
-          "id": "Setelah melancarkan Kibo Art, memulihkan Charge Star Resonance seluruh tim sebesar <color=#EF903D>5</color>."
+          "id": "Setelah melancarkan Kibo Art, memulihkan Stardecree Charge seluruh tim sebesar <color=#EF903D>5</color>."
         }
       ]
     },
@@ -193,8 +193,8 @@
       "exact_matches": 3,
       "en_consistent_hits": 382,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 379,
-      "id_consistency_pct": 99.2,
+      "id_consistent_hits": 381,
+      "id_consistency_pct": 99.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -222,20 +222,20 @@
     {
       "category": "Core System & Progression",
       "jp": "アニマ",
-      "en": "Anima",
-      "id": "Anima",
+      "en": "Soul Essence",
+      "id": "Soul Essence",
       "en_aliases": [
-        "Anima"
+        "Soul Essence"
       ],
       "id_aliases": [
-        "Anima"
+        "Soul Essence"
       ],
       "mentions_total": 218,
       "exact_matches": 2,
-      "en_consistent_hits": 159,
-      "en_consistency_pct": 72.9,
-      "id_consistent_hits": 156,
-      "id_consistency_pct": 71.6,
+      "en_consistent_hits": 214,
+      "en_consistency_pct": 98.2,
+      "id_consistent_hits": 216,
+      "id_consistency_pct": 99.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -253,10 +253,10 @@
         },
         {
           "store": "vstring",
-          "key": "1505484",
-          "jp": "このアニマは装備済みです。",
-          "en": "This Anima is already equipped.",
-          "id": "Anima ini sudah dilengkapi."
+          "key": "1496610",
+          "jp": "アニマを1回レベルアップする",
+          "en": "Level up a Soul Essence 1 time",
+          "id": "Tingkatkan level Soul Essence 1 kali"
         }
       ]
     },
@@ -273,10 +273,10 @@
       ],
       "mentions_total": 468,
       "exact_matches": 1,
-      "en_consistent_hits": 466,
-      "en_consistency_pct": 99.6,
-      "id_consistent_hits": 465,
-      "id_consistency_pct": 99.4,
+      "en_consistent_hits": 467,
+      "en_consistency_pct": 99.8,
+      "id_consistent_hits": 467,
+      "id_consistency_pct": 99.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -318,8 +318,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 91,
       "en_consistency_pct": 82,
-      "id_consistent_hits": 36,
-      "id_consistency_pct": 32.4,
+      "id_consistent_hits": 39,
+      "id_consistency_pct": 35.1,
       "sample_ids": [
         {
           "store": "static_ui",
@@ -350,20 +350,22 @@
       "en": "Starvein",
       "id": "Starvein / Vena Bintang",
       "en_aliases": [
-        "Starvein"
+        "Starvein",
+        "Starflow"
       ],
       "id_aliases": [
         "Starvein",
+        "Starflow",
         "Vena Bintang",
         "Star Vein",
         "Leyline"
       ],
       "mentions_total": 257,
       "exact_matches": 2,
-      "en_consistent_hits": 220,
-      "en_consistency_pct": 85.6,
-      "id_consistent_hits": 81,
-      "id_consistency_pct": 31.5,
+      "en_consistent_hits": 234,
+      "en_consistency_pct": 91.1,
+      "id_consistent_hits": 94,
+      "id_consistency_pct": 36.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -394,7 +396,8 @@
       "en": "Source Vein",
       "id": "Vena Sumber / Source Vein",
       "en_aliases": [
-        "Source Vein"
+        "Source Vein",
+        "Sourcevein"
       ],
       "id_aliases": [
         "Vena Sumber",
@@ -403,10 +406,10 @@
       ],
       "mentions_total": 178,
       "exact_matches": 1,
-      "en_consistent_hits": 170,
-      "en_consistency_pct": 95.5,
-      "id_consistent_hits": 146,
-      "id_consistency_pct": 82,
+      "en_consistent_hits": 171,
+      "en_consistency_pct": 96.1,
+      "id_consistent_hits": 153,
+      "id_consistency_pct": 86,
       "sample_ids": [
         {
           "store": "vstring",
@@ -476,42 +479,41 @@
     {
       "category": "Core System & Progression",
       "jp": "因子",
-      "en": "Gene",
-      "id": "Gen / Faktor",
+      "en": "Factor",
+      "id": "Faktor",
       "en_aliases": [
-        "Gene"
+        "Factor"
       ],
       "id_aliases": [
-        "Gen",
         "Faktor",
-        "Gene"
+        "Factor"
       ],
       "mentions_total": 314,
       "exact_matches": 2,
-      "en_consistent_hits": 198,
-      "en_consistency_pct": 63.1,
-      "id_consistent_hits": 311,
-      "id_consistency_pct": 99,
+      "en_consistent_hits": 314,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 314,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1560670",
           "jp": "因子",
-          "en": "Gene",
+          "en": "Factor",
           "id": "Faktor"
         },
         {
           "store": "static_ui",
           "key": "F3DA8DB4",
           "jp": "因子",
-          "en": "Gene",
+          "en": "Factor",
           "id": "Faktor"
         },
         {
           "store": "vstring",
           "key": "1496165",
           "jp": "紫色の因子を8つ持つキボを1匹所持する",
-          "en": "Own 1 Kibo with 8 purple Genes",
+          "en": "Own 1 Kibo with 8 purple Factors",
           "id": "Memiliki 1 Kibo dengan 8 faktor ungu"
         }
       ]
@@ -519,20 +521,20 @@
     {
       "category": "Core System & Progression",
       "jp": "星祝",
-      "en": "Star Blessing",
-      "id": "Star Blessing",
+      "en": "Starbless",
+      "id": "Starbless",
       "en_aliases": [
-        "Star Blessing"
+        "Starbless"
       ],
       "id_aliases": [
-        "Star Blessing"
+        "Starbless"
       ],
       "mentions_total": 190,
       "exact_matches": 1,
-      "en_consistent_hits": 82,
-      "en_consistency_pct": 43.2,
-      "id_consistent_hits": 81,
-      "id_consistency_pct": 42.6,
+      "en_consistent_hits": 190,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 190,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -543,17 +545,17 @@
         },
         {
           "store": "vstring",
-          "key": "1502149",
-          "jp": "以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、普通の星脈結晶×1",
-          "en": "Grants 1 random item from the following: Uni ×1000, Basic Star Blessing Box ×1, or Ordinary Starvein Crystal ×1.",
-          "id": "Dapatkan 1 item secara acak dari item berikut: Uni x1000, Kotak Star Blessing - Pemula x1, Kristal Pembuluh Bintang Biasa x1"
+          "key": "1496080",
+          "jp": "1名のキャラクターの星祝を昇臨度XIIにする",
+          "en": "Raise 1 character's Starbless to Ascension Rank XII",
+          "id": "Tingkatkan Starbless 1 Karakter ke Ascend XII"
         },
         {
           "store": "vstring",
-          "key": "1503126",
-          "jp": "珍しい星祝が収められた精巧なギフトボックス。指定のボス星祝アイテムを選択して獲得できる。",
-          "en": "An exquisite gift box containing rare Star Blessings. Open to choose and obtain a specified Boss Starbless item.",
-          "id": "Kotak hadiah indah berisi Starbless langka. Dapat dipilih dan diperoleh item Starbless Boss yang ditentukan."
+          "key": "1496082",
+          "jp": "5名のキャラクターの星祝を昇臨度XIIにする",
+          "en": "Raise 5 characters' Starbless to Ascension Rank XII",
+          "id": "Tingkatkan Starbless 5 Karakter ke Ascend XII"
         }
       ]
     },
@@ -572,8 +574,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 37,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 36,
-      "id_consistency_pct": 97.3,
+      "id_consistent_hits": 37,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -602,20 +604,19 @@
       "category": "Core System & Progression",
       "jp": "聖樹の楔",
       "en": "Sacred Tree Wedge",
-      "id": "Pasak Pohon Suci / Sacred Tree Wedge",
+      "id": "Pasak Pohon Suci",
       "en_aliases": [
         "Sacred Tree Wedge"
       ],
       "id_aliases": [
-        "Pasak Pohon Suci",
-        "Sacred Tree Wedge"
+        "Pasak Pohon Suci"
       ],
       "mentions_total": 109,
       "exact_matches": 1,
       "en_consistent_hits": 109,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 82,
-      "id_consistency_pct": 75.2,
+      "id_consistent_hits": 102,
+      "id_consistency_pct": 93.6,
       "sample_ids": [
         {
           "store": "vstring",
@@ -629,14 +630,14 @@
           "key": "1527495",
           "jp": "事情を聞いたメーツァは、ルダリスと「封印の繭」について皆に伝え、「聖樹の楔」で星脈とカルマドレイナーのつながりを断つことを提案した。\nそれは、進化教団との正面対決が、いよいよはじまることを意味していた――",
           "en": "Hearing the situation, Metsa tells everyone about Ludaris and the \"Cocoon of Sealing\", proposing to sever the connection between the Starveins and the Karma Drainers using a \"Sacred Tree Wedge\".\nThis meant a direct showdown with the Evolution Cult was finally about to begin—",
-          "id": "Mendengar situasi tersebut, Metsa memberi tahu semua orang tentang Ludaris dan \"Seal Cocoon\", serta mengusulkan untuk memutuskan hubungan antara starveins dan Karma Drainer menggunakan \"Sacred Tree Wedge\".\nItu berarti konfrontasi frontal dengan Evolution Cult akan segera dimulai――"
+          "id": "Mendengar situasi tersebut, Metsa memberi tahu semua orang tentang Ludaris dan \"Pasak Pohon Suci\", serta mengusulkan untuk memutuskan hubungan antara starveins dan Karma Drainer menggunakan \"Pasak Pohon Suci\".\nItu berarti konfrontasi frontal dengan Evolution Cult akan segera dimulai――"
         },
         {
           "store": "vstring",
           "key": "1527496",
           "jp": "イグドラシルのカルマが聖樹の楔へと注入されるのを待つ間、星臨者たちはメーツァのエヴァーガーデンにおける日常の様子を知り、張り詰めていた空気がすこしだけ和らいだ。",
           "en": "While waiting for Yggdrasil's Karma to be infused into the Sacred Tree Wedge, the Starborn learns of Metsa's daily life in Garden of Evergreen, slightly easing the tense atmosphere.",
-          "id": "Sambil menunggu Karma dari Yggdrasil disalurkan ke Sacred Tree Wedge, Starborn dan yang lainnya mengetahui kehidupan sehari-hari Metsa di Garden of Evergreen, yang sedikit mencairkan suasana tegang sebelumnya."
+          "id": "Sambil menunggu Karma dari Yggdrasil disalurkan ke Pasak Pohon Suci, Starborn dan yang lainnya mengetahui kehidupan sehari-hari Metsa di Garden of Evergreen, yang sedikit mencairkan suasana tegang sebelumnya."
         }
       ]
     },
@@ -806,8 +807,8 @@
           "store": "vstring",
           "key": "1495898",
           "jp": "リリカの購買店またはコロコロショップでアイテムを購入する",
-          "en": "Purchase an item from Lirika's Store or Korokoro Shop",
-          "id": "Membeli item di Toko Kelontong Lirika atau Toko Koro-Koro"
+          "en": "Purchase an item from Lirika's General Store or Korokoro Shop",
+          "id": "Membeli item di Toko Lirika atau Toko Korokoro"
         }
       ]
     },
@@ -840,15 +841,15 @@
           "store": "vstring",
           "key": "1509986",
           "jp": "<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。",
-          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pure Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
-          "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
+          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pure Memory Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
+          "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Kenangan Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
         },
         {
           "store": "vstring",
           "key": "1509994",
           "jp": "旅録クエストを完了すると、報酬として<color=#ef903d>選べる★5アニマ</color>、<color=#ef903d>無垢な痕跡×40</color>、<color=#ef903d>秘虹晶×700</color>を獲得できます。",
-          "en": "Completing Travelogue Quests grants rewards such as a <color=#ef903d>Selectable 5-Star Anima</color>, <color=#ef903d>Pure Trace ×40</color>, and <color=#ef903d>Astral Gem ×700</color>.",
-          "id": "Menyelesaikan Misi Perjalanan akan memberikan hadiah berupa <color=#ef903d>Anima Bintang 5 Pilihan</color>, <color=#ef903d>Jejak Murni ×40</color>, dan <color=#ef903d>Astral Gem ×700</color>."
+          "en": "Completing Travelogue Quests grants rewards such as a <color=#ef903d>Selectable 5-Star Soul Essence</color>, <color=#ef903d>Pure Memory Trace ×40</color>, and <color=#ef903d>Astral Gem ×700</color>.",
+          "id": "Menyelesaikan Misi Perjalanan akan memberikan hadiah berupa <color=#ef903d>Soul Essence Bintang 5 Pilihan</color>, <color=#ef903d>Jejak Kenangan Murni ×40</color>, dan <color=#ef903d>Astral Gem ×700</color>."
         }
       ]
     },
@@ -982,21 +983,20 @@
     {
       "category": "Items, Currencies & Loot",
       "jp": "無垢な痕跡",
-      "en": "Pure Trace",
-      "id": "Jejak Murni",
+      "en": "Pure Memory Trace",
+      "id": "Jejak Kenangan Murni",
       "en_aliases": [
-        "Pure Trace"
+        "Pure Memory Trace"
       ],
       "id_aliases": [
-        "Jejak Murni",
-        "Pure Trace"
+        "Jejak Kenangan Murni"
       ],
       "mentions_total": 9,
       "exact_matches": 1,
-      "en_consistent_hits": 7,
-      "en_consistency_pct": 77.8,
-      "id_consistent_hits": 8,
-      "id_consistency_pct": 88.9,
+      "en_consistent_hits": 8,
+      "en_consistency_pct": 88.9,
+      "id_consistent_hits": 9,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1009,36 +1009,35 @@
           "store": "vstring",
           "key": "1509986",
           "jp": "<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。",
-          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pure Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
-          "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
+          "en": "<color=#ef903d>Starlight Trace x20</color>, <color=#ef903d>Astral Gem x1000</color>, <color=#ef903d>Pure Memory Trace x20</color>, <color=#ef903d>Kibo \"Astra - Yellowda\"</color>, and other rewards can be obtained.",
+          "id": "Dapatkan hadiah seperti <color=#ef903d>Jejak Berkilau ×20</color>, <color=#ef903d>Astral Gem ×1000</color>, <color=#ef903d>Jejak Kenangan Murni ×20</color>, <color=#ef903d>Kibo [Starbright - Yellowda]</color>, dan lainnya."
         },
         {
           "store": "vstring",
           "key": "1509988",
           "jp": "ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。",
-          "en": "Claim login bonuses to obtain rewards such as <color=#ef903d>4-star character \"Nono\"</color>, <color=#ef903d>Pure Trace x10</color>, and <color=#ef903d>vehicle \"Bouncing Adventurer\"</color>.",
-          "id": "Setelah mengklaim bonus login, kamu akan mendapatkan hadiah seperti <color=#ef903d>Karakter ★4 [Nono]</color>, <color=#ef903d>Jejak Murni ×10</color>, <color=#ef903d>Kendaraan [Petualang Lompat-Lompat]</color>, dan lainnya."
+          "en": "Claim login bonuses to obtain rewards such as <color=#ef903d>4-star character \"Nono\"</color>, <color=#ef903d>Pure Memory Trace x10</color>, and <color=#ef903d>vehicle \"Bouncing Adventurer\"</color>.",
+          "id": "Setelah mengklaim bonus login, kamu akan mendapatkan hadiah seperti <color=#ef903d>Karakter ★4 [Nono]</color>, <color=#ef903d>Jejak Kenangan Murni ×10</color>, <color=#ef903d>Kendaraan [Petualang Lompat-Lompat]</color>, dan lainnya."
         }
       ]
     },
     {
       "category": "Items, Currencies & Loot",
       "jp": "析光の痕跡",
-      "en": "Refracted Trace",
-      "id": "Jejak Pembiasan Cahaya",
+      "en": "Refracted Memory Trace",
+      "id": "Jejak Kenangan Terbias",
       "en_aliases": [
-        "Refracted Trace"
+        "Refracted Memory Trace"
       ],
       "id_aliases": [
-        "Jejak Pembiasan",
-        "Refracted Trace"
+        "Jejak Kenangan Terbias"
       ],
       "mentions_total": 4,
       "exact_matches": 1,
-      "en_consistent_hits": 3,
-      "en_consistency_pct": 75,
-      "id_consistent_hits": 0,
-      "id_consistency_pct": 0,
+      "en_consistent_hits": 4,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 1,
+      "id_consistency_pct": 25,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1051,15 +1050,15 @@
           "store": "vstring",
           "key": "1509992",
           "jp": "星識レベルを上げると、<color=#ef903d>無垢な痕跡×50</color>、<color=#ef903d>析光の痕跡×20</color>の報酬を獲得できます。",
-          "en": "Raising Star Sense Level grants rewards of <color=#ef903d>Pure Trace ×50</color> and <color=#ef903d>Refracted Trace ×20</color>.",
-          "id": "Menaikkan Level Star-knowledge akan memberikan hadiah berupa <color=#ef903d>Jejak Murni ×50</color> dan <color=#ef903d>Jejak Cahaya Terurai ×20</color>."
+          "en": "Raising Star Sense Level grants rewards of <color=#ef903d>Pure Memory Trace ×50</color> and <color=#ef903d>Refracted Memory Trace ×20</color>.",
+          "id": "Menaikkan Level Star-knowledge akan memberikan hadiah berupa <color=#ef903d>Jejak Kenangan Murni ×50</color> dan <color=#ef903d>Jejak Cahaya Terurai ×20</color>."
         },
         {
           "store": "vstring",
           "key": "1510000",
           "jp": "チャプタークエストをクリアすると、<color=#ef903d>秘虹晶×1410</color>、<color=#ef903d>無垢な痕跡×15</color>、<color=#ef903d>析光の痕跡×21</color>の報酬を獲得できます。",
-          "en": "Clearing chapter quests grants rewards of <color=#ef903d>Astral Gem ×1,410</color>, <color=#ef903d>Pure Trace ×15</color>, and <color=#ef903d>Refracted Trace ×21</color>.",
-          "id": "Menyelesaikan Misi Bab akan memberikan hadiah berupa <color=#ef903d>Astral Gem ×1.410</color>, <color=#ef903d>Jejak Murni ×15</color>, dan <color=#ef903d>Jejak Cahaya Terurai ×21</color>."
+          "en": "Clearing chapter quests grants rewards of <color=#ef903d>Astral Gem ×1,410</color>, <color=#ef903d>Pure Memory Trace ×15</color>, and <color=#ef903d>Refracted Memory Trace ×21</color>.",
+          "id": "Menyelesaikan Misi Bab akan memberikan hadiah berupa <color=#ef903d>Astral Gem ×1.410</color>, <color=#ef903d>Jejak Kenangan Murni ×15</color>, dan <color=#ef903d>Jejak Cahaya Terurai ×21</color>."
         }
       ]
     },
@@ -1107,6 +1106,88 @@
     },
     {
       "category": "Items, Currencies & Loot",
+      "jp": "星脈結晶",
+      "en": "Starflow Crystal",
+      "id": "Kristal Starflow",
+      "en_aliases": [
+        "Starflow Crystal"
+      ],
+      "id_aliases": [
+        "Kristal Starflow"
+      ],
+      "mentions_total": 10,
+      "exact_matches": 0,
+      "en_consistent_hits": 10,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 10,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502149",
+          "jp": "以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、普通の星脈結晶×1",
+          "en": "Grants 1 random item from the following: Uni ×1000, Basic Starbless Box ×1, or Ordinary Starflow Crystal ×1.",
+          "id": "Dapatkan 1 item secara acak dari item berikut: Uni x1000, Kotak Starbless - Pemula x1, Kristal Starflow Biasa x1"
+        },
+        {
+          "store": "vstring",
+          "key": "1502675",
+          "jp": "普通の星脈結晶",
+          "en": "Ordinary Starflow Crystal",
+          "id": "Kristal Starflow Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502684",
+          "jp": "綺麗な星脈結晶",
+          "en": "Clear Starflow Crystal",
+          "id": "Kristal Starflow Jernih"
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
+      "jp": "ステラカード",
+      "en": "Starlink Card",
+      "id": "Kartu Starlink",
+      "en_aliases": [
+        "Starlink Card"
+      ],
+      "id_aliases": [
+        "Kartu Starlink"
+      ],
+      "mentions_total": 121,
+      "exact_matches": 2,
+      "en_consistent_hits": 116,
+      "en_consistency_pct": 95.9,
+      "id_consistent_hits": 115,
+      "id_consistency_pct": 95,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502903",
+          "jp": "ステラカード",
+          "en": "Starlink Card",
+          "id": "Kartu Starlink"
+        },
+        {
+          "store": "static_ui",
+          "key": "0A7AE79B",
+          "jp": "ステラカード",
+          "en": "Starlink Card",
+          "id": "Kartu Starlink"
+        },
+        {
+          "store": "vstring",
+          "key": "1495814",
+          "jp": "上質なステラカードを製作する",
+          "en": "Craft a Remarkable Starlink Card",
+          "id": "Membuat Kartu Starlink Unggul"
+        }
+      ]
+    },
+    {
+      "category": "Items, Currencies & Loot",
       "jp": "ユニ",
       "en": "Uni",
       "id": "Uni",
@@ -1134,8 +1215,8 @@
           "store": "vstring",
           "key": "1502149",
           "jp": "以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、普通の星脈結晶×1",
-          "en": "Grants 1 random item from the following: Uni ×1000, Basic Star Blessing Box ×1, or Ordinary Starvein Crystal ×1.",
-          "id": "Dapatkan 1 item secara acak dari item berikut: Uni x1000, Kotak Star Blessing - Pemula x1, Kristal Pembuluh Bintang Biasa x1"
+          "en": "Grants 1 random item from the following: Uni ×1000, Basic Starbless Box ×1, or Ordinary Starflow Crystal ×1.",
+          "id": "Dapatkan 1 item secara acak dari item berikut: Uni x1000, Kotak Starbless - Pemula x1, Kristal Starflow Biasa x1"
         },
         {
           "store": "vstring",
@@ -1202,8 +1283,8 @@
       ],
       "mentions_total": 140,
       "exact_matches": 1,
-      "en_consistent_hits": 139,
-      "en_consistency_pct": 99.3,
+      "en_consistent_hits": 140,
+      "en_consistency_pct": 100,
       "id_consistent_hits": 136,
       "id_consistency_pct": 97.1,
       "sample_ids": [
@@ -1234,13 +1315,12 @@
       "category": "Items, Currencies & Loot",
       "jp": "スタミナ薬",
       "en": "Stamina Potion",
-      "id": "Ramuan Stamina / Potion Stamina",
+      "id": "Ramuan Stamina",
       "en_aliases": [
         "Stamina Potion"
       ],
       "id_aliases": [
-        "Ramuan Stamina",
-        "Potion Stamina"
+        "Ramuan Stamina"
       ],
       "mentions_total": 5,
       "exact_matches": 0,
@@ -1254,21 +1334,21 @@
           "key": "18FE9BB6",
           "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
           "en": "Protagonist Accessory x1\nStamina Potion x3",
-          "id": "Aksesoris Protagonis x1\nRamuan Stamina x3"
+          "id": "Aksesori Protagonis x1\nRamuan Stamina x3"
         },
         {
           "store": "static_ui",
           "key": "3BDD4A25",
           "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
           "en": "Protagonist Accessory x1\nStamina Potion x3",
-          "id": "Aksesoris Protagonis x1\nRamuan Stamina x3"
+          "id": "Aksesori Protagonis x1\nRamuan Stamina x3"
         },
         {
           "store": "static_ui",
           "key": "79B03DDE",
           "jp": "主人公のアクセサリーx1\nスタミナ薬x3",
           "en": "Protagonist Accessory x1\nStamina Potion x3",
-          "id": "Aksesoris Protagonis x1\nRamuan Stamina x3"
+          "id": "Aksesori Protagonis x1\nRamuan Stamina x3"
         }
       ]
     },
@@ -1286,10 +1366,10 @@
       ],
       "mentions_total": 2089,
       "exact_matches": 2,
-      "en_consistent_hits": 1852,
-      "en_consistency_pct": 88.7,
-      "id_consistent_hits": 1921,
-      "id_consistency_pct": 92,
+      "en_consistent_hits": 1572,
+      "en_consistency_pct": 75.3,
+      "id_consistent_hits": 1561,
+      "id_consistency_pct": 74.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1317,69 +1397,68 @@
     {
       "category": "Skills, Combat & Timing",
       "jp": "星極スキル",
-      "en": "Astral Skill",
-      "id": "Astral Skill / Star Skill",
+      "en": "Stardecree Art",
+      "id": "Stardecree Art",
       "en_aliases": [
-        "Astral Skill"
+        "Stardecree Art"
       ],
       "id_aliases": [
-        "Astral Skill",
-        "Star Skill"
+        "Stardecree Art"
       ],
       "mentions_total": 195,
       "exact_matches": 1,
-      "en_consistent_hits": 123,
-      "en_consistency_pct": 63.1,
-      "id_consistent_hits": 104,
-      "id_consistency_pct": 53.3,
+      "en_consistent_hits": 194,
+      "en_consistency_pct": 99.5,
+      "id_consistent_hits": 185,
+      "id_consistency_pct": 94.9,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1519380",
           "jp": "星極スキル",
-          "en": "Astral Skill",
-          "id": "Star Skill"
+          "en": "Stardecree Art",
+          "id": "Stardecree Art"
         },
         {
           "store": "vstring",
-          "key": "1502075",
-          "jp": "所持している<color=#d2915d>風の刻印</color>の数に応じて、チーム全体の星極スキルの星極チャージ回復効率がわずかに上昇する。\n消費した<color=#d2915d>風の刻印</color>の数に応じて、ターゲットに風EXダメージを1回与え、自身の星極チャージをわずかに回復する。",
-          "en": "Slightly increases Astral Charge recovery efficiency for the entire team's Astral Skills based on the number of <color=#d2915d>Wind Sigils</color> held.\nDeals 1 instance of Wind EX DMG to the target and slightly restores own Astral Charge based on the number of <color=#d2915d>Wind Sigils</color> consumed.",
-          "id": "Berdasarkan jumlah <color=#d2915d>Segel Angin</color> yang dimiliki, efisiensi pemulihan Star Resonance Skill seluruh tim akan sedikit meningkat.\nMengonsumsi <color=#d2915d>Segel Angin</color> akan memberikan DMG EX Angin 1 kali kepada target, serta memulihkan sedikit Star Resonance Skill milik diri sendiri."
+          "key": "1495210",
+          "jp": "チーム全体のEX強度が<color=#EF903D>10%</color>上昇する。\n星極スキルを発動した後、チャージ攻撃ダメージが<color=#EF903D>20%</color>増加する（効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "Increases Overlimit Power for the entire party by <color=#EF903D>10%</color>.\nAfter using a Stardecree Art, increases Heavy Attack DMG by <color=#EF903D>20%</color> (Duration: <color=#EF903D>15</color>s).",
+          "id": "Meningkatkan Kekuatan Overlimit seluruh tim sebesar <color=#EF903D>10%</color>.\nSetelah melancarkan Stardecree Art, DMG Serangan Berat meningkat sebesar <color=#EF903D>20%</color> (durasi efek: <color=#EF903D>15</color> detik)."
         },
         {
           "store": "vstring",
-          "key": "1509390",
-          "jp": "星閃スキルが発動した後、そのたびにチーム全体の星極スキルのダメージが80%増加する（効果時間：15秒）。",
-          "en": "Each time an Astral Flash Skill is triggered, the team's Astral Skill damage increases by 80% (duration: 15s).",
-          "id": "Setiap kali Skill Kilau Bintang dilancarkan, DMG Astral Skill seluruh tim meningkat 80% (durasi: 15 detik)."
+          "key": "1495229",
+          "jp": "キャラクターが星響スキルまたは星極スキルを発動した後、自身の通常攻撃ダメージが<color=#EF903D>20%</color>増加する（最大<color=#EF903D>2</color>スタック、効果時間：<color=#EF903D>30</color>秒）。",
+          "en": "After a character uses a Starcall Art or Stardecree Art, increases their Normal Attack DMG by <color=#EF903D>20%</color> (max <color=#EF903D>2</color> stacks, Duration: <color=#EF903D>30</color>s).",
+          "id": "Setelah karakter melancarkan Starcall Art atau Stardecree Art, DMG Serangan Normal milik sendiri meningkat sebesar <color=#EF903D>20%</color> (maksimal <color=#EF903D>2</color> stack, durasi efek: <color=#EF903D>30</color> detik)."
         }
       ]
     },
     {
       "category": "Skills, Combat & Timing",
       "jp": "星響スキル",
-      "en": "Star Resonance Skill",
-      "id": "Star Resonance Skill",
+      "en": "Starcall Art",
+      "id": "Starcall Art",
       "en_aliases": [
-        "Star Resonance Skill"
+        "Starcall Art"
       ],
       "id_aliases": [
-        "Star Resonance Skill"
+        "Starcall Art"
       ],
       "mentions_total": 223,
       "exact_matches": 2,
-      "en_consistent_hits": 151,
-      "en_consistency_pct": 67.7,
-      "id_consistent_hits": 148,
-      "id_consistency_pct": 66.4,
+      "en_consistent_hits": 222,
+      "en_consistency_pct": 99.6,
+      "id_consistent_hits": 203,
+      "id_consistency_pct": 91,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1510305",
           "jp": "星響スキル",
-          "en": "Star Resonance Skill",
-          "id": "Star Resonance Skill"
+          "en": "Starcall Art",
+          "id": "Starcall Art"
         },
         {
           "store": "static_ui",
@@ -1390,31 +1469,30 @@
         },
         {
           "store": "vstring",
-          "key": "1496655",
-          "jp": "ルルカ 星響スキル - うさぎ",
-          "en": "Luruka Star Resonance Skill - Rabbit",
-          "id": "Luruka - Star Resonance Skill - Kelinci"
+          "key": "1495208",
+          "jp": "増幅または支援のキャラクターが星響スキルを発動した後、チーム全体の被ダメージが<color=#EF903D>50%</color>減少する（効果時間：<color=#EF903D>20</color>秒）。",
+          "en": "After an Amplifier or Bestower uses Starcall Art, DMG taken by the whole team decreases by <color=#EF903D>50%</color> for <color=#EF903D>20</color>s.",
+          "id": "Setelah Amplifier atau Bestower memakai Starcall Art, DMG yang diterima seluruh tim berkurang <color=#EF903D>50%</color> selama <color=#EF903D>20</color> detik."
         }
       ]
     },
     {
       "category": "Skills, Combat & Timing",
       "jp": "星閃スキル",
-      "en": "Star Flash Skill",
-      "id": "Star Flash Skill",
+      "en": "Starlink Art",
+      "id": "Starlink Art",
       "en_aliases": [
-        "Star Flash Skill"
+        "Starlink Art"
       ],
       "id_aliases": [
-        "Star Flash Skill",
-        "Skill Kilat Bintang"
+        "Starlink Art"
       ],
       "mentions_total": 113,
       "exact_matches": 2,
-      "en_consistent_hits": 58,
-      "en_consistency_pct": 51.3,
-      "id_consistent_hits": 38,
-      "id_consistency_pct": 33.6,
+      "en_consistent_hits": 113,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 104,
+      "id_consistency_pct": 92,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1432,10 +1510,51 @@
         },
         {
           "store": "vstring",
-          "key": "1510361",
-          "jp": "星閃スキル・登場",
-          "en": "Star Flash Skill - Entry",
-          "id": "Skill Starflash - Masuk"
+          "key": "1495202",
+          "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
+          "en": "Performing a Heavy Attack within 3s after using a Starlink Art increases Stardecree Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
+          "id": "Melakukan Serangan Berat dalam waktu 3 detik setelah melancarkan Starlink Art akan meningkatkan Stardecree Charge seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "キボ特殊スキル",
+      "en": "Kibo Art",
+      "id": "Kibo Art",
+      "en_aliases": [
+        "Kibo Art"
+      ],
+      "id_aliases": [
+        "Kibo Art"
+      ],
+      "mentions_total": 107,
+      "exact_matches": 0,
+      "en_consistent_hits": 104,
+      "en_consistency_pct": 97.2,
+      "id_consistent_hits": 106,
+      "id_consistency_pct": 99.1,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495194",
+          "jp": "キボ特殊スキルを発動した後、チーム全体の星極チャージが<color=#EF903D>5</color>増加する。",
+          "en": "After using a Kibo Art, increases Stardecree Charge for the entire party by <color=#EF903D>5</color>.",
+          "id": "Setelah melancarkan Kibo Art, memulihkan Stardecree Charge seluruh tim sebesar <color=#EF903D>5</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495206",
+          "jp": "キボ特殊スキルを発動した後、操作キャラクターのブレイク効率が<color=#EF903D>30%</color>上昇する（効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "After using a Kibo Art, increases the active character's Stance Break Efficiency by <color=#EF903D>30%</color> (Duration: <color=#EF903D>15</color>s).",
+          "id": "Setelah melancarkan Kibo Art, meningkatkan Efisiensi Stance Break karakter yang dikendalikan sebesar <color=#EF903D>30%</color> (durasi efek: <color=#EF903D>15</color> detik)."
+        },
+        {
+          "store": "vstring",
+          "key": "1495224",
+          "jp": "キボ特殊スキルを発動した後、自身の与ダメージが<color=#EF903D>12%</color>増加する（効果時間：<color=#EF903D>24</color>秒）。",
+          "en": "After using a Kibo Art, increases DMG dealt by <color=#EF903D>12%</color> (Duration: <color=#EF903D>24</color>s).",
+          "id": "Setelah melancarkan Kibo Art, DMG yang diberikan sendiri meningkat sebesar <color=#EF903D>12%</color> (durasi efek: <color=#EF903D>24</color> detik)."
         }
       ]
     },
@@ -1443,22 +1562,19 @@
       "category": "Skills, Combat & Timing",
       "jp": "刻印",
       "en": "Sigil",
-      "id": "Sigil / Tanda",
+      "id": "Sigil",
       "en_aliases": [
         "Sigil"
       ],
       "id_aliases": [
-        "Sigil",
-        "Tanda",
-        "Segel",
-        "Cap"
+        "Sigil"
       ],
       "mentions_total": 484,
       "exact_matches": 1,
-      "en_consistent_hits": 467,
-      "en_consistency_pct": 96.5,
-      "id_consistent_hits": 334,
-      "id_consistency_pct": 69,
+      "en_consistent_hits": 470,
+      "en_consistency_pct": 97.1,
+      "id_consistent_hits": 415,
+      "id_consistency_pct": 85.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1487,20 +1603,19 @@
       "category": "Skills, Combat & Timing",
       "jp": "通常攻撃",
       "en": "Normal Attack",
-      "id": "Serangan Normal / Normal Attack",
+      "id": "Serangan Normal",
       "en_aliases": [
         "Normal Attack"
       ],
       "id_aliases": [
-        "Serangan Normal",
-        "Normal Attack"
+        "Serangan Normal"
       ],
       "mentions_total": 227,
       "exact_matches": 4,
-      "en_consistent_hits": 209,
-      "en_consistency_pct": 92.1,
-      "id_consistent_hits": 208,
-      "id_consistency_pct": 91.6,
+      "en_consistent_hits": 226,
+      "en_consistency_pct": 99.6,
+      "id_consistent_hits": 211,
+      "id_consistency_pct": 93,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1521,28 +1636,27 @@
           "key": "1495190",
           "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
           "en": "When the active character deals CRIT DMG, their Normal Attack DMG and Heavy Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
-          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Normal Attack dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Serangan Normal dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
         }
       ]
     },
     {
       "category": "Skills, Combat & Timing",
       "jp": "チャージ攻撃",
-      "en": "Charged Attack",
-      "id": "Charged Attack / Serangan Charge",
+      "en": "Heavy Attack",
+      "id": "Serangan Berat",
       "en_aliases": [
-        "Charged Attack"
+        "Heavy Attack"
       ],
       "id_aliases": [
-        "Charged Attack",
-        "Serangan Charge"
+        "Serangan Berat"
       ],
       "mentions_total": 300,
       "exact_matches": 1,
-      "en_consistent_hits": 180,
-      "en_consistency_pct": 60,
-      "id_consistent_hits": 134,
-      "id_consistency_pct": 44.7,
+      "en_consistent_hits": 298,
+      "en_consistency_pct": 99.3,
+      "id_consistent_hits": 290,
+      "id_consistency_pct": 96.7,
       "sample_ids": [
         {
           "store": "vstring",
@@ -1553,17 +1667,140 @@
         },
         {
           "store": "vstring",
-          "key": "1496687",
-          "jp": "寒悠悠チャージ攻撃1 - 爆弾爆発",
-          "en": "Han Youyou Charged Attack 1 - Bomb Explosion",
-          "id": "Serangan Charge 1 Han Youyou - Ledakan Bom"
+          "key": "1495190",
+          "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "When the active character deals CRIT DMG, their Normal Attack DMG and Heavy Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
+          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Serangan Normal dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
         },
         {
           "store": "vstring",
-          "key": "1496688",
-          "jp": "寒悠悠チャージ攻撃2 - 爆弾爆発",
-          "en": "Han Youyou Charged Attack 2 - Bomb Explosion",
-          "id": "Serangan Charge 2 Han Youyou - Ledakan Bom"
+          "key": "1495202",
+          "jp": "星閃スキル発動後3秒以内にチャージ攻撃を行うと、チーム全体の星極チャージが<color=#EF903D>10</color>増加する（クールタイム：<color=#EF903D>30</color>秒）。",
+          "en": "Performing a Heavy Attack within 3s after using a Starlink Art increases Stardecree Charge for the entire party by <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color>s).",
+          "id": "Melakukan Serangan Berat dalam waktu 3 detik setelah melancarkan Starlink Art akan meningkatkan Stardecree Charge seluruh tim sebesar <color=#EF903D>10</color> (Cooldown: <color=#EF903D>30</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "EXダメージ",
+      "en": "Overlimit DMG",
+      "id": "DMG Overlimit",
+      "en_aliases": [
+        "Overlimit DMG"
+      ],
+      "id_aliases": [
+        "DMG Overlimit"
+      ],
+      "mentions_total": 149,
+      "exact_matches": 1,
+      "en_consistent_hits": 149,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 143,
+      "id_consistency_pct": 96,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1526903",
+          "jp": "EXダメージ",
+          "en": "Overlimit DMG",
+          "id": "DMG Overlimit"
+        },
+        {
+          "store": "vstring",
+          "key": "1496443",
+          "jp": "火属性EXダメージを1000回与える",
+          "en": "Deal Fire Overlimit DMG 1,000 times",
+          "id": "Berikan DMG Overlimit Elemen Api sebanyak 1000 kali"
+        },
+        {
+          "store": "vstring",
+          "key": "1496445",
+          "jp": "水属性EXダメージを1000回与える",
+          "en": "Deal Water Overlimit DMG 1,000 times",
+          "id": "Berikan DMG Overlimit Elemen Air sebanyak 1000 kali"
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "EX強度",
+      "en": "Overlimit Power",
+      "id": "Kekuatan Overlimit",
+      "en_aliases": [
+        "Overlimit Power"
+      ],
+      "id_aliases": [
+        "Kekuatan Overlimit"
+      ],
+      "mentions_total": 279,
+      "exact_matches": 1,
+      "en_consistent_hits": 272,
+      "en_consistency_pct": 97.5,
+      "id_consistent_hits": 277,
+      "id_consistency_pct": 99.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495607",
+          "jp": "EX強度",
+          "en": "Overlimit Power",
+          "id": "Kekuatan Overlimit"
+        },
+        {
+          "store": "vstring",
+          "key": "1495200",
+          "jp": "チーム全体のEX強度が<color=#EF903D>200</color>上昇する。",
+          "en": "Increases Overlimit Power for the entire party by <color=#EF903D>200</color>.",
+          "id": "Meningkatkan Kekuatan Overlimit seluruh tim sebesar <color=#EF903D>200</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495204",
+          "jp": "刻印を付与するたびに、EX強度が<color=#EF903D>50</color>上昇する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>24</color>秒）。",
+          "en": "Each time a Sigil is applied, increases Overlimit Power by <color=#EF903D>50</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>24</color>s).",
+          "id": "Setiap kali memberikan Sigil, Kekuatan Overlimit meningkat sebesar <color=#EF903D>50</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>24</color> detik)."
+        }
+      ]
+    },
+    {
+      "category": "Skills, Combat & Timing",
+      "jp": "ブレイク効率",
+      "en": "Stance Break Efficiency",
+      "id": "Efisiensi Stance Break",
+      "en_aliases": [
+        "Stance Break Efficiency"
+      ],
+      "id_aliases": [
+        "Efisiensi Stance Break"
+      ],
+      "mentions_total": 150,
+      "exact_matches": 1,
+      "en_consistent_hits": 136,
+      "en_consistency_pct": 90.7,
+      "id_consistent_hits": 131,
+      "id_consistency_pct": 87.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1495610",
+          "jp": "ブレイク効率",
+          "en": "Stance Break Efficiency",
+          "id": "Efisiensi Stance Break"
+        },
+        {
+          "store": "vstring",
+          "key": "1495186",
+          "jp": "チーム全体のブレイク効率が<color=#EF903D>30%</color>上昇する。",
+          "en": "Increases Stance Break Efficiency for the entire party by <color=#EF903D>30%</color>.",
+          "id": "Meningkatkan Efisiensi Stance Break seluruh tim sebesar <color=#EF903D>30%</color>."
+        },
+        {
+          "store": "vstring",
+          "key": "1495206",
+          "jp": "キボ特殊スキルを発動した後、操作キャラクターのブレイク効率が<color=#EF903D>30%</color>上昇する（効果時間：<color=#EF903D>15</color>秒）。",
+          "en": "After using a Kibo Art, increases the active character's Stance Break Efficiency by <color=#EF903D>30%</color> (Duration: <color=#EF903D>15</color>s).",
+          "id": "Setelah melancarkan Kibo Art, meningkatkan Efisiensi Stance Break karakter yang dikendalikan sebesar <color=#EF903D>30%</color> (durasi efek: <color=#EF903D>15</color> detik)."
         }
       ]
     },
@@ -1980,7 +2217,7 @@
           "key": "1495222",
           "jp": "キャラクターが通常攻撃またはチャージ攻撃を発動した時、自身の会心率が<color=#fff06d>2%</color>上昇し、会心ダメージが<color=#fff06d>4%</color>増加する（最大<color=#fff06d>6</color>スタック、効果時間：<color=#fff06d>12</color>秒）。",
           "en": "When a character uses a Normal Attack or Heavy Attack, increases their CRIT Rate by <color=#fff06d>2%</color> and CRIT DMG by <color=#fff06d>4%</color> (max <color=#fff06d>6</color> stacks, Duration: <color=#fff06d>12</color>s).",
-          "id": "Saat karakter melancarkan Normal Attack atau Serangan Berat, CRIT Rate milik sendiri meningkat sebesar <color=#fff06d>2%</color> dan CRIT DMG meningkat sebesar <color=#fff06d>4%</color> (maksimal <color=#fff06d>6</color> stack, durasi efek: <color=#fff06d>12</color> detik)."
+          "id": "Saat karakter melancarkan Serangan Normal atau Serangan Berat, CRIT Rate milik sendiri meningkat sebesar <color=#fff06d>2%</color> dan CRIT DMG meningkat sebesar <color=#fff06d>4%</color> (maksimal <color=#fff06d>6</color> stack, durasi efek: <color=#fff06d>12</color> detik)."
         }
       ]
     },
@@ -2021,7 +2258,7 @@
           "key": "1495190",
           "jp": "操作キャラクターが会心ダメージを与えた時、自身の通常攻撃ダメージとチャージ攻撃ダメージが<color=#EF903D>5%</color>増加する（最大<color=#EF903D>5</color>スタック、効果時間：<color=#EF903D>15</color>秒）。",
           "en": "When the active character deals CRIT DMG, their Normal Attack DMG and Heavy Attack DMG increase by <color=#EF903D>5%</color> (max <color=#EF903D>5</color> stacks, Duration: <color=#EF903D>15</color>s).",
-          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Normal Attack dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
+          "id": "Saat karakter yang dikendalikan memberikan CRIT DMG, DMG Serangan Normal dan DMG Serangan Berat milik sendiri meningkat sebesar <color=#EF903D>5%</color> (maksimal <color=#EF903D>5</color> stack, durasi efek: <color=#EF903D>15</color> detik)."
         }
       ]
     },
@@ -2818,14 +3055,14 @@
           "key": "1510944",
           "jp": "一定時間内に<color={highlight}>すべての陣符を破壊できなかった</color>場合、蘭香子はプレイヤーを束縛し、強力な攻撃を放ちます。",
           "en": "If you <color={highlight}>fail to destroy all talismans</color> within the specified time, Lan Xiangzi binds the player and unleashes a powerful attack.",
-          "id": "Jika <color={highlight}>gagal menghancurkan semua jimat formasi</color> dalam batas waktu tertentu, Rankouko akan mengikat pemain dan melepaskan serangan kuat."
+          "id": "Jika <color={highlight}>gagal menghancurkan semua jimat formasi</color> dalam batas waktu tertentu, Lan Xiangzi akan mengikat pemain dan melepaskan serangan kuat."
         },
         {
           "store": "vstring",
           "key": "1526083",
           "jp": "エネミーを攻撃して<color=#74bc74>木属性ダメージ</color>を与える。<img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ消費すると、エネミーに「束縛」を付与する。\n「束縛」：対象は移動できなくなる。",
           "en": "Attacks the enemy to deal <color=#74bc74>Wood DMG</color>. Consuming 1 <img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> inflicts \"Bind\" on the enemy.\n\"Bind\": The target cannot move.",
-          "id": "Menyerang musuh untuk menghasilkan <color=#74bc74>DMG Elemen Kayu</color>. Mengonsumsi 1 <img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>Tanda Kayu</color></link> akan memberikan efek \"Terikat\" kepada musuh.\n\"Terikat\": Target tidak dapat bergerak."
+          "id": "Menyerang musuh untuk menghasilkan <color=#74bc74>DMG Elemen Kayu</color>. Mengonsumsi 1 <img name=\"tex_icon_skilldesc_wood\" /><link=explain#5><color=#74bc74>Sigil Kayu</color></link> akan memberikan efek \"Terikat\" kepada musuh.\n\"Terikat\": Target tidak dapat bergerak."
         }
       ]
     },
@@ -3141,6 +3378,867 @@
       ]
     },
     {
+      "category": "Homestead, Crops & Materials",
+      "jp": "月光麻",
+      "en": "Moonflax",
+      "id": "Rami Bulan",
+      "en_aliases": [
+        "Moonflax"
+      ],
+      "id_aliases": [
+        "Rami Bulan"
+      ],
+      "mentions_total": 27,
+      "exact_matches": 1,
+      "en_consistent_hits": 27,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 27,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502405",
+          "jp": "月光麻",
+          "en": "Moonflax",
+          "id": "Rami Bulan"
+        },
+        {
+          "store": "vstring",
+          "key": "1502407",
+          "jp": "月光麻の株が成熟すると茎から繊維質が分離し、糸や布の素材となる。繊維は薄灰色をしていて、月光をより合わせた糸のように見えることから月光麻と名づけられた。",
+          "en": "When Moonflax matures, fibers separate from its stalks to become material for thread and cloth. The pale gray fibers resemble threads spun from moonlight, giving the plant its name.",
+          "id": "Ketika rumpun Rami Bulan matang, seratnya terpisah dari batangnya, menjadi bahan benang dan kain. Seratnya berwarna abu-abu muda dan tampak seperti benang yang dipintal dari cahaya bulan, dinamai Rami Bulan."
+        },
+        {
+          "store": "vstring",
+          "key": "1502578",
+          "jp": "月光麻の種",
+          "en": "Moonflax Seed",
+          "id": "Benih Rami Bulan"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "クモノワタ",
+      "en": "Cloudcotton",
+      "id": "Kapas Awan",
+      "en_aliases": [
+        "Cloudcotton"
+      ],
+      "id_aliases": [
+        "Kapas Awan"
+      ],
+      "mentions_total": 25,
+      "exact_matches": 1,
+      "en_consistent_hits": 25,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 24,
+      "id_consistency_pct": 96,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502410",
+          "jp": "クモノワタ",
+          "en": "Cloudcotton",
+          "id": "Kapas Awan"
+        },
+        {
+          "store": "vstring",
+          "key": "1502411",
+          "jp": "クモノワタの成熟した実はメロウミーのモフモフしたしっぽにそっくりで、雲のようにも見える。もしかしたらそれが『クモノワタ』という名前の由来かもしれない。",
+          "en": "The mature bolls of Cloudcotton look just like a Mellowmy's fluffy tail—and almost like drifting clouds. Perhaps that is how it got its name.",
+          "id": "Buah matang dari Kapas Awan sangat mirip dengan ekor berbulu lembut milik Mellowmy dan juga tampak seperti awan. Mungkin itulah asal usul nama 'Kapas Awan'."
+        },
+        {
+          "store": "vstring",
+          "key": "1502580",
+          "jp": "クモノワタの種",
+          "en": "Cloudcotton Seed",
+          "id": "Benih Kapas Awan"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "金麦",
+      "en": "Goldwheat",
+      "id": "Gandum Emas",
+      "en_aliases": [
+        "Goldwheat"
+      ],
+      "id_aliases": [
+        "Gandum Emas"
+      ],
+      "mentions_total": 239,
+      "exact_matches": 2,
+      "en_consistent_hits": 212,
+      "en_consistency_pct": 88.7,
+      "id_consistent_hits": 197,
+      "id_consistency_pct": 82.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512699",
+          "jp": "金麦",
+          "en": "Goldwheat",
+          "id": "Gandum Emas"
+        },
+        {
+          "store": "static_ui",
+          "key": "73322BBD",
+          "jp": "金麦",
+          "en": "Goldwheat",
+          "id": "Gandum Emas"
+        },
+        {
+          "store": "vstring",
+          "key": "1495827",
+          "jp": "金麦パン焼きの熟練者",
+          "en": "Goldwheat Bread Master Baker",
+          "id": "Ahli Pembuat Roti Gandum Emas"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "まんぷくコーン",
+      "en": "Bountiful Corn",
+      "id": "Jagung Melimpah",
+      "en_aliases": [
+        "Bountiful Corn"
+      ],
+      "id_aliases": [
+        "Jagung Melimpah"
+      ],
+      "mentions_total": 49,
+      "exact_matches": 1,
+      "en_consistent_hits": 38,
+      "en_consistency_pct": 77.6,
+      "id_consistent_hits": 48,
+      "id_consistency_pct": 98,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512700",
+          "jp": "まんぷくコーン",
+          "en": "Bountiful Corn",
+          "id": "Jagung Melimpah"
+        },
+        {
+          "store": "vstring",
+          "key": "1502498",
+          "jp": "普通のまんぷくコーンの種",
+          "en": "Ordinary Bountiful Corn Seed",
+          "id": "Benih Jagung Melimpah Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502499",
+          "jp": "普通のまんぷくコーンの種。農地で育てると普通のまんぷくコーンを収穫できる。\n成熟まで30分。",
+          "en": "Ordinary Bountiful Corn seeds. Plant on farmland to harvest Ordinary Bountiful Corn.\nMaturation time: 30 min.",
+          "id": "Benih Jagung Melimpah biasa. Tanam di lahan pertanian untuk memanen Jagung Melimpah biasa.\nMatang dalam 30 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "紅あまダイコン",
+      "en": "Crispheart Redroot",
+      "id": "Lobak Merah Manis",
+      "en_aliases": [
+        "Crispheart Redroot"
+      ],
+      "id_aliases": [
+        "Lobak Merah Manis"
+      ],
+      "mentions_total": 36,
+      "exact_matches": 1,
+      "en_consistent_hits": 29,
+      "en_consistency_pct": 80.6,
+      "id_consistent_hits": 36,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512701",
+          "jp": "紅あまダイコン",
+          "en": "Crispheart Redroot",
+          "id": "Lobak Merah Manis"
+        },
+        {
+          "store": "vstring",
+          "key": "1502508",
+          "jp": "普通の紅あまダイコンの種",
+          "en": "Ordinary Crispheart Redroot Seed",
+          "id": "Benih Lobak Merah Manis Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502509",
+          "jp": "普通の紅あまダイコンの種。農地で育てると普通の紅あまダイコンを収穫できる。\n成熟まで45分。",
+          "en": "Ordinary Crispheart Redroot seeds. Plant on farmland to harvest Ordinary Crispheart Redroot.\nMaturation time: 45 min.",
+          "id": "Benih Lobak Merah Manis biasa. Tanam di lahan pertanian untuk memanen Lobak Merah Manis biasa.\nMatang dalam 45 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "シンゲツイモ",
+      "en": "Crescent Yam",
+      "id": "Ubi Bulan Sabit",
+      "en_aliases": [
+        "Crescent Yam"
+      ],
+      "id_aliases": [
+        "Ubi Bulan Sabit"
+      ],
+      "mentions_total": 90,
+      "exact_matches": 1,
+      "en_consistent_hits": 65,
+      "en_consistency_pct": 72.2,
+      "id_consistent_hits": 74,
+      "id_consistency_pct": 82.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512702",
+          "jp": "シンゲツイモ",
+          "en": "Crescent Yam",
+          "id": "Ubi Bulan Sabit"
+        },
+        {
+          "store": "vstring",
+          "key": "1502518",
+          "jp": "普通のシンゲツイモの種",
+          "en": "Ordinary Crescent Yam Seed",
+          "id": "Benih Ubi Bulan Sabit Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502519",
+          "jp": "普通のシンゲツイモの種。農地で育てると普通のシンゲツイモを収穫できる。\n成熟まで60分。",
+          "en": "Ordinary Crescent Yam seeds. Plant on farmland to harvest Ordinary Crescent Yam.\nMaturation time: 60 min.",
+          "id": "Benih Ubi Bulan Sabit biasa. Tanam di lahan pertanian untuk memanen Ubi Bulan Sabit biasa.\nMatang dalam 60 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "レッチルフ",
+      "en": "Wolf Pepper",
+      "id": "Cabai Serigala",
+      "en_aliases": [
+        "Wolf Pepper"
+      ],
+      "id_aliases": [
+        "Cabai Serigala"
+      ],
+      "mentions_total": 75,
+      "exact_matches": 1,
+      "en_consistent_hits": 55,
+      "en_consistency_pct": 73.3,
+      "id_consistent_hits": 48,
+      "id_consistency_pct": 64,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512703",
+          "jp": "レッチルフ",
+          "en": "Wolf Pepper",
+          "id": "Cabai Serigala"
+        },
+        {
+          "store": "vstring",
+          "key": "1502528",
+          "jp": "普通のレッチルフの種",
+          "en": "Ordinary Wolf Pepper Seed",
+          "id": "Benih Cabai Serigala Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502529",
+          "jp": "普通のレッチルフの種。農地で育てると普通のレッチルフを収穫できる。\n成熟まで90分。",
+          "en": "Ordinary Wolf Pepper seeds. Plant on farmland to harvest Ordinary Wolf Pepper.\nMaturation time: 90 min.",
+          "id": "Benih Cabai Serigala biasa. Tanam di lahan pertanian untuk memanen Cabai Serigala biasa.\nMatang dalam 90 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "潤いトマト",
+      "en": "Red Tomato",
+      "id": "Tomat Merah",
+      "en_aliases": [
+        "Red Tomato"
+      ],
+      "id_aliases": [
+        "Tomat Merah"
+      ],
+      "mentions_total": 126,
+      "exact_matches": 1,
+      "en_consistent_hits": 110,
+      "en_consistency_pct": 87.3,
+      "id_consistent_hits": 105,
+      "id_consistency_pct": 83.3,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512704",
+          "jp": "潤いトマト",
+          "en": "Red Tomato",
+          "id": "Tomat Merah"
+        },
+        {
+          "store": "vstring",
+          "key": "1502538",
+          "jp": "普通の潤いトマトの種",
+          "en": "Ordinary Red Tomato Seed",
+          "id": "Benih Tomat Merah Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502539",
+          "jp": "普通の潤いトマトの種。農地で育てると普通の潤いトマトを収穫できる。\n成熟まで120分。",
+          "en": "Ordinary Red Tomato seeds. Plant on farmland to harvest Ordinary Red Tomato.\nMaturation time: 120 min.",
+          "id": "Benih Tomat Merah biasa. Tanam di lahan pertanian untuk memanen Tomat Merah biasa.\nMatang dalam 120 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "あまキャベツ",
+      "en": "Sugarheart Cabbage",
+      "id": "Kubis Manis",
+      "en_aliases": [
+        "Sugarheart Cabbage"
+      ],
+      "id_aliases": [
+        "Kubis Manis"
+      ],
+      "mentions_total": 46,
+      "exact_matches": 1,
+      "en_consistent_hits": 42,
+      "en_consistency_pct": 91.3,
+      "id_consistent_hits": 46,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512705",
+          "jp": "あまキャベツ",
+          "en": "Sugarheart Cabbage",
+          "id": "Kubis Manis"
+        },
+        {
+          "store": "vstring",
+          "key": "1502558",
+          "jp": "普通のあまキャベツの種",
+          "en": "Ordinary Sugarheart Cabbage Seed",
+          "id": "Benih Kubis Manis Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502559",
+          "jp": "普通のあまキャベツの種。農地で育てると普通のあまキャベツを収穫できる。",
+          "en": "Ordinary Sugarheart Cabbage seeds. Plant on farmland to harvest Ordinary Sugarheart Cabbage.",
+          "id": "Benih Kubis Manis biasa. Tanam di lahan pertanian untuk memanen Kubis Manis biasa."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "ペペ",
+      "en": "Paipai",
+      "id": "Paipai",
+      "en_aliases": [
+        "Paipai"
+      ],
+      "id_aliases": [
+        "Paipai"
+      ],
+      "mentions_total": 199,
+      "exact_matches": 1,
+      "en_consistent_hits": 167,
+      "en_consistency_pct": 83.9,
+      "id_consistent_hits": 154,
+      "id_consistency_pct": 77.4,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512706",
+          "jp": "ペペ",
+          "en": "Paipai",
+          "id": "Paipai"
+        },
+        {
+          "store": "vstring",
+          "key": "1498929",
+          "jp": "ペペアメ食べる？お友だちの証だよ！",
+          "en": "Want a Paipai Candy? It's proof we're friends!",
+          "id": "Mau permen Paipai? Ini tanda persahabatan kita!"
+        },
+        {
+          "store": "vstring",
+          "key": "1501208",
+          "jp": "あ、これ……！\n\nねぇ、知ってる？\nこれには魔法がかかってるんだよ！\nむっ。その顔は、信じてないね？\n\nじゃあ、『ペペアメどーこだ』を3回しよう。\n魔法の力であなたがずっと勝ち続けるよ！",
+          "en": "Oh, this is...!\n\nHey, did you know?\nThere's magic cast on this!\nHmph. That look on your face means you don't believe me, huh?\n\nOkay then, let's play three rounds of \"Where's the Paipai Candy?\"\nWith the power of magic, you'll keep winning every single time!",
+          "id": "Eh, ini...!\n\nHei, tahu tidak?\nIni ada sihirnya, lho!\nHuh. Dari ekspresimu, kamu tidak percaya ya?\n\nKalau begitu, mari mainkan 'Di Mana Permen Pepei' sebanyak 3 kali.\nDengan kekuatan sihir, kamu akan terus menang!"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "スイミツカ",
+      "en": "Waterspirit Melon",
+      "id": "Melon Roh Air",
+      "en_aliases": [
+        "Waterspirit Melon"
+      ],
+      "id_aliases": [
+        "Melon Roh Air"
+      ],
+      "mentions_total": 36,
+      "exact_matches": 1,
+      "en_consistent_hits": 31,
+      "en_consistency_pct": 86.1,
+      "id_consistent_hits": 29,
+      "id_consistency_pct": 80.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512707",
+          "jp": "スイミツカ",
+          "en": "Waterspirit Melon",
+          "id": "Melon Roh Air"
+        },
+        {
+          "store": "vstring",
+          "key": "1502548",
+          "jp": "普通のスイミツカの種",
+          "en": "Ordinary Waterspirit Melon Seed",
+          "id": "Benih Melon Roh Air Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502549",
+          "jp": "普通のスイミツカの種。農地で育てると普通のスイミツカを収穫できる。\n成熟まで240分。",
+          "en": "Ordinary Waterspirit Melon seeds. Plant on farmland to harvest Ordinary Waterspirit Melon.\nMaturation time: 240 min.",
+          "id": "Benih Melon Roh Air biasa. Tanam di lahan pertanian untuk memanen Melon Roh Air biasa.\nMatang dalam 240 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "キンサカボチャ",
+      "en": "Goldsand Pumpkin",
+      "id": "Labu Pasir Emas",
+      "en_aliases": [
+        "Goldsand Pumpkin"
+      ],
+      "id_aliases": [
+        "Labu Pasir Emas"
+      ],
+      "mentions_total": 36,
+      "exact_matches": 1,
+      "en_consistent_hits": 34,
+      "en_consistency_pct": 94.4,
+      "id_consistent_hits": 35,
+      "id_consistency_pct": 97.2,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512708",
+          "jp": "キンサカボチャ",
+          "en": "Goldsand Pumpkin",
+          "id": "Labu Pasir Emas"
+        },
+        {
+          "store": "vstring",
+          "key": "1502568",
+          "jp": "普通のキンサカボチャの種",
+          "en": "Ordinary Goldsand Pumpkin Seed",
+          "id": "Benih Labu Pasir Emas Biasa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502569",
+          "jp": "普通のキンサカボチャの種。農地で育てると普通のキンサカボチャを収穫できる。\n成熟まで240分。",
+          "en": "Ordinary Goldsand Pumpkin Seeds. Plant on farmland to harvest Ordinary Goldsand Pumpkin.\nMatures in 240 min.",
+          "id": "Bibit Labu Pasir Emas Biasa. Dapat dipanen menjadi Labu Pasir Emas Biasa jika ditanam di lahan pertanian.\nMatang dalam 240 menit."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "片塵石",
+      "en": "Dust Stone",
+      "id": "Batu Debu",
+      "en_aliases": [
+        "Dust Stone"
+      ],
+      "id_aliases": [
+        "Batu Debu"
+      ],
+      "mentions_total": 26,
+      "exact_matches": 1,
+      "en_consistent_hits": 24,
+      "en_consistency_pct": 92.3,
+      "id_consistent_hits": 26,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502310",
+          "jp": "片塵石",
+          "en": "Dust Stone",
+          "id": "Batu Debu"
+        },
+        {
+          "store": "vstring",
+          "key": "1502052",
+          "jp": "片塵石の斧。入手すると伐採ができる。",
+          "en": "A Dust Stone axe. Allows you to chop down trees once obtained.",
+          "id": "Kapak batu debu. Dapatkan untuk membuka kemampuan menebang pohon."
+        },
+        {
+          "store": "vstring",
+          "key": "1502053",
+          "jp": "重い片塵石で作られた斧。切れ味はいまひとつだが、その重みで木を叩き切ることができる。",
+          "en": "An axe crafted from heavy Dust Stone. Its edge leaves something to be desired, but its sheer weight can hack through timber.",
+          "id": "Kapak yang terbuat dari batu debu berat. Ketajamannya biasa saja, tetapi bobotnya cukup untuk menebang pohon."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "堅岩石",
+      "en": "Hard Rock",
+      "id": "Batu Kokoh",
+      "en_aliases": [
+        "Hard Rock"
+      ],
+      "id_aliases": [
+        "Batu Kokoh"
+      ],
+      "mentions_total": 13,
+      "exact_matches": 1,
+      "en_consistent_hits": 11,
+      "en_consistency_pct": 84.6,
+      "id_consistent_hits": 13,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502315",
+          "jp": "堅岩石",
+          "en": "Hard Rock",
+          "id": "Batu Kokoh"
+        },
+        {
+          "store": "vstring",
+          "key": "1502647",
+          "jp": "堅岩石のブロック",
+          "en": "Hard Rock Brick",
+          "id": "Bata Batu Kokoh"
+        },
+        {
+          "store": "vstring",
+          "key": "1502648",
+          "jp": "堅岩石を加工したブロック。さまざまな用途がある。",
+          "en": "A block crafted from Hard Rock. Has a variety of uses.",
+          "id": "Blok yang terbuat dari pengolahan batu kokoh. Memiliki berbagai kegunaan."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "風銅鉱",
+      "en": "Windcopper Ore",
+      "id": "Bijih Tembaga Angin",
+      "en_aliases": [
+        "Windcopper Ore"
+      ],
+      "id_aliases": [
+        "Bijih Tembaga Angin"
+      ],
+      "mentions_total": 23,
+      "exact_matches": 1,
+      "en_consistent_hits": 21,
+      "en_consistency_pct": 91.3,
+      "id_consistent_hits": 16,
+      "id_consistency_pct": 69.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502382",
+          "jp": "風銅鉱",
+          "en": "Windcopper Ore",
+          "id": "Bijih Tembaga Angin"
+        },
+        {
+          "store": "vstring",
+          "key": "1502060",
+          "jp": "風銅鉱の斧。入手すると伐採ができる。",
+          "en": "A Windcopper Ore axe. Allows you to chop down trees once obtained.",
+          "id": "Kapak tembaga angin. Dapatkan untuk membuka kemampuan menebang pohon."
+        },
+        {
+          "store": "vstring",
+          "key": "1502061",
+          "jp": "風銅鉱で作られた斧。刃は鋭く、伐採を効率よくこなせる。",
+          "en": "An axe forged from Windcopper Ore. Its sharp blade makes logging brisk and efficient.",
+          "id": "Kapak yang terbuat dari bijih tembaga angin. Bilahnya tajam, membuat pekerjaan penebangan menjadi lebih efisien."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "閃錫鉱",
+      "en": "Glinttin Ore",
+      "id": "Bijih Timah Kilau",
+      "en_aliases": [
+        "Glinttin Ore"
+      ],
+      "id_aliases": [
+        "Bijih Timah Kilau"
+      ],
+      "mentions_total": 7,
+      "exact_matches": 1,
+      "en_consistent_hits": 5,
+      "en_consistency_pct": 71.4,
+      "id_consistent_hits": 7,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502385",
+          "jp": "閃錫鉱",
+          "en": "Glinttin Ore",
+          "id": "Bijih Timah Kilau"
+        },
+        {
+          "store": "vstring",
+          "key": "1512258",
+          "jp": "<color=#ef903d>閃錫採鉱場</color>で<color=#ef903d>閃錫鉱</color>の1日あたりの産出量<color=#ef903d>+120</color>",
+          "en": "Daily production volume of <color=#ef903d>Glinttin Ore</color> in <color=#ef903d>Flash Tin Mining Area</color> <color=#ef903d>+120</color>",
+          "id": "Jumlah produksi harian <color=#ef903d>Bijih Timah Kilau</color> di <color=#ef903d>Tambang Timah Kilat</color> <color=#ef903d>+120</color>"
+        },
+        {
+          "store": "vstring",
+          "key": "1555060",
+          "jp": "上質な閃錫鉱",
+          "en": "Fine Glinttin Ore",
+          "id": "Bijih Timah Kilau Berkualitas Tinggi"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "鏡鉄鉱",
+      "en": "Mirroriron Ore",
+      "id": "Bijih Besi Cermin",
+      "en_aliases": [
+        "Mirroriron Ore"
+      ],
+      "id_aliases": [
+        "Bijih Besi Cermin"
+      ],
+      "mentions_total": 9,
+      "exact_matches": 1,
+      "en_consistent_hits": 7,
+      "en_consistency_pct": 77.8,
+      "id_consistent_hits": 9,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502387",
+          "jp": "鏡鉄鉱",
+          "en": "Mirroriron Ore",
+          "id": "Bijih Besi Cermin"
+        },
+        {
+          "store": "vstring",
+          "key": "1502067",
+          "jp": "鏡鉄鉱の斧。入手すると伐採ができる。",
+          "en": "A Mirroriron Ore axe. Allows you to chop down trees once obtained.",
+          "id": "Kapak bijih besi cermin. Dapatkan untuk membuka kemampuan menebang pohon."
+        },
+        {
+          "store": "vstring",
+          "key": "1502068",
+          "jp": "鏡鉄鉱で作られた斧。刃は非常に鋭い。すこし重量はあるが、頑丈でほとんど摩耗しないため、鉱員たちに愛用されている。",
+          "en": "An axe forged from Mirroriron Ore with an exceptionally sharp blade. Though a bit heavy, its durability and resistance to wear make it a favorite among miners.",
+          "id": "Kapak yang terbuat dari bijih besi cermin. Bilahnya sangat tajam. Agak berat, namun sangat kokoh dan hampir tidak aus, sehingga menjadi favorit para penambang."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "空鉄鉱",
+      "en": "Voidiron Ore",
+      "id": "Bijih Besi Hampa",
+      "en_aliases": [
+        "Voidiron Ore"
+      ],
+      "id_aliases": [
+        "Bijih Besi Hampa"
+      ],
+      "mentions_total": 3,
+      "exact_matches": 1,
+      "en_consistent_hits": 3,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 3,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502393",
+          "jp": "空鉄鉱",
+          "en": "Voidiron Ore",
+          "id": "Bijih Besi Hampa"
+        },
+        {
+          "store": "vstring",
+          "key": "1502657",
+          "jp": "空鉄鉱を加工して作られたインゴット。さまざまな用途がある。",
+          "en": "An ingot crafted from Voidiron Ore. Has a variety of uses.",
+          "id": "Batangan yang dibuat dengan memproses Bijih Besi Hampa. Memiliki berbagai kegunaan."
+        },
+        {
+          "store": "vstring",
+          "key": "1512260",
+          "jp": "<color=#ef903d>空鉄採鉱場</color>で<color=#ef903d>空鉄鉱</color>の1日あたりの産出量<color=#ef903d>+72</color>",
+          "en": "Daily production volume of <color=#ef903d>Voidiron Ore</color> in <color=#ef903d>Voidiron Mining Area</color> <color=#ef903d>+72</color>",
+          "id": "Jumlah produksi harian <color=#ef903d>Bijih Besi Hampa</color> di <color=#ef903d>Tambang Besi Hampa</color> <color=#ef903d>+72</color>"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "閃硝鉱",
+      "en": "Flashnitre Ore",
+      "id": "Bijih Sendawa Kilat",
+      "en_aliases": [
+        "Flashnitre Ore"
+      ],
+      "id_aliases": [
+        "Bijih Sendawa Kilat"
+      ],
+      "mentions_total": 7,
+      "exact_matches": 1,
+      "en_consistent_hits": 7,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 6,
+      "id_consistency_pct": 85.7,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1502396",
+          "jp": "閃硝鉱",
+          "en": "Flashnitre Ore",
+          "id": "Bijih Sendawa Kilat"
+        },
+        {
+          "store": "vstring",
+          "key": "1530169",
+          "jp": "あちらを見てください。\nおそらく地震で落ちた閃硝鉱が、装置に引っかかっているのでしょう。",
+          "en": "Look over there.\nProbably some Flashnitre Ore that fell during the earthquake is jamming the mechanism.",
+          "id": "Silakan lihat ke sana.\nKemungkinan besar Bijih Sendawa Kilat yang jatuh akibat gempa tersangkut di perangkat itu."
+        },
+        {
+          "store": "vstring",
+          "key": "1544025",
+          "jp": "フリスの特産物の閃硝鉱だね。\nすこし手を加えるだけできれいな装飾品になるから\n加工されたものも原石も、すごく人気があるの。",
+          "en": "That's Flashnitre Ore, a specialty of Fleece. With just a little work, it turns into beautiful decorations, so both processed and raw stones are extremely popular.",
+          "id": "Itu adalah Bijih Sendawa Kilat, produk khas Fleece.\nHanya dengan sedikit modifikasi bisa menjadi hiasan yang indah,\nsehingga baik yang sudah diolah maupun batu mentahnya sangat populer."
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "星輝鉱",
+      "en": "Starglow Ore",
+      "id": "Bijih Kilau Bintang",
+      "en_aliases": [
+        "Starglow Ore"
+      ],
+      "id_aliases": [
+        "Bijih Kilau Bintang"
+      ],
+      "mentions_total": 40,
+      "exact_matches": 1,
+      "en_consistent_hits": 35,
+      "en_consistency_pct": 87.5,
+      "id_consistent_hits": 31,
+      "id_consistency_pct": 77.5,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1510465",
+          "jp": "星輝鉱",
+          "en": "Starglow Ore",
+          "id": "Bijih Kilau Bintang"
+        },
+        {
+          "store": "vstring",
+          "key": "1502599",
+          "jp": "砕けた星輝鉱",
+          "en": "Crushed Starglow Ore",
+          "id": "Bijih Kilau Bintang Pecah"
+        },
+        {
+          "store": "vstring",
+          "key": "1506858",
+          "jp": "<color=#3f892e>星輝採鉱場</color>で<color=#3f892e>砕けた星輝鉱</color>の1日あたりの産出量アップ",
+          "en": "<color=#3f892e>Starglow Mine</color> daily output increased for <color=#3f892e>Shattered Starglow Ore</color>",
+          "id": "Meningkatkan hasil harian <color=#3f892e>Bijih Kilau Bintang Pecah</color> di <color=#3f892e>Tambang Kilau Bintang</color>"
+        }
+      ]
+    },
+    {
+      "category": "Homestead, Crops & Materials",
+      "jp": "紡ぎ車",
+      "en": "Spinning Wheel",
+      "id": "Roda Pemintal",
+      "en_aliases": [
+        "Spinning Wheel"
+      ],
+      "id_aliases": [
+        "Roda Pemintal"
+      ],
+      "mentions_total": 15,
+      "exact_matches": 1,
+      "en_consistent_hits": 15,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 15,
+      "id_consistency_pct": 100,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1512298",
+          "jp": "紡ぎ車",
+          "en": "Spinning Wheel",
+          "id": "Roda Pemintal"
+        },
+        {
+          "store": "vstring",
+          "key": "1502618",
+          "jp": "農園-紡ぎ車",
+          "en": "Farm - Spinning Wheel",
+          "id": "Ladang - Roda Pemintal"
+        },
+        {
+          "store": "vstring",
+          "key": "1504553",
+          "jp": "農園に紡ぎ車がありません。",
+          "en": "There is no Spinning Wheel on the Farm.",
+          "id": "Tidak ada Roda Pemintal di Ladang."
+        }
+      ]
+    },
+    {
       "category": "Characters & Factions",
       "jp": "スーニヤ",
       "en": "Sunya",
@@ -3155,8 +4253,8 @@
       "exact_matches": 0,
       "en_consistent_hits": 346,
       "en_consistency_pct": 99.1,
-      "id_consistent_hits": 330,
-      "id_consistency_pct": 94.6,
+      "id_consistent_hits": 332,
+      "id_consistency_pct": 95.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3194,10 +4292,10 @@
       ],
       "mentions_total": 97,
       "exact_matches": 1,
-      "en_consistent_hits": 95,
-      "en_consistency_pct": 97.9,
-      "id_consistent_hits": 89,
-      "id_consistency_pct": 91.8,
+      "en_consistent_hits": 97,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 95,
+      "id_consistency_pct": 97.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3217,8 +4315,8 @@
           "store": "vstring",
           "key": "1496702",
           "jp": "アニス_星響スキル爆発",
-          "en": "Anais_Star Resonance Skill Explosion",
-          "id": "Anais - Ledakan Star Resonance Skill"
+          "en": "Anais_Starcall Art Explosion",
+          "id": "Anais - Ledakan Starcall Art"
         }
       ]
     },
@@ -3235,10 +4333,10 @@
       ],
       "mentions_total": 291,
       "exact_matches": 1,
-      "en_consistent_hits": 247,
-      "en_consistency_pct": 84.9,
-      "id_consistent_hits": 144,
-      "id_consistency_pct": 49.5,
+      "en_consistent_hits": 248,
+      "en_consistency_pct": 85.2,
+      "id_consistent_hits": 240,
+      "id_consistency_pct": 82.5,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3252,7 +4350,7 @@
           "key": "1496487",
           "jp": "シャルを使用して、チャージ攻撃を1000回発動する",
           "en": "Use Shalle to trigger Heavy Attack 1,000 times",
-          "id": "Gunakan Charlulu untuk memicu Serangan Berat sebanyak 1000 kali"
+          "id": "Gunakan Shalle untuk memicu Serangan Berat sebanyak 1000 kali"
         },
         {
           "store": "vstring",
@@ -3319,15 +4417,15 @@
       "exact_matches": 1,
       "en_consistent_hits": 118,
       "en_consistency_pct": 96.7,
-      "id_consistent_hits": 106,
-      "id_consistency_pct": 86.9,
+      "id_consistent_hits": 118,
+      "id_consistency_pct": 96.7,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1498187",
           "jp": "ポンポン",
           "en": "Pengpeng",
-          "id": "Pammy"
+          "id": "Pengpeng"
         },
         {
           "store": "vstring",
@@ -3340,8 +4438,8 @@
           "store": "vstring",
           "key": "1498305",
           "jp": "シャキシャキのエイプルはポンポンの大好物だが、ほかのおいしいものだって見逃すことはない。目のまえにたくさんのご馳走が並ぶと、ポンポンはいつも口いっぱいに頬張る。そして食べきれなかった分は……\n「これは……持ち帰るぞっ！ふぅ～」",
-          "en": "Crisp Aipples are Pengpeng's absolute favorite, though he never passes up other tasty treats either. Whenever a feast is laid out before him, Pengpeng always stuffs his cheeks to the brim. And whatever he can't finish...\n\"This stuff... I'm taking it to go! Phew~\"",
-          "id": "Apple yang renyah adalah favorit Pengpeng, namun ia tidak akan melewatkan makanan enak lainnya juga. Saat banyak hidangan lezat tersaji di depan mata, Pengpeng selalu memakannya hingga mulutnya penuh. Dan bagian yang tidak habis dimakan……\n\" Ini…… akan kubawa pulang! Fuh~\""
+          "en": "Crisp Redfruits are Pengpeng's absolute favorite, though he never passes up other tasty treats either. Whenever a feast is laid out before him, Pengpeng always stuffs his cheeks to the brim. And whatever he can't finish...\n\"This stuff... I'm taking it to go! Phew~\"",
+          "id": "Buah Merah yang renyah adalah favorit Pengpeng, namun ia tidak akan melewatkan makanan enak lainnya juga. Saat banyak hidangan lezat tersaji di depan mata, Pengpeng selalu memakannya hingga mulutnya penuh. Dan bagian yang tidak habis dimakan……\n\" Ini…… akan kubawa pulang! Fuh~\""
         }
       ]
     },
@@ -3360,8 +4458,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 394,
       "en_consistency_pct": 99.2,
-      "id_consistent_hits": 394,
-      "id_consistency_pct": 99.2,
+      "id_consistent_hits": 397,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3440,10 +4538,10 @@
       ],
       "mentions_total": 141,
       "exact_matches": 1,
-      "en_consistent_hits": 132,
-      "en_consistency_pct": 93.6,
-      "id_consistent_hits": 116,
-      "id_consistency_pct": 82.3,
+      "en_consistent_hits": 134,
+      "en_consistency_pct": 95,
+      "id_consistent_hits": 121,
+      "id_consistency_pct": 85.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3457,14 +4555,14 @@
           "key": "1498423",
           "jp": "長きにわたる訓練を経て、カタルは両手を使えば巨大な盾をいとも簡単に持ち上げられるようになった。だが、彼女は日々の訓練をやめない。片手でひとつずつ盾を持てるくらいになるまで鍛え上げたら、もっともっと安心できるはずだから！",
           "en": "After long months of training, Katalua can now lift a massive shield effortlessly with both hands. Still, she refuses to stop her daily drills—because if she trains hard enough to wield a shield in each hand, she'll feel way, way safer!",
-          "id": "Melalui pelatihan panjang, Karl kini mampu mengangkat perisai raksasa dengan sangat mudah menggunakan kedua tangannya. Namun, dia tidak menghentikan latihan hariannya. Karena kalau dia sudah bisa melatih dirinya hingga mampu memegang perisai satu per satu dengan satu tangan, dia pasti akan merasa jauh lebih tenang!"
+          "id": "Melalui pelatihan panjang, Katalua kini mampu mengangkat perisai raksasa dengan sangat mudah menggunakan kedua tangannya. Namun, dia tidak menghentikan latihan hariannya. Karena kalau dia sudah bisa melatih dirinya hingga mampu memegang perisai satu per satu dengan satu tangan, dia pasti akan merasa jauh lebih tenang!"
         },
         {
           "store": "vstring",
           "key": "1498425",
           "jp": "シャルル村の保護者たちは子どもに「御霊さまはいつだって聞いている」、だから嘘を吐いてはいけないと言い聞かせている。しかし、あるときカタルは嘘を吐き、テララが野菜を食べていないことを隠した。そのあとは良心の呵責に耐えかねて、大狼の像のまえでしばらく懺悔をしたという。",
           "en": "The adults of Charlulu Village teach the children, \"The Great Spirit is always listening,\" so they must never tell lies. Yet one day, Katalua lied to cover up that Terara hadn't eaten her vegetables. Afterward, unable to bear the guilt, she apparently knelt before the Great Wolf statue for quite a while to confess.",
-          "id": "Para pengasuh Desa Charlulu memperingatkan anak-anak bahwa \"Dewa Roh selalu mendengarkan\", jadi mereka tidak boleh berbohong. Namun, suatu ketika Karl berbohong dan menyembunyikan fakta bahwa Terara tidak memakan sayurnya. Setelah itu, karena tidak tahan oleh rasa bersalah di hati nuraninya, dia pergi ke depan patung serigala besar untuk bertobat sejenak."
+          "id": "Para pengasuh Desa Charlulu memperingatkan anak-anak bahwa \"Dewa Roh selalu mendengarkan\", jadi mereka tidak boleh berbohong. Namun, suatu ketika Katalua berbohong dan menyembunyikan fakta bahwa Terara tidak memakan sayurnya. Setelah itu, karena tidak tahan oleh rasa bersalah di hati nuraninya, dia pergi ke depan patung serigala besar untuk bertobat sejenak."
         }
       ]
     },
@@ -3483,8 +4581,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 176,
       "en_consistency_pct": 99.4,
-      "id_consistent_hits": 176,
-      "id_consistency_pct": 99.4,
+      "id_consistent_hits": 177,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3522,8 +4620,8 @@
       ],
       "mentions_total": 196,
       "exact_matches": 1,
-      "en_consistent_hits": 192,
-      "en_consistency_pct": 98,
+      "en_consistent_hits": 193,
+      "en_consistency_pct": 98.5,
       "id_consistent_hits": 195,
       "id_consistency_pct": 99.5,
       "sample_ids": [
@@ -3546,7 +4644,7 @@
           "key": "1498189",
           "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
           "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
-          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Paviliun Jiyi di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
         }
       ]
     },
@@ -3563,10 +4661,10 @@
       ],
       "mentions_total": 149,
       "exact_matches": 1,
-      "en_consistent_hits": 144,
-      "en_consistency_pct": 96.6,
-      "id_consistent_hits": 143,
-      "id_consistency_pct": 96,
+      "en_consistent_hits": 147,
+      "en_consistency_pct": 98.7,
+      "id_consistent_hits": 148,
+      "id_consistency_pct": 99.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3604,17 +4702,17 @@
       ],
       "mentions_total": 117,
       "exact_matches": 1,
-      "en_consistent_hits": 109,
-      "en_consistency_pct": 93.2,
-      "id_consistent_hits": 72,
-      "id_consistency_pct": 61.5,
+      "en_consistent_hits": 114,
+      "en_consistency_pct": 97.4,
+      "id_consistent_hits": 96,
+      "id_consistency_pct": 82.1,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1498247",
           "jp": "蘭香子",
           "en": "Lan Xiangzi",
-          "id": "Lankaizi"
+          "id": "Lan Xiangzi"
         },
         {
           "store": "vstring",
@@ -3628,7 +4726,7 @@
           "key": "1496701",
           "jp": "蘭香子 棺桶",
           "en": "Lan Xiangzi Coffin",
-          "id": "Peti Mati Ranko"
+          "id": "Peti Mati Lan Xiangzi"
         }
       ]
     },
@@ -3647,8 +4745,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 110,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 107,
-      "id_consistency_pct": 97.3,
+      "id_consistent_hits": 108,
+      "id_consistency_pct": 98.2,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3729,8 +4827,8 @@
       "exact_matches": 2,
       "en_consistent_hits": 643,
       "en_consistency_pct": 99.2,
-      "id_consistent_hits": 646,
-      "id_consistency_pct": 99.7,
+      "id_consistent_hits": 647,
+      "id_consistency_pct": 99.8,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3751,7 +4849,7 @@
           "key": "1496491",
           "jp": "テララを使用して、派生チャージ攻撃でHPを200,000回復する",
           "en": "Use Terara to restore 200,000 HP with Follow-up Heavy Attack",
-          "id": "Gunakan Terara untuk memulihkan 200.000 HP dengan Serangan Berat turunan"
+          "id": "Gunakan Terara untuk memulihkan 200.000 HP dengan Serangan Berat Lanjutan"
         }
       ]
     },
@@ -3768,8 +4866,8 @@
       ],
       "mentions_total": 687,
       "exact_matches": 2,
-      "en_consistent_hits": 686,
-      "en_consistency_pct": 99.9,
+      "en_consistent_hits": 687,
+      "en_consistency_pct": 100,
       "id_consistent_hits": 687,
       "id_consistency_pct": 100,
       "sample_ids": [
@@ -3852,8 +4950,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 142,
       "en_consistency_pct": 99.3,
-      "id_consistent_hits": 140,
-      "id_consistency_pct": 97.9,
+      "id_consistent_hits": 143,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -3873,7 +4971,7 @@
           "store": "vstring",
           "key": "1496648",
           "jp": "寒悠悠 通常攻撃4発",
-          "en": "Han Youyou Basic Attack 4 Hits",
+          "en": "Han Youyou Normal Attack 4 Hits",
           "id": "Han Youyou - Serangan Normal 4 Hantaman"
         }
       ]
@@ -3934,8 +5032,8 @@
       "exact_matches": 2,
       "en_consistent_hits": 358,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 354,
-      "id_consistency_pct": 98.9,
+      "id_consistent_hits": 355,
+      "id_consistency_pct": 99.2,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4180,8 +5278,8 @@
       ],
       "mentions_total": 688,
       "exact_matches": 1,
-      "en_consistent_hits": 658,
-      "en_consistency_pct": 95.6,
+      "en_consistent_hits": 660,
+      "en_consistency_pct": 95.9,
       "id_consistent_hits": 665,
       "id_consistency_pct": 96.7,
       "sample_ids": [
@@ -4224,8 +5322,8 @@
       "exact_matches": 2,
       "en_consistent_hits": 382,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 228,
-      "id_consistency_pct": 59.7,
+      "id_consistent_hits": 229,
+      "id_consistency_pct": 59.9,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4408,14 +5506,14 @@
           "key": "1498189",
           "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
           "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
-          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Paviliun Jiyi di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
         },
         {
           "store": "vstring",
           "key": "1498192",
           "jp": "大侠に憧れるパンダのパミー。毎日修行に励むと同時に、鏡花州のあまたの食客を魅了する吉逸楼の看板娘でもある。\nそんなペイペイは、自身がどれほどの客を店に招き入れているのかも、陰陽混元の真気が体内をどれだけ巡っているのかも、わかっていないようだ……",
           "en": "A panda Pammy who dreams of becoming a great martial hero. While training diligently every day, she is also the poster girl of Jiyi Pavilion, captivating countless diners across Jinghua Cape.\nYet PeiPei seems completely unaware of just how many patrons she draws to the restaurant—or how much Primordial Yin-Yang Qi actually flows within her body...",
-          "id": "Pammy si panda yang mengagumi pendekar hebat. Sambil berlatih setiap hari, ia juga merupakan pelayan ikonik Restoran Jiyilou yang memikat banyak tamu di Jinghua Cape.\nNamun, tampaknya PeiPei tidak menyadari berapa banyak tamu yang berhasil ia tarik ke restoran, maupun seberapa besar energi sejati Yin-Yang Hundun yang beredar di dalam tubuhnya……"
+          "id": "Pammy si panda yang mengagumi pendekar hebat. Sambil berlatih setiap hari, ia juga merupakan pelayan ikonik Paviliun Jiyi yang memikat banyak tamu di Jinghua Cape.\nNamun, tampaknya PeiPei tidak menyadari berapa banyak tamu yang berhasil ia tarik ke restoran, maupun seberapa besar energi sejati Yin-Yang Hundun yang beredar di dalam tubuhnya……"
         }
       ]
     },
@@ -4476,8 +5574,8 @@
       ],
       "mentions_total": 35,
       "exact_matches": 0,
-      "en_consistent_hits": 34,
-      "en_consistency_pct": 97.1,
+      "en_consistent_hits": 35,
+      "en_consistency_pct": 100,
       "id_consistent_hits": 30,
       "id_consistency_pct": 85.7,
       "sample_ids": [
@@ -4486,21 +5584,21 @@
           "key": "1498189",
           "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
           "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
-          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Paviliun Jiyi di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
         },
         {
           "store": "vstring",
           "key": "1498192",
           "jp": "大侠に憧れるパンダのパミー。毎日修行に励むと同時に、鏡花州のあまたの食客を魅了する吉逸楼の看板娘でもある。\nそんなペイペイは、自身がどれほどの客を店に招き入れているのかも、陰陽混元の真気が体内をどれだけ巡っているのかも、わかっていないようだ……",
           "en": "A panda Pammy who dreams of becoming a great martial hero. While training diligently every day, she is also the poster girl of Jiyi Pavilion, captivating countless diners across Jinghua Cape.\nYet PeiPei seems completely unaware of just how many patrons she draws to the restaurant—or how much Primordial Yin-Yang Qi actually flows within her body...",
-          "id": "Pammy si panda yang mengagumi pendekar hebat. Sambil berlatih setiap hari, ia juga merupakan pelayan ikonik Restoran Jiyilou yang memikat banyak tamu di Jinghua Cape.\nNamun, tampaknya PeiPei tidak menyadari berapa banyak tamu yang berhasil ia tarik ke restoran, maupun seberapa besar energi sejati Yin-Yang Hundun yang beredar di dalam tubuhnya……"
+          "id": "Pammy si panda yang mengagumi pendekar hebat. Sambil berlatih setiap hari, ia juga merupakan pelayan ikonik Paviliun Jiyi yang memikat banyak tamu di Jinghua Cape.\nNamun, tampaknya PeiPei tidak menyadari berapa banyak tamu yang berhasil ia tarik ke restoran, maupun seberapa besar energi sejati Yin-Yang Hundun yang beredar di dalam tubuhnya……"
         },
         {
           "store": "vstring",
           "key": "1498317",
           "jp": "吉逸楼で会計と配膳の仕事を任されるようになってから、ペイペイは以前のようにまとまった時間を修行に当てることができなくなり、別の道を切り開いた――ペイペイが葵花点帳手の技を繰り出すと、あっという間に客の会計が終わるのだった。",
           "en": "Ever since being entrusted with bookkeeping and waiting tables at Jiyi Pavilion, PeiPei could no longer set aside long hours for training like before, so she forged a new path—when PeiPei unleashes her Sunflower Ledger-Tapping Hand, a customer's bill is settled in the blink of an eye.",
-          "id": "Sejak dipercaya untuk mengurus pembukuan dan penyajian makanan di Restoran Jiyilou, PeiPei tidak lagi dapat mendedikasikan waktu yang utuh untuk berlatih seperti sebelumnya, sehingga ia merintis jalan lain—ketika PeiPei mengeluarkan jurus Teknik Menotok Bunga Matahari, pembukuan para pelanggan selesai dalam sekejap mata."
+          "id": "Sejak dipercaya untuk mengurus pembukuan dan penyajian makanan di Paviliun Jiyi, PeiPei tidak lagi dapat mendedikasikan waktu yang utuh untuk berlatih seperti sebelumnya, sehingga ia merintis jalan lain—ketika PeiPei mengeluarkan jurus Teknik Menotok Bunga Matahari, pembukuan para pelanggan selesai dalam sekejap mata."
         }
       ]
     },
@@ -4533,8 +5631,8 @@
           "store": "vstring",
           "key": "1498231",
           "jp": "エルフ王直属の騎士の少女。気性の荒いペガサスのロイレーを乗りこなすだけでなく、アヴァリアン全体でも持ち上げられる者がすくないとされる重い長槍を軽々と振り回す。同僚たちの間でも、かなり人望が厚い。\n「力が俺たちの何倍もあるってことは、食べる量も……」\nはじめは冗談で言われていたことだが、彼女が大食いであることはいまでは周知の事実となっている。",
-          "en": "A young knight serving directly under the Elven King. Not only does she ride the fierce pegasus Roire with ease, she effortlessly wields a heavy lance that few in all of Averian can even lift. She is also deeply respected among her fellow knights.\n\"If she's several times stronger than us, does that mean she eats several times as much...?\"\nWhat started out as a joke has now become a well-known fact: she has a bottomless appetite.",
-          "id": "Gadis ksatria langsung di bawah Raja Elf. Tidak hanya mahir menunggangi Royrei, pegasus berwatak keras, ia juga dengan ringan mengayunkan tombak panjang berat yang konon hanya sedikit orang di seluruh Averian yang mampu mengangkatnya. Di antara rekan-rekannya pun, ia sangat disegani.\n\" Fakta bahwa kekuatannya beberapa kali lipat dari kita berarti jumlah makannya juga……\"\nAwalnya diucapkan sebagai lelucon, kini fakta bahwa ia seorang pemakan porsi besar telah menjadi rahasia umum."
+          "en": "A young knight serving directly under the Elven King. Not only does she ride the fierce pegasus Royray with ease, she effortlessly wields a heavy lance that few in all of Averian can even lift. She is also deeply respected among her fellow knights.\n\"If she's several times stronger than us, does that mean she eats several times as much...?\"\nWhat started out as a joke has now become a well-known fact: she has a bottomless appetite.",
+          "id": "Gadis ksatria langsung di bawah Raja Elf. Tidak hanya mahir menunggangi Royray, pegasus berwatak keras, ia juga dengan ringan mengayunkan tombak panjang berat yang konon hanya sedikit orang di seluruh Averian yang mampu mengangkatnya. Di antara rekan-rekannya pun, ia sangat disegani.\n\" Fakta bahwa kekuatannya beberapa kali lipat dari kita berarti jumlah makannya juga……\"\nAwalnya diucapkan sebagai lelucon, kini fakta bahwa ia seorang pemakan porsi besar telah menjadi rahasia umum."
         },
         {
           "store": "vstring",
@@ -4694,21 +5792,21 @@
           "key": "1512455",
           "jp": "迷跡の森",
           "en": "Forest of Lost Traces",
-          "id": "Hutan Jejak Tersesat"
+          "id": "Hutan Jejak Hilang"
         },
         {
           "store": "vstring",
           "key": "1509212",
           "jp": "危険な迷跡の森で狩猟を行うには、救援サービス付きの高級狩猟パスを購入する必要がある。\n遊歴イベント『高級狩猟・1』を解放する。\n必要な保証金：<cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\n予想収穫：<cspace=-0.06em><b><color=#71a83f>1,500</color></b></cspace>",
           "en": "To hunt in the dangerous Forest of Lost Traces, you need to purchase a premium hunting pass with rescue service.\nUnlocks the expedition event \"Premium Hunting 1\".\nRequired deposit: <cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\nExpected yield: <cspace=-0.06em><b><color=#71a83f>1,500</color></b></cspace>",
-          "id": "Untuk melakukan perburuan di Hutan Jejak Tersesat yang berbahaya, Anda perlu membeli Pass Berburu Mewah dengan layanan penyelamatan.\nMembuka event penjelajahan 'Perburuan Mewah 1'.\nDeposit yang diperlukan: <cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\nPerkiraan hasil panen: <cspace=-0.06em><b><color=#71a83f>1.500</color></b></cspace>"
+          "id": "Untuk melakukan perburuan di Hutan Jejak Hilang yang berbahaya, Anda perlu membeli Pass Berburu Mewah dengan layanan penyelamatan.\nMembuka event penjelajahan 'Perburuan Mewah 1'.\nDeposit yang diperlukan: <cspace=-0.06em><b><color=#a95a4a>300</color></b></cspace>\nPerkiraan hasil panen: <cspace=-0.06em><b><color=#71a83f>1.500</color></b></cspace>"
         },
         {
           "store": "vstring",
           "key": "1509214",
           "jp": "危険な迷跡の森で狩猟を行うには、救援サービス付きの高級狩猟パスを購入する必要がある。\n遊歴イベント『高級狩猟・2』を解放する。\n必要な保証金：<cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\n予想収穫：<cspace=-0.06em><b><color=#71a83f>2,400</color></b></cspace>",
           "en": "To hunt in the dangerous Forest of Lost Traces, you need to purchase a Premium Hunting Pass with rescue services included.\nUnlocks the journey event 'Advanced Hunting 2'.\nRequired Deposit: <cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\nExpected Yield: <cspace=-0.06em><b><color=#71a83f>2,400</color></b></cspace>",
-          "id": "Untuk melakukan perburuan di Hutan Jejak Tersesat yang berbahaya, Anda perlu membeli Pass Berburu Mewah dengan layanan penyelamatan.\nMembuka event penjelajahan 'Perburuan Mewah 2'.\nDeposit yang diperlukan: <cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\nPerkiraan hasil panen: <cspace=-0.06em><b><color=#71a83f>2.400</color></b></cspace>"
+          "id": "Untuk melakukan perburuan di Hutan Jejak Hilang yang berbahaya, Anda perlu membeli Pass Berburu Mewah dengan layanan penyelamatan.\nMembuka event penjelajahan 'Perburuan Mewah 2'.\nDeposit yang diperlukan: <cspace=-0.06em><b><color=#a95a4a>450</color></b></cspace>\nPerkiraan hasil panen: <cspace=-0.06em><b><color=#71a83f>2.400</color></b></cspace>"
         }
       ]
     },
@@ -4771,8 +5869,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 228,
       "en_consistency_pct": 99.6,
-      "id_consistent_hits": 224,
-      "id_consistency_pct": 97.8,
+      "id_consistent_hits": 218,
+      "id_consistency_pct": 95.2,
       "sample_ids": [
         {
           "store": "vstring",
@@ -4793,7 +5891,7 @@
           "key": "1498189",
           "jp": "ちょっとばかりカンフーの心得があるカンフーマニアのパミー。\n鏡花州の吉逸楼の常連。ペイペイの親友で、いつもみんなの世話になっている。過去には放浪生活を送っていたらしい。",
           "en": "A kung-fu-obsessed Pammy who knows a thing or two about martial arts.\nA regular at Jiyi Pavilion in Jinghua Cape. As PeiPei's best friend, she is always looked after by everyone around her. Rumor has it she once lived the life of a wanderer.",
-          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Restoran Jiyilou di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
+          "id": "Pammy, penggemar kungfu yang memiliki sedikit keahlian kungfu.\nPelanggan tetap Paviliun Jiyi di Jinghua Cape. Sahabat baik PeiPei yang selalu merawat semua orang. Konon di masa lalu ia menjalani kehidupan sebagai pengelana."
         }
       ]
     },
@@ -4888,29 +5986,29 @@
       "exact_matches": 1,
       "en_consistent_hits": 7,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 0,
-      "id_consistency_pct": 0,
+      "id_consistent_hits": 5,
+      "id_consistency_pct": 71.4,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1521614",
           "jp": "獣形族",
           "en": "Beast Family",
-          "id": "Beast-Type"
+          "id": "Keluarga Buas"
         },
         {
           "store": "vstring",
           "key": "1502332",
           "jp": "獣形族のキボがドロップする軟毛。装備の強化、工芸品の製作など、さまざまな用途がある。",
           "en": "Soft down dropped by Beast Family Kibo. Used for enhancing equipment, crafting, and more.",
-          "id": "Bulu lembut yang dijatuhkan oleh Kibo jenis Bentuk Hewan. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
+          "id": "Bulu lembut yang dijatuhkan oleh Kibo Keluarga Buas. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
         },
         {
           "store": "vstring",
           "key": "1502333",
           "jp": "獣形族キボの皮膚に密着して生える綿毛で、保温性と撥水性に優れている。この細やかな軟毛は本来直接手に入れるのが難しい素材だが、獣形族キボは換毛期が長く、簡単に集められるため、入手しやすいキボの素材となっている。\nある知的種族は、キボの毛は一朔に二度生え変わり、一度の換毛が半朔続くと冗談めかして言っている。",
           "en": "Down that grows close to the skin of Beast Family Kibo, prized for its warmth and water resistance. Though this fine undercoat would normally be hard to obtain directly, Beast Family Kibo have long shedding seasons, making it easy to gather and a common Kibo material.\nOne sentient race likes to joke that Kibo shed their fur twice a moon, with each molt lasting half a moon.",
-          "id": "Bulu lembut yang tumbuh melekat pada kulit Kibo jenis Bentuk Hewan, memiliki insulasi panas dan ketahanan air yang sangat baik. Bulu lembut yang halus ini awalnya merupakan material yang sulit didapat secara langsung, tetapi Kibo jenis Bentuk Hewan memiliki periode pergantian bulu yang panjang dan mudah dikumpulkan, menjadikannya material Kibo yang mudah diperoleh.\nSuatu ras cerdas dengan nada bercanda mengatakan bahwa bulu Kibo tumbuh dua kali dalam satu sasar, dan setiap pergantian bulu berlangsung setengah sasar."
+          "id": "Bulu lembut yang tumbuh melekat pada kulit Kibo Keluarga Buas, memiliki insulasi panas dan ketahanan air yang sangat baik. Bulu lembut yang halus ini awalnya merupakan material yang sulit didapat secara langsung, tetapi Kibo Keluarga Buas memiliki periode pergantian bulu yang panjang dan mudah dikumpulkan, menjadikannya material Kibo yang mudah diperoleh.\nSuatu ras cerdas dengan nada bercanda mengatakan bahwa bulu Kibo tumbuh dua kali dalam satu sasar, dan setiap pergantian bulu berlangsung setengah sasar."
         }
       ]
     },
@@ -4932,29 +6030,29 @@
       "exact_matches": 1,
       "en_consistent_hits": 12,
       "en_consistency_pct": 85.7,
-      "id_consistent_hits": 4,
-      "id_consistency_pct": 28.6,
+      "id_consistent_hits": 9,
+      "id_consistency_pct": 64.3,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1521615",
           "jp": "翼形族",
           "en": "Feather Family",
-          "id": "Wing-Type"
+          "id": "Keluarga Sayap"
         },
         {
           "store": "vstring",
           "key": "1502335",
           "jp": "翼形族のキボがドロップする羽根。装備の強化、工芸品の製作など、さまざまな用途がある。",
           "en": "A feather dropped by Feather Family Kibo. Used for enhancing equipment, crafting, and more.",
-          "id": "Bulu sayap yang dijatuhkan oleh Kibo jenis Bentuk Sayap. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
+          "id": "Bulu sayap yang dijatuhkan oleh Kibo Keluarga Sayap. Memiliki berbagai kegunaan seperti peningkatan Equipment dan pembuatan kerajinan."
         },
         {
           "store": "vstring",
           "key": "1502336",
           "jp": "翼形族のキボの羽根の端にある風切り羽。空を飛翔したいという願いが詰まっている。\n翼形族のキボは生涯を通して風切り羽が成長し続け、新たな風切り羽が生えると古いものは役目を終える。だが、抜け落ちた羽根といえども数え切れない飛行によって磨かれた光は衰えていない。",
           "en": "A flight feather from the wingtip of a Feather Family Kibo, brimming with the yearning to soar through the skies.\nFeather Family Kibo grow new flight feathers throughout their lives, shedding the old ones as fresh ones emerge. Even when cast off, a feather's sheen—polished by countless flights—never dims.",
-          "id": "Bulu sayap di ujung sayap Kibo jenis Bentuk Sayap, dipenuhi dengan keinginan untuk terbang di langit.\nKibo jenis Bentuk Sayap terus menumbuhkan bulu sayap sepanjang hidup mereka, dan ketika bulu sayap baru tumbuh, bulu yang lama akan purna tugas. Namun, meskipun merupakan bulu yang rontok, kilau yang ditempa oleh penerbangan yang tak terhitung jumlahnya tidak pernah memudar."
+          "id": "Bulu sayap di ujung sayap Kibo Keluarga Sayap, dipenuhi dengan keinginan untuk terbang di langit.\nKibo Keluarga Sayap terus menumbuhkan bulu sayap sepanjang hidup mereka, dan ketika bulu sayap baru tumbuh, bulu yang lama akan purna tugas. Namun, meskipun merupakan bulu yang rontok, kilau yang ditempa oleh penerbangan yang tak terhitung jumlahnya tidak pernah memudar."
         }
       ]
     },
@@ -4976,15 +6074,15 @@
       "exact_matches": 1,
       "en_consistent_hits": 6,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 0,
-      "id_consistency_pct": 0,
+      "id_consistent_hits": 1,
+      "id_consistency_pct": 16.7,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1521616",
           "jp": "鱗形族",
           "en": "Scale Family",
-          "id": "Scale-Type"
+          "id": "Keluarga Sisik"
         },
         {
           "store": "vstring",
@@ -5020,15 +6118,15 @@
       "exact_matches": 1,
       "en_consistent_hits": 6,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 0,
-      "id_consistency_pct": 0,
+      "id_consistent_hits": 1,
+      "id_consistency_pct": 16.7,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1521620",
           "jp": "精鬼族",
           "en": "Spirit Family",
-          "id": "Spirit-Type"
+          "id": "Keluarga Roh"
         },
         {
           "store": "vstring",
@@ -5061,8 +6159,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 137,
       "en_consistency_pct": 99.3,
-      "id_consistent_hits": 126,
-      "id_consistency_pct": 91.3,
+      "id_consistent_hits": 129,
+      "id_consistency_pct": 93.5,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5101,10 +6199,10 @@
       ],
       "mentions_total": 111,
       "exact_matches": 4,
-      "en_consistent_hits": 105,
-      "en_consistency_pct": 94.6,
-      "id_consistent_hits": 94,
-      "id_consistency_pct": 84.7,
+      "en_consistent_hits": 108,
+      "en_consistency_pct": 97.3,
+      "id_consistent_hits": 96,
+      "id_consistency_pct": 86.5,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5142,8 +6240,8 @@
       ],
       "mentions_total": 198,
       "exact_matches": 2,
-      "en_consistent_hits": 194,
-      "en_consistency_pct": 98,
+      "en_consistent_hits": 197,
+      "en_consistency_pct": 99.5,
       "id_consistent_hits": 194,
       "id_consistency_pct": 98,
       "sample_ids": [
@@ -5183,8 +6281,8 @@
       ],
       "mentions_total": 52,
       "exact_matches": 1,
-      "en_consistent_hits": 51,
-      "en_consistency_pct": 98.1,
+      "en_consistent_hits": 52,
+      "en_consistency_pct": 100,
       "id_consistent_hits": 52,
       "id_consistency_pct": 100,
       "sample_ids": [
@@ -5225,17 +6323,17 @@
       ],
       "mentions_total": 99,
       "exact_matches": 1,
-      "en_consistent_hits": 93,
-      "en_consistency_pct": 93.9,
-      "id_consistent_hits": 79,
-      "id_consistency_pct": 79.8,
+      "en_consistent_hits": 95,
+      "en_consistency_pct": 96,
+      "id_consistent_hits": 85,
+      "id_consistency_pct": 85.9,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1501048",
           "jp": "モフリーネ",
           "en": "Downybrinny",
-          "id": "Mofreene"
+          "id": "Downybrinny"
         },
         {
           "store": "vstring",
@@ -5348,10 +6446,10 @@
       ],
       "mentions_total": 25,
       "exact_matches": 1,
-      "en_consistent_hits": 24,
-      "en_consistency_pct": 96,
-      "id_consistent_hits": 6,
-      "id_consistency_pct": 24,
+      "en_consistent_hits": 25,
+      "en_consistency_pct": 100,
+      "id_consistent_hits": 25,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5362,17 +6460,17 @@
         },
         {
           "store": "vstring",
+          "key": "1503725",
+          "jp": "ピョンルー、フライリー、メテオールの源脈の育成に使用できる。",
+          "en": "Can be used to nurture the Source Veins of Pyonru, Airay, and Staray.",
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Pyonlu, Airay, dan Staray."
+        },
+        {
+          "store": "vstring",
           "key": "1505136",
           "jp": "フライリーの翼は長く、しっぽの先端には毒素を蓄える水元素の結晶がある。見た目は笑っているように見えるが、その毒を侮ってはいけない。",
           "en": "Airay's wings are long, and the tip of its tail holds water elemental crystals that store toxins. Although it looks like it is smiling, you must not underestimate its poison.",
           "id": "Sayap Airay panjang, dan di ujung ekornya terdapat kristal elemen air yang menyimpan racun. Meskipun penampilannya terlihat seperti sedang tersenyum, racun tersebut tidak boleh diremehkan."
-        },
-        {
-          "store": "vstring",
-          "key": "1514861",
-          "jp": "フライリーのアクティブスキルを3回発動する",
-          "en": "Trigger Airay's Active Skill 3 times",
-          "id": "Gunakan skill aktif Fryly sebanyak 3 kali"
         }
       ]
     },
@@ -5430,17 +6528,17 @@
       ],
       "mentions_total": 102,
       "exact_matches": 1,
-      "en_consistent_hits": 97,
-      "en_consistency_pct": 95.1,
-      "id_consistent_hits": 63,
-      "id_consistency_pct": 61.8,
+      "en_consistent_hits": 99,
+      "en_consistency_pct": 97.1,
+      "id_consistent_hits": 77,
+      "id_consistency_pct": 75.5,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1501035",
           "jp": "リーフォ",
           "en": "Leafox",
-          "id": "Leafho"
+          "id": "Leafox"
         },
         {
           "store": "vstring",
@@ -5471,8 +6569,8 @@
       ],
       "mentions_total": 103,
       "exact_matches": 1,
-      "en_consistent_hits": 93,
-      "en_consistency_pct": 90.3,
+      "en_consistent_hits": 96,
+      "en_consistency_pct": 93.2,
       "id_consistent_hits": 103,
       "id_consistency_pct": 100,
       "sample_ids": [
@@ -5512,10 +6610,10 @@
       ],
       "mentions_total": 78,
       "exact_matches": 1,
-      "en_consistent_hits": 72,
-      "en_consistency_pct": 92.3,
-      "id_consistent_hits": 45,
-      "id_consistency_pct": 57.7,
+      "en_consistent_hits": 76,
+      "en_consistency_pct": 97.4,
+      "id_consistent_hits": 68,
+      "id_consistency_pct": 87.2,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5553,31 +6651,31 @@
       ],
       "mentions_total": 54,
       "exact_matches": 1,
-      "en_consistent_hits": 52,
-      "en_consistency_pct": 96.3,
-      "id_consistent_hits": 8,
-      "id_consistency_pct": 14.8,
+      "en_consistent_hits": 53,
+      "en_consistency_pct": 98.1,
+      "id_consistent_hits": 24,
+      "id_consistency_pct": 44.4,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1501073",
           "jp": "スキャーク",
           "en": "Scareclaw",
-          "id": "Squeak"
+          "id": "Scareclaw"
         },
         {
           "store": "vstring",
           "key": "1503824",
           "jp": "スキャークの反響",
           "en": "Scareclaw's Echo",
-          "id": "Gema Scleak"
+          "id": "Gema Scareclaw"
         },
         {
           "store": "vstring",
           "key": "1503825",
           "jp": "スキャーク、オータミットの源脈の育成に使用できる。",
           "en": "Can be used to nurture the Source Veins of Scareclaw and Autumitt.",
-          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Scleak dan Autumit."
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Scareclaw dan Autumit."
         }
       ]
     },
@@ -5596,8 +6694,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 43,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 42,
-      "id_consistency_pct": 97.7,
+      "id_consistent_hits": 43,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5635,10 +6733,10 @@
       ],
       "mentions_total": 56,
       "exact_matches": 1,
-      "en_consistent_hits": 51,
-      "en_consistency_pct": 91.1,
-      "id_consistent_hits": 48,
-      "id_consistency_pct": 85.7,
+      "en_consistent_hits": 54,
+      "en_consistency_pct": 96.4,
+      "id_consistent_hits": 50,
+      "id_consistency_pct": 89.3,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5678,8 +6776,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 53,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 46,
-      "id_consistency_pct": 86.8,
+      "id_consistent_hits": 52,
+      "id_consistency_pct": 98.1,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5761,8 +6859,8 @@
       "exact_matches": 1,
       "en_consistent_hits": 79,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 77,
-      "id_consistency_pct": 97.5,
+      "id_consistent_hits": 79,
+      "id_consistency_pct": 100,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5832,42 +6930,40 @@
       "category": "Kibos & Taxonomy",
       "jp": "青華の幼狐",
       "en": "Jadefox",
-      "id": "Jadefox / Rubah Muda Qinghua",
+      "id": "Jadefox",
       "en_aliases": [
         "Jadefox"
       ],
       "id_aliases": [
-        "Jadefox",
-        "Qinghua",
-        "Rubah"
+        "Jadefox"
       ],
       "mentions_total": 41,
       "exact_matches": 1,
-      "en_consistent_hits": 35,
-      "en_consistency_pct": 85.4,
-      "id_consistent_hits": 36,
-      "id_consistency_pct": 87.8,
+      "en_consistent_hits": 36,
+      "en_consistency_pct": 87.8,
+      "id_consistent_hits": 7,
+      "id_consistency_pct": 17.1,
       "sample_ids": [
         {
           "store": "vstring",
           "key": "1501092",
           "jp": "青華の幼狐",
           "en": "Jadefox",
-          "id": "Rubah Muda Qinghua"
+          "id": "Jadefox"
         },
         {
           "store": "vstring",
           "key": "1503842",
           "jp": "青華の幼狐の反響",
           "en": "Jadefox's Echo",
-          "id": "Gema Rubah Kecil Bunga Biru"
+          "id": "Gema Jadefox"
         },
         {
           "store": "vstring",
           "key": "1503843",
           "jp": "青華の幼狐、綺華の霊狐、夢華の九尾の源脈の育成に使用できる。",
           "en": "Can be used to nurture the Source Veins of Jadefox, Brocade Spirit Fox, or Dreamflame Nine-Tails.",
-          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Rubah Kecil Bunga Biru, Rubah Roh Qihua, dan Ekor Sembilan Menghihua."
+          "id": "Dapat digunakan untuk meningkatkan Vena Sumber Jadefox, Rubah Roh Qihua, dan Ekor Sembilan Menghihua."
         }
       ]
     },
@@ -5884,10 +6980,10 @@
       ],
       "mentions_total": 111,
       "exact_matches": 1,
-      "en_consistent_hits": 104,
-      "en_consistency_pct": 93.7,
-      "id_consistent_hits": 104,
-      "id_consistency_pct": 93.7,
+      "en_consistent_hits": 105,
+      "en_consistency_pct": 94.6,
+      "id_consistent_hits": 106,
+      "id_consistency_pct": 95.5,
       "sample_ids": [
         {
           "store": "vstring",
@@ -5909,6 +7005,47 @@
           "jp": "ブルーダの反響",
           "en": "Bluda's Echo",
           "id": "Gema Bluda"
+        }
+      ]
+    },
+    {
+      "category": "Kibos & Taxonomy",
+      "jp": "ドゥル",
+      "en": "Doolu",
+      "id": "Doolu",
+      "en_aliases": [
+        "Doolu"
+      ],
+      "id_aliases": [
+        "Doolu"
+      ],
+      "mentions_total": 122,
+      "exact_matches": 1,
+      "en_consistent_hits": 93,
+      "en_consistency_pct": 76.2,
+      "id_consistent_hits": 91,
+      "id_consistency_pct": 74.6,
+      "sample_ids": [
+        {
+          "store": "vstring",
+          "key": "1500979",
+          "jp": "ドゥル",
+          "en": "Doolu",
+          "id": "Doolu"
+        },
+        {
+          "store": "vstring",
+          "key": "1496021",
+          "jp": "芽吹の谷のドゥル管理者",
+          "en": "Sprout Valley Doolu Caretaker",
+          "id": "Pengelola Doolu Lembah Tunas"
+        },
+        {
+          "store": "vstring",
+          "key": "1496022",
+          "jp": "芽吹の谷エリアのすべての「巣に帰るドゥル」をクリアする",
+          "en": "Clear all \"Doolu Returning to the Nest\" challenges in the Sprout Valley area",
+          "id": "Selesaikan semua \"Doolu Pulang ke Sarang\" di area Lembah Tunas"
         }
       ]
     },
@@ -6040,14 +7177,12 @@
       "category": "UI Actions & Modes",
       "jp": "クイック編成",
       "en": "Quick Formation",
-      "id": "Tim Cepat / Formasi Cepat",
+      "id": "Tim Cepat",
       "en_aliases": [
         "Quick Formation"
       ],
       "id_aliases": [
-        "Tim Cepat",
-        "Formasi Cepat",
-        "Susunan Tim Cepat"
+        "Tim Cepat"
       ],
       "mentions_total": 5,
       "exact_matches": 4,
@@ -6083,14 +7218,12 @@
       "category": "UI Actions & Modes",
       "jp": "星灯り交換所",
       "en": "Starlight Exchange",
-      "id": "Toko Cahaya Bintang / Starlight Exchange",
+      "id": "Toko Cahaya Bintang",
       "en_aliases": [
         "Starlight Exchange"
       ],
       "id_aliases": [
-        "Toko Cahaya Bintang",
-        "Toko Penukaran Cahaya Bintang",
-        "Starlight Exchange"
+        "Toko Cahaya Bintang"
       ],
       "mentions_total": 16,
       "exact_matches": 1,
@@ -6104,7 +7237,7 @@
           "key": "1503898",
           "jp": "星灯り交換所",
           "en": "Starlight Exchange",
-          "id": "Toko Penukaran Cahaya Bintang"
+          "id": "Toko Cahaya Bintang"
         },
         {
           "store": "vstring",
@@ -6126,20 +7259,19 @@
       "category": "UI Actions & Modes",
       "jp": "プロミリア漫遊記",
       "en": "Promilia Travelogue",
-      "id": "Kronik Penjelajahan Promilia",
+      "id": "Kronik Promilia",
       "en_aliases": [
         "Promilia Travelogue"
       ],
       "id_aliases": [
-        "Kronik Penjelajahan Promilia",
         "Kronik Promilia"
       ],
       "mentions_total": 10,
       "exact_matches": 1,
       "en_consistent_hits": 10,
       "en_consistency_pct": 100,
-      "id_consistent_hits": 4,
-      "id_consistency_pct": 40,
+      "id_consistent_hits": 6,
+      "id_consistency_pct": 60,
       "sample_ids": [
         {
           "store": "vstring",
@@ -6153,14 +7285,14 @@
           "key": "1517204",
           "jp": "「プロミリア漫遊記」システム説明",
           "en": "\"Promilia Travelogue\" System Info",
-          "id": "Penjelasan Sistem \"Kronik Penjelajahan Promilia\""
+          "id": "Penjelasan Sistem \"Kronik Promilia\""
         },
         {
           "store": "vstring",
           "key": "1517205",
           "jp": "【プロミリア漫遊記】\nこの漫遊記には、旅人たちがプロミリアで刻んだ足跡が記されている。そして今、あなたの足跡もまたそこに刻まれることになる……\n各シーズンのプロミリア漫遊記が開始されると、ベーシック漫遊記がデフォルトで解放されます。\n星臨者は「プレミアム漫遊記」または「漫遊記追憶」を購入することで、より多くの報酬を獲得できます。\n\n【漫遊記クエスト説明】\n星臨者は漫遊記クエストをクリアすることでマイルポイントを獲得し、漫遊記レベルを上げてより多くの報酬を入手できます。\n漫遊記クエストにはデイリークエスト、ウィークリークエスト、シーズンクエストが含まれます。なお、シーズンクエストのマイルポイントは週間ポイント上限にはカウントされません。\nデイリークエストは毎日サーバー時間 04:00に、ウィークリークエストは毎週月曜日のサーバー時間 04:00に更新されます。\n各シーズンのプロミリア漫遊記は、レベルが上限に達するとそれ以上は上がりません。\n\n【注意事項】\n特殊な状況により「プレミアム漫遊記」や「漫遊記追憶」を重複購入した場合、または「プレミアム漫遊記」から「漫遊記追憶」へアップグレードした場合、即時獲得報酬は重複せず、購入価格相当の星虹が直接返還されます。\n当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。",
           "en": "[Promilia Travelogue]\nThis travelogue records the footsteps of travelers across Promilia—and now, yours will be inscribed within it as well...\nWhen each season of the Promilia Travelogue begins, the Basic Travelogue is unlocked by default.\nStarborn can purchase the \"Premium Travelogue\" or \"Travelogue Chronicles\" to obtain even more rewards.\n\n[Travelogue Quests]\nStarborn can complete Travelogue Quests to earn Milestone Points and raise their Travelogue Level for more rewards.\nTravelogue Quests include Daily Quests, Weekly Quests, and Season Quests. Milestone Points from Season Quests do not count toward the weekly point cap.\nDaily Quests reset daily at 04:00 Server Time, and Weekly Quests reset every Monday at 04:00 Server Time.\nOnce the Promilia Travelogue reaches its maximum level for a season, it cannot be leveled up further.\n\n[Notes]\nIf you accidentally purchase a duplicate \"Premium Travelogue\" or \"Travelogue Chronicles\" due to special circumstances, or upgrade from \"Premium Travelogue\" to \"Travelogue Chronicles\", instant-grant rewards will not be duplicated; instead, Astral Rainbow Crystals equivalent to the purchase price will be refunded directly.\nWhen the current Promilia Travelogue season ends, any unclaimed Travelogue Level rewards will expire. Please keep track of the Travelogue end time.",
-          "id": "[Kronik Penjelajahan Promilia]\nKronik penjelajahan ini mencatat jejak langkah para pelancong di Promilia. Dan sekarang, jejak langkahmu juga akan terukir di sana...\nSaat Kronik Penjelajahan Promilia setiap musim dimulai, Kronik Dasar akan terbuka secara default.\nStarborn dapat memperoleh lebih banyak hadiah dengan membeli \"Kronik Premium\" atau \"Kenangan Kronik\".\n\n[Penjelasan Quest Kronik]\nStarborn dapat memperoleh Poin Mil dengan menyelesaikan Quest Kronik, menaikkan Level Kronik, dan mendapatkan lebih banyak hadiah.\nQuest Kronik mencakup Quest Harian, Quest Mingguan, dan Quest Musim. Perlu dicatat bahwa Poin Mil Quest Musim tidak akan dihitung ke dalam batas poin mingguan.\nQuest harian diperbarui setiap hari pada pukul 04:00 waktu server, dan Quest Mingguan diperbarui setiap hari Senin pukul 04:00 waktu server.\nKronik Penjelajahan Promilia setiap musim tidak akan naik lagi setelah mencapai batas level.\n\n[Catatan]\nJika karena situasi khusus kamu membeli \"Kronik Premium\" atau \"Kenangan Kronik\" secara berulang, atau meningkatkan dari \"Kronik Premium\" ke \"Kenangan Kronik\", hadiah perolehan instan tidak akan diberikan ganda, dan Astral Gem yang setara dengan harga pembelian akan dikembalikan secara langsung.\nSaat Kronik Penjelajahan Promilia periode ini berakhir, jika ada hadiah Level Kronik yang belum diklaim, hadiah tersebut akan hilang. Harap perhatikan waktu berakhirnya Kronik."
+          "id": "[Kronik Promilia]\nKronik Promilia ini mencatat jejak langkah para pelancong di Promilia. Dan sekarang, jejak langkahmu juga akan terukir di sana...\nSaat Kronik Promilia setiap musim dimulai, Kronik Dasar akan terbuka secara default.\nStarborn dapat memperoleh lebih banyak hadiah dengan membeli \"Kronik Premium\" atau \"Kenangan Kronik\".\n\n[Penjelasan Quest Kronik]\nStarborn dapat memperoleh Poin Mil dengan menyelesaikan Quest Kronik, menaikkan Level Kronik, dan mendapatkan lebih banyak hadiah.\nQuest Kronik mencakup Quest Harian, Quest Mingguan, dan Quest Musim. Perlu dicatat bahwa Poin Mil Quest Musim tidak akan dihitung ke dalam batas poin mingguan.\nQuest harian diperbarui setiap hari pada pukul 04:00 waktu server, dan Quest Mingguan diperbarui setiap hari Senin pukul 04:00 waktu server.\nKronik Promilia setiap musim tidak akan naik lagi setelah mencapai batas level.\n\n[Catatan]\nJika karena situasi khusus kamu membeli \"Kronik Premium\" atau \"Kenangan Kronik\" secara berulang, atau meningkatkan dari \"Kronik Premium\" ke \"Kenangan Kronik\", hadiah perolehan instan tidak akan diberikan ganda, dan Astral Gem yang setara dengan harga pembelian akan dikembalikan secara langsung.\nSaat Kronik Promilia periode ini berakhir, jika ada hadiah Level Kronik yang belum diklaim, hadiah tersebut akan hilang. Harap perhatikan waktu berakhirnya Kronik."
         }
       ]
     }
@@ -6173,9 +7305,7 @@
         "Not Obtained": 7
       },
       "id_variants": {
-        "Belum Didapatkan": 1,
-        "Belum Didapat": 1,
-        "Terkunci": 5
+        "Belum Diperoleh": 7
       },
       "keys": [
         "vstring:1559577",
@@ -6193,9 +7323,7 @@
         "Locked": 7
       },
       "id_variants": {
-        "Belum terbuka": 1,
-        "Belum Terbuka": 4,
-        "Belum Dibuka": 2
+        "Belum Terbuka": 7
       },
       "keys": [
         "vstring:1502133",
@@ -6213,8 +7341,7 @@
         "Equipped": 7
       },
       "id_variants": {
-        "Terpasang": 1,
-        "Dipakai": 6
+        "Dipakai": 7
       },
       "keys": [
         "vstring:1554544",
@@ -6285,8 +7412,7 @@
         "Level Up": 5
       },
       "id_variants": {
-        "Naik Level": 4,
-        "Level Up": 1
+        "Naik Level": 5
       },
       "keys": [
         "vstring:1558048",
@@ -6303,8 +7429,7 @@
         "Protagonist Accessory x1\nStamina Potion x3": 5
       },
       "id_variants": {
-        "Aksesoris Protagonis x1\nRamuan Stamina x3": 3,
-        "Aksesoris Protagonis x1\nPotion Stamina x3": 2
+        "Aksesori Protagonis x1\nRamuan Stamina x3": 5
       },
       "keys": [
         "static_ui:18FE9BB6",
@@ -6338,8 +7463,7 @@
         "Sold Out": 5
       },
       "id_variants": {
-        "Habis Terjual": 4,
-        "Habis": 1
+        "Habis Terjual": 5
       },
       "keys": [
         "vstring:1558576",
@@ -6405,9 +7529,7 @@
         "Quick Formation": 4
       },
       "id_variants": {
-        "Tim Cepat": 2,
-        "Susunan Tim Cepat": 1,
-        "Formasi Cepat": 1
+        "Tim Cepat": 4
       },
       "keys": [
         "vstring:1554624",
@@ -6484,15 +7606,10 @@
       "jp": "報酬の受け取りに必要な消費",
       "occurrences": 4,
       "en_variants": {
-        "Consumption required to claim rewards": 2,
-        "Required consumption to claim rewards": 1,
-        "Consumption Required for Reward Claim": 1
+        "Required consumption to claim rewards": 4
       },
       "id_variants": {
-        "Konsumsi yang diperlukan untuk menerima hadiah": 1,
-        "Konsumsi yang diperlukan untuk mengklaim hadiah": 1,
-        "Konsumsi yang Dibutuhkan untuk Menerima Hadiah": 1,
-        "Konsumsi yang Diperlukan untuk Menerima Hadiah": 1
+        "Konsumsi yang diperlukan untuk klaim hadiah": 4
       },
       "keys": [
         "vstring:1561195",
@@ -6762,12 +7879,10 @@
       "jp": "このキボはまだ獲得していません。",
       "occurrences": 3,
       "en_variants": {
-        "You have not obtained this Kibo yet.": 2,
-        "This Kibo has not been acquired yet.": 1
+        "You have not obtained this Kibo yet.": 3
       },
       "id_variants": {
-        "Kibo ini belum didapatkan.": 1,
-        "Kibo ini belum diperoleh.": 2
+        "Kibo ini belum diperoleh.": 3
       },
       "keys": [
         "vstring:1560117",
@@ -6779,13 +7894,10 @@
       "jp": "コンテンツ解放",
       "occurrences": 3,
       "en_variants": {
-        "Content Unlocked": 2,
-        "Content Unlock": 1
+        "Content Unlocked": 3
       },
       "id_variants": {
-        "Buka Konten": 1,
-        "Membuka Konten": 1,
-        "Konten Terbuka": 1
+        "Konten Terbuka": 3
       },
       "keys": [
         "vstring:1560822",
@@ -6903,14 +8015,10 @@
       "jp": "ピックアップに指定するアニマを1つ選ぶ",
       "occurrences": 3,
       "en_variants": {
-        "Choose 1 Anima to designate as pickup": 1,
-        "Select one Soul Essence to specify for rate-up": 1,
-        "Select 1 Soul Essence to specify for rate-up": 1
+        "Select 1 Soul Essence for rate-up": 3
       },
       "id_variants": {
-        "Pilih 1 Anima untuk ditentukan sebagai Pilihan Utama.": 1,
-        "Pilih 1 Soul Essence untuk ditentukan sebagai pilihan utama": 1,
-        "Pilih 1 Soul Essence untuk ditentukan sebagai Pick-up": 1
+        "Pilih 1 Soul Essence untuk rate-up": 3
       },
       "keys": [
         "vstring:1663644",

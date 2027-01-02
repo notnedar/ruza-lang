@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.15`)
+# Ruza-Lang (`v0.10.16`)
 
 🌐 **Bahasa:** [English (`README.md`)](README.md) | **Bahasa Indonesia**
 
@@ -16,10 +16,10 @@ Suite lokalisasi & asset-repacking edukasional dengan ukuran byte identik (**Bah
 
 ---
 
-## Yang Baru di `v0.10.15`
+## Yang Baru di `v0.10.16`
 
-- **Lokalisasi Pra-Unduh Ver. 1.1 & Catatan Patch Lengkap Update Klien `r36941668` (`+4` VStringPool · `+5` Cached News → `46`):** Mengaudit dan menerjemahkan update 2 Jan (`x9b7yzhh5iiwkv5v6y2cpq.r` `VStringPool`, `1.696.005` entri, `0` ubahan tengah: `+4` string EN/ID baru `#1696001`–`#1696004` untuk notifikasi Pra-Unduh Ver. 1.1 & hadiah ★5 Pilihan; `Static UI KeyConfig` tidak berubah; `+5` pengumuman Cached News resmi baru → **`46`** halaman, mencakup catatan lengkap Maintenance & Penyeimbangan Ver. 1.1 5 Jan, Surat Tim Pengembang Tahun Baru berhadiah ★5 pilihan `Undangan Rekan Perjalanan - Kilau Bintang`, event login *Kisah Malam Penyambut Berkah*, Update Data 29 Des, dan info layanan Tahun Baru), menyinkronkan `EXPECTED_RES_REVISION = "36941668"`, dan menaikkan total terverifikasi ke **`80.973` `VStringPool` / `84.579` PC / `84.108` Android** (`147` istilah glosarium, `35.993` kemunculan, `95,8%` EN / `92,5%` ID).
-- **Pendaftaran Bundle UI Relokasi (`185` Tekstur di `45` Bundle PC Terdaftar) & Paritas 13 Revisi:** Mengaudit ke-`42` bundle `default_package` yang diperbarui (`0` banner UI JP baru), mendaftarkan bundle UI Kultivasi relokasi `owotfw8k5eldf7b2egka.r` di `PC_UI_IMAGE_SPECS` (total `45` bundle PC terdaftar, delta tepat `0 B`), bump APK Android (`versionCode = 1015`), serta memverifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh **`13` revisi historis**.
+- **Konsolidasi Terminologi Komunitas Seluruh Korpus (`7.845` Perbaikan String di VStringPool, Static UI & `16` Cached News):** Mengaudit seluruh `84.108` string terhadap **HideoutGacha**, **EOG.GG**, **Ennead**, **AzuProHub**, serta nama resmi publisher — menyeragamkan **seluruh `14` tanaman, kain & material Homestead** (seperti `Moonflax` / `Moonflax Cloth` / `Rami Bulan`, `Cloudcotton` / `Kapas Awan`, `Crescent Yam`, `Wolf Pepper`, `Bronze Ingot`, `Spinning Wheel` / `Roda Pemintal`), **istilah combat & sistem inti** (`Soul Essence`, `Starbless`, `Heavy Attack`, `Starcall/Stardecree/Starlink Art`, `Kibo Art`, `Overlimit DMG/Power`, `Stance Break Efficiency`, `Starflow Crystal`, `Starlink Card`, `Sigil`, `Factor`, `Ascension`), **`20+` bangunan Homestead**, **`46` masakan (5 tingkat kualitas + `410` baris buff)**, **`13+` nama karakter yang tertukar**, serta **`21+` nama Kibo & bos resmi**.
+- **Perbaikan String Rusak, Glosarium `175` Istilah & Paritas 13 Revisi:** Memperbaiki `15` string ID korup berpotongan JSON `id_text`, `30` escape mentah `\xB7` di `Static UI`, baris dialog yang tergeser, serta typo tersisa; memperluas **[`GLOSSARY.md`](GLOSSARY.md)** menjadi **`175` istilah kanonis di `12` kategori (`38.058` kemunculan · `96,5%` EN / `93,7%` ID)**; me-repack seluruh `6` payload dengan delta tepat `0 B`; bump APK Android (`versionCode = 1016`); serta memverifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh **`13` revisi historis**.
 
 > Mau lihat riwayat lengkap tiap versi & detail teknis per bundle? Cek **[Changelog Teknis ↓](#changelog-teknis)** di bagian paling bawah.
 
@@ -125,7 +125,7 @@ Mau main pakai bahasa lain (Spanyol, Portugis, Prancis, Vietnam, Thailand, Rusia
 
 Untuk memastikan istilah tetap konsisten di skill, item, tombol UI, statistik, elemen, dan dialog (misalnya `アイテム` konsisten memakai **`Item`** di UI maupun teks quest/toko, dan `ファイアボール` konsisten memakai **`Fireball`** / **`Bola Api`** baik di judul skill maupun deskripsi skill), seluruh **`84.108` string trilingual** (`80.973` `VStringPool` + `3.135` `Static UI KeyConfig`) telah diindeks dan diaudit langsung dari file kamus mentah.
 
-- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` istilah inti di `11` kategori · `35.993` kemunculan lintas korpus · konsistensi tertimbang **`95,8%` EN** / **`92,5%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
+- **Tabel Glosarium & Kosakata Lengkap:** **[`GLOSSARY.md`](GLOSSARY.md)** (`175` istilah inti di `12` kategori · `38.058` kemunculan lintas korpus · konsistensi tertimbang **`96,5%` EN** / **`93,7%` ID**, plus kosakata tombol UI berulang & contoh raw string JP/EN/ID lengkap dengan ID-nya)
 - **Raw Data JSON:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (bisa diverifikasi ulang kapan saja lewat `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -188,7 +188,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Changelog Teknis
 
 <details>
-<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.15</code>)</b></summary>
+<summary><b>Lihat riwayat versi lengkap &amp; detail teknis (<code>v0.7.0</code> – <code>v0.10.16</code>)</b></summary>
+
+- **`v0.10.16`:** Konsolidasi terminologi komunitas menyeluruh di seluruh `84.108` string (`3.523` EN + `4.151` ID `VStringPool`, `84` EN + `87` ID `Static UI`, dan `16` halaman Cached News) selaras dengan **HideoutGacha**, **EOG.GG**, **Ennead**, **AzuProHub**, serta nama resmi publisher — menyeragamkan seluruh `14` tanaman, benih, kain & material Homestead (`Moonflax` / `Moonflax Cloth` / `Rami Bulan`, `Cloudcotton` / `Kapas Awan`, `Goldwheat`, `Bountiful Corn`, `Crispheart Redroot`, `Crescent Yam`, `Wolf Pepper`, `Red Tomato`, `Sugarheart Cabbage`, `Paipai`, `Waterspirit Melon`, `Goldsand Pumpkin`, `Dust Stone`, `Hard Rock`, `Softwood`/`Hardwood`, `Windcopper`/`Glinttin`/`Mirroriron`/`Voidiron`/`Flashnitre`/`Starglow Ore`, `Bronze Ingot`, `Spinning Wheel` / `Roda Pemintal`), combat & sistem inti (`Soul Essence`, `Starbless`, `Heavy Attack`, `Starcall/Stardecree/Starlink Art`, `Kibo Art`, `Overlimit DMG/Power/CRIT Rate`, `Stance Break Efficiency`, `Starflow Crystal`, `Starlink Card`, `Sigil`, `Factor`, `Ascension`, `Sacred Tree Wedge`), `20+` bangunan Homestead, `46` masakan (5 tingkat kualitas + `410` baris buff), `13+` nama karakter yang tertukar, serta `21+` nama Kibo & bos resmi. Memperbaiki `15` string ID korup berpotongan JSON `id_text`, `30` escape mentah `\xB7` di `Static UI`, baris dialog yang tergeser, dan typo tersisa; memperluas `GLOSSARY.md` / `glossary-index.json` menjadi `175` istilah kanonis di `12` kategori (`38.058` kemunculan · `96,5%` EN / `93,7%` ID); me-repack seluruh `6` payload dengan delta tepat `0 B`; bump APK Android (`versionCode = 1016`); serta memverifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `13` revisi historis.
 
 - **`v0.10.15`:** Update klien `r36941668` (`x9b7yzhh5iiwkv5v6y2cpq.r` `VStringPool`, `1.696.005` entri, `0` ubahan tengah, `+4` string JP aktif baru `#1696001`–`#1696004` untuk notifikasi Pra-Unduh Ver. 1.1 & hadiah ★5 Pilihan; `Static UI KeyConfig` tidak berubah; `+5` pengumuman Cached News resmi baru → `46` halaman di `news_{en,id}.bin.gz` mencakup catatan lengkap Maintenance & Penyeimbangan Ver. 1.1 5 Jan, Surat Tim Pengembang Tahun Baru berhadiah ★5 pilihan `Undangan Rekan Perjalanan - Kilau Bintang`, event login *Kisah Malam Penyambut Berkah*, Update Data 29 Des, dan info layanan Tahun Baru; `42` bundle `default_package` diaudit dengan `0` banner UI JP baru). Mendaftarkan bundle UI Kultivasi relokasi `owotfw8k5eldf7b2egka.r` di `PC_UI_IMAGE_SPECS` (total `45` bundle PC terdaftar, `185` tekstur EN/ID dengan delta tepat `0 B`), sinkronisasi `EXPECTED_RES_REVISION = "36941668"`, menaikkan total terverifikasi menjadi `80.973` `VStringPool` / `84.579` PC / `84.108` Android (`147` istilah glosarium, `35.993` kemunculan), bump APK Android (`versionCode = 1015`), serta verifikasi paritas SHA-256 bit-identik Rust ↔ Kotlin di seluruh `13` revisi historis.
 

@@ -1,4 +1,4 @@
-# Ruza-Lang (`v0.10.15`)
+# Ruza-Lang (`v0.10.16`)
 
 🌐 **Language:** **English** | [Bahasa Indonesia (`README_ID.md`)](README_ID.md)
 
@@ -16,10 +16,10 @@ An educational localization & asset-repacking suite demonstrating exact-size str
 
 ---
 
-## What's New in `v0.10.15`
+## What's New in `v0.10.16`
 
-- **Client Update `r36941668` Ver. 1.1 Pre-Download & Full Patch Notes (`+4` VStringPool · `+5` Cached News → `46`):** Audited and translated the Jan 2 update (`x9b7yzhh5iiwkv5v6y2cpq.r` `VStringPool`, `1,696,005` entries, `0` middle edits: `+4` new EN/ID strings `#1696001`–`#1696004` for the Ver. 1.1 Pre-Download & Selectable ★5 notice; `Static UI KeyConfig` unchanged; `+5` new official Cached News pages → **`46`** total, including the complete Jan 5 Ver. 1.1 Update Maintenance & Balance Patch Notes, the New Year Developer's Letter with free ★5 selector `Companion's Invitation - Starlight`, *Fortune's Eve Tales* login event, Dec 29 Data Update, and Year-End Customer Support notice), synced `EXPECTED_RES_REVISION = "36941668"`, and raised verified totals to **`80,973` `VStringPool` / `84,579` PC / `84,108` Android** (`147` glossary terms, `35,993` mentions, `95.8%` EN / `92.5%` ID).
-- **Relocated UI Bundle Registration (`185` Textures across `45` Registered PC Bundles) & 13-Revision Parity:** Audited all `42` updated `default_package` bundles (`0` new JP UI banners), registered relocated Cultivation UI bundle `owotfw8k5eldf7b2egka.r` in `PC_UI_IMAGE_SPECS` (total `45` registered PC bundles, exact `0 B` delta), bumped Android APK (`versionCode = 1015`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all **`13` historical revisions**.
+- **Full-Corpus Community Terminology Consolidation (`7,845` String Edits across VStringPool, Static UI & `16` Cached News):** Audited all `84,108` strings against **HideoutGacha**, **EOG.GG**, **Ennead**, **AzuProHub**, and official publisher proper nouns — unifying **all `14` Homestead crops, fabrics & materials** (e.g., `Moonflax` / `Moonflax Cloth` / `Rami Bulan`, `Cloudcotton` / `Kapas Awan`, `Crescent Yam`, `Wolf Pepper`, `Bronze Ingot`, `Spinning Wheel` / `Roda Pemintal`), **combat & core mechanics** (`Soul Essence`, `Starbless`, `Heavy Attack`, `Starcall/Stardecree/Starlink Art`, `Kibo Art`, `Overlimit DMG/Power`, `Stance Break Efficiency`, `Starflow Crystal`, `Starlink Card`, `Sigil`, `Factor`, `Ascension`), **`20+` Homestead buildings**, **`46` dishes (5 quality tiers + `410` buff lines)**, **`13+` character mix-ups**, and **`21+` official Kibo & boss names**.
+- **Corruption Fixes, `175`-Term Glossary & 13-Revision Parity:** Repaired `15` corrupted `id_text` JSON-fragment strings, `30` literal `\xB7` escapes, shifted dialogue lines, and lingering typos; expanded **[`GLOSSARY.md`](GLOSSARY.md)** to **`175` canonical terms across `12` categories (`38,058` mentions · `96.5%` EN / `93.7%` ID)**; repacked all `6` payloads at exact `0 B` delta; bumped Android APK (`versionCode = 1016`); and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all **`13` historical revisions**.
 
 > Want the full version-by-version breakdown and bundle-level details? Jump to the **[Technical Changelog ↓](#technical-changelog)** at the bottom.
 
@@ -125,7 +125,7 @@ Want to play in another language (Spanish, Portuguese, French, Vietnamese, Thai,
 
 To ensure consistent naming across skills, items, UI buttons, stats, elements, and dialogue (for example, `アイテム` stays **`Item`** across UI labels and shop quests, and `ファイアボール` stays **`Fireball`** / **`Bola Api`** across standalone skill names and skill descriptions), all **`84,108` trilingual strings** (`80,973` `VStringPool` + `3,135` `Static UI KeyConfig`) have been indexed and audited directly against the raw dictionaries.
 
-- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`147` canonical terms across `11` categories · `35,993` total occurrences · weighted **`95.8%` EN** / **`92.5%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
+- **Full Glossary & Raw Vocabulary Tables:** **[`GLOSSARY.md`](GLOSSARY.md)** (`175` canonical terms across `12` categories · `38,058` total occurrences · weighted **`96.5%` EN** / **`93.7%` ID** consistency, plus repeated standalone UI vocabulary and raw JP/EN/ID string examples with String IDs)
 - **Machine-Readable Raw Index:** **[`patches/glossary-index.json`](patches/glossary-index.json)** (verify anytime via `node tools/index-glossary.mjs --verify`)
 
 ---
@@ -188,7 +188,9 @@ Output: `android/app/build/outputs/apk/release/app-release.apk`
 ## Technical Changelog
 
 <details>
-<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.15</code>)</b></summary>
+<summary><b>View full version history &amp; technical details (<code>v0.7.0</code> – <code>v0.10.16</code>)</b></summary>
+
+- **`v0.10.16`:** Full-corpus community terminology consolidation across all `84,108` strings (`3,523` EN + `4,151` ID `VStringPool`, `84` EN + `87` ID `Static UI`, and `16` Cached News pages) aligned to **HideoutGacha**, **EOG.GG**, **Ennead**, **AzuProHub**, and official publisher proper nouns — unifying all `14` Homestead crops, seeds, fabrics & materials (`Moonflax` / `Moonflax Cloth` / `Rami Bulan`, `Cloudcotton` / `Kapas Awan`, `Goldwheat`, `Bountiful Corn`, `Crispheart Redroot`, `Crescent Yam`, `Wolf Pepper`, `Red Tomato`, `Sugarheart Cabbage`, `Paipai`, `Waterspirit Melon`, `Goldsand Pumpkin`, `Dust Stone`, `Hard Rock`, `Softwood`/`Hardwood`, `Windcopper`/`Glinttin`/`Mirroriron`/`Voidiron`/`Flashnitre`/`Starglow Ore`, `Bronze Ingot`, `Spinning Wheel` / `Roda Pemintal`), combat & core mechanics (`Soul Essence`, `Starbless`, `Heavy Attack`, `Starcall/Stardecree/Starlink Art`, `Kibo Art`, `Overlimit DMG/Power/CRIT Rate`, `Stance Break Efficiency`, `Starflow Crystal`, `Starlink Card`, `Sigil`, `Factor`, `Ascension`, `Sacred Tree Wedge`), `20+` Homestead buildings, `46` dishes (5 quality tiers + `410` buff lines), `13+` playable character mix-ups, and `21+` official Kibo & boss names. Repaired `15` corrupted JSON-fragment `id_text` entries, `30` literal `\xB7` escapes in `Static UI`, shifted dialogue lines, and lingering typos; expanded `GLOSSARY.md` / `glossary-index.json` to `175` canonical terms across `12` categories (`38,058` mentions · `96.5%` EN / `93.7%` ID); repacked all `6` payloads at exact `0 B` delta; bumped Android APK (`versionCode = 1016`); and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `13` historical revisions.
 
 - **`v0.10.15`:** Client update `r36941668` (`x9b7yzhh5iiwkv5v6y2cpq.r` `VStringPool`, `1,696,005` entries, `0` middle edits, `+4` new active JP strings `#1696001`–`#1696004` for Ver. 1.1 Pre-Download & Selectable ★5 notice; `Static UI KeyConfig` unchanged; `+5` new official Cached News pages → `46` pages in `news_{en,id}.bin.gz` including full Jan 5 Ver. 1.1 Update Maintenance & Balance Patch Notes, New Year Dev Letter w/ free ★5 selector `Companion's Invitation - Starlight`, *Fortune's Eve Tales* login event, Dec 29 Data Update, and Year-End Support Notice; `42` updated `default_package` bundles audited with `0` new JP UI banners). Registered relocated Cultivation UI bundle `owotfw8k5eldf7b2egka.r` in `PC_UI_IMAGE_SPECS` (`45` registered PC bundles, `185` EN/ID textures at exact `0 B` delta), synced `EXPECTED_RES_REVISION = "36941668"`, raised verified totals to `80,973` `VStringPool` / `84,579` PC / `84,108` Android (`147` glossary terms, `35,993` mentions), bumped Android APK (`versionCode = 1015`), and verified bit-identical Rust ↔ Kotlin SHA-256 parity across all `13` historical revisions.
 

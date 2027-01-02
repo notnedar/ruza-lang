@@ -9,6 +9,7 @@
 
 # Android Gradle & local signing secrets (never commit keystores)
 android/.gradle/
+android/.kotlin/
 android/build/
 android/app/build/
 android/local.properties
